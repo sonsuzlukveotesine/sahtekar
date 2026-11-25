@@ -6,10 +6,10 @@ Başlangıç durumu: **30 kategori, 450 oyun kelimesi, 3.348 ipucu**; yalnızca 
 |---|---|---|---|
 | 1 | Repository Discovery | Tamamlandı | Dizinler, oyun akışı, veri şeması ve mevcut sayılar dosyalar incelenerek raporlandı. |
 | 2 | Git Setup | Tamamlandı | Yerel Git deposu mevcut ve kişisel GitHub `origin` bağlantısı tanımlı. |
-| 3 | Context Engineering | Bu aşama | Kök dizinde `AGENTS.md`, `REQUIREMENTS.md`, `ROADMAP.md` bulunur; ürün hedefleri, çalışma kuralları ve açık kararlar tutarlıdır. |
-| 4 | Skill Engineering | Bekliyor | Veri üretimi, semantik inceleme ve doğrulama için gerekli skill arayüzleri tanımlanır; örnek görevlerle kullanılabilirliği gösterilir. |
-| 5 | Multi-Agent Architecture | Bekliyor | Sorumluluklar ve dosya sahipliği tanımlanır; eş zamanlı aynı dosyaya yazma engellenir; birleşim ve çatışma süreci belgelenir. |
-| 6 | Project Architecture Refactoring | Bekliyor | Runtime ve veri hazırlama ayrılır; mevcut oyun akışı ve açılış kimliği korunur; tek dosyalık çevrimdışı çıktı üretilebilir. |
+| 3 | Context Engineering | Tamamlandı | Kök dizinde `AGENTS.md`, `REQUIREMENTS.md`, `ROADMAP.md` bulunur; ürün hedefleri, çalışma kuralları ve açık kararlar tutarlıdır. |
+| 4 | Skill Engineering | Kısmi doğrulandı | Yedi skill keşfedildi ve smoke testte rol/skill okuması agent raporlarıyla görüldü; ayrı runtime kullanım izi bulunmuyor. |
+| 5 | Multi-Agent Architecture | Tamamlandı (açık rol delegasyonu) | Sorumluluklar ve dosya sahipliği tanımlandı; üç native subagent paralel, Quality Agent sonradan çalıştı. Custom agent otomatik keşfi doğrulanmadı. |
+| 6 | Project Architecture Refactoring | Tamamlandı (geliştirme build'i) | HTML/CSS/JS kaynakları ayrıldı; mevcut 30/450/3.348 veri ve açılış kimliği korundu; tek dosyalık çevrimdışı geliştirme çıktısı üretildi. Deterministik arayüz regresyonu geçti; gerçek tarayıcı/telefon testi yapılmadı. |
 | 7 | Data Engineering Pipeline | Bekliyor | Kategori/batch bazlı, tekrar çalıştırılabilir ve kesinti sonrası devam edilebilir üretim; yapı, tekrar ve sayı kontrolleri programatik çalışır. |
 | 8 | Pilot Dataset Generation | Bekliyor | Önceden belirlenmiş pilot kapsamındaki kelime ve her kelime için 27 ipucu üretilir; kapsam ve sayılar kaydedilir. |
 | 9 | Pilot Dataset Quality Assurance | Bekliyor | Pilotun semantic relevance, guessability, ambiguity ve zorluk değerlendirmeleri ayrı kaydedilir; hatalar düzeltilir veya reddedilir. |

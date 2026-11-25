@@ -2,6 +2,10 @@
 
 Ana Codex oturumu **Orchestrator** rolündedir. Bu belge `AGENTS.md`, `REQUIREMENTS.md` ve `ROADMAP.md` ile birlikte uygulanır; ürün gereksinimlerini değiştirmez.
 
+## Doğrulanmış native çalışma yöntemi
+
+Custom agent TOML dosyalarının runtime tarafından otomatik keşfi henüz doğrulanmadı. Doğrulanmış yöntem: Orchestrator standart native `spawn_agent` ile görev açar, ilgili `.codex/agents/<rol>.toml` dosyasının `developer_instructions` içeriğini görev talimatı olarak aktarır ve ilgili `.agents/skills/<skill>/SKILL.md` dosyalarını okumasını açıkça ister. Bu, otomatik custom agent seçimi değildir. Önceki smoke testte üç standart subagent eş zamanlı `running` görüldü; Quality Agent üretim çıktılarından sonra ayrı bağlamda çalıştı. Rol/skill okuması agent raporuyla gözlendi; ayrı skill yürütme izi bulunmadığından bu kanıt `PARTIAL` düzeyindedir.
+
 ## Kapasite ve görev sırası
 
 - Ana agent dahil en fazla dört eş zamanlı agent slotu kullanılır; aynı anda en fazla üç subagent çalışır. Proje `.codex/config.toml` dosyası subagent thread üst sınırını üçe ayarlar.
@@ -12,7 +16,7 @@ Ana Codex oturumu **Orchestrator** rolündedir. Bu belge `AGENTS.md`, `REQUIREME
 
 ## Görev sözleşmesi ve dosya sahipliği
 
-Orchestrator her görevde kategori, zorluk, batch kimliği ve hedef sayıyı; girdi yollarını; **tekil yazılabilir dosya yollarını**; beklenen çıktı ve acceptance criteria'yı açıkça verir. Henüz pipeline batch dizinleri/şeması oluşturulmadığından var olmayan yollar mevcut sayılmaz. Yazma izni verilmemiş yollar salt okunur kabul edilir. Aynı dosya iki eş zamanlı agente tahsis edilmez; paylaşılan kaynaklar, ana veri seti ve build çıktısı yalnızca kontrollü entegrasyon aşamasında tek sahip tarafından yazılır. Subagent mesajları büyük JSON gövdesi yerine dosya yolu, sayım, durum ve kısa hata özeti taşır.
+Orchestrator her görevde kategori, zorluk, batch kimliği ve hedef sayıyı; girdi yollarını; **tekil yazılabilir dosya yollarını**; beklenen çıktı ve acceptance criteria'yı açıkça verir. Batch dizinleri ve şemalar tanımlanmıştır; batch pipeline'ı henüz uygulanmadığından yalnızca mevcut dosyalar çalışır kabul edilir. Yazma izni verilmemiş yollar salt okunur kabul edilir. Aynı dosya iki eş zamanlı agente tahsis edilmez; paylaşılan kaynaklar, ana veri seti ve build çıktısı yalnızca kontrollü entegrasyon aşamasında tek sahip tarafından yazılır. Subagent mesajları büyük JSON gövdesi yerine dosya yolu, sayım, durum ve kısa hata özeti taşır.
 
 | Agent | Girdi | Yazma sahipliği | Kabul ölçütü |
 |---|---|---|---|
