@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "d4a72673285007b8e1c54becfa6b19c6017ae4df798e2a08962f7f5cc5f97742",
+    "batch_id": "c-659a9fdfcebf-hard-b0001",
+    "runtime": {
+      "word": "Yakamoz",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Gece denizi",
+          "Denizde ışık",
+          "Işıklı dalga",
+          "Dalga parıltısı",
+          "Deniz canlıları",
+          "Deniz yüzeyi",
+          "Karanlık su",
+          "Parıldama",
+          "Tekne gecesi"
+        ],
+        "medium": [
+          "Mehtap",
+          "Kürek",
+          "Liman",
+          "Ufuk çizgisi",
+          "Sessizlik",
+          "Işık izi",
+          "Kıyı yürüyüşü",
+          "Fotoğraf",
+          "Yansıma"
+        ],
+        "hard": [
+          "Fosforlu iz",
+          "Plankton",
+          "Karanlıkta kıvılcım",
+          "Gece nöbeti",
+          "Kano",
+          "Yıldızsız gece",
+          "Gümüş çizgi",
+          "Mercan",
+          "Su altı parıltısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-hard / native Word Agent original candidate",
+      "license": null
+    },
+    "generation": {
+      "method": "native Word Agent; word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:56.054303+00:00",
+      "rationale": "Su yüzeyinde gece görülen ışıltı; bilinir ama açıklamak ve dolaylı ipuçlarıyla anlatmak düşünme ister. İpucu ilişkileri: easy / Gece denizi: Karanlıkta su yüzeyinde görülür. easy / Su ışıltısı: Parlaklık suda belirir. easy / Ay ışığı: Gece ışığıyla ilişkilendirilir. easy / Dalga parıltısı: Dalgalarda ışık görünür. easy / Sahil gecesi: Kıyıda gece gözlenir. easy / Deniz yüzeyi: Görünümün bulunduğu yüzey. easy / Karanlık su: Karşıt ışık zemini. easy / Parıldama: Gözlenen görsel özellik. easy / Tekne gecesi: Açık suda fark edilir. medium / Mehtap: Gece denizi atmosferi. medium / Kürek: Suya yakın gece etkinliği. medium / Liman: Gece deniz manzarası. medium / Ufuk çizgisi: Parıltının görüldüğü açık alan. medium / Sessizlik: Gece kıyısının deneyimi. medium / Işık izi: Suda beliren görünüm. medium / Kıyı yürüyüşü: Gözlem bağlamı. medium / Fotoğraf: Gece manzarası konusu. medium / Yansıma: Suyla ışığın ilişkisi. hard / Fosforlu iz: Canlı ışıması çağrışımı. hard / Plankton: Denizde ışıkla ilişkili canlılar. hard / Karanlıkta kıvılcım: Görsel benzetme. hard / Gece nöbeti: Deniz üzerindeki gözlem zamanı. hard / Kano: Su yüzeyine yakın yolculuk. hard / Yıldızsız gece: Işığın daha belirgin olduğu ortam. hard / Gümüş çizgi: Görsel mecaz. hard / Kıyı masalı: Gece denizi kültürel çağrışımı. hard / Fenerin uzağı: Karanlık denizde ışık karşıtlığı. İpucu revizyonu (eski ipucu açıklamasının yerine geçer): Su ışıltısı → Su yüzeyinde canlı ışıması: Deniz canlılarının ürettiği ışık görünümü. Ay ışığı → Biyolüminesans: Canlıların ışık üretmesiyle ilişki. Kıyı masalı → Karanlıkta kürek: Suda hareket ışık izini fark ettirir. Fenerin uzağı → Deniz planktonu: Canlı ışımasının kaynağı. İkinci QA revizyonu (önceki ifadelerin yerine): Su yüzeyinde canlı ışıması → Denizde ışık: Canlıların denizde ışık oluşturması. Biyolüminesans → Işıklı dalga: Dalga hareketiyle ışığın belirginleşmesi. Sahil gecesi → Deniz canlıları: Işıma üreten canlı kaynağı. Karanlıkta kürek → Mercan: Deniz ekosistemini çağrıştıran canlı ortamı. Deniz planktonu → Su altı parıltısı: Işığın su içinde de algılanması."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7f16038d43e10c84db511a2cf5303c19a38251b632db3e8747ff0d9537369570",
+    "batch_id": "c-659a9fdfcebf-hard-b0001",
+    "runtime": {
+      "word": "Alacakaranlık",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Gün batımı",
+          "Gün doğumu",
+          "Loşluk",
+          "Ufuk",
+          "Akşamüstü",
+          "Sabah ışığı",
+          "Gökyüzü rengi",
+          "Akşam saati",
+          "Gölge"
+        ],
+        "medium": [
+          "Mavi saat",
+          "Silüet",
+          "Kuş dönüşü",
+          "Kamp ateşi",
+          "İlk yıldız",
+          "Son ışık",
+          "Fotoğrafçı",
+          "Çadır kurma",
+          "Sessiz patika"
+        ],
+        "hard": [
+          "Kuş sürüsü",
+          "Renklerin sönüşü",
+          "Baykuş sesi",
+          "Uzayan gölge",
+          "Fener arayışı",
+          "Alev",
+          "Kuşların susması",
+          "Horoz sesi",
+          "Işık ayarı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-hard / native Word Agent original candidate",
+      "license": null
+    },
+    "generation": {
+      "method": "native Word Agent; word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:56.054303+00:00",
+      "rationale": "Gün doğumu veya batımı çevresindeki ara ışık hâli; deneyimsel bir doğa kavramını tarif etmek gerekir. İpucu ilişkileri: easy / Gün batımı: Akşam geçişi. easy / Gün doğumu: Sabah geçişi. easy / Loşluk: Işık düzeyi. easy / Ufuk: Işığın değiştiği çizgi. easy / Akşamüstü: Güne yaklaşan zaman. easy / Sabah ışığı: Güne yaklaşan zaman. easy / Gökyüzü rengi: Geçişte renkler değişir. easy / Güneşin eşiği: Güneş ufka yaklaşır. easy / Gölge: Işığın azalmasıyla uzar. medium / Mavi saat: Fotoğraftaki geçiş zamanı. medium / Silüet: Az ışıkta görülen biçim. medium / Kuş dönüşü: Akşam ritmi. medium / Kamp ateşi: Işık azalınca belirginleşir. medium / İlk yıldız: Akşam kararması. medium / Son ışık: Geceye geçiş. medium / Fotoğrafçı: Geçiş ışığını kullanır. medium / Çadır kurma: Karanlık öncesi etkinlik. medium / Sessiz patika: Akşam doğa deneyimi. hard / Günün eşiği: İki zaman arasındaki sınır. hard / Renklerin sönüşü: Işığın kaybı. hard / Baykuş sesi: Gece etkinliğinin başlaması. hard / Uzayan gölge: Ufak güneş açısı. hard / Fener arayışı: Karanlığa hazırlık. hard / Ateşin belirginliği: Çevre kararınca alev öne çıkar. hard / Geceye devir: Zaman geçişi. hard / Sabah nöbeti: Gün öncesi bekleyiş. hard / Ufukta ince çizgi: Kalan ışık. İpucu revizyonu (eski ipucu açıklamasının yerine geçer): Güneşin eşiği → İki vakit: Sabah ve akşam arasındaki geçiş hâli. Günün eşiği → Mavi gökyüzü: Güneş doğmadan veya battıktan sonra kalan ışık. Ateşin belirginliği → Alev: Azalan çevre ışığında daha görünür. Geceye devir → Kuşların susması: Akşam sessizliğiyle bağ. Ufukta ince çizgi → Fener yakmak: Karanlık yaklaşınca yapılan eylem. İkinci QA revizyonu (önceki ifadelerin yerine): İki vakit → Akşam saati: Gece öncesi zaman. Mavi gökyüzü → Kuş sürüsü: Akşam yuvasına dönüş. Sabah nöbeti → Horoz sesi: Şafak öncesi ve sonrası zaman. Fener yakmak → Işık ayarı: Düşen ışığa gözün uyumu."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "dc9d3ba536b84c8da8f72db38d904fe52b174b8cdd24c25320f7506f843b6116",
+    "batch_id": "c-659a9fdfcebf-hard-b0001",
+    "runtime": {
+      "word": "Obruk",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Çökme çukuru",
+          "Yer altı boşluğu",
+          "Toprak çökmesi",
+          "Derin çukur",
+          "Karstik arazi",
+          "Konya Ovası",
+          "Kireç taşı",
+          "Ani çöküş",
+          "Zemin tehlikesi"
+        ],
+        "medium": [
+          "Yeraltı suyu",
+          "Tarla kenarı",
+          "Boşluk tavanı",
+          "Jeoloji",
+          "Su çekilmesi",
+          "Kırılgan zemin",
+          "Arazi yarığı",
+          "Gölcük",
+          "Çevre şeridi"
+        ],
+        "hard": [
+          "Yer altındaki oyuk",
+          "Yer kabuğu",
+          "Tarla kaybı",
+          "Su tablası",
+          "Kaya erimesi",
+          "Yutulan toprak",
+          "Kenar çatlağı",
+          "Kuruyan kuyu",
+          "Tehlikeli kenar"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-hard / native Word Agent original revision",
+      "license": null
+    },
+    "generation": {
+      "method": "native Word Agent; word-generation + word-classification; semantic review revision",
+      "created_at": "2026-11-25T17:36:18.583688+00:00",
+      "rationale": "Arazide aniden oluşabilen büyük çöküntü; Türkiye haberlerinde tanınır ancak sıradan doğa nesnesinden daha az günlük ve ipucuyla anlatımı düşünme ister. İpucu ilişkileri: easy / Çökme çukuru: Yerin çökmesiyle oluşur. easy / Yer altı boşluğu: Alttaki boşluk yüzeyi etkiler. easy / Toprak çökmesi: Oluşum biçimi. easy / Derin çukur: Görünümü. easy / Karstik arazi: Oluştuğu jeolojik ortam. easy / Konya Ovası: Türkiye örneklerinin görüldüğü yer. easy / Kireç taşı: Çözünür kaya ilişkisi. easy / Ani çöküş: Oluşum riski. easy / Çapı geniş: Görünüm ölçüsü. medium / Yeraltı suyu: Çekilmesi boşluğu büyütür. medium / Tarla kenarı: Açık arazide görülebilir. medium / Boşluk tavanı: Çökebilen üst katman. medium / Jeoloji: Oluşumu inceleyen alan. medium / Su çekilmesi: Zemindeki boşluğu etkiler. medium / Kırılgan zemin: Çökme tehlikesi. medium / Arazi yarığı: Zemin bozulmasıyla bağ. medium / Gölcük: Bazıları suyla dolabilir. medium / Çevre şeridi: Tehlikeli alanda güvenlik önlemi. hard / Yer altındaki oyuk: Görünmeyen boşluk. hard / Kuyudan farklı: İnsan yapımı olmayan derinlik. hard / Çiftçinin sürprizi: Tarım arazisinde ansızın görülebilir. hard / Su tablası: Yeraltı su seviyesinin etkisi. hard / Kaya erimesi: Çözünür taşın zamanla aşınması. hard / Yutulan toprak: Çökme mecazı. hard / Çember biçimi: Bazılarının plan görünümü. hard / Boşalan akifer: Su azalmasının etkisi. hard / Tehlikeli kenar: Çöken zeminin çevresi. İkinci QA revizyonu (önceki ifadelerin yerine): Çapı geniş → Zemin tehlikesi: Ani çökme riski. Kuyudan farklı → Yer kabuğu: Çöküşün gerçekleştiği zemin. Çiftçinin sürprizi → Tarla kaybı: Çöküşün tarım alanındaki sonucu. Çember biçimi → Kenar çatlağı: Çökme öncesi çevrede görülebilen belirti. Boşalan akifer → Kuruyan kuyu: Yeraltı su kaybının çevresel işareti."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "61e9aab52ac703e71ffc8a60ce32eb18572ea913f61c855d8bdf878df8a0035a",
+    "batch_id": "c-659a9fdfcebf-hard-b0001",
+    "runtime": {
+      "word": "Serap",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Çöl",
+          "Uzak görüntü",
+          "Sıcak hava",
+          "Göz yanılsaması",
+          "Ufuk",
+          "Asfalt",
+          "Parıltı",
+          "Sıcak hava dalgası",
+          "Yol sıcağı"
+        ],
+        "medium": [
+          "Işık kırılması",
+          "Öğle güneşi",
+          "Susuzluk",
+          "Uzak yolculuk",
+          "Dalgalanan görüntü",
+          "Sahte yansıma",
+          "Ters görüntü",
+          "Isı katmanı",
+          "Ters ışın"
+        ],
+        "hard": [
+          "Ulaşılmayan vaha",
+          "Ufkun oyunu",
+          "Çöl ufku",
+          "Ufukta titreme",
+          "Sıcaklık farkı",
+          "Yolculuk yanılsaması",
+          "Gezginin umudu",
+          "Yanıltan parıltı",
+          "Hava katmanı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-hard / native Word Agent original candidate",
+      "license": null
+    },
+    "generation": {
+      "method": "native Word Agent; word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:56.054303+00:00",
+      "rationale": "Sıcaklık ve ışık nedeniyle uzakta su varmış gibi algılanan görüntü; genel kültürde bilinir, açıklaması dolaylıdır. İpucu ilişkileri: easy / Çöl: Görülmesiyle özdeş ortam. easy / Uzakta su: Yanıltıcı görünüm. easy / Sıcak hava: Oluşma koşulu. easy / Göz yanılsaması: Algı niteliği. easy / Ufuk: Uzaktaki görünüm. easy / Asfalt: Sıcakta benzer görüntü. easy / Parıltı: Görsel etki. easy / Hayalî göl: Su gibi görünür. easy / Yol sıcağı: Yol yüzeyinde görülür. medium / Işık kırılması: Fiziksel neden. medium / Öğle güneşi: Yüksek sıcaklık zamanı. medium / Susuzluk: Çöldeki su beklentisi. medium / Uzak yolculuk: Görülme bağlamı. medium / Dalgalanan görüntü: Hava etkisi. medium / Sahte yansıma: Görüntünün yanıltıcılığı. medium / Çöl yolcusu: Kültürel anlatı. medium / Isı katmanı: Oluşum koşulu. medium / Yaklaşınca kaybolma: Algısal özellik. hard / Ulaşılmayan vaha: Mecazi beklenti. hard / Ufkun oyunu: Görsel aldanma. hard / Güneşte titreyen yol: Asfalt görüntüsü. hard / Boş bardak: Su arayışı çağrışımı. hard / İmkânsız gölet: Görüntünün yanıltıcılığı. hard / Isının merceği: Sıcak havanın ışığı etkilemesi. hard / Gezginin umudu: Çöl anlatısı. hard / Yanıltan parıltı: Görsel izlenim. hard / Bir adım ötede yok: Yaklaşınca kaybolma. İpucu revizyonu (eski ipucu açıklamasının yerine geçer): Hayalî göl → Sıcak hava dalgası: Görüntüyü bozan sıcak hava hareketi. Çöl yolcusu → Ters görüntü: Işık kırılmasıyla görüntünün değişmesi. Boş bardak → Ufukta titreme: Uzakta görülen hava titreşimi. İmkânsız gölet → Yaklaşınca yok: Görüntünün gerçek olmaması. Bir adım ötede yok → Hava katmanı: Farklı sıcaklıktaki katmanların ışığa etkisi. İkinci QA revizyonu (önceki ifadelerin yerine): Uzakta su → Uzak görüntü: Olgudaki algısal mesafe. Yaklaşınca kaybolma → Ters ışın: Işık yolunun sıcak havada bükülmesi. Güneşte titreyen yol → Çöl ufku: Olguyla ilişkilendirilen uzak çizgi. Yaklaşınca yok → Sıcaklık farkı: Hava katmanları arasındaki fark. Isının merceği → Yolculuk yanılsaması: Uzun yolda gözün aldanması."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e4ef67b08c19e684620e44ac70cfb90d51d39e9a4f9e0057e2fd1dd3d3813086",
+    "batch_id": "c-659a9fdfcebf-hard-b0001",
+    "runtime": {
+      "word": "Traverten",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Beyaz teras",
+          "Pamukkale",
+          "Termal su",
+          "Kalsiyum",
+          "Basamaklı havuz",
+          "Mineral çökelmesi",
+          "Sıcak su",
+          "Denizli",
+          "Beyaz kaya"
+        ],
+        "medium": [
+          "Karbonat",
+          "Su birikintisi",
+          "Jeotermal kaynak",
+          "Kireç tabakası",
+          "Doğal teras",
+          "Turistik yürüyüş",
+          "Çıplak ayak",
+          "Yamaçtan akış",
+          "Ilık havuz"
+        ],
+        "hard": [
+          "Su heykeli",
+          "Tortul tabaka",
+          "Kat kat beyazlık",
+          "Çöken mineral",
+          "Akışın izi",
+          "Kireçtaşı",
+          "Kaynak ağzı",
+          "Kireç perdesi",
+          "Yavaş birikim"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-hard / native Word Agent original revision",
+      "license": null
+    },
+    "generation": {
+      "method": "native Word Agent; word-generation + word-classification; semantic review revision",
+      "created_at": "2026-11-25T17:36:18.583688+00:00",
+      "rationale": "Mineralli suların oluşturduğu basamaklı doğal oluşum; Pamukkale sayesinde tanınır, fakat oluşum ve görünüm bağlantılarını kurmak yaratıcı ipucu ister. İpucu ilişkileri: easy / Beyaz teras: Basamaklı görünümü. easy / Pamukkale: Ünlü örneği. easy / Termal su: Oluşum kaynağı. easy / Kalsiyum: Biriken mineral. easy / Basamaklı havuz: Görünüm biçimi. easy / Mineral çökelmesi: Oluşum süreci. easy / Sıcak su: Yüzeye çıkan su. easy / Denizli: Ünlü örneğin ili. easy / Beyaz kaya: Görünümü. medium / Karbonat: Biriken maddenin kimyası. medium / Su birikintisi: Basamaklı havuzlar. medium / Jeotermal kaynak: Suyu sağlayan sistem. medium / Kireç tabakası: Birikim katmanı. medium / Doğal teras: Aşamalı biçim. medium / Turistik yürüyüş: Ziyaret deneyimi. medium / Çıplak ayak: Korunan yüzeyde ziyaret kuralı. medium / Yamaçtan akış: Suyun hareket yönü. medium / Ilık havuz: Suyun oluşturduğu birikim. hard / Su heykeli: Su birikiminin şekillendirdiği yapı. hard / Buhar izleri: Termal kaynağın görünümü. hard / Kat kat beyazlık: Basamakların görüntüsü. hard / Çöken mineral: Suyun bıraktığı madde. hard / Akışın izi: Suyun bıraktığı tabaka. hard / Taşlaşan su yolu: Birikimin mecazı. hard / Kaynak ağzı: Suyun yüzeye çıkışı. hard / Kireç perdesi: Beyaz yüzey biçimi. hard / Yavaş birikim: Oluşumun uzun süresi. İkinci QA revizyonu (önceki ifadelerin yerine): Buhar izleri → Tortul tabaka: Mineral birikiminin katmanlaşması. Taşlaşan su yolu → Kireçtaşı: Mineral birikimiyle oluşan taş türü."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6ad116ab6145b1cff19483d4c663dd34fa71d6db28bd943a140f625485d23bb0",
+    "batch_id": "c-659a9fdfcebf-hard-b0001",
+    "runtime": {
+      "word": "Kuzey ışıkları",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Renkli gökyüzü",
+          "Kutup",
+          "Gece",
+          "Yeşil perde",
+          "Gece fotoğrafı",
+          "Gökte dalga",
+          "Soğuk seyahat",
+          "İzlanda",
+          "Kış gecesi"
+        ],
+        "medium": [
+          "Manyetik alan",
+          "Güneş rüzgârı",
+          "Uzun pozlama",
+          "Norveç",
+          "Atmosfer",
+          "Karlı ufuk",
+          "Kutup gecesi",
+          "Fotoğraf seferi",
+          "Yeşil şerit"
+        ],
+        "hard": [
+          "Parçacık yağmuru",
+          "Atmosferin boyası",
+          "Jeomanyetik olay",
+          "Sessiz perde",
+          "Güneşten gelen iz",
+          "Güneş patlaması",
+          "Buz üstünde renk",
+          "Manyetik fırtına",
+          "Kış seferi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-hard / native Word Agent original candidate",
+      "license": null
+    },
+    "generation": {
+      "method": "native Word Agent; word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:56.054303+00:00",
+      "rationale": "Gece göğünde görülen renkli doğa olayı; geniş kitlece bilinir, gözlem yeri ve oluşumu üzerinden anlatılır. İpucu ilişkileri: easy / Renkli gökyüzü: Görsel görünüm. easy / Kutup: Gözlem bölgesi. easy / Gece: Gözlem zamanı. easy / Yeşil perde: Görsel benzetme. easy / Aurora: Bilinen diğer adı. easy / Gökte dalga: Hareket biçimi. easy / Işık gösterisi: Görsel etki. easy / İzlanda: Gözlem ülkesi. easy / Kış gecesi: Yaygın gözlem koşulu. medium / Manyetik alan: Fiziksel ilişkisi. medium / Güneş rüzgârı: Oluşum kaynağı. medium / Uzun pozlama: Fotoğraf tekniği. medium / Norveç: Gözlem ülkesi. medium / Gökyüzü dansı: Hareket mecazı. medium / Karlı ufuk: Gözlem manzarası. medium / Kutup gecesi: Uzun karanlık. medium / Fotoğraf seferi: Turizm bağlamı. medium / Yeşil şerit: Görsel biçim. hard / Parçacık yağmuru: Fiziksel neden. hard / Atmosferin boyası: Renklerin mecazı. hard / Pusula bölgesi: Manyetik kutup çağrışımı. hard / Sessiz perde: Hareketli ışık benzetmesi. hard / Güneşten gelen iz: Kaynak. hard / Gecenin dalgalanması: Gökteki hareket. hard / Buz üstünde renk: Kutup manzarası. hard / Işığın dansı: Görsel hareket. hard / Karanlıkta yeşil yol: Görsel mecaz. İpucu revizyonu (eski ipucu açıklamasının yerine geçer): Aurora → Kutup göğü: Olayın gözlendiği bölge. Gökyüzü dansı → Atmosfer: Işımanın ortaya çıktığı ortam. Gecenin dalgalanması → Yüklü parçacık: Oluşumun fiziksel bileşeni. Işığın dansı → Manyetik fırtına: Güneş etkinliğiyle ilişkisi. Karanlıkta yeşil yol → Kış seferi: Gözlem için kutuplara yolculuk. İkinci QA revizyonu (önceki ifadelerin yerine): Kutup göğü → Gece fotoğrafı: Olayın yaygın gözlem biçimi. Işık gösterisi → Soğuk seyahat: Olayı görmek için yapılan yolculuk. Pusula bölgesi → Jeomanyetik olay: Dünya manyetizmasıyla ilişkisi. Yüklü parçacık → Güneş patlaması: Olayı güçlendirebilen güneş etkinliği."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "579a352d5fc1505a478dff281e18df2b035701f795d7dfe1b6b9a297ded58575",
+    "batch_id": "c-659a9fdfcebf-hard-b0001",
+    "runtime": {
+      "word": "Gelgit",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Deniz seviyesi",
+          "Kıyı",
+          "Yükselen su",
+          "Çekilen su",
+          "Ay",
+          "Sahil şeridi",
+          "Liman",
+          "Kumsal",
+          "Düzenli döngü"
+        ],
+        "medium": [
+          "Çekim kuvveti",
+          "Islak kayalık",
+          "Balıkçı teknesi",
+          "Kıyı takvimi",
+          "Su çizgisi",
+          "Okyanus kıyısı",
+          "Dolunay",
+          "Sığlaşan liman",
+          "Kapanan kumsal"
+        ],
+        "hard": [
+          "Kıyı ölçümü",
+          "Deniz çekilmesi",
+          "Açılan deniz tabanı",
+          "İskele basamağı",
+          "Ay evreleri",
+          "Kapanan geçit",
+          "Kayalığın ıslak izi",
+          "Bekleyen tekne",
+          "Kıyı canlıları"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-hard / native Word Agent original candidate",
+      "license": null
+    },
+    "generation": {
+      "method": "native Word Agent; word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:56.054303+00:00",
+      "rationale": "Deniz suyunun düzenli yükselip alçalması; bilinen doğa olayı ama kamp bağlamı kıyı deneyiminden kurulur. İpucu ilişkileri: easy / Deniz seviyesi: Değişen ölçü. easy / Kıyı: Etki alanı. easy / Yükselen su: Bir evre. easy / Çekilen su: Diğer evre. easy / Ay: Çekim etkisi. easy / Sahil şeridi: Değişen sınır. easy / Liman: Su düzeyi etkilenir. easy / Kumsal: Görünür alan değişir. easy / Düzenli döngü: Tekrarlayan olay. medium / Çekim kuvveti: Fiziksel neden. medium / Islak kayalık: Çekilme izi. medium / Balıkçı teknesi: Su derinliği etkisi. medium / Kıyı takvimi: Zamanlamanın önemi. medium / Su çizgisi: Değişen sınır. medium / Mudanya kıyısı: Kıyı gözlemi bağlamı. medium / Dolunay: Ay döngüsü ilişkisi. medium / Alçak su: Düşük evre. medium / Yüksek su: Yüksek evre. hard / Ayın çağrısı: Çekim mecazı. hard / Kıyının nefesi: İleri geri hareket. hard / Açılan deniz tabanı: Çekilme sonucu. hard / İskele basamağı: Seviye farkı göstergesi. hard / Suyun takvimi: Düzenli zaman. hard / Ayak izini yutan su: Yükselme sonucu. hard / Kayalığın ıslak izi: Eski su sınırı. hard / Bekleyen tekne: Alçak suda hareket zorluğu. hard / İleri geri kıyı: Döngü mecazı. İpucu revizyonu (eski ipucu açıklamasının yerine geçer): Mudanya kıyısı → Okyanus kıyısı: Belirgin seviye farklarının görüldüğü alan. Alçak su → Sığlaşan liman: Su çekilmesinin etkisi. Yüksek su → Kapanan kumsal: Su yükselmesinin etkisi. Suyun takvimi → Ay evreleri: Zamanlamayı etkileyen gök cismi. İleri geri kıyı → Kıyı canlıları: Seviye değişiminden etkilenen yaşam. İkinci QA revizyonu (önceki ifadelerin yerine): Ayın çağrısı → Kıyı ölçümü: Su düzeyindeki değişimin izlenmesi. Kıyının nefesi → Deniz çekilmesi: Kıyıdan suyun uzaklaşması. Ayak izini yutan su → Kapanan geçit: Su yükselince kıyı geçişinin kapanması."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b5d37f0a7f2af74d409a8e0755b3367f48017ba0e42ee0f229996a0c45f0ce96",
+    "batch_id": "c-659a9fdfcebf-hard-b0001",
+    "runtime": {
+      "word": "Gündönümü",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "En uzun gün",
+          "En kısa gün",
+          "Haziran",
+          "Aralık",
+          "Güneş",
+          "Mevsim",
+          "Gün ışığı",
+          "Yılın ortası",
+          "Öğle vakti"
+        ],
+        "medium": [
+          "Öğle gölgesi",
+          "Takvim yaprağı",
+          "Kuzey yarımküre",
+          "Gece süresi",
+          "Güneş yüksekliği",
+          "Yıl döngüsü",
+          "Taş çember",
+          "Geç kararan hava",
+          "Dönüm noktası"
+        ],
+        "hard": [
+          "Gölgenin sınırı",
+          "Yaz ateşi",
+          "Gecenin doruğu",
+          "Takvimde eşik",
+          "Kutup gündüzü",
+          "Güneşin geri dönüşü",
+          "Akşamın gecikmesi",
+          "Kış sabahı",
+          "Gölge ölçümü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-hard / native Word Agent original candidate",
+      "license": null
+    },
+    "generation": {
+      "method": "native Word Agent; word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:56.054303+00:00",
+      "rationale": "Yılın en uzun veya en kısa gününün yaşandığı dönem; mevsim ve açık hava ritmi üzerinden açıklanır. İpucu ilişkileri: easy / En uzun gün: Yazdaki özellik. easy / En kısa gün: Kıştaki özellik. easy / Haziran: Yaz tarihi. easy / Aralık: Kış tarihi. easy / Güneş: İlgili gök cismi. easy / Mevsim: Takvim ilişkisi. easy / Gün ışığı: Süre değişimi. easy / Yaz başlangıcı: Takvim eşiği. easy / Kış başlangıcı: Takvim eşiği. medium / Öğle gölgesi: Güneş konumu göstergesi. medium / Takvim yaprağı: Belirli yıl günü. medium / Kuzey yarımküre: Mevsim farkı bölgesi. medium / Gece süresi: Ters yönlü değişim. medium / Güneş yüksekliği: Gökbilimsel görünüm. medium / Yıl döngüsü: Tekrarlama. medium / Tarlada hasat: Yaz takvimi bağlamı. medium / Kamp ışığı: Açık hava gün süresi. medium / Dönüm noktası: Süre değişiminin yönü. hard / Gölgenin sınırı: Öğle ışığının uç noktası. hard / Bir günün zirvesi: En uzun süre mecazı. hard / Gecenin doruğu: En uzun gece. hard / Takvimde eşik: Mevsimsel geçiş. hard / Kutup gündüzü: Yüksek enlem sonucu. hard / Güneşin geri dönüşü: Süre değişiminin tersine dönmesi. hard / Akşamın gecikmesi: Uzun gün etkisi. hard / Sabahın ağır gelişi: Uzun gece etkisi. hard / Yılın menteşesi: Döngünün dönüm noktası. İpucu revizyonu (eski ipucu açıklamasının yerine geçer): Yaz başlangıcı → Güneşin yolu: Gökte izlediği yıllık yol. Kış başlangıcı → Öğle vakti: Güneş yüksekliğinin uç değeri. Tarlada hasat → Taş çember: Eski toplumların güneş takvimi gözlemi. Kamp ışığı → Geç kararan hava: Uzun günün açık hava etkisi. Yılın menteşesi → Gölge ölçümü: Güneşin yıllık konumunu izleme. İkinci QA revizyonu (önceki ifadelerin yerine): Güneşin yolu → Yılın ortası: Hazirandaki takvim konumu. Bir günün zirvesi → Yaz ateşi: En uzun gün çevresindeki gelenekler. Sabahın ağır gelişi → Kış sabahı: En kısa günün sabah deneyimi."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "36fe25575b84c0fbe44c2c8d95b302acc915ae0b0a3dee6b2e8e77adb1f99d7e",
+    "batch_id": "c-659a9fdfcebf-hard-b0001",
+    "runtime": {
+      "word": "Peri bacaları",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kapadokya",
+          "Tüf kaya",
+          "Şapkalı kaya",
+          "Göreme",
+          "Aşınma",
+          "Taş sütun",
+          "Volkanik arazi",
+          "Ürgüp",
+          "Vadi manzarası"
+        ],
+        "medium": [
+          "Rüzgâr aşındırması",
+          "Yağmur suyu",
+          "Sert üst taş",
+          "Kaya oyma ev",
+          "Balon turu",
+          "Nevşehir",
+          "Jeolojik zaman",
+          "Tüf tabakası",
+          "Açık hava müzesi"
+        ],
+        "hard": [
+          "Yerleşim oyukları",
+          "Oyuk odalar",
+          "Yağmurun yontusu",
+          "Volkan külü",
+          "Gölgeli sütunlar",
+          "Yumuşak kaya",
+          "Kırmızı vadi",
+          "Taşta yaşam",
+          "Volkan sonrası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-hard / native Word Agent original revision",
+      "license": null
+    },
+    "generation": {
+      "method": "native Word Agent; word-generation + word-classification; semantic review revision",
+      "created_at": "2026-11-25T17:36:18.583688+00:00",
+      "rationale": "Rüzgâr ve su aşınmasıyla oluşmuş ayırt edici kaya şekilleri; Kapadokya sayesinde bilinir, doğal oluşum yönünü anlatmak daha fazla düşünme ister. İpucu ilişkileri: easy / Kapadokya: Ünlü yerleşim bölgesi. easy / Tüf kaya: Oluştukları kaya. easy / Şapkalı kaya: Görünüm. easy / Göreme: Ünlü gözlem yeri. easy / Aşınma: Oluşum süreci. easy / Taş sütun: Biçim. easy / Volkanik arazi: Oluşum zemini. easy / Ürgüp: Ünlü gözlem yeri. easy / Vadi manzarası: Görüldükleri alan. medium / Rüzgâr aşındırması: Kaya biçimlenmesi. medium / Yağmur suyu: Aşındırıcı etken. medium / Sert üst taş: Şapka gibi koruyan katman. medium / Kaya oyma ev: İnsan kullanım biçimi. medium / Balon turu: Yukarıdan gözlem etkinliği. medium / Nevşehir: Bölgenin ili. medium / Jeolojik zaman: Uzun oluşum süresi. medium / Tüf tabakası: Yumuşak kaya katmanı. medium / Açık hava müzesi: Bölgedeki gezi bağlamı. hard / Taş şapka: Üstteki sert katman. hard / Oyuk odalar: Kaya içine açılan alanlar. hard / Yağmurun yontusu: Aşınmanın mecazı. hard / Volkan külü: Tüfün kökeni. hard / Gölgeli sütunlar: Manzara biçimi. hard / Yumuşak kaya: Aşınmaya yatkın malzeme. hard / Kırmızı vadi: Bölgedeki manzara. hard / Taşta yaşam: Oyma yerleşim çağrışımı. hard / Yer şekli masalı: Olağandışı silüet. İkinci QA revizyonu (önceki ifadelerin yerine): Taş şapka → Yerleşim oyukları: Tarihi barınma amaçlı kaya içleri. Yer şekli masalı → Volkan sonrası: Oluşuma zemin hazırlayan geçmiş."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "911659e3d9aeb0e35a01bd2ef57661dac9a3eeae61f5c5171edcf4edd305c117",
+    "batch_id": "c-659a9fdfcebf-hard-b0001",
+    "runtime": {
+      "word": "İz sürme",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ayak izi",
+          "Hayvan izi",
+          "Takip etmek",
+          "Hayvan patikası",
+          "Kayıp kişi",
+          "Çamur",
+          "İz haritası",
+          "Dedektif",
+          "İpucu toplama"
+        ],
+        "medium": [
+          "Kırık dal",
+          "Yön bulma",
+          "Taze iz",
+          "Ağaç kabuğu",
+          "Koku",
+          "Tüy parçası",
+          "Kamp araması",
+          "Büyüteç",
+          "İşaret okuma"
+        ],
+        "hard": [
+          "Sabah çiği",
+          "Sessiz yürüyüş",
+          "Yerdeki kırıntı",
+          "Sürüklenmiş ot",
+          "Geçiş yönü",
+          "Dalların açısı",
+          "Küçük pençe",
+          "Yağmur izi",
+          "Yerdeki tüy"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-hard / native Word Agent original revision",
+      "license": null
+    },
+    "generation": {
+      "method": "native Word Agent; word-generation + word-classification; semantic review revision",
+      "created_at": "2026-11-25T17:36:18.583688+00:00",
+      "rationale": "Açık arazide hayvan veya insan izlerini okuyarak hareket yönünü anlama etkinliği; kamp ve doğa keşfinde tanınır, anlatımı tek bir araçtan daha soyuttur. İpucu ilişkileri: easy / Ayak izi: Temel belirti. easy / Toprak izi: Arazideki belirti. easy / Takip etmek: Eylem. easy / Hayvan patikası: Takip edilen yol. easy / Kayıp kişi: Arama bağlamı. easy / Çamur: İzin kaldığı zemin. easy / Ayak basışı: İz oluşum nedeni. easy / Dedektif: Kültürel çağrışım. easy / İpucu toplama: Yöntem. medium / Kırık dal: Geçiş belirtisi. medium / Yön bulma: Takibin amacı. medium / Taze iz: Yakın zaman belirtisi. medium / Ağaç kabuğu: Sürtünme izi taşıyabilir. medium / Koku: Hayvanların takip yöntemi. medium / Tüy parçası: Geçişin işareti. medium / Kamp araması: Açık alan uygulaması. medium / Büyüteç: Ayrıntı inceleme aracı. medium / İşaret okuma: Becerinin özü. hard / Sabah çiği: Yeni geçişte bozulabilir. hard / Sessiz yürüyüş: Gözlem yaklaşımı. hard / Yerdeki kırıntı: Geçiş belirtisi. hard / Sürüklenmiş ot: Hareket yönü belirtisi. hard / Tersine yürümek: Geçmiş yolu yeniden bulma. hard / Dalların açısı: Hareket yönünü gösterebilir. hard / Küçük pençe: Hayvan hareketi belirtisi. hard / Yağmurdan önce: İzlerin korunacağı süre. hard / Kaybolan yol: Yeniden bulma gereği. İkinci QA revizyonu (önceki ifadelerin yerine): Toprak izi → Hayvan izi: Takip edilen canlı belirtisi. Ayak basışı → İz haritası: İşaretlerin yön ve sıralama bilgisi. Tersine yürümek → Geçiş yönü: İşaretlerden hareket doğrultusunu bulma. Yağmurdan önce → Yağmur izi: Yağışın izleri silmesi veya değiştirmesi. Kaybolan yol → Yerdeki tüy: Geçen hayvandan kalan işaret."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

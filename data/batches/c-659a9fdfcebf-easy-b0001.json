@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "dff6c242fe47093ec6aa7072bd4d853a93b53bf524f4e800fff63b88d5e4641e",
+    "batch_id": "c-659a9fdfcebf-easy-b0001",
+    "runtime": {
+      "word": "Göl",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kıyı",
+          "Su",
+          "Yüzme",
+          "Balık",
+          "Tekne",
+          "İskele",
+          "Yansıma",
+          "Derinlik",
+          "Sazlık"
+        ],
+        "medium": [
+          "Kamp",
+          "Piknik",
+          "Serinlik",
+          "Durgunluk",
+          "Manzara",
+          "Kuğu",
+          "Çakıl",
+          "Sis",
+          "Olta"
+        ],
+        "hard": [
+          "Krater",
+          "Havza",
+          "Çanak",
+          "Gün doğumu",
+          "Sessizlik",
+          "Baraj",
+          "Buharlaşma",
+          "Kurbağa",
+          "Sulak alan"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Pilot Word Agent tarafından özgün aday üretimi",
+      "license": null
+    },
+    "generation": {
+      "method": "native subagent word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:26.043596Z",
+      "rationale": "Doğada sık görülen ve gündelik dilde yaygın bir su kütlesi; hakkında konuşmak kolay. İpucu ilişkileri: easy/Kıyı: sınır; easy/Su: içerik; easy/Yüzme: etkinlik; easy/Balık: canlı; easy/Tekne: ulaşım; easy/İskele: yapı; easy/Yansıma: görünüm; easy/Derinlik: özellik; easy/Sazlık: bitki; medium/Kamp: kıyı etkinliği; medium/Piknik: kıyı etkinliği; medium/Serinlik: hissedilen hava; medium/Durgunluk: su hareketi; medium/Manzara: görsel deneyim; medium/Kuğu: canlı; medium/Çakıl: kıyı zemini; medium/Sis: yüzeyde oluşum; medium/Olta: balıkçılık; hard/Krater: oluşum kökeni; hard/Havza: coğrafi yapı; hard/Çanak: yer şekli; hard/Gün doğumu: yansıma zamanı; hard/Sessizlik: kıyı deneyimi; hard/Kurbağa: Tatlı su kıyısında yaşayan canlı.; hard/Sulak alan: Gölün çevresi bir sulak alan oluşturabilir.; hard/Baraj: Baraj gölü insan yapımı su birikintisidir.; hard/Buharlaşma: Göl yüzeyinden suyun havaya geçişi."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4df96163c5ce040bd552451bc7951ccf3f08681549e631bce67b8b9d53c88bde",
+    "batch_id": "c-659a9fdfcebf-easy-b0001",
+    "runtime": {
+      "word": "Patika",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yürüyüş",
+          "Yol",
+          "Orman",
+          "Toprak",
+          "İz",
+          "Adım",
+          "Rota",
+          "Tepe",
+          "Yamaç"
+        ],
+        "medium": [
+          "Keşif",
+          "İşaret",
+          "Çamur",
+          "Çalı",
+          "Tırmanış",
+          "Doğa gezisi",
+          "Kıvrım",
+          "Sessizlik",
+          "Kaybolmak"
+        ],
+        "hard": [
+          "Kestirme",
+          "Erozyon",
+          "Harita",
+          "Pusula",
+          "Gölgelik",
+          "Çıkmaz",
+          "Tek sıra",
+          "Ağaç kökü",
+          "İniş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Pilot Word Agent tarafından özgün aday üretimi",
+      "license": null
+    },
+    "generation": {
+      "method": "native subagent word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:26.043596Z",
+      "rationale": "Yürüyüş ve kamp bağlamında tanınan basit bir açık hava yolu. İpucu ilişkileri: easy/Yürüyüş: kullanım; easy/Yol: tür; easy/Orman: ortam; easy/Toprak: zemin; easy/İz: görünüm; easy/Adım: hareket; easy/Rota: yön; easy/Tepe: geçilen arazi; easy/Yamaç: geçilen arazi; medium/Keşif: amaç; medium/İşaret: yön bulma; medium/Çamur: zemin durumu; medium/Çalı: kenar bitkisi; medium/Tırmanış: rota eğimi; medium/Doğa gezisi: etkinlik; medium/Kıvrım: biçim; medium/Sessizlik: ortam; medium/Kaybolmak: rota riski; hard/Kestirme: işlev; hard/Harita: rota bilgisi; hard/Pusula: yön desteği; hard/Gölgelik: bitki örtüsü; hard/Ağaç kökü: Orman patikasının zemininde rastlanan doğal engel.; hard/İniş: Eğimli patikanın aşağı yönlü bölümü.; hard/Tek sıra: Dar patikada yürüyüş düzeni.; hard/Erozyon: Yoğun geçişin toprağı aşındırmasıyla patika zemini değişebilir.; hard/Çıkmaz: Bazı küçük patikaların ileride sona ermesi deneyimi."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "99a83c1c6fffde0bd5a87f875003dcef1511f0c4a88e2708b5478ad3d50b6430",
+    "batch_id": "c-659a9fdfcebf-easy-b0001",
+    "runtime": {
+      "word": "Rüzgâr",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Esinti",
+          "Hava",
+          "Uçurtma",
+          "Yelken",
+          "Savrulma",
+          "Serinlik",
+          "Fırtına",
+          "Yaprak",
+          "Üfleme"
+        ],
+        "medium": [
+          "Dalga",
+          "Islık",
+          "Bulut",
+          "Çadır",
+          "Saç",
+          "Pencere",
+          "Yön",
+          "Kurutma",
+          "Toz"
+        ],
+        "hard": [
+          "Basınç",
+          "Uçuş gecikmesi",
+          "Kapı çarpması",
+          "Tohum",
+          "Erozyon",
+          "Pervane",
+          "Üşüme",
+          "Perde",
+          "Uğultu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Pilot Word Agent tarafından özgün aday üretimi",
+      "license": null
+    },
+    "generation": {
+      "method": "native subagent word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:26.043596Z",
+      "rationale": "Açık havada doğrudan hissedilen, her oyuncunun bildiği hava olayı. İpucu ilişkileri: easy/Esinti: hafif biçim; easy/Hava: taşıyıcı; easy/Uçurtma: etki; easy/Yelken: itici güç; easy/Savrulma: etki; easy/Serinlik: duygu; easy/Fırtına: şiddetli biçim; easy/Yaprak: hareket eden nesne; easy/Üfleme: hareket; medium/Dalga: suda etkisi; medium/Islık: ses; medium/Bulut: taşınan oluşum; medium/Çadır: etkilenen ekipman; medium/Saç: etkilenen beden; medium/Pencere: ses kaynağı; medium/Yön: değişkenlik; medium/Kurutma: işlev; medium/Toz: taşınan madde; hard/Basınç: meteorolojik neden; hard/Erozyon: uzun süreli etki; hard/Pervane: hava hareketi; hard/Üşüme: bedensel etki; hard/Uğultu: işitsel etki; hard/Kapı çarpması: Ani rüzgâr açık kapıyı çarptırabilir.; hard/Perde: Açık pencerede rüzgâr perdeyi hareket ettirir.; hard/Uçuş gecikmesi: Şiddetli rüzgârın hava ulaşımına etkisi.; hard/Tohum: Rüzgâr bazı bitki tohumlarını uzağa taşır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "95fac668f7ddd7a6dd5dc23e0bcdb0da1511f91a40c337dba757f704563de1b0",
+    "batch_id": "c-659a9fdfcebf-easy-b0001",
+    "runtime": {
+      "word": "Piknik",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Sepet",
+          "Örtü",
+          "Yemek",
+          "Park",
+          "Çimen",
+          "Sandviç",
+          "Aile",
+          "Termos",
+          "Açık hava"
+        ],
+        "medium": [
+          "Karınca",
+          "Hafta sonu",
+          "Dinlenme",
+          "Gölge",
+          "Salata",
+          "Paylaşım",
+          "Meyve",
+          "Oyun",
+          "Serinlik"
+        ],
+        "hard": [
+          "Karton tabak",
+          "Semaver",
+          "Mangal",
+          "Kaçamak",
+          "Çatal",
+          "Çöp poşeti",
+          "Kuş sesi",
+          "Güneş kremi",
+          "Buz aküsü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Pilot Word Agent tarafından özgün aday üretimi",
+      "license": null
+    },
+    "generation": {
+      "method": "native subagent word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:26.043596Z",
+      "rationale": "Açık havada yemek ve dinlenme etkinliği; günlük kullanımda yaygın. İpucu ilişkileri: easy/Sepet: eşya; easy/Örtü: eşya; easy/Yemek: etkinlik; easy/Park: mekân; easy/Çimen: zemin; easy/Sandviç: yiyecek; easy/Aile: katılımcı; easy/Termos: eşya; easy/Açık hava: ortam; medium/Karınca: yiyeceğe gelen canlı; medium/Hafta sonu: yaygın zaman; medium/Dinlenme: amaç; medium/Gölge: oturma alanı; medium/Salata: yiyecek; medium/Paylaşım: sosyal yön; medium/Meyve: yiyecek; medium/Oyun: etkinlik; medium/Serinlik: ortam deneyimi; hard/Mangal: olası yemek hazırlığı; hard/Kaçamak: günlük rutinden çıkış; hard/Çatal: sofra eşyası; hard/Çöp poşeti: sonrası temizlik; hard/Kuş sesi: ortam; hard/Güneş kremi: Açık havada uzun otururken korunma hazırlığı.; hard/Karton tabak: Dışarıda kurulan geçici sofranın eşyası.; hard/Buz aküsü: Dışarı taşınan yiyeceği serin tutan yardımcı eşya.; hard/Semaver: Açık havada ortak çay hazırlamada kullanılan geleneksel araç."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7fa89b08789fcc7449c3df7a149195051b8639395cd1a13d701e76931419b310",
+    "batch_id": "c-659a9fdfcebf-easy-b0001",
+    "runtime": {
+      "word": "Yıldız",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Gökyüzü",
+          "Gece",
+          "Parıltı",
+          "Uzay",
+          "Ay",
+          "Teleskop",
+          "Işık",
+          "Kutup",
+          "Gözlem"
+        ],
+        "medium": [
+          "Çadır",
+          "Karanlık",
+          "Dilek",
+          "Uzaklık",
+          "Ufuk",
+          "Astronomi",
+          "Samanyolu",
+          "Pusula",
+          "Sessizlik"
+        ],
+        "hard": [
+          "Meteor",
+          "Işık yılı",
+          "Takvim",
+          "Denizci",
+          "Harita",
+          "Burç",
+          "Işık kirliliği",
+          "Yön",
+          "Uzun pozlama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Pilot Word Agent tarafından özgün aday üretimi",
+      "license": null
+    },
+    "generation": {
+      "method": "native subagent word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:26.043596Z",
+      "rationale": "Kamp gecesinde gökyüzünde gözlenen, çok tanıdık doğa/gök olgusu. İpucu ilişkileri: easy/Gökyüzü: konum; easy/Gece: görülme zamanı; easy/Parıltı: görünüm; easy/Uzay: ortam; easy/Teleskop: gözlem aracı; easy/Işık: özellik; easy/Kutup: yön bulma; medium/Çadır: gece gözlemi; medium/Karanlık: görünürlük koşulu; medium/Dilek: kültürel çağrışım; medium/Uzaklık: kozmik özellik; medium/Ufuk: gözlem alanı; medium/Astronomi: inceleme alanı; medium/Samanyolu: gök görünümü; medium/Pusula: yön bağlantısı; medium/Sessizlik: gece deneyimi; hard/Işık yılı: uzaklık birimi; hard/Harita: gökyüzü çizimi; hard/Yön: gökyüzüyle bulma; easy/Ay: Gece göğünde birlikte görülebilen gök cismi.; easy/Gözlem: Gece göğündeki ışıklı noktaları izleme eylemi.; hard/Meteor: Gökyüzündeki farklı bir ışıklı olay ve halk dilinde yıldızla ilişkilendirilir.; hard/Denizci: Geleneksel gece seyrinde gökteki ışıkları yön bulmak için kullanır.; hard/Burç: Gökteki yıldız düzenlerinden türetilen kültürel kavram.; hard/Işık kirliliği: Gece yıldızlarının görünmesini zorlaştıran kent ışıkları.; hard/Uzun pozlama: Gece göğündeki yıldızları fotoğraflama tekniği.; hard/Takvim: Gece göğündeki yıldız düzenleri mevsimlerin izlenmesinde kullanılmıştır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "670b21ef26a1811463aa8b1397a21f20c4637f5a78556e8ebaceccfef922ccbc",
+    "batch_id": "c-659a9fdfcebf-easy-b0001",
+    "runtime": {
+      "word": "Ateş",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Alev",
+          "Isı",
+          "Köz",
+          "Odun",
+          "Duman",
+          "Çakmak",
+          "Ocak",
+          "Yanma",
+          "Kıvılcım"
+        ],
+        "medium": [
+          "Çadır",
+          "Sıcaklık",
+          "Kazan",
+          "Kül",
+          "Gece",
+          "Toplanma",
+          "Işık",
+          "Güvenlik",
+          "Su"
+        ],
+        "hard": [
+          "Sinyal",
+          "Çıra",
+          "Kamp şarkısı",
+          "Karanlık",
+          "Hikâye",
+          "İtfaiye",
+          "Yanık",
+          "Demirci",
+          "Tencere"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Pilot Word Agent tarafından özgün aday üretimi",
+      "license": null
+    },
+    "generation": {
+      "method": "native subagent word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:26.043596Z",
+      "rationale": "Kamp alanında ısınma ve pişirmeyle ilişkili, gündelik ve kolay tanınır kavram. İpucu ilişkileri: easy/Alev: görünüm; easy/Isı: etki; easy/Köz: kalıntı; easy/Odun: yakıt; easy/Duman: çıktı; easy/Çakmak: başlatıcı; easy/Ocak: kullanım; easy/Yanma: süreç; easy/Kıvılcım: başlangıç; medium/Çadır: kamp bağlamı; medium/Sıcaklık: deneyim; medium/Kazan: pişirme; medium/Kül: kalıntı; medium/Gece: kullanım zamanı; medium/Toplanma: sosyal etki; medium/Işık: etki; medium/Güvenlik: kontrol gereği; medium/Su: söndürme; hard/Çıra: tutuşturucu; hard/Karanlık: aydınlatılan ortam; hard/Hikâye: başında anlatılan şey; hard/Tencere: pişirme aracı; hard/Kamp şarkısı: Ateş çevresinde birlikte söylenen şarkı.; hard/İtfaiye: Kontrolsüz ateşe müdahale eden kurum.; hard/Yanık: Ateşin temas ettiği yerde oluşan belirti.; hard/Sinyal: Uzaktan yardım istemek için ateşin görünür olması.; hard/Demirci: Metali şekillendirmek için yüksek ısı kullanan usta."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "407c476dbdbde1878c56e12f8fbe62f5513b83012f5800679bf0252cf6e665f2",
+    "batch_id": "c-659a9fdfcebf-easy-b0001",
+    "runtime": {
+      "word": "Uyku tulumu",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Uyumak",
+          "Fermuar",
+          "Çadır",
+          "Sıcaklık",
+          "Kamp",
+          "Yastık",
+          "Gece",
+          "Yatak",
+          "Kumaş"
+        ],
+        "medium": [
+          "Rulo",
+          "Mat",
+          "Soğuk",
+          "Yürüyüş",
+          "Taşınabilir",
+          "Sıkıştırma",
+          "Dinlenme",
+          "İç astar",
+          "Açık hava"
+        ],
+        "hard": [
+          "Rüya",
+          "Isı yalıtımı",
+          "Şafak",
+          "Yıldızlı gece",
+          "Dar alan",
+          "Hafif yük",
+          "Nem",
+          "Koza",
+          "Geceleme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Pilot Word Agent tarafından özgün aday üretimi",
+      "license": null
+    },
+    "generation": {
+      "method": "native subagent word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:26.043596Z",
+      "rationale": "Kampta uyumaya yarayan, yaygın bilinen ekipman. İpucu ilişkileri: easy/Uyumak: işlev; easy/Fermuar: parça; easy/Çadır: kullanım yeri; easy/Sıcaklık: işlev; easy/Kamp: bağlam; easy/Yastık: uyku eşyası; easy/Gece: kullanım zamanı; easy/Yatak: benzer işlev; easy/Kumaş: malzeme; medium/Rulo: taşıma biçimi; medium/Mat: alt destek; medium/Soğuk: korunulan durum; medium/Yürüyüş: öncesi/sonrası; medium/Taşınabilir: özellik; medium/Sıkıştırma: paketleme; medium/Dinlenme: amaç; medium/Açık hava: ortam; hard/Isı yalıtımı: işlev; hard/Şafak: uyanma zamanı; hard/Dar alan: biçim; hard/Hafif yük: taşıma amacı; hard/Nem: korunma konusu; hard/Geceleme: temel işlev; medium/İç astar: Uyku ekipmanının tenle temas eden iç katmanı.; hard/Rüya: Kampta uyurken yaşanan zihinsel deneyim.; hard/Koza: İçine girilip sarınılan kapalı biçime benzetme.; hard/Yıldızlı gece: Açık havada uyuma ortamının gökyüzü deneyimi."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b5a6ec46616b0a6be23c05338cc30f6e8435b7ebb8cceb083c1fba03b9880a67",
+    "batch_id": "c-659a9fdfcebf-easy-b0001",
+    "runtime": {
+      "word": "Sırt çantası",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Omuz",
+          "Askı",
+          "Fermuar",
+          "Yük",
+          "Yürüyüş",
+          "Cep",
+          "Eşya",
+          "Taşımak",
+          "Kamp"
+        ],
+        "medium": [
+          "Su şişesi",
+          "Harita",
+          "Ağırlık",
+          "Yolculuk",
+          "Toka",
+          "Denge",
+          "Hazırlık",
+          "Yağmurluk",
+          "Rota"
+        ],
+        "hard": [
+          "Uyku matı",
+          "Bel kemeri",
+          "Yedek kıyafet",
+          "Terleme",
+          "Yol azığı",
+          "Omurga",
+          "Kanca",
+          "Eller serbest",
+          "Geceleme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Pilot Word Agent tarafından özgün aday üretimi",
+      "license": null
+    },
+    "generation": {
+      "method": "native subagent word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:26.043596Z",
+      "rationale": "Doğa yürüyüşünde eşya taşımaya yarayan tanıdık ekipman. İpucu ilişkileri: easy/Omuz: taşıma yeri; easy/Askı: parça; easy/Fermuar: parça; easy/Yük: içerik; easy/Yürüyüş: kullanım; easy/Cep: bölme; easy/Eşya: içerik; easy/Taşımak: işlev; easy/Kamp: bağlam; medium/Su şişesi: taşınan eşya; medium/Harita: taşınan eşya; medium/Ağırlık: özellik; medium/Yolculuk: bağlam; medium/Toka: parça; medium/Denge: taşıma gereği; medium/Hazırlık: paketleme; medium/Yağmurluk: taşınan eşya; medium/Rota: kullanım bağlamı; hard/Bel kemeri: yük desteği; hard/Yedek kıyafet: içerik; hard/Eller serbest: işlevsel etki; hard/Geceleme: paketleme amacı; hard/Yol azığı: Yürüyüş için çantada taşınan yiyecek.; hard/Omurga: Çantanın yükünün bedende etki ettiği iskelet bölgesi.; hard/Terleme: Yükü uzun süre bedende taşımanın fiziksel etkisi.; hard/Kanca: Yürüyüş çantasına eşya iliştirmeye yarayan parça.; hard/Uyku matı: Kamp çantasının dışına bağlanarak taşınan ekipman."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6068fcb19de669b5fbadb37ab001a531d0930db7d93309ba33d55103dbfedd6b",
+    "batch_id": "c-659a9fdfcebf-easy-b0001",
+    "runtime": {
+      "word": "Odun",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Dal",
+          "Kütük",
+          "Ateş",
+          "Yakacak",
+          "Orman",
+          "Kesmek",
+          "Kuru",
+          "Kıymık"
+        ],
+        "medium": [
+          "Balta",
+          "Duman",
+          "Soba",
+          "Çıra",
+          "İstif",
+          "Kabuk",
+          "Halka",
+          "Kağıt",
+          "Koku"
+        ],
+        "hard": [
+          "Kamp gecesi",
+          "Çatırdama",
+          "Isınma",
+          "Mobilya",
+          "Nem",
+          "Lif",
+          "Kışlık stok",
+          "Kül",
+          "Talaş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Pilot Word Agent tarafından özgün aday üretimi",
+      "license": null
+    },
+    "generation": {
+      "method": "native subagent word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:26.043596Z",
+      "rationale": "Kamp ateşinde kullanılan, gündelik dilde çok tanınan doğal malzeme. İpucu ilişkileri: easy/Ağaç: kaynak; easy/Dal: kaynak; easy/Kütük: biçim; easy/Ateş: kullanım; easy/Yakacak: işlev; easy/Orman: kaynak ortam; easy/Kesmek: işleme; easy/Kuru: yakma koşulu; easy/Kıymık: parça; medium/Balta: kesme aracı; medium/Duman: yakıldığında çıktı; medium/Soba: kullanım; medium/Çıra: tutuşturma; medium/İstif: saklama; medium/Kabuk: dış yüzey; medium/Halka: kesitte iz; medium/Koku: yanınca duyum; hard/Kamp gecesi: ısınma bağlamı; hard/Çatırdama: yanma sesi; hard/Isınma: amaç; hard/Nem: yanma engeli; hard/Lif: yapı; hard/Kül: son ürün; hard/Talaş: işleme artığı; hard/Mobilya: Ağaçtan elde edilen malzemenin ateş dışı kullanım alanı.; hard/Kışlık stok: Soğuk aylar için biriktirilen yakacak.; medium/Kağıt: Ağaç liflerinden üretilen, odunla aynı hammaddeden gelen malzeme."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "02cea787901833b3cc242ee3873e879e869510b3eaeb151c7ffe7e6a46460b84",
+    "batch_id": "c-659a9fdfcebf-easy-b0001",
+    "runtime": {
+      "word": "Gün batımı",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Akşam",
+          "Güneş",
+          "Ufuk",
+          "Kızıllık",
+          "Bulut",
+          "Gökyüzü",
+          "Manzara",
+          "Fotoğraf",
+          "Turuncu"
+        ],
+        "medium": [
+          "Altın saat",
+          "Silüet",
+          "Deniz",
+          "Tepe",
+          "Sakinlik",
+          "Kamp",
+          "Gölge",
+          "Veda",
+          "Serinleme"
+        ],
+        "hard": [
+          "Batı",
+          "Son ışık",
+          "Akşam ezanı",
+          "Kartpostal",
+          "Balıkçı dönüşü",
+          "Sessizlik",
+          "Sokak lambası",
+          "Kamp lambası",
+          "Göl yüzeyi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Pilot Word Agent tarafından özgün aday üretimi",
+      "license": null
+    },
+    "generation": {
+      "method": "native subagent word-generation + word-classification",
+      "created_at": "2026-11-25T17:22:26.043596Z",
+      "rationale": "Açık havada gözlenen yaygın görsel deneyim; kavramı bilmek uzmanlık gerektirmez. İpucu ilişkileri: easy/Akşam: zaman; easy/Güneş: gözlenen nesne; easy/Ufuk: konum; easy/Kızıllık: renk; easy/Gökyüzü: ortam; easy/Manzara: deneyim; easy/Fotoğraf: etkinlik; easy/Turuncu: renk; medium/Altın saat: fotoğraf zamanı; medium/Silüet: görsel etki; medium/Deniz: izleme ortamı; medium/Tepe: izleme yeri; medium/Sakinlik: duygu; medium/Kamp: izleme bağlamı; medium/Gölge: ışık etkisi; medium/Veda: günün bitişi; medium/Serinleme: akşam deneyimi; hard/Batı: yön; hard/Son ışık: görsel değişim; hard/Sessizlik: algı; hard/Akşam ezanı: Gün batışına yakın duyulan kültürel zaman işareti.; hard/Sokak lambası: Gün ışığı azalınca yanan aydınlatma.; easy/Bulut: Batan güneşin ışığıyla renk değiştiren gökyüzü oluşumu.; hard/Kartpostal: Batış manzarasının sık kullanılan görsel motifi.; hard/Kamp lambası: Gün ışığı çekilince kamp yerinde yakılan ışık.; hard/Göl yüzeyi: Batan güneşin yansımasının izlenebildiği yüzey.; hard/Balıkçı dönüşü: Balıkçıların hava kararırken kıyıya dönmesiyle ilişkili açık hava sahnesi."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

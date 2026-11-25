@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "bb54d2ce4000af95e6de678344e30a7f5e627426445fb8bae33a9ea981734ec4",
+    "batch_id": "c-659a9fdfcebf-medium-b0001",
+    "runtime": {
+      "word": "Mağara",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Karanlık",
+          "Sarkıt",
+          "Yarasa",
+          "Giriş",
+          "Yeraltı",
+          "Kayalık",
+          "Keşif",
+          "Nem",
+          "Fener"
+        ],
+        "medium": [
+          "Yankı",
+          "Damla sesi",
+          "Çöküntü",
+          "Serinlik",
+          "Define",
+          "Harita",
+          "İz",
+          "Koridor",
+          "Sığınak"
+        ],
+        "hard": [
+          "Kireçtaşı",
+          "Sessizlik",
+          "Duvar resmi",
+          "Kazı",
+          "Sütun",
+          "Fosil",
+          "Gölgeler",
+          "Yeraltı nehri",
+          "Rehber"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-medium native agent original generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-25T17:22:38.772735+00:00",
+      "rationale": "Kelime zorluğu: Doğal sığınak ve keşif mekânı; tanınır ancak oyun içinde mağara yaşamı, karanlık veya jeoloji üzerinden dolaylı anlatım ister.\nİpucu ilişkileri:\neasy/Karanlık: İçeride gün ışığı azalır\neasy/Sarkıt: Tavandan mineral oluşumu sarkar\neasy/Yarasa: Bu doğal boşlukta barınabilir\neasy/Giriş: Dışarıdan içeriye açılan ağız\neasy/Yeraltı: Bir kısmı toprağın altındadır\neasy/Kayalık: Kaya içinde oluşur\neasy/Keşif: İçini araştırma etkinliği\neasy/Nem: Kapalı iç ortam özelliği\neasy/Fener: İçeride görüş sağlar\nmedium/Yankı: Kapalı kaya boşluğunda ses döner\nmedium/Damla sesi: Tavandan süzülen suyun sesi\nmedium/Çöküntü: Oluşumunda kaya aşınması etkili olabilir\nmedium/Serinlik: İç sıcaklık düşüktür\nmedium/Define: Halk hikâyelerinde saklama yeri\nmedium/Harita: Keşifte yol bulmayı sağlar\nmedium/İz: Ziyaretçinin bıraktığı belirti\nmedium/Koridor: İç geçit biçimi olabilir\nmedium/Sığınak: Dış koşullardan koruyabilir\nhard/Kireçtaşı: Birçok örneği bu kayaçta gelişir\nhard/Sessizlik: Derinlerinde dış ses azalır\nhard/Duvar resmi: Tarih öncesi insan izleri bulunabilir\nhard/Kazı: Eski insan izleri bu doğal boşluklarda araştırılır\nhard/Sütun: Tavan ve taban oluşumları birleşebilir\nhard/Fosil: Bazı doğal boşluklarda eski canlı kalıntısı bulunabilir\nhard/Gölgeler: Işık azlığıyla belirginleşir\nhard/Yeraltı nehri: Bazı doğal boşlukların derininde su yolu akar\nhard/Rehber: Bilinmeyen iç güzergâhta yardımcı olur"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "52c24e7232aa15397b06a7ec51f7a4bf8a83a9eb7927da1abbda4e0aabbab785",
+    "batch_id": "c-659a9fdfcebf-medium-b0001",
+    "runtime": {
+      "word": "Vadi",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Dağ",
+          "Alçaklık",
+          "Yamaç",
+          "Dere",
+          "Tarla",
+          "Manzara",
+          "Yürüyüş",
+          "Yeşillik",
+          "Çoban"
+        ],
+        "medium": [
+          "Taban",
+          "Yamaç yolu",
+          "Kıvrım",
+          "Geçit",
+          "Eğim",
+          "Erozyon",
+          "Sis",
+          "Yerleşim",
+          "Ufuk"
+        ],
+        "hard": [
+          "Taşkın",
+          "Birikinti",
+          "Yankı",
+          "Köprü",
+          "Dağ keçisi",
+          "Akış yönü",
+          "Yayla yolu",
+          "Rüzgâr koridoru",
+          "Seyir noktası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-medium native agent original generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-25T17:22:38.772735+00:00",
+      "rationale": "Kelime zorluğu: İki yükselti arasındaki doğal yer şekli; yaygın bilinir fakat betimlemek ova veya kanyondan ayırmayı gerektirir.\nİpucu ilişkileri:\neasy/Dağ: Aralarında alçak alan bulunabilir\neasy/Alçaklık: İki yamaç arasında uzanır\neasy/Yamaç: İki yanında eğim görülür\neasy/Dere: İçinden geçebilen su\neasy/Tarla: Düz tabanı tarım için kullanılabilir\neasy/Manzara: Yüksekten izlenen görünüm\neasy/Yürüyüş: Tabanında yapılabilir\neasy/Yeşillik: Su yakınında bitki gelişir\neasy/Çoban: Alçak otlakta sürü güdebilir\nmedium/Taban: En alçak bölüm\nmedium/Yamaç yolu: İki yandan aşağıya inen yol\nmedium/Kıvrım: Akarsu izlediği yolu şekillendirir\nmedium/Geçit: Yerleşimler arası rota olabilir\nmedium/Eğim: Yan yüzlerin niteliği\nmedium/Erozyon: Uzun sürede oluşuma katkı sağlar\nmedium/Sis: Alçak alanda birikebilir\nmedium/Yerleşim: Su yakınında kurulabilir\nmedium/Ufuk: Yüksek tepelerle sınırlanır\nhard/Taşkın: Alçak tabanı yoğun yağışta su altında kalabilir\nhard/Birikinti: Tabanda taşınan malzeme toplanır\nhard/Yankı: Yamaçlar sesi geri verebilir\nhard/Köprü: İki yan arasında ulaşım sağlar\nhard/Dağ keçisi: Sarp yamaçlarında yaşayabilir\nhard/Akış yönü: Tabandaki suyun izlediği doğrultu\nhard/Yayla yolu: Yüksek alanlara alçak araziden geçilebilir\nhard/Rüzgâr koridoru: Hava alçak hat boyunca ilerler\nhard/Seyir noktası: Yüksekten aşağı bakılan yer"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "23de899d4daffe4c1910c7bdabc8c977ad7a0f9e7e9adb7f856eec0c533e3a2c",
+    "batch_id": "c-659a9fdfcebf-medium-b0001",
+    "runtime": {
+      "word": "Akarsu",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Su",
+          "Akıntı",
+          "Şırıltı",
+          "Köprü altı",
+          "Yatak",
+          "Kıyı",
+          "Islak taş",
+          "Balık",
+          "Kaynak"
+        ],
+        "medium": [
+          "Tahta sal",
+          "Menderes",
+          "Birleşme",
+          "Taşkın",
+          "Çakıl",
+          "Kıyı bitkisi",
+          "Delta",
+          "Çamur",
+          "Sulama"
+        ],
+        "hard": [
+          "Havza",
+          "Yağmur sonrası",
+          "Aşındırma",
+          "Savak",
+          "Köpük",
+          "Değirmen",
+          "Sığ geçit",
+          "Taşların arası",
+          "Yüzen dal"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-medium native agent original generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-25T17:22:38.772735+00:00",
+      "rationale": "Kelime zorluğu: Doğada hareket eden su yolu; nehirden daha genel kavram olduğu için ifade ederken sınıflandırma gerekir.\nİpucu ilişkileri:\neasy/Su: Temel maddesi\neasy/Akıntı: Hareketli su davranışı\neasy/Şırıltı: Akan suyun duyulan sesi\neasy/Köprü altı: Akan suyun geçtiği yer\neasy/Yatak: İzlediği doğal kanal\neasy/Kıyı: İki yanındaki sınır\neasy/Islak taş: Akışın içindeki taşlar ıslanır\neasy/Balık: İçinde yaşayabilir\neasy/Kaynak: Başlangıç noktası\nmedium/Tahta sal: Hareketli su üzerinde yol alabilir\nmedium/Menderes: Kıvrılarak akma biçimi\nmedium/Birleşme: Kolların buluşması\nmedium/Taşkın: Yataktan dışarı çıkma\nmedium/Çakıl: Sürüklediği küçük taş\nmedium/Kıyı bitkisi: Su kenarında yetişir\nmedium/Delta: Bazı örneklerin denize taşıdığı birikim\nmedium/Çamur: Toprağı taşımasıyla oluşur\nmedium/Sulama: Suyu tarlalara yönlendirilebilir\nhard/Havza: Suyun toplandığı alan\nhard/Yağmur sonrası: Yağışla su miktarı artabilir\nhard/Aşındırma: Zemini uzun sürede şekillendirme\nhard/Savak: Akışı düzenleyen yapı\nhard/Köpük: Çalkantıda yüzeyde belirir\nhard/Değirmen: Akan su gücüyle dönebilir\nhard/Sığ geçit: Suyun az olduğu bölümden karşıya geçilebilir\nhard/Taşların arası: Su akarken taşların arasından geçer\nhard/Yüzen dal: Akıntının sürüklediği nesne"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "02957611882e9305603077f308e699d6209def8218a4f2971ed390812bd07f88",
+    "batch_id": "c-659a9fdfcebf-medium-b0001",
+    "runtime": {
+      "word": "Meşe",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Palamut",
+          "Orman",
+          "Gövde",
+          "Dal",
+          "Yaprak",
+          "Gölge",
+          "Geniş taç",
+          "Kök"
+        ],
+        "medium": [
+          "Sincap",
+          "Sonbahar",
+          "Kabuk",
+          "Asırlık",
+          "Koruluk",
+          "Sertlik",
+          "Kuş yuvası",
+          "Filiz",
+          "Toprak"
+        ],
+        "hard": [
+          "Fıçı",
+          "Ağaç halkası",
+          "Ahşap masa",
+          "Mantar",
+          "Gövde kovuğu",
+          "Geyik",
+          "Sürgün",
+          "Uzun ömür",
+          "Yaprak damarı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-medium native agent original generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-25T17:22:38.772735+00:00",
+      "rationale": "Kelime zorluğu: Ormanda tanınan ağaç türü; ağaç kadar genel değildir ve meyvesi/yaprağıyla anlatım gerektirir.\nİpucu ilişkileri:\neasy/Ağaç: Bir ağaç türüdür\neasy/Palamut: Meyvesi\neasy/Orman: Yetiştiği doğal topluluk\neasy/Gövde: Odunsu ana bölüm\neasy/Dal: Taç kısmı\neasy/Yaprak: Kenarları loblu olabilir\neasy/Gölge: Geniş tacı sağlar\neasy/Geniş taç: Dallarının yayılıp gölge oluşturması\neasy/Kök: Toprağa tutunur\nmedium/Sincap: Meyvesini depolayabilir\nmedium/Sonbahar: Yaprak dökme dönemi\nmedium/Kabuk: Gövdenin dış katı\nmedium/Asırlık: Uzun ömürlü örnekleri vardır\nmedium/Koruluk: Bu türün yetişebildiği ağaçlık alan\nmedium/Sertlik: Odununun niteliği\nmedium/Kuş yuvası: Dallarında kuşlar yuva kurabilir\nmedium/Filiz: Tohumdan çıkan yeni bitki\nmedium/Toprak: Kökün yerleştiği ortam\nhard/Fıçı: Odunu bazı içeceklerin olgunlaşmasında kullanılır\nhard/Ağaç halkası: Yaşlı gövdede yaş izleri görülür\nhard/Ahşap masa: Sert odunundan mobilya yapılır\nhard/Mantar: Bazı akrabalarının kabuğundan elde edilir\nhard/Gövde kovuğu: Yaşlı örneklerinde küçük canlıların sığındığı oyuk oluşabilir\nhard/Geyik: Orman habitatını paylaşır\nhard/Sürgün: Kesimden sonra yeniden çıkabilir\nhard/Uzun ömür: Yüzyıllarca yaşayabilen örnekleri vardır\nhard/Yaprak damarı: Türü tanımaya yarayan ayrıntı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c7627f58270319782c7062ac89ed9bbb764e5f05dfda95ac5846f33de25da0d4",
+    "batch_id": "c-659a9fdfcebf-medium-b0001",
+    "runtime": {
+      "word": "İzci",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kamp",
+          "Üniforma",
+          "Fular",
+          "Doğa",
+          "Çadır",
+          "Gençlik",
+          "Yürüyüş",
+          "Düğüm",
+          "Lider"
+        ],
+        "medium": [
+          "Takım",
+          "Rozet",
+          "Pusula",
+          "Orman",
+          "İlk yardım",
+          "Ateş başı",
+          "Görev",
+          "Nöbet",
+          "Dayanışma"
+        ],
+        "hard": [
+          "Düdük",
+          "Çadır toplama",
+          "Üç parmak",
+          "Orman temizliği",
+          "Paylaşım",
+          "Bayrak töreni",
+          "Yağmurluk",
+          "Harita işareti",
+          "Gönüllülük"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-medium native agent original generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent-revision",
+      "created_at": "2026-11-25T17:35:15.178750+00:00",
+      "rationale": "Kelime zorluğu: Kamp ve doğa etkinlikleriyle bilinen kişi/örgüt üyesi; yaygın tanınır fakat yalnız tek ekipman veya doğa nesnesi değildir, hareketin faaliyetleri üzerinden anlatılır.\nİpucu ilişkileri:\neasy/Kamp: Dışarıda konaklama etkinliği\neasy/Üniforma: Topluluk giysisi\neasy/Fular: Boyunda taşıdığı simge\neasy/Doğa: Etkinlik ortamı\neasy/Çadır: Konaklama aracı\neasy/Gençlik: Katılımcı yaş grubu\neasy/Yürüyüş: Açık hava etkinliği\neasy/Düğüm: Öğrendiği beceri\neasy/Lider: Grubu yöneten kişi\nmedium/Takım: Birlikte etkinlik grubu\nmedium/Rozet: Beceri ve başarı simgesi\nmedium/Pusula: Yön bulma aracı\nmedium/Orman: Sık etkinlik alanı\nmedium/İlk yardım: Öğretilen beceri\nmedium/Ateş başı: Toplanma ortamı\nmedium/Görev: Grup içinde sorumluluk\nmedium/Nöbet: Gece sorumluluğu\nmedium/Dayanışma: Birlikte çalışma değeri\nhard/Düdük: Grup yürüyüşünde haberleşme ve toplanma işareti olabilir\nhard/Çadır toplama: Açık hava gezisi sonunda ortak görev\nhard/Üç parmak: Topluluğa özgü selamlama biçimi\nhard/Orman temizliği: Doğayı korumak için birlikte yapılan etkinlik\nhard/Paylaşım: Grup yaşamında gerekli\nhard/Bayrak töreni: Topluluk ritüeli\nhard/Yağmurluk: Açık hava hazırlığı\nhard/Harita işareti: Yol okumada kullanılan simge\nhard/Gönüllülük: Topluluk etkinliğinin temeli"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "97b2828c8c380f1f8c601f85df028a53063d045d50f4b6064b132c7ff1d7d46d",
+    "batch_id": "c-659a9fdfcebf-medium-b0001",
+    "runtime": {
+      "word": "Şafak",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sabah",
+          "Doğu ufku",
+          "Kahvaltı",
+          "Aydınlık",
+          "Güneş",
+          "Erken",
+          "Pembe",
+          "Gece bitişi",
+          "Uyanış"
+        ],
+        "medium": [
+          "Çadır kapısı",
+          "Kuş sesi",
+          "Çiğ",
+          "Serinlik",
+          "Nöbet",
+          "Son yıldız",
+          "Işık çizgisi",
+          "Sabah ayazı",
+          "Sis dağılışı"
+        ],
+        "hard": [
+          "Umut",
+          "Sessizlik",
+          "Vardiya",
+          "Horoz",
+          "Yolculuk",
+          "Mavi saat",
+          "Bekleyiş",
+          "Balıkçı teknesi",
+          "Başlangıç"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-medium native agent original generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-25T17:22:38.772735+00:00",
+      "rationale": "Kelime zorluğu: Açık havada geceden sabaha geçiş; bilinir ama gün doğumu ve alacakaranlıktan ayrım gerektirir.\nİpucu ilişkileri:\neasy/Sabah: Günün başlangıcı\neasy/Doğu ufku: Günün ilk ışığı bu yönde belirir\neasy/Kahvaltı: Günün ilk saatlerinde hazırlanan öğün\neasy/Aydınlık: Karanlığı izler\neasy/Güneş: Yaklaşan gök cismi\neasy/Erken: Saat niteliği\neasy/Pembe: Gökyüzünde görülebilen ton\neasy/Gece bitişi: Karanlıktan gündüze geçiş\neasy/Uyanış: İnsanların güne başlama anı\nmedium/Çadır kapısı: Sabah ilk ışığı dışarıda görülür\nmedium/Kuş sesi: Sabah erken duyulabilir\nmedium/Çiğ: Gece sonunda bitkilerde belirir\nmedium/Serinlik: Sabah havasının niteliği\nmedium/Nöbet: Gece boyunca tutulan görevin bitişi\nmedium/Son yıldız: Aydınlık artarken gece göğündeki son parlak nokta kaybolur\nmedium/Işık çizgisi: Ufukta ilk görünüm\nmedium/Sabah ayazı: Günün ilk saatinde soğuk olabilir\nmedium/Sis dağılışı: Gün ısınırken sabah sisi çekilir\nhard/Umut: Yeni başlangıç çağrışımı\nhard/Sessizlik: Günün kalabalıklaşmadığı vakit\nhard/Vardiya: Gece çalışmasının bitişi\nhard/Horoz: Ötüşü bu vakitle ilişkilidir\nhard/Yolculuk: Erken yola çıkma zamanı\nhard/Mavi saat: Geçişteki gökyüzü rengi\nhard/Bekleyiş: Gecenin sona ermesini izlemek\nhard/Balıkçı teknesi: Güneş doğmadan yola çıkabilir\nhard/Başlangıç: Yeni günün simgesi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "96c2ccc60d908965248d1c445d8fd8c29135b4bc26edf74ca699d4441782d72c",
+    "batch_id": "c-659a9fdfcebf-medium-b0001",
+    "runtime": {
+      "word": "Yaban hayatı",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ayı",
+          "Orman",
+          "Doğa",
+          "Tilki",
+          "Geyik",
+          "Kuş",
+          "Yaşam alanı",
+          "Koruma",
+          "Belgesel"
+        ],
+        "medium": [
+          "İz",
+          "Gözlem",
+          "Denge",
+          "Avcı",
+          "Sığınak",
+          "Su kaynağı",
+          "Sessizlik",
+          "Mevsim",
+          "Tür"
+        ],
+        "hard": [
+          "Gece kamerası",
+          "Göç koridoru",
+          "Neslin tükenmesi",
+          "Besin ağı",
+          "İnsan izi",
+          "Kamuflaj",
+          "Üreme alanı",
+          "Milli park",
+          "İz sürme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-medium native agent original generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-25T17:22:38.772735+00:00",
+      "rationale": "Kelime zorluğu: Doğal ortamda yaşayan canlıların bütünü; bilinir ancak soyut ve geniş kapsamlıdır.\nİpucu ilişkileri:\neasy/Ayı: İnsan elinde evcilleşmeden yaşayan örnek\neasy/Orman: Sık görülen yaşam alanı\neasy/Doğa: İnsan yapımı olmayan çevre\neasy/Tilki: Örnek canlı\neasy/Geyik: Örnek canlı\neasy/Kuş: Örnek canlı grubu\neasy/Yaşam alanı: Canlıların doğal ortamı\neasy/Koruma: Canlıları ve alanlarını sürdürme\neasy/Belgesel: Doğal canlıları gösteren tür\nmedium/İz: Hayvan varlığını gösterir\nmedium/Gözlem: Canlıları uzaktan izleme\nmedium/Denge: Türler arası ilişki\nmedium/Avcı: Besin zincirindeki rol\nmedium/Sığınak: Tehlikeden korunma yeri\nmedium/Su kaynağı: Canlıları çeker\nmedium/Sessizlik: Gözlemi kolaylaştırır\nmedium/Mevsim: Davranışları değiştirir\nmedium/Tür: Canlı sınıflaması\nhard/Gece kamerası: Gizli canlıları kaydeder\nhard/Göç koridoru: Hayvanların izlediği rota\nhard/Neslin tükenmesi: Doğal yaşayan türlerin yok olma tehlikesi\nhard/Besin ağı: Canlılar arası ilişki\nhard/İnsan izi: Yaşam alanını etkileyen unsur\nhard/Kamuflaj: Saklanma uyumu\nhard/Üreme alanı: Neslin devam ettiği yer\nhard/Milli park: Doğal canlıların yaşam alanını koruyan yer\nhard/İz sürme: Canlıların varlığını ayak izlerinden anlama"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "140f0293d40025a9847caa46ef7327f48b5c8f68cbd8e78640017e1210581db1",
+    "batch_id": "c-659a9fdfcebf-medium-b0001",
+    "runtime": {
+      "word": "Tırmanış",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Dağ",
+          "Kaya",
+          "Halat",
+          "Yükseklik",
+          "Zirve",
+          "Eğim",
+          "Eller",
+          "Ayak",
+          "Güvenlik"
+        ],
+        "medium": [
+          "Tutamak",
+          "Kask",
+          "Dağ ayakkabısı",
+          "Rota",
+          "Denge",
+          "Nefes",
+          "İniş",
+          "Ter",
+          "Kavrama"
+        ],
+        "hard": [
+          "Düğüm",
+          "Avuç içi",
+          "Emniyet kemeri",
+          "Çatlak",
+          "Sabır",
+          "Ayak sürçmesi",
+          "Karabina",
+          "Boşluk",
+          "Kaya çıkıntısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-medium native agent original generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-25T17:22:38.772735+00:00",
+      "rationale": "Kelime zorluğu: Açık havada yükseğe çıkma etkinliği; bilinir ama yürüyüşten farklı teknik/bedensel yönleri anlatılır.\nİpucu ilişkileri:\neasy/Dağ: Yükseğe çıkılan yer\neasy/Kaya: Tutunulan yüzey\neasy/Halat: Güvenlik ekipmanı\neasy/Yükseklik: Artan mesafe\neasy/Zirve: Ulaşılmak istenen tepe\neasy/Eğim: Çıkılan yüzey özelliği\neasy/Eller: Tutunmaya yardım eder\neasy/Ayak: Basamaklara basar\neasy/Güvenlik: Düşme riskine karşı önlem\nmedium/Tutamak: El ile kavranan nokta\nmedium/Kask: Başı korur\nmedium/Dağ ayakkabısı: Yüksek arazi için özel taban sağlar\nmedium/Rota: İzlenecek hat\nmedium/Denge: Hareket için gerekli\nmedium/Nefes: Efor sırasında düzenlenir\nmedium/İniş: Çıkış sonrası yön\nmedium/Ter: Bedensel çaba belirtisi\nmedium/Kavrama: Yüzeye tutunma biçimi\nhard/Düğüm: İpin güvenli bağlanması\nhard/Avuç içi: Tutunurken sürtünmesi gerekir\nhard/Emniyet kemeri: Yüksekte düşmeye karşı kullanılan bağlama donanımı\nhard/Çatlak: Kayada tutunma noktası\nhard/Sabır: Adım adım ilerleme\nhard/Ayak sürçmesi: Çıkış sırasında düşme riski doğuran olay\nhard/Karabina: İp bağlantı parçası\nhard/Boşluk: Düşüş riskinin hissi\nhard/Kaya çıkıntısı: Ayak basma veya el tutma noktası"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0d3794d13c6faa42e6a51b760e2e8d0e5f3926e5177e0ddc0224901cb105a750",
+    "batch_id": "c-659a9fdfcebf-medium-b0001",
+    "runtime": {
+      "word": "Kamp ocağı",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Yemek",
+          "Tencere",
+          "Alev",
+          "Gaz",
+          "Metal ızgara",
+          "Çay",
+          "Isı",
+          "Piknik",
+          "Kaynatma"
+        ],
+        "medium": [
+          "Kartuş",
+          "Açık hava",
+          "Çakmak",
+          "Rüzgârlık",
+          "Üç ayak",
+          "Sırt çantası",
+          "Demlik",
+          "Alev kontrolü",
+          "Tava"
+        ],
+        "hard": [
+          "Kuru ot",
+          "Vana",
+          "Dumansız pişirme",
+          "Rüzgâr yönü",
+          "Kibrit",
+          "Sabah kahvesi",
+          "Yağmurlu akşam",
+          "Düz zemin",
+          "Emaye kupa"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-medium native agent original generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-25T17:22:38.772735+00:00",
+      "rationale": "Kelime zorluğu: Kampta yemek pişirme ekipmanı; tanınır ama ateş veya mutfak ocağına göre bağlamsal ayrım gerekir.\nİpucu ilişkileri:\neasy/Yemek: Açık havada pişirilir\neasy/Tencere: Üzerine konur\neasy/Alev: Isı kaynağı\neasy/Gaz: Bazı modellerin yakıtı\neasy/Metal ızgara: Pişirme kabının dayandığı üst yüzey\neasy/Çay: Üzerinde hazırlanır\neasy/Isı: Pişirmeyi sağlar\neasy/Piknik: Dışarıda pişirilen yemekli etkinlik\neasy/Kaynatma: Su hazırlama işlemi\nmedium/Kartuş: Küçük yakıt kabı\nmedium/Açık hava: Kullanım ortamı\nmedium/Çakmak: Yakmak için gerekir\nmedium/Rüzgârlık: Alevi koruyan parça\nmedium/Üç ayak: Dengede duran biçimi\nmedium/Sırt çantası: Küçük pişirme aracı çantayla taşınır\nmedium/Demlik: Çay için üstüne konur\nmedium/Alev kontrolü: Pişirme ısısı küçük ayarla yönetilir\nmedium/Tava: Yemek kabı\nhard/Kuru ot: Açık alevli taşınabilir pişirme aracı, kuru otlardan uzak tutulmalıdır\nhard/Vana: Gazlı modelde akışı açıp kapatan parça\nhard/Dumansız pişirme: Kamp ateşine göre gazlı kullanımda duman çıkmaz\nhard/Rüzgâr yönü: Alevin düzenini etkiler\nhard/Kibrit: Alternatif tutuşturma aracı\nhard/Sabah kahvesi: Açık havada hazırlanabilir\nhard/Yağmurlu akşam: Dışarıda kontrollü ısı ihtiyacını artırır\nhard/Düz zemin: Denge için gereklilik\nhard/Emaye kupa: Üzerinde sıcak içecek hazırlamak için kullanılabilir"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "547f4352c725866d49a93ae5e019f3aafd26096e52f3b90f1cbb85c260c3129c",
+    "batch_id": "c-659a9fdfcebf-medium-b0001",
+    "runtime": {
+      "word": "Yön bulma",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Pusula",
+          "Harita",
+          "Kuzey",
+          "Yol",
+          "Kaybolmak",
+          "İşaret",
+          "Konum",
+          "Hedef",
+          "Güneş"
+        ],
+        "medium": [
+          "Yıldız",
+          "Patika",
+          "Dönemeç",
+          "Kavşak",
+          "Eğim",
+          "Gölge",
+          "Rota",
+          "İbre",
+          "Dere yatağı"
+        ],
+        "hard": [
+          "Pil bitmesi",
+          "Kol saati",
+          "Sabah ışığı",
+          "Kıyı şeridi",
+          "Dönüş noktası",
+          "Ayak izi",
+          "Tepe çizgisi",
+          "Sis perdesi",
+          "Kuş uçuşu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "pilot-word-medium native agent original generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent-revision",
+      "created_at": "2026-11-25T17:35:15.178750+00:00",
+      "rationale": "Kelime zorluğu: Açık arazide rota belirleme becerisi; pusula ve harita gibi araçlardan daha soyut bir etkinliktir, ortalama oyuncuya tanıdıktır.\nİpucu ilişkileri:\neasy/Pusula: Yön gösteren araç\neasy/Harita: Yol ve yer bilgisi\neasy/Kuzey: Ana yönlerden biri\neasy/Yol: İzlenen güzergâh\neasy/Kaybolmak: Bu becerinin gerekli olduğu durum\neasy/İşaret: Rota belirleme ipucu\neasy/Konum: Bulunulan yer\neasy/Hedef: Varılacak nokta\neasy/Güneş: Doğada yön belirlemeye yardım eder\nmedium/Yıldız: Gece gökyüzüyle yön çıkarma\nmedium/Patika: Doğadaki yol izi\nmedium/Dönemeç: Rotada karar noktası\nmedium/Kavşak: Yol ayrımında seçim\nmedium/Eğim: Arazi okuma öğesi\nmedium/Gölge: Güneş konumundan yön çıkarma\nmedium/Rota: İzlenecek hat\nmedium/İbre: Pusulanın hareketli parçası\nmedium/Dere yatağı: Arazide izlenebilen doğal çizgi\nhard/Pil bitmesi: Elektronik harita çalışmayınca başka işaretler gerekir\nhard/Kol saati: Güneşin konumuyla birlikte ana yönü çıkarmaya yarayabilir\nhard/Sabah ışığı: Doğunun neresi olduğunu gösterir\nhard/Kıyı şeridi: Doğada takip edilebilen uzun ve ayırt edilebilir arazi çizgisi\nhard/Dönüş noktası: Geri yolu hatırlama yeri\nhard/Ayak izi: Geçilmiş yolu takip etme\nhard/Tepe çizgisi: Uzak araziyi okuma\nhard/Sis perdesi: Görüşü kısıtlayarak rota seçimini güçleştirir\nhard/Kuş uçuşu: Haritada düz mesafeyi düşünerek rota planlama"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]
