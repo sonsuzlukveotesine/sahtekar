@@ -14,6 +14,7 @@
     "target_records": {"type": "integer", "minimum": 1},
     "current_records": {"type": "integer", "minimum": 0},
     "status": {"enum": ["PENDING", "WORDS_GENERATED", "HINTS_GENERATED", "UNDER_REVIEW", "REVISION_REQUIRED", "APPROVED", "VALIDATED", "MERGED"]},
+    "writer": {"type": ["string", "null"], "minLength": 1},
     "source_sha256": {"type": ["string", "null"], "pattern": "^[a-f0-9]{64}$"},
     "checkpoint_sha256": {"type": ["string", "null"], "pattern": "^[a-f0-9]{64}$"}
   }

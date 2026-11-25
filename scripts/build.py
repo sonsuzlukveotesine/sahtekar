@@ -12,6 +12,9 @@ import sys
 import tempfile
 import unicodedata
 
+from pipeline_common import PipelineError, canonical_bytes, digest_bytes, identity, read_json, record_id
+from validate_dataset import canonical_approvals, validate
+
 ROOT = Path(__file__).resolve().parents[1]
 LEVELS = ('easy', 'medium', 'hard')
 
@@ -25,8 +28,8 @@ def check(ok, message):
 def key(value):
     return unicodedata.normalize('NFC', value.strip()).replace('I', 'ı').replace('İ', 'i').casefold()
 
-def lines(name):
-    path = ROOT / 'data' / name
+def lines(name, root=None):
+    path = (ROOT if root is None else Path(root)) / 'data' / name
     return enumerate(path.read_text(encoding='utf-8').splitlines(), 1)
 
 def hints(raw, where):
@@ -34,9 +37,10 @@ def hints(raw, where):
     check(all(values), f'{where}: boş ipucu')
     return values
 
-def load_dataset():
+def load_dataset(root=None):
+    root = ROOT if root is None else Path(root)
     db, seen, category, level = {}, set(), None, 0
-    for number, line in lines('curated.txt'):
+    for number, line in lines('curated.txt', root):
         where = f'curated.txt:{number}'
         if not line.strip():
             continue
@@ -63,7 +67,7 @@ def load_dataset():
         seen.add(identity)
         db[category].append({'word':word, 'category':category, 'difficulty':LEVELS[level],
                              'hints':dict(zip(LEVELS, (values[:2], values[2:4], values[4:])) )})
-    requirements = (ROOT / 'REQUIREMENTS.md').read_text(encoding='utf-8')
+    requirements = (root / 'REQUIREMENTS.md').read_text(encoding='utf-8')
     category_section = requirements.split('## Kategoriler\n', 1)
     check(len(category_section) == 2, 'REQUIREMENTS.md kategori bölümü bulunamadı')
     category_lines = category_section[1].split('\n## ', 1)[0]
@@ -75,7 +79,7 @@ def load_dataset():
     lookup = {record['word']: record for rows in db.values() for record in rows}
     augmented = set()
     for filename, replace in (('extra.txt', True), ('third.txt', False)):
-        for number, line in lines(filename):
+        for number, line in lines(filename, root):
             where = f'{filename}:{number}'
             parts = line.split('|')
             check(len(parts) == 4, f'{where}: kelime ve 3 ipucu grubu bekleniyor')
@@ -111,6 +115,30 @@ def production_gate(db):
         for record in rows:
             check(all(len(record['hints'][difficulty]) == 9 for difficulty in LEVELS),
                   f"{record['word']}: 9/9/9 ipucu gerekli")
+
+
+def with_canonical(legacy):
+    """Canonical PASS records take priority only when overlap is byte-equivalent."""
+    db = {category: list(rows) for category, rows in legacy.items()}
+    approvals = canonical_approvals(ROOT)
+    existing = {identity(item['word']): (category, item) for category, rows in db.items() for item in rows}
+    for path in sorted((ROOT / 'data/categories').glob('*.json')):
+        records = read_json(path)
+        check(isinstance(records, list), f'{path}: liste bekleniyor')
+        for dev in records:
+            record = dev['runtime']
+            category = record['category']
+            check(category in db, f'{path}: kategori bilinmiyor')
+            normalized = identity(record['word'])
+            if normalized in existing:
+                old_category, old = existing[normalized]
+                check(old_category == category and old == record,
+                      f'{path}: legacy/kanonik kelime çakışması {record["word"]}')
+                db[category] = [record if identity(item['word']) == normalized else item for item in db[category]]
+            else:
+                db[category].append(record)
+            existing[normalized] = category, record
+    return db, approvals
 
 def build_html(db):
     template = (ROOT / 'src/index.html').read_text(encoding='utf-8')
@@ -150,7 +178,13 @@ def main():
     parser.add_argument('--mode', choices=('development', 'production'), default='development')
     args = parser.parse_args()
     try:
-        db = load_dataset()
+        legacy = load_dataset()
+        db, approvals = with_canonical(legacy)
+        legacy_hashes = {record_id(category, item['word']): digest_bytes(canonical_bytes(item))
+                         for category, rows in legacy.items() for item in rows}
+        report = validate(db, root=ROOT, mode='strict' if args.mode == 'production' else 'partial',
+                          canonical_records=approvals, legacy_records=legacy_hashes)
+        check(report['ok'], 'Veri doğrulama başarısız: ' + '; '.join(report['errors'][:3]))
         if args.mode == 'production':
             production_gate(db)
         output = build_html(db)
@@ -164,7 +198,7 @@ def main():
         print(f'{args.mode} build: {totals(db)} kategori/kelime/ipucu; '
               f'{len(output_bytes)} byte; SHA-256 {hashlib.sha256(output_bytes).hexdigest()}')
         return 0
-    except (BuildError, OSError, UnicodeError) as exc:
+    except (BuildError, PipelineError, OSError, UnicodeError, KeyError, TypeError, ValueError) as exc:
         print(f'Build başarısız: {exc}', file=sys.stderr)
         return 1
 

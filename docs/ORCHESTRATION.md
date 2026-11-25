@@ -25,6 +25,10 @@ Orchestrator her görevde kategori, zorluk, batch kimliği ve hedef sayıyı; gi
 | Quality Agent | Word/Hint çıktıları ve gerekçeler | Tahsis edilmiş değerlendirme raporu | Kayıt bazlı PASS/REVISE/REJECT; ayrı semantik ve yapısal sonuçlar |
 | Software Agent | Kod, veri şeması ve doğrulama/test gereksinimleri | Tahsis edilmiş pipeline, oyun veya test dosyaları | Çalıştırılan test kanıtı; strict kapılı ve çevrimdışı build tasarımı |
 
+## Pipeline ile görev yönetimi
+
+Orchestrator `plan_batches.py --dry-run` ile hedef ve mevcut manifestleri okur; açık ürün kararı bekleyen `Ülkeler` batch'lerini üretime vermez. Onaylanan plan için manifest oluşturulur. Word/Hint Agent'a tekil batch sahipliği `batch_manager.py claim` ile atanır; içerik yalnızca `batch_manager.py write` yoluyla kaydedilir. Doğrudan `data/batches/<batch_id>.json` yazımı yasaktır. `write`, batch içeriği ve manifest checkpoint'ini aynı sahiplik ve OS advisory lock altında günceller. Süreç kesintisinde Orchestrator eski yazarın durduğunu doğrular; ancak o zaman beklenen checkpoint hash'iyle sahiplik devri yapar. Quality Agent ayrı bağlamda `data/reviews/<batch_id>.json` kararlarını yazar. `validate_dataset.py` partial/strict yapıyı kontrol eder; `merge_dataset.py --dry-run` çakışmaları yazmadan gösterir. Başarılı merge `data/categories/` içindeki kanonik kaydı günceller. `dataset_status.py` planlanan, tamamlanan ve production-ready ilerlemeyi ayrı ölçer. Bu scriptler agent'ın içerik üretme veya semantik inceleme görevini üstlenmez.
+
 ## İnceleme, geri dönüş ve merge
 
 Orchestrator tamamlanan dosyaların varlığını, şemasını, programatik sayımlarını, görev kapsamını ve rapor kanıtını doğrular. Quality Agent'ın `REVISE` veya `REJECT` kararı ilgili üretim agent'ına gerekçeyle geri verilir. Revize edilen batch tekrar bağımsız incelemeden geçer; reddedilenler onaylı havuza girmez. Sadece PASS kararı ve gerekli yapısal kontrolü geçmiş kayıtlar kontrollü, tekrarlanabilir merge ile ana veri setine alınır. Nihai production için ayrıca strict doğrulama ve oyun testleri gerekir. LLM incelemesi gerçek oyuncu testi olarak sunulmaz.

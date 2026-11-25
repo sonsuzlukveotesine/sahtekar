@@ -9,7 +9,26 @@
     "schema_version": {"const": "1"},
     "record_id": {"type": "string", "minLength": 1},
     "batch_id": {"type": "string", "minLength": 1},
-    "runtime": {"$ref": "runtime-record.schema.json"},
+    "runtime": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["word", "category", "difficulty", "hints"],
+      "properties": {
+        "word": {"type": "string", "minLength": 1},
+        "category": {"type": "string", "minLength": 1},
+        "difficulty": {"enum": ["easy", "medium", "hard"]},
+        "hints": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["easy", "medium", "hard"],
+          "properties": {
+            "easy": {"$ref": "#/$defs/developmentHintList"},
+            "medium": {"$ref": "#/$defs/developmentHintList"},
+            "hard": {"$ref": "#/$defs/developmentHintList"}
+          }
+        }
+      }
+    },
     "source": {
       "type": "object",
       "additionalProperties": false,
@@ -36,9 +55,13 @@
       "required": ["decision"],
       "properties": {
         "decision": {"enum": ["PENDING", "PASS", "REVISE", "REJECT"]},
+        "record_sha256": {"type": ["string", "null"], "pattern": "^[a-f0-9]{64}$"},
         "reviewer": {"type": ["string", "null"]},
         "notes": {"type": "array", "items": {"type": "string"}}
       }
     }
+  },
+  "$defs": {
+    "developmentHintList": {"type": "array", "items": {"type": "string", "minLength": 1}}
   }
 }
