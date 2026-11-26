@@ -16,10 +16,14 @@ Kelime veya batch için ipucu üretimi ya da revizyonu istendiğinde.
 Kelime kayıtları, batch kimliği ve varsa değerlendirme geri bildirimi.
 
 ## Workflow
-Fiziksel, çevresel, işlevsel, kültürel, deneyimsel ve dolaylı ilişkileri çeşitlendir. Her ipucunun kısa ilişki gerekçesini geliştirme verisinde tut; runtime'a yalnızca gereken ipucu alanlarını aktar. Semantic relevance, guessability ve ambiguity ölçütlerini ayrı düşün. Zor ipucunu alakasız ipucuyla karıştırma. Kelimeyi veya cevabı açık eden türevleri, tekrarları ve yapay eş anlamlı varyasyonları ele. Kalıcı geliştirme şeması henüz belirlenmedi.
+Fiziksel, çevresel, işlevsel, kültürel, deneyimsel ve dolaylı ilişkileri çeşitlendir. Her ipucunun kısa ilişki gerekçesini geliştirme kaydının `generation.rationale` alanında ipucuyla eşleştirerek tut; runtime'a yalnızca gereken ipucu alanlarını aktar. Semantic relevance, guessability ve ambiguity ölçütlerini ayrı düşün. Zor ipucunu alakasız ipucuyla karıştırma. Kelimeyi veya cevabı açık eden türevleri, tekrarları ve yapay eş anlamlı varyasyonları ele. Batch içeriğini yalnız `scripts/batch_manager.py` üzerinden yaz.
+
+Kelime seçimini ve hintability düzeyini birlikte değerlendir. **Varsayılan olarak doğrudan 9 easy, 9 medium, 9 hard olmak üzere 27 ipucu üret.** Her ipucuna kısa ilişki gerekçesi ver. Aynı kavramın çekimleri, eş anlamlıları ve yeniden ifadeleri tekrardır; aynı ilişki türündeki farklı nesne, olay veya kavramlar otomatik tekrar değildir. Birbiriyle ilişkili ipuçlarını sırf bu nedenle eleme; belirsizlik sosyal çıkarım oyununda yararlı olabilir. Zayıf bağları, tanım cümlelerini, cevap kökünü ve yapay ifadeleri ele. 27 güvenilir ipucu çıkmıyorsa yalnız gerektiğinde 36–45 adaylık alternatif havuz oluştur; artan adaylar runtime'a girmez. Yine açık varsa kelimeyi yeniden değerlendirmeye gönder. Kalite geri bildiriminde mümkün olduğunca yalnız sorunlu ipuçlarını değiştir ve diğer geçerli ipuçlarını koru.
 
 ## Outputs
 Seviye bazlı 27 yapılandırılmış ipucu adayı, ayrı gerekçeler ve eksik/şüpheli kayıt raporu.
+
+Alternatif aday havuzu kullanıldıysa aday sayısı, elenenler ve nedenleri; seçilen 9/9/9 ve varsa kalite açığı.
 
 ## Acceptance Criteria
 Her seviyede dokuz, toplamda 27 farklı açıklanabilir aday bulunur; çıktı henüz semantik onay değildir.

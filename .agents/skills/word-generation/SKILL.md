@@ -16,10 +16,16 @@ Bir kategoriye yeni oyun kelimesi adayları gerektiğinde.
 Kategori, batch kimliği ve boyutu, mevcut kelimeler, varsa izinli harici kaynaklar.
 
 ## Workflow
-Nesne, olay, kişi, mekân, eylem ve soyut kavram çeşitliliğiyle aday üret. Türkçe kültürel aşinalığı değerlendir; aşırı nadir ve uzmanlık terimlerini ele. Mevcut havuzda kategori içi ve arası tekrarları, Unicode ve Türkçe harfleri gözeterek kontrol et. Yapay varyasyonlarla hedef doldurma. Kaynak kullanırsan künye ve lisansını kaydet. Kalıcı pipeline şeması henüz yoktur; var olmayan script'e dayanma.
+Nesne, olay, kişi, mekân, eylem ve soyut kavram çeşitliliğiyle aday üret. Türkçe kültürel aşinalığı değerlendir; aşırı nadir ve uzmanlık terimlerini ele. Mevcut havuzda kategori içi ve arası tekrarları, Unicode ve Türkçe harfleri gözeterek kontrol et. Yapay varyasyonlarla hedef doldurma. Kaynak kullanırsan künye ve lisansını kaydet. Geliştirme kayıtları için mevcut `data/schemas/development-record.schema.json` sözleşmesine uy; batch içeriğini yalnız `scripts/batch_manager.py` üzerinden yaz.
+
+Her adayın **hintability** düzeyini HIGH, MEDIUM veya LOW olarak kısa gerekçeyle değerlendir. Bu, 27 farklı, kısa, doğal ve açıklanabilir ipucu üretmeye elverişlilik hakkında nitel bir karardır; kelime zorluğundan bağımsızdır ve ölçülmüş skor değildir. Fiziksel, çevresel, işlevsel, kültürel ve deneyimsel ilişki alanlarını düşün. LOW adayları doğrudan batch'e alma; aynı zorlukta, kategoriye uygun ve mevcut veriyle tekrarsız alternatifleri araştır. Sınırdaki adayları ipucu ön elemesine gönder.
+
+Kelime seçimini ipucu üretimiyle birlikte değerlendir: doğrudan 9/9/9 ipucu çıkarılabiliyor mu, bunu Hint Agent ile sınat. Yalnız zorluk etiketi veya varsayılan hintability düzeyiyle kelimeyi kesinleştirme.
 
 ## Outputs
 Kategori ve batch kimlikli yapılandırılmış JSON adayları, kaynak/provenans bilgisi, elenenler ve eksik hedef raporu.
+
+Her aday için hintability düzeyi ve gerekçesi; LOW ve sınırdaki adaylar için değiştirme veya ön eleme kararı.
 
 ## Acceptance Criteria
 Adaylar kategoriye uygun ve mevcut havuzda tekrarsızdır; batch tanımlıdır. Adaylar henüz doğrulanmış üretim verisi sayılmaz.

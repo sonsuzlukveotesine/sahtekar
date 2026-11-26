@@ -1,1759 +1,1903 @@
 {
   "batch_id": "c-659a9fdfcebf-hard-b0001",
-  "checkpoint_sha256": "8b80ea27a7923b71810ace152a0dda15d4e2c67d992d508e47063a01b73d3471",
-  "reviewer": "pilot-quality-hard-third",
-  "decision": "REVISE",
+  "checkpoint_sha256": "a0ca7d6942d89d3f30ad23fc59396393aad2180913a70c051b9334b032c6086e",
+  "reviewer": "native-quality-agent-hard-recovery-full-r3",
+  "decision": "PASS",
   "records": [
     {
-      "record_id": "d4a72673285007b8e1c54becfa6b19c6017ae4df798e2a08962f7f5cc5f97742",
-      "record_sha256": "7334d42b023e95dad5a2894df892203855af902ba7a008fe2d8564bae3763aa2",
-      "decision": "REVISE",
-      "word": "Yakamoz",
+      "record_id": "e9aa9549e5a13eb92335981b3ffd3b4b5e7c2c8cdc6f195715d3171a98f38688",
+      "record_sha256": "183d81f431756728b875f623672583b4115b7e435db095382f8e1b24630cec21",
+      "decision": "PASS",
+      "word": "Volkanik patlama",
       "word_review": {
         "decision": "PASS",
-        "reason": "Yakamoz, Doğa ve kamp kapsamında bilinir ve hard düzeyinde dolaylı anlatım gerektiren bir kavram; kategori ve zorluk uygun."
+        "reason": "Tanınır doğa olayı; lav, kül, tahliye, tarih, jeoloji ve atmosfer bağlantıları hard düzeyinde çeşitli ipuçları sağlıyor."
       },
       "hint_reviews": [
         {
           "difficulty": "easy",
-          "hint": "Gece denizi",
+          "hint": "Lav",
           "decision": "PASS",
-          "reason": "Gece denizi, Yakamoz ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yeryüzüne çıkan erimiş kaya. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "Denizde ışık",
-          "decision": "REVISE",
-          "reason": "Işıklı dalga ve Dalga parıltısı ile aynı ışıldayan deniz yüzeyi ilişkisini tekrar ediyor."
+          "hint": "Kül",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Olay sırasında havaya saçılan ince parçacık. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "Işıklı dalga",
-          "decision": "REVISE",
-          "reason": "Denizde ışık ve Dalga parıltısı ile yakın anlamlı; easy ipuçlarının çeşitliliği zayıf."
+          "hint": "Magma",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Yer altında biriken erimiş kaya. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "Dalga parıltısı",
-          "decision": "REVISE",
-          "reason": "Işıklı dalga ile neredeyse aynı görsel ilişki."
+          "hint": "Krater",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Maddenin dışarı çıktığı çanak biçimli ağız. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "Deniz canlıları",
+          "hint": "Gaz",
           "decision": "PASS",
-          "reason": "Deniz canlıları, Yakamoz ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Olay sırasında dışarı çıkan uçucu madde. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "Deniz yüzeyi",
+          "hint": "Sarsıntı",
           "decision": "PASS",
-          "reason": "Deniz yüzeyi, Yakamoz ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Olay öncesinde veya sırasında hissedilebilen yer hareketi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "Karanlık su",
+          "hint": "Dağ",
           "decision": "PASS",
-          "reason": "Karanlık su, Yakamoz ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Olayın görülebildiği yükselti biçimi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "Parıldama",
+          "hint": "Kaya",
           "decision": "PASS",
-          "reason": "Parıldama, Yakamoz ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Fırlatılabilen veya soğuyan maddeden oluşan katı parça. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "Tekne gecesi",
+          "hint": "Sıcaklık",
           "decision": "PASS",
-          "reason": "Tekne gecesi, Yakamoz ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Dışarı çıkan erimiş maddenin belirgin fiziksel özelliği. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Mehtap",
+          "hint": "Pompeii",
           "decision": "PASS",
-          "reason": "Mehtap, Yakamoz ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Tarihsel bir olayda kül altında kalan kent. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Kürek",
+          "hint": "Vezüv",
           "decision": "PASS",
-          "reason": "Kürek, Yakamoz ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Pompeii ile ilişkilendirilen yanardağ adı; yer ve kent farklı kavramlardır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Liman",
+          "hint": "Tahliye",
           "decision": "PASS",
-          "reason": "Liman, Yakamoz ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Tehlike anında insanların bölgeden çıkarılması. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Ufuk çizgisi",
+          "hint": "Obsidyen",
           "decision": "PASS",
-          "reason": "Ufuk çizgisi, Yakamoz ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Hızla soğuyan lavdan oluşabilen doğal cam. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Sessizlik",
+          "hint": "Uçuş iptali",
           "decision": "PASS",
-          "reason": "Sessizlik, Yakamoz ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Havadaki külün hava ulaşımını durdurabilmesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Işık izi",
+          "hint": "Ada oluşumu",
           "decision": "PASS",
-          "reason": "Işık izi, Yakamoz ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Deniz altındaki olaylar yeni kara parçası oluşturabilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Kıyı yürüyüşü",
+          "hint": "Toprak verimi",
           "decision": "PASS",
-          "reason": "Kıyı yürüyüşü, Yakamoz ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Uzun vadede ayrışan kayaçlar toprağı besleyebilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Fotoğraf",
+          "hint": "Kızıl gökyüzü",
           "decision": "PASS",
-          "reason": "Fotoğraf, Yakamoz ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Ateşli malzeme ve parçacık bulutunun görsel etkisi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Yansıma",
+          "hint": "Kükürt kokusu",
           "decision": "PASS",
-          "reason": "Yansıma, Yakamoz ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Dışarı çıkan bazı gazların duyusal etkisi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Fosforlu iz",
-          "decision": "REVISE",
-          "reason": "Görsel ilişki doğrudan; hard düzeyi için fazla yakın ve diğer ışık izi ipuçlarıyla tekrarlı."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Plankton",
+          "hint": "Tektonik levha",
           "decision": "PASS",
-          "reason": "Plankton, Yakamoz ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Birçok etkin yanardağın bulunduğu jeolojik sınırla ilişkilidir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Her patlama levha sınırında olmaz; genel volkanizma bağı olarak kabul."
         },
         {
           "difficulty": "hard",
-          "hint": "Karanlıkta kıvılcım",
+          "hint": "Basınç",
           "decision": "PASS",
-          "reason": "Karanlıkta kıvılcım, Yakamoz ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yer altındaki madde birikimi dışarı çıkışı zorlayabilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Gece nöbeti",
+          "hint": "Maske",
           "decision": "PASS",
-          "reason": "Gece nöbeti, Yakamoz ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Havadaki kül karşısında kullanılan koruyucu eşya. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Kano",
+          "hint": "Çamur seli",
           "decision": "PASS",
-          "reason": "Kano, Yakamoz ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Kül ve su karışımı yamaçtan akarak tehlike yaratabilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Yıldızsız gece",
+          "hint": "İklim soğuması",
           "decision": "PASS",
-          "reason": "Yıldızsız gece, Yakamoz ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Büyük olaylarda atmosfere çıkan parçacıkların uzak etkisi olabilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Büyük patlamalarda olabilir; her patlama için geçerli değil."
         },
         {
           "difficulty": "hard",
-          "hint": "Gümüş çizgi",
+          "hint": "Tsunami",
           "decision": "PASS",
-          "reason": "Gümüş çizgi, Yakamoz ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Deniz altındaki bir olay büyük dalga oluşturabilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Bazı denizaltı/ada patlamalarında görülebilir."
         },
         {
           "difficulty": "hard",
-          "hint": "Mercan",
-          "decision": "REJECT",
-          "reason": "Mercan ile yakamoz arasındaki ilişki çok genel deniz ekosistemi düzeyinde; tahmin için açıklanabilir bağ zayıf."
+          "hint": "Arkeoloji",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Kül altında korunmuş yerleşimlerin incelenmesiyle kültürel bağ kurar. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Su altı parıltısı",
-          "decision": "REVISE",
-          "reason": "Yakamoz esasen su yüzeyinde görülen ışıldama; su altı ifadesi yanıltıcı ve easy ışık ipuçlarını yineliyor."
+          "hint": "İzlanda",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Etkin yanardağlarıyla bilinen ülke. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Siren",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Yakın yerleşimde tehlike uyarısı için duyulabilecek ses. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         }
       ]
     },
     {
       "record_id": "7f16038d43e10c84db511a2cf5303c19a38251b632db3e8747ff0d9537369570",
-      "record_sha256": "827a4a4a5a5bc27955fd42167bbfb07897903260f8ed0dcd0596479e0723e311",
-      "decision": "REVISE",
+      "record_sha256": "193a5a1b55a2f12b71c97248b50cb749cfd57bddf370d31062e82a5b6d1d6c2e",
+      "decision": "PASS",
       "word": "Alacakaranlık",
       "word_review": {
         "decision": "PASS",
-        "reason": "Alacakaranlık, Doğa ve kamp kapsamında bilinir ve hard düzeyinde dolaylı anlatım gerektiren bir kavram; kategori ve zorluk uygun."
+        "reason": "Gün geçişi tanınır; doğrudan tanım yerine ışık, zaman ve deneyim bağlantıları hard düzeyini savunur."
       },
       "hint_reviews": [
         {
           "difficulty": "easy",
           "hint": "Gün batımı",
           "decision": "PASS",
-          "reason": "Gün batımı, Alacakaranlık ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Akşam alacakaranlığının başlangıcındaki güneş olayı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Gün doğumu",
           "decision": "PASS",
-          "reason": "Gün doğumu, Alacakaranlık ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Sabah alacakaranlığının sonundaki güneş olayı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Loşluk",
           "decision": "PASS",
-          "reason": "Loşluk, Alacakaranlık ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Gün geçişindeki düşük ışık düzeyi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Ufuk",
           "decision": "PASS",
-          "reason": "Ufuk, Alacakaranlık ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Geçiş ışığının belirgin görüldüğü çizgi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Akşamüstü",
           "decision": "PASS",
-          "reason": "Akşamüstü, Alacakaranlık ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Akşam yönündeki geçişe yakın zaman dilimi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Sabah ışığı",
           "decision": "PASS",
-          "reason": "Sabah ışığı, Alacakaranlık ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Sabah yönündeki geçişin aydınlığı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Gökyüzü rengi",
           "decision": "PASS",
-          "reason": "Gökyüzü rengi, Alacakaranlık ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "easy",
-          "hint": "Akşam saati",
-          "decision": "PASS",
-          "reason": "Akşam saati, Alacakaranlık ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Geçiş sırasında göğün değişen görünümü. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Gölge",
           "decision": "PASS",
-          "reason": "Gölge, Alacakaranlık ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Eğik ve azalan ışıkta belirginleşen görüntü. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Fener",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Doğal ışık azalınca kullanılan kamp aracı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Mavi saat",
           "decision": "PASS",
-          "reason": "Mavi saat, Alacakaranlık ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Fotoğrafçılıkta gün geçişinin renkli düşük ışık evresi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Silüet",
           "decision": "PASS",
-          "reason": "Silüet, Alacakaranlık ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Geçiş ışığında koyu görünen şekil. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Kuş dönüşü",
           "decision": "PASS",
-          "reason": "Kuş dönüşü, Alacakaranlık ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Bazı kuşların akşam yuvalarına yönelmesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Kamp ateşi",
           "decision": "PASS",
-          "reason": "Kamp ateşi, Alacakaranlık ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Akşam kararmaya başlayınca kamp alanında yakılan ateş. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "İlk yıldız",
           "decision": "PASS",
-          "reason": "İlk yıldız, Alacakaranlık ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Akşam ışığı azalırken görünmeye başlayan gök cismi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Son ışık",
           "decision": "PASS",
-          "reason": "Son ışık, Alacakaranlık ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Geceden önce kalan doğal aydınlık. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Fotoğrafçı",
           "decision": "PASS",
-          "reason": "Fotoğrafçı, Alacakaranlık ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Geçiş ışığını çekim için değerlendiren kişi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Çadır kurma",
           "decision": "PASS",
-          "reason": "Çadır kurma, Alacakaranlık ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Kampçıların karanlık basmadan bitirdiği iş. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Sessiz patika",
+          "hint": "Baykuş",
           "decision": "PASS",
-          "reason": "Sessiz patika, Alacakaranlık ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Kuş sürüsü",
-          "decision": "REVISE",
-          "reason": "Kuş sürüsü günün bu evresine özgü değil; hard bağlantısı belirsiz."
+          "reason": "Bağımsız inceleme: Akşam canlanan gece kuşu. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Renklerin sönüşü",
           "decision": "PASS",
-          "reason": "Renklerin sönüşü, Alacakaranlık ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Baykuş sesi",
-          "decision": "PASS",
-          "reason": "Baykuş sesi, Alacakaranlık ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Uzayan gölge",
-          "decision": "PASS",
-          "reason": "Uzayan gölge, Alacakaranlık ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Fener arayışı",
-          "decision": "PASS",
-          "reason": "Fener arayışı, Alacakaranlık ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Alev",
-          "decision": "REVISE",
-          "reason": "Alev ile alacakaranlık arasında tek başına belirgin bir ilişki yok; kamp ateşi ipucuyla da yakın."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Kuşların susması",
-          "decision": "REVISE",
-          "reason": "Kuş dönüşü ile aynı akşam kuş davranışı ilişkisi; ayrıca bütün kuşlar için doğal değil."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Horoz sesi",
-          "decision": "REVISE",
-          "reason": "Yalnız sabahı işaret eder; alacakaranlığın akşam yönü ve özgül ışık durumu için zayıf."
+          "reason": "Bağımsız inceleme: Işık azalırken renk algısının zayıflaması. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Işık ayarı",
           "decision": "PASS",
-          "reason": "Işık ayarı, Alacakaranlık ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Geçişte değişen ışığa karşı kameranın ayarlanması. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Horoz sesi",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Sabah geçişinin kültürel ve işitsel çağrışımı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sivrisinek",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Akşam serinliğinde etkinleşen kamp çevresi canlısı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yarasa",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Gün batımına yakın ortaya çıkan gece canlısı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Akşam ezanı",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Türkiye'de akşamın başladığını duyuran kültürel ses. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sokak lambası",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Gün ışığı azalınca yanan kent ışığı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uzun pozlama",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Az ışıkta kullanılan fotoğraf tekniği. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Serin esinti",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Gün batımı çevresinde hissedilebilen sıcaklık değişimi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         }
       ]
     },
     {
       "record_id": "dc9d3ba536b84c8da8f72db38d904fe52b174b8cdd24c25320f7506f843b6116",
-      "record_sha256": "395b0454ac6435556319cdee1bb0b486f239ff9765e551bb3a124f99a853d704",
-      "decision": "REVISE",
+      "record_sha256": "bc027d32ef6163f7dc272955a17b36234e30ac0a444023ef5fe4edec3b59dcc4",
+      "decision": "PASS",
       "word": "Obruk",
       "word_review": {
         "decision": "PASS",
-        "reason": "Obruk, Doğa ve kamp kapsamında bilinir ve hard düzeyinde dolaylı anlatım gerektiren bir kavram; kategori ve zorluk uygun."
+        "reason": "Tanınır doğal çökme oluşumu; jeoloji, yeraltı suyu ve arazi etkileri hard anlatım sağlar."
       },
       "hint_reviews": [
         {
           "difficulty": "easy",
-          "hint": "Çökme çukuru",
-          "decision": "REVISE",
-          "reason": "Obruğun neredeyse tanımı; cevap tahminini aşırı kolaylaştırır."
+          "hint": "Yol çökmesi",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Zeminin çökmesi ulaşım yolunu tehlikeye atabilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Yer altı boşluğu",
           "decision": "PASS",
-          "reason": "Yer altı boşluğu, Obruk ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Alttaki boşluk yüzeyi etkiler. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Toprak çökmesi",
-          "decision": "REVISE",
-          "reason": "Ani çöküş ve Çökme çukuru ile aynı oluşum ilişkisi tekrarlanıyor."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Oluşum biçimi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Derin çukur",
-          "decision": "REVISE",
-          "reason": "Çökme çukuru ile aynı biçimsel ilişki; ayrı bir ipucu saymak zayıf."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Görünümü. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "Karstik arazi",
+          "hint": "Çökme sesi",
           "decision": "PASS",
-          "reason": "Karstik arazi, Obruk ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Zemin çökerken duyulabilecek ses. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Konya Ovası",
           "decision": "PASS",
-          "reason": "Konya Ovası, Obruk ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Türkiye örneklerinin görüldüğü yer. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Kireç taşı",
           "decision": "PASS",
-          "reason": "Kireç taşı, Obruk ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Çözünür kaya ilişkisi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Ani çöküş",
-          "decision": "REVISE",
-          "reason": "Toprak çökmesi ile yakın anlamlı; çeşitlilik için farklı ilişki gerekir."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Oluşum riski. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Zemin tehlikesi",
           "decision": "PASS",
-          "reason": "Zemin tehlikesi, Obruk ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Çökme riski zeminde güvenlik sorunudur. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Yeraltı suyu",
           "decision": "PASS",
-          "reason": "Yeraltı suyu, Obruk ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Çekilmesi boşluğu büyütür. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Tarla kenarı",
           "decision": "PASS",
-          "reason": "Tarla kenarı, Obruk ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Açık arazide görülebilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Boşluk tavanı",
           "decision": "PASS",
-          "reason": "Boşluk tavanı, Obruk ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Çökebilen üst katman. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Jeoloji",
           "decision": "PASS",
-          "reason": "Jeoloji, Obruk ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Oluşumu inceleyen alan. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Su çekilmesi",
           "decision": "PASS",
-          "reason": "Su çekilmesi, Obruk ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Zemindeki boşluğu etkiler. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Kırılgan zemin",
           "decision": "PASS",
-          "reason": "Kırılgan zemin, Obruk ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Çökme tehlikesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Arazi yarığı",
           "decision": "PASS",
-          "reason": "Arazi yarığı, Obruk ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Zemin bozulmasıyla bağ. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Gölcük",
           "decision": "PASS",
-          "reason": "Gölcük, Obruk ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Bazıları suyla dolabilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Bazı obruklar suyla dolar; tüm obruklar gölcük değildir."
         },
         {
           "difficulty": "medium",
-          "hint": "Çevre şeridi",
+          "hint": "Arazi ölçümü",
           "decision": "PASS",
-          "reason": "Çevre şeridi, Obruk ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Riskli zeminin incelenmesinde kullanılan işlem. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Yer altındaki oyuk",
-          "decision": "REVISE",
-          "reason": "Yer altı boşluğu ve Boşluk tavanı ile aynı yer altı boşluğu kavramını yineliyor."
+          "hint": "Çöküntü gölü",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Su dolan bazı obrukların oluşturduğu göldür. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Su dolu obruk örneği; her obruk için geçerli değil."
         },
         {
           "difficulty": "hard",
-          "hint": "Yer kabuğu",
-          "decision": "REVISE",
-          "reason": "Obruğa özgül bağlantı çok genel; herhangi bir jeolojik oluşuma gider."
+          "hint": "Güvenlik şeridi",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Tehlikeli çöküntü kenarı çevrilebilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Tarla kaybı",
           "decision": "PASS",
-          "reason": "Tarla kaybı, Obruk ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Tarım arazisi bir çöküntüyle kaybedilebilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Su tablası",
           "decision": "PASS",
-          "reason": "Su tablası, Obruk ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yeraltı su seviyesinin etkisi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Kaya erimesi",
           "decision": "PASS",
-          "reason": "Kaya erimesi, Obruk ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Çözünür taşın zamanla aşınması. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Yutulan toprak",
+          "hint": "Kaya kırılması",
           "decision": "PASS",
-          "reason": "Yutulan toprak, Obruk ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yeraltı tavanı kırıldığında yüzey çökmeye başlayabilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Kenar çatlağı",
+          "hint": "Uyarı levhası",
           "decision": "PASS",
-          "reason": "Kenar çatlağı, Obruk ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Tehlikeli çöküntü kenarı için konan uyarı nesnesi; arazi yarığından farklıdır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Obruk kenarı güvenlik önlemiyle ilişkili; tüm obruklarda levha bulunmaz."
         },
         {
           "difficulty": "hard",
           "hint": "Kuruyan kuyu",
           "decision": "PASS",
-          "reason": "Kuruyan kuyu, Obruk ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yeraltı suyunun azalması obruk riskinin bağlamıdır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Tehlikeli kenar",
           "decision": "PASS",
-          "reason": "Tehlikeli kenar, Obruk ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Çöken zeminin çevresi. İkinci QA revizyonu (önceki ifadelerin yerine): Çapı geniş → Zemin tehlikesi: Ani çökme riski. Kuyudan farklı → Yer kabuğu: Çöküşün gerçekleştiği zemin. Çiftçinin sürprizi → Tarla kaybı: Çöküşün tarım alanındaki sonucu. Çember biçimi → Kenar çatlağı: Çökme öncesi çevrede görülebilen belirti. Boşalan akifer → Kuruyan kuyu: Yeraltı su kaybının çevresel işareti. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         }
       ]
     },
     {
       "record_id": "61e9aab52ac703e71ffc8a60ce32eb18572ea913f61c855d8bdf878df8a0035a",
-      "record_sha256": "68c492e6f4424fe4f9d32075a65bcb1e40c177d87c340870fcc4310572d314ad",
-      "decision": "REVISE",
+      "record_sha256": "042f351948e6d35ee985e0992c704d797fbd1c55083b9de4dc14f905170b24ea",
+      "decision": "PASS",
       "word": "Serap",
       "word_review": {
         "decision": "PASS",
-        "reason": "Serap, Doğa ve kamp kapsamında bilinir ve hard düzeyinde dolaylı anlatım gerektiren bir kavram; kategori ve zorluk uygun."
+        "reason": "Tanınır optik yanılsama; ısı, algı, yolculuk ve çevre bağlantıları hard düzeyini savunur."
       },
       "hint_reviews": [
         {
           "difficulty": "easy",
           "hint": "Çöl",
           "decision": "PASS",
-          "reason": "Çöl, Serap ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Görülmesiyle özdeş ortam. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Uzak görüntü",
           "decision": "PASS",
-          "reason": "Uzak görüntü, Serap ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Uzakta görülen yanıltıcı bir görünüm olabilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Sıcak hava",
-          "decision": "REVISE",
-          "reason": "Sıcak hava dalgası ve Yol sıcağı ile yakın tekrar; tek kayıt içinde fazla aynı mekanizma."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Oluşma koşulu. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Göz yanılsaması",
           "decision": "PASS",
-          "reason": "Göz yanılsaması, Serap ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Algı niteliği. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Ufuk",
           "decision": "PASS",
-          "reason": "Ufuk, Serap ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Uzaktaki görünüm. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Asfalt",
           "decision": "PASS",
-          "reason": "Asfalt, Serap ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Sıcakta benzer görüntü. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Parıltı",
           "decision": "PASS",
-          "reason": "Parıltı, Serap ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Görsel etki. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "Sıcak hava dalgası",
-          "decision": "REVISE",
-          "reason": "Sıcak hava ve Yol sıcağı ile neredeyse aynı ısı çağrışımı."
+          "hint": "Deve",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Çöl yolculuğunun kültürel canlı çağrışımıdır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Çöl ortamı ve yolculuk bağlamı; serabın nedeni değildir."
         },
         {
           "difficulty": "easy",
-          "hint": "Yol sıcağı",
-          "decision": "REVISE",
-          "reason": "Asfalt ve Sıcak hava dalgası ile yakın aynı sahneyi tekrar ediyor."
+          "hint": "Kervan",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Çölde ilerleyen yolcuların kültürel bağlamıdır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Çöl yolculuğu kültürel bağlamı; serabın nedeni değildir."
         },
         {
           "difficulty": "medium",
           "hint": "Işık kırılması",
           "decision": "PASS",
-          "reason": "Işık kırılması, Serap ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Fiziksel neden. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Öğle güneşi",
           "decision": "PASS",
-          "reason": "Öğle güneşi, Serap ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yüksek sıcaklık zamanı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Susuzluk",
           "decision": "PASS",
-          "reason": "Susuzluk, Serap ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Çöldeki su beklentisi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Uzak yolculuk",
           "decision": "PASS",
-          "reason": "Uzak yolculuk, Serap ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Görülme bağlamı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Dalgalanan görüntü",
           "decision": "PASS",
-          "reason": "Dalgalanan görüntü, Serap ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Hava etkisi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Sahte yansıma",
           "decision": "PASS",
-          "reason": "Sahte yansıma, Serap ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Görüntünün yanıltıcılığı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Ters görüntü",
           "decision": "PASS",
-          "reason": "Ters görüntü, Serap ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Işık kırılması görüntüyü ters algılatabilir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Isı katmanı",
           "decision": "PASS",
-          "reason": "Isı katmanı, Serap ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Oluşum koşulu. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Ters ışın",
-          "decision": "REJECT",
-          "reason": "Türkçede doğal ve anlaşılır bir ipucu değil; optik ilişki açıklaması oyuncuya iletilmiyor."
+          "hint": "Mercek",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Işığın yön değiştirmesine ilişkin optik benzetmedir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Kırılma benzetmesidir; gerçek mercek gerektirmez."
         },
         {
           "difficulty": "hard",
           "hint": "Ulaşılmayan vaha",
           "decision": "PASS",
-          "reason": "Ulaşılmayan vaha, Serap ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Mecazi beklenti. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Ufkun oyunu",
-          "decision": "REVISE",
-          "reason": "Mecaz çok belirsiz; Serap bağlantısı tek başına güçsüz."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Çöl ufku",
+          "hint": "Yorgun gezgin",
           "decision": "PASS",
-          "reason": "Çöl ufku, Serap ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Uzakta su gördüğünü sanan kişi çağrışımıdır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kuraklık",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Yanıltıcı su görüntüsünün arandığı kuru çevre koşulu. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Ufukta titreme",
           "decision": "PASS",
-          "reason": "Ufukta titreme, Serap ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Sıcak hava katmanlarının görüntüyü dalgalı göstermesidir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Sıcaklık farkı",
           "decision": "PASS",
-          "reason": "Sıcaklık farkı, Serap ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Hava katmanları arasındaki fark ışığı kırar. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Yolculuk yanılsaması",
-          "decision": "REVISE",
-          "reason": "Göz yanılsaması ile aynı algı ilişkisini uzatarak yineliyor."
+          "hint": "Su arayışı",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Gezginin yanıltıcı su görünümüne yönelmesini açıklar. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Gezginin umudu",
           "decision": "PASS",
-          "reason": "Gezginin umudu, Serap ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Çöl anlatısı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Yanıltan parıltı",
+          "hint": "Boş düzlük",
           "decision": "PASS",
-          "reason": "Yanıltan parıltı, Serap ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Uzaktaki yalancı su görünümünün belirebildiği açık arazi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Hava katmanı",
+          "hint": "Termometre",
           "decision": "PASS",
-          "reason": "Hava katmanı, Serap ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Hava sıcaklığını ölçerek kırılmaya yol açan ısı koşuluna dolaylı bağ kurar. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Isı koşulunu ölçen araçtır; serabı doğrudan göstermez ve bağlantı dolaylıdır."
         }
       ]
     },
     {
       "record_id": "e4ef67b08c19e684620e44ac70cfb90d51d39e9a4f9e0057e2fd1dd3d3813086",
-      "record_sha256": "552ed82181c0044843bb8d76a74512bdce4d2ddaf23ccdb2db85964a19c0b804",
-      "decision": "REVISE",
+      "record_sha256": "5da5b24539b6a374d040abd00cea671ccabd86e77f609f5c696bfe15b1e2fee9",
+      "decision": "PASS",
       "word": "Traverten",
       "word_review": {
         "decision": "PASS",
-        "reason": "Traverten, Doğa ve kamp kapsamında bilinir ve hard düzeyinde dolaylı anlatım gerektiren bir kavram; kategori ve zorluk uygun."
+        "reason": "Pamukkale üzerinden bilinir; mineral, su, jeoloji ve turizm bağlantılarını birleştirmek hard anlatımdır."
       },
       "hint_reviews": [
         {
           "difficulty": "easy",
           "hint": "Beyaz teras",
-          "decision": "REVISE",
-          "reason": "Doğal teras ve Kat kat beyazlık ile aynı biçim/renk ilişkisi."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Basamaklı görünümü. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Pamukkale",
           "decision": "PASS",
-          "reason": "Pamukkale, Traverten ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Ünlü örneği. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Termal su",
           "decision": "PASS",
-          "reason": "Termal su, Traverten ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Oluşum kaynağı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Kalsiyum",
           "decision": "PASS",
-          "reason": "Kalsiyum, Traverten ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Biriken mineral. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Basamaklı havuz",
           "decision": "PASS",
-          "reason": "Basamaklı havuz, Traverten ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Görünüm biçimi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Mineral çökelmesi",
           "decision": "PASS",
-          "reason": "Mineral çökelmesi, Traverten ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Oluşum süreci. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "Sıcak su",
+          "hint": "Pamuk",
           "decision": "PASS",
-          "reason": "Sıcak su, Traverten ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Beyaz görünümün ve Pamukkale adının kültürel benzetmesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Denizli",
           "decision": "PASS",
-          "reason": "Denizli, Traverten ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Ünlü örneğin ili. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Beyaz kaya",
           "decision": "PASS",
-          "reason": "Beyaz kaya, Traverten ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Görünümü. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Karbonat",
-          "decision": "REVISE",
-          "reason": "Kalsiyum ve Kireç tabakasıyla yakın mineral/kireç ilişkisi; çeşitlilik zayıf."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Biriken maddenin kimyası. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Su birikintisi",
           "decision": "PASS",
-          "reason": "Su birikintisi, Traverten ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Basamaklı havuzlar. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Jeotermal kaynak",
           "decision": "PASS",
-          "reason": "Jeotermal kaynak, Traverten ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Suyu sağlayan sistem. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Kireç tabakası",
           "decision": "PASS",
-          "reason": "Kireç tabakası, Traverten ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Birikim katmanı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Doğal teras",
-          "decision": "REVISE",
-          "reason": "Beyaz teras ile yakın eş anlamlı."
+          "hint": "Buhar",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Sıcak kaynak suyu çevresinde görülebilen deneyimdir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Turistik yürüyüş",
           "decision": "PASS",
-          "reason": "Turistik yürüyüş, Traverten ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Ziyaret deneyimi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Çıplak ayak",
           "decision": "PASS",
-          "reason": "Çıplak ayak, Traverten ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Korunan yüzeyde ziyaret kuralı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Yamaçtan akış",
           "decision": "PASS",
-          "reason": "Yamaçtan akış, Traverten ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Suyun hareket yönü. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Ilık havuz",
           "decision": "PASS",
-          "reason": "Ilık havuz, Traverten ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Suyun oluşturduğu birikim. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Su heykeli",
+          "hint": "Seyir terası",
           "decision": "PASS",
-          "reason": "Su heykeli, Traverten ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Pamukkale’de doğal oluşumu izlemek için kullanılan ziyaretçi alanı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Tortul tabaka",
           "decision": "PASS",
-          "reason": "Tortul tabaka, Traverten ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Mineral birikimi katmanlı yapı oluşturur. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Kat kat beyazlık",
-          "decision": "REVISE",
-          "reason": "Beyaz teras ve Basamaklı havuz ile aynı basamaklı beyaz görünüm."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Çöken mineral",
-          "decision": "REVISE",
-          "reason": "Mineral çökelmesi ile anlamsal tekrar."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Akışın izi",
+          "hint": "UNESCO",
           "decision": "PASS",
-          "reason": "Akışın izi, Traverten ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Pamukkale travertenleri Dünya Mirası alanının doğal bölümüdür. Doğrulama: https://whc.unesco.org/en/list/485/ ; sayfa açıklaması lisansı CC-BY-SA IGO 3.0. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "UNESCO Hierapolis-Pamukkale alanını listeler; ipucu geniş ama doğrulanmış kültürel/koruma bağlantısıdır. https://whc.unesco.org/en/list/485/"
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yüzyıllar",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Doğal birikimin uzun zaman almasını çağrıştırır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su kanalı",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Mineralli suyun aktığı doğal oyuk; akıştan farklı fiziksel yapı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Kireçtaşı",
-          "decision": "REVISE",
-          "reason": "Kireç tabakası ile çok yakın; hard için farklı ilişki önerilmeli."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Karbonatlı yapıyla ilişkili taş türüdür. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Kaynak ağzı",
           "decision": "PASS",
-          "reason": "Kaynak ağzı, Traverten ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Suyun yüzeye çıkışı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Kireç perdesi",
           "decision": "PASS",
-          "reason": "Kireç perdesi, Traverten ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Beyaz yüzey biçimi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Katmanlı çökelti benzetmesi; yerleşik adlandırma sınırlı."
         },
         {
           "difficulty": "hard",
           "hint": "Yavaş birikim",
           "decision": "PASS",
-          "reason": "Yavaş birikim, Traverten ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Oluşumun uzun süresi. İkinci QA revizyonu (önceki ifadelerin yerine): Buhar izleri → Tortul tabaka: Mineral birikiminin katmanlaşması. Taşlaşan su yolu → Kireçtaşı: Mineral birikimiyle oluşan taş türü. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         }
       ]
     },
     {
       "record_id": "6ad116ab6145b1cff19483d4c663dd34fa71d6db28bd943a140f625485d23bb0",
-      "record_sha256": "fce1fb1d84952e24297113bdb2c48120820ed9f470d8e8151c47546a006dd8a3",
-      "decision": "REVISE",
+      "record_sha256": "7811ed3af881ceafabf3713c6ad09316eb545f4354bf61ba54780c093a0c641d",
+      "decision": "PASS",
       "word": "Kuzey ışıkları",
       "word_review": {
         "decision": "PASS",
-        "reason": "Kuzey ışıkları, Doğa ve kamp kapsamında bilinir ve hard düzeyinde dolaylı anlatım gerektiren bir kavram; kategori ve zorluk uygun."
+        "reason": "Tanınır kutup gök olayı; görünüm, güneş etkinliği ve gözlem bağları hard düzeyini savunur."
       },
       "hint_reviews": [
         {
           "difficulty": "easy",
           "hint": "Renkli gökyüzü",
           "decision": "PASS",
-          "reason": "Renkli gökyüzü, Kuzey ışıkları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Görsel görünüm. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Kutup",
           "decision": "PASS",
-          "reason": "Kutup, Kuzey ışıkları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Gözlem bölgesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Gece",
-          "decision": "REVISE",
-          "reason": "Gece, Kış gecesi ve Kutup gecesi ile aynı zaman ilişkisini tekrar ediyor; aşırı genel."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Gözlem zamanı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Yeşil perde",
           "decision": "PASS",
-          "reason": "Yeşil perde, Kuzey ışıkları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Görsel benzetme. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Gece fotoğrafı",
           "decision": "PASS",
-          "reason": "Gece fotoğrafı, Kuzey ışıkları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Olay karanlıkta fotoğraflanır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Gökte dalga",
           "decision": "PASS",
-          "reason": "Gökte dalga, Kuzey ışıkları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Hareket biçimi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Soğuk seyahat",
           "decision": "PASS",
-          "reason": "Soğuk seyahat, Kuzey ışıkları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Gözlem için kutup bölgesine yapılan yolculuktur. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "İzlanda",
           "decision": "PASS",
-          "reason": "İzlanda, Kuzey ışıkları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Gözlem ülkesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Kış gecesi",
           "decision": "PASS",
-          "reason": "Kış gecesi, Kuzey ışıkları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yaygın gözlem koşulu. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Manyetik alan",
           "decision": "PASS",
-          "reason": "Manyetik alan, Kuzey ışıkları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Fiziksel ilişkisi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Güneş rüzgârı",
           "decision": "PASS",
-          "reason": "Güneş rüzgârı, Kuzey ışıkları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Oluşum kaynağı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Uzun pozlama",
           "decision": "PASS",
-          "reason": "Uzun pozlama, Kuzey ışıkları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Fotoğraf tekniği. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Norveç",
           "decision": "PASS",
-          "reason": "Norveç, Kuzey ışıkları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Gözlem ülkesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Atmosfer",
           "decision": "PASS",
-          "reason": "Atmosfer, Kuzey ışıkları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Parçacıkların ışık oluşturduğu katmandır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Karlı ufuk",
           "decision": "PASS",
-          "reason": "Karlı ufuk, Kuzey ışıkları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Gözlem manzarası. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Kutup gecesi",
           "decision": "PASS",
-          "reason": "Kutup gecesi, Kuzey ışıkları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Uzun karanlık. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Fotoğraf seferi",
           "decision": "PASS",
-          "reason": "Fotoğraf seferi, Kuzey ışıkları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Turizm bağlamı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Yeşil şerit",
-          "decision": "REVISE",
-          "reason": "Yeşil perdeyle aynı renkli gök görünümünü tekrar ediyor."
+          "hint": "Güneş lekesi",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Güneş etkinliğinin bir göstergesidir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Parçacık yağmuru",
           "decision": "PASS",
-          "reason": "Parçacık yağmuru, Kuzey ışıkları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Fiziksel neden. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Atmosferin boyası",
-          "decision": "REVISE",
-          "reason": "Yapay, belirsiz ifade; anlamlı kısa çağrışım sağlamıyor."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Jeomanyetik olay",
-          "decision": "REVISE",
-          "reason": "Uzmanlık terimi gibi okunuyor ve hard ipucu için doğal değil; manyetik fırtına ile de yakın."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Sessiz perde",
+          "hint": "Elektrik yükü",
           "decision": "PASS",
-          "reason": "Sessiz perde, Kuzey ışıkları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Işık oluşturan parçacıkların özelliğidir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Güneşten gelen iz",
+          "hint": "Pusula sapması",
           "decision": "PASS",
-          "reason": "Güneşten gelen iz, Kuzey ışıkları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Güçlü manyetik etkinliğin olası etkisidir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Aynı jeomanyetik etkinlikle bağlantılıdır; her aurorada gözlenmez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gece kampı",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Kutup göğünü açık havada izleme deneyimi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Radyo kesintisi",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Güçlü Güneş kaynaklı manyetik etkinliğin iletişime olası etkisi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Güneş patlaması",
           "decision": "PASS",
-          "reason": "Güneş patlaması, Kuzey ışıkları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Işık olayını besleyebilen Güneş etkinliğidir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Buz üstünde renk",
+          "hint": "Kutup istasyonu",
           "decision": "PASS",
-          "reason": "Buz üstünde renk, Kuzey ışıkları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Olayın gözlenebildiği yüksek enlemdeki araştırma noktası. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Manyetik fırtına",
           "decision": "PASS",
-          "reason": "Manyetik fırtına, Kuzey ışıkları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Işık olayına eşlik eden manyetik süreçtir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Kış seferi",
+          "hint": "Yüksek enlem",
           "decision": "PASS",
-          "reason": "Kış seferi, Kuzey ışıkları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Olayın yaygın gözlendiği coğrafi kuşak. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         }
       ]
     },
     {
       "record_id": "579a352d5fc1505a478dff281e18df2b035701f795d7dfe1b6b9a297ded58575",
-      "record_sha256": "b5396106986a5f8dad37de8e9bed2bb97bc0212ddb40909294dfa53b03d8124e",
-      "decision": "REVISE",
+      "record_sha256": "0b6dbf32d97e0a0beb71bcbb3ca5fcd2951dc5d4f228095a35c279e7a73fdfe5",
+      "decision": "PASS",
       "word": "Gelgit",
       "word_review": {
         "decision": "PASS",
-        "reason": "Gelgit, Doğa ve kamp kapsamında bilinir ve hard düzeyinde dolaylı anlatım gerektiren bir kavram; kategori ve zorluk uygun."
+        "reason": "Ay çekimi, su seviyesi ve kıyı yaşamı bağlantıları kurduran tanınır doğa olayıdır."
       },
       "hint_reviews": [
         {
           "difficulty": "easy",
           "hint": "Deniz seviyesi",
           "decision": "PASS",
-          "reason": "Deniz seviyesi, Gelgit ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "easy",
-          "hint": "Kıyı",
-          "decision": "PASS",
-          "reason": "Kıyı, Gelgit ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Olay sırasında değişen ölçülebilir su yüksekliği. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Yükselen su",
-          "decision": "REVISE",
-          "reason": "Çekilen su ve Deniz çekilmesiyle aynı yükselme/çekilme mekanizmasının yakın tekrarı."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Yüksek su evresi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Çekilen su",
-          "decision": "REVISE",
-          "reason": "Deniz çekilmesi ile eş anlamlı; aynı kayıt içinde tekrar."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Alçak su evresi; yükselmenin karşıtı, eş anlamlısı değil. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Ay",
           "decision": "PASS",
-          "reason": "Ay, Gelgit ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Kütle çekimiyle olayı güçlü biçimde etkileyen gök cismi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "Sahil şeridi",
+          "hint": "Kıyı",
           "decision": "PASS",
-          "reason": "Sahil şeridi, Gelgit ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Su hareketinin gözlendiği kara sınırı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Liman",
           "decision": "PASS",
-          "reason": "Liman, Gelgit ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Su seviyesinin kullanım koşullarını değiştirdiği yer. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Kumsal",
           "decision": "PASS",
-          "reason": "Kumsal, Gelgit ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Suyun kaplayıp açığa çıkarabildiği alan. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Düzenli döngü",
           "decision": "PASS",
-          "reason": "Düzenli döngü, Gelgit ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Olayın belirli aralıklarla yinelenmesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Okyanus",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Geniş ölçekli su kütlesinde olayın belirginliği. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Çekim kuvveti",
           "decision": "PASS",
-          "reason": "Çekim kuvveti, Gelgit ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Ay ve Güneş'in su kütlesi üzerindeki fiziksel etkisi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Islak kayalık",
           "decision": "PASS",
-          "reason": "Islak kayalık, Gelgit ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Su seviyesi gerileyince ıslak kalan kıyı nesnesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Balıkçı teknesi",
           "decision": "PASS",
-          "reason": "Balıkçı teknesi, Gelgit ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "medium",
-          "hint": "Kıyı takvimi",
-          "decision": "PASS",
-          "reason": "Kıyı takvimi, Gelgit ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Kıyıdaki su derinliğine göre hareketi planlanan araç. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Su çizgisi",
           "decision": "PASS",
-          "reason": "Su çizgisi, Gelgit ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "medium",
-          "hint": "Okyanus kıyısı",
-          "decision": "PASS",
-          "reason": "Okyanus kıyısı, Gelgit ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Kıyıda suyun ulaştığı sınırın değişmesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Dolunay",
           "decision": "PASS",
-          "reason": "Dolunay, Gelgit ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Bazı güçlü gelgitlerle ilişkili Ay evresi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Sığlaşan liman",
           "decision": "PASS",
-          "reason": "Sığlaşan liman, Gelgit ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Alçak su evresinde liman girişinin daralabilmesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Kapanan kumsal",
+          "hint": "Kıyı taşkını",
           "decision": "PASS",
-          "reason": "Kapanan kumsal, Gelgit ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yüksek su evresinin kıyıdaki kara alanını basabilmesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Yüksek su bazı kıyıları basar; fırtına taşkınıyla karışabilir."
         },
         {
-          "difficulty": "hard",
-          "hint": "Kıyı ölçümü",
-          "decision": "REVISE",
-          "reason": "Deniz seviyesi ve Su çizgisi ile aynı ölçüm ilişkisine yakın."
+          "difficulty": "medium",
+          "hint": "İskele basamağı",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Su yüksekliğinin basamak yanında görünür olması. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
-          "difficulty": "hard",
-          "hint": "Deniz çekilmesi",
-          "decision": "REVISE",
-          "reason": "Çekilen suyla eş anlamlı; hard düzeyinde de fazla doğrudan."
+          "difficulty": "medium",
+          "hint": "Kıyı canlıları",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Su altında kalma ve açığa çıkma döngüsüne uyum sağlayan yaşam. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Açılan deniz tabanı",
           "decision": "PASS",
-          "reason": "Açılan deniz tabanı, Gelgit ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "İskele basamağı",
-          "decision": "PASS",
-          "reason": "İskele basamağı, Gelgit ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Ay evreleri",
-          "decision": "REVISE",
-          "reason": "Ay ve Dolunay ile aynı göksel ilişkiyi tekrar ediyor."
+          "reason": "Bağımsız inceleme: Alçak su evresinde tabanın geçici olarak görünmesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Kapanan geçit",
           "decision": "PASS",
-          "reason": "Kapanan geçit, Gelgit ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yüksek suda kıyı yolunun kullanılamaması. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Kayalığın ıslak izi",
+          "hint": "Yengeç",
           "decision": "PASS",
-          "reason": "Kayalığın ıslak izi, Gelgit ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Kıyıdaki su döngüsünden etkilenen canlı örneği. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Bekleyen tekne",
+          "hint": "Deniz yosunu",
           "decision": "PASS",
-          "reason": "Bekleyen tekne, Gelgit ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Alçak suda açığa çıkabilen deniz bitkisi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Kıyı canlıları",
+          "hint": "İstiridye",
           "decision": "PASS",
-          "reason": "Kıyı canlıları, Gelgit ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Su altında kalma ve açığa çıkma döngüsüne uyum sağlayan kıyı yumuşakçası. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kayık halatı",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Değişen su yüksekliğinde teknenin bağını ayarlama gereği. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kıyı kuşları",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Açığa çıkan alanda beslenebilen kuşlar. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sörf",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Bazı kıyılarda uygun dalga ve derinliğin gelgit evresinden etkilenmesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Bazı kıyılarda gelgit sörf koşullarını değiştirir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tuzlu bataklık",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Deniz suyunun dönemsel basmasıyla ilişkili kıyı habitatı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Gelgitle beslenen kıyı habitatı olabilir; tüm bataklıklar için geçerli değil."
         }
       ]
     },
     {
       "record_id": "b5d37f0a7f2af74d409a8e0755b3367f48017ba0e42ee0f229996a0c45f0ce96",
-      "record_sha256": "df824eda3e1a1a1af9fcdaf9b78efcc60777d5893b1b04f3ba7c8b8b8c5740ea",
-      "decision": "REVISE",
+      "record_sha256": "4adf253c9abb688d7087fe8568d54f52dde356d7d4adf4ae4a1f304d21275553",
+      "decision": "PASS",
       "word": "Gündönümü",
       "word_review": {
         "decision": "PASS",
-        "reason": "Gündönümü, Doğa ve kamp kapsamında bilinir ve hard düzeyinde dolaylı anlatım gerektiren bir kavram; kategori ve zorluk uygun."
+        "reason": "Güneş, mevsim ve takvim bağlantıları gerektiren tanınır genel kültür olgusudur."
       },
       "hint_reviews": [
         {
           "difficulty": "easy",
           "hint": "En uzun gün",
-          "decision": "REVISE",
-          "reason": "En kısa gün ile karşıt ama aynı tanımsal ilişkiyi iki kez kullanıyor; birini değiştir."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Yazdaki özellik. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "En kısa gün",
           "decision": "PASS",
-          "reason": "En kısa gün, Gündönümü ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Kıştaki özellik. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Haziran",
           "decision": "PASS",
-          "reason": "Haziran, Gündönümü ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yaz tarihi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Aralık",
           "decision": "PASS",
-          "reason": "Aralık, Gündönümü ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Kış tarihi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Güneş",
           "decision": "PASS",
-          "reason": "Güneş, Gündönümü ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: İlgili gök cismi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Mevsim",
           "decision": "PASS",
-          "reason": "Mevsim, Gündönümü ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Takvim ilişkisi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Gün ışığı",
           "decision": "PASS",
-          "reason": "Gün ışığı, Gündönümü ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Süre değişimi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "Yılın ortası",
-          "decision": "REVISE",
-          "reason": "Aralık gündönümüne uymuyor; Türkiye bağlamında yalnız yazı çağrıştırır, ayrıca belirsiz."
+          "hint": "Yaz başlangıcı",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Takvim eşiği. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Öğle vakti",
           "decision": "PASS",
-          "reason": "Öğle vakti, Gündönümü ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Güneş yüksekliğinin gözlenebildiği andır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Öğle gölgesi",
           "decision": "PASS",
-          "reason": "Öğle gölgesi, Gündönümü ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Güneş konumu göstergesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Takvim yaprağı",
           "decision": "PASS",
-          "reason": "Takvim yaprağı, Gündönümü ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Belirli yıl günü. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Kuzey yarımküre",
           "decision": "PASS",
-          "reason": "Kuzey yarımküre, Gündönümü ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Mevsim farkı bölgesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Gece süresi",
           "decision": "PASS",
-          "reason": "Gece süresi, Gündönümü ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Ters yönlü değişim. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Güneş yüksekliği",
           "decision": "PASS",
-          "reason": "Güneş yüksekliği, Gündönümü ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Gökbilimsel görünüm. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Yıl döngüsü",
           "decision": "PASS",
-          "reason": "Yıl döngüsü, Gündönümü ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Tekrarlama. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Taş çember",
           "decision": "PASS",
-          "reason": "Taş çember, Gündönümü ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Tarihsel güneş gözlemiyle ilişkilendirilen yapıdır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Geç kararan hava",
           "decision": "PASS",
-          "reason": "Geç kararan hava, Gündönümü ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yaz gündönümüne yakın uzun gündüz deneyimidir. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Dönüm noktası",
-          "decision": "REVISE",
-          "reason": "Cevabın dönüm kökünü içeriyor; cevap türevi sızıntısı."
+          "hint": "Güneş saati",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Güneş gölgesiyle gün uzunluğunu gözleyen araçtır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Gölgenin sınırı",
+          "hint": "Dönence",
           "decision": "PASS",
-          "reason": "Gölgenin sınırı, Gündönümü ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Güneşin gündönümünde tepede görülebildiği enlem sınırı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Yaz ateşi",
           "decision": "PASS",
-          "reason": "Yaz ateşi, Gündönümü ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Bazı kültürlerde yaz gündönümü kutlamasıdır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Bazı kültürlerde yaz gündönümü töreni; evrensel değil."
         },
         {
           "difficulty": "hard",
-          "hint": "Gecenin doruğu",
+          "hint": "Kısa gece",
           "decision": "PASS",
-          "reason": "Gecenin doruğu, Gündönümü ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yaz gündönümü çevresindeki kısa gece deneyimi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Takvimde eşik",
+          "hint": "Eksen eğikliği",
           "decision": "PASS",
-          "reason": "Takvimde eşik, Gündönümü ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Dünya ekseninin eğimi gündüz süresindeki yıllık uçları oluşturur. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Kutup gündüzü",
           "decision": "PASS",
-          "reason": "Kutup gündüzü, Gündönümü ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yüksek enlem sonucu. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Güneşin geri dönüşü",
           "decision": "PASS",
-          "reason": "Güneşin geri dönüşü, Gündönümü ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Süre değişiminin tersine dönmesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Akşamın gecikmesi",
           "decision": "PASS",
-          "reason": "Akşamın gecikmesi, Gündönümü ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Uzun gün etkisi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Kış sabahı",
+          "hint": "Kutup gecesi",
           "decision": "PASS",
-          "reason": "Kış sabahı, Gündönümü ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Kış gündönümü döneminde yüksek enlemde yaşanan karanlık. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Gölge ölçümü",
-          "decision": "REVISE",
-          "reason": "Öğle gölgesi ve Gölgenin sınırıyla aynı gölge ilişkisi tekrar."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Güneşin yıl içindeki konumunu izleme yoludur. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         }
       ]
     },
     {
       "record_id": "36fe25575b84c0fbe44c2c8d95b302acc915ae0b0a3dee6b2e8e77adb1f99d7e",
-      "record_sha256": "121b7cecb3a78750a0bb3752e29d153f31943a7a780128a2d95e158c498089f5",
-      "decision": "REVISE",
+      "record_sha256": "f1c26f59a154b39503388a630fbef8ad414d761eb06fad77655da8d12a61238f",
+      "decision": "PASS",
       "word": "Peri bacaları",
       "word_review": {
         "decision": "PASS",
-        "reason": "Peri bacaları, Doğa ve kamp kapsamında bilinir ve hard düzeyinde dolaylı anlatım gerektiren bir kavram; kategori ve zorluk uygun."
+        "reason": "Kapadokya üzerinden bilinir; jeoloji, biçim ve yerleşim bağları hard için uygundur."
       },
       "hint_reviews": [
         {
           "difficulty": "easy",
           "hint": "Kapadokya",
           "decision": "PASS",
-          "reason": "Kapadokya, Peri bacaları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Ünlü yerleşim bölgesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Tüf kaya",
           "decision": "PASS",
-          "reason": "Tüf kaya, Peri bacaları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Oluştukları kaya. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Şapkalı kaya",
           "decision": "PASS",
-          "reason": "Şapkalı kaya, Peri bacaları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Görünüm. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Göreme",
-          "decision": "REVISE",
-          "reason": "Kapadokya ve Ürgüp ile aynı yer çağrışımı; ipucu çeşitliliğini azaltıyor."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Ünlü gözlem yeri. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Aşınma",
           "decision": "PASS",
-          "reason": "Aşınma, Peri bacaları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Oluşum süreci. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Taş sütun",
           "decision": "PASS",
-          "reason": "Taş sütun, Peri bacaları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Biçim. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Volkanik arazi",
           "decision": "PASS",
-          "reason": "Volkanik arazi, Peri bacaları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Oluşum zemini. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Ürgüp",
-          "decision": "REVISE",
-          "reason": "Göreme ve Nevşehir ile aynı yer çağrışımı."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Ünlü gözlem yeri. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Vadi manzarası",
           "decision": "PASS",
-          "reason": "Vadi manzarası, Peri bacaları ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Görüldükleri alan. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Rüzgâr aşındırması",
           "decision": "PASS",
-          "reason": "Rüzgâr aşındırması, Peri bacaları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Kaya biçimlenmesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Yağmur suyu",
           "decision": "PASS",
-          "reason": "Yağmur suyu, Peri bacaları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Aşındırıcı etken. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Sert üst taş",
           "decision": "PASS",
-          "reason": "Sert üst taş, Peri bacaları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Şapka gibi koruyan katman. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Kaya oyma ev",
           "decision": "PASS",
-          "reason": "Kaya oyma ev, Peri bacaları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: İnsan kullanım biçimi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Balon turu",
           "decision": "PASS",
-          "reason": "Balon turu, Peri bacaları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yukarıdan gözlem etkinliği. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Nevşehir",
-          "decision": "REVISE",
-          "reason": "Kapadokya ve Göreme ile aynı konum ilişkisi; tekdüze."
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Bölgenin ili. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Jeolojik zaman",
           "decision": "PASS",
-          "reason": "Jeolojik zaman, Peri bacaları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Uzun oluşum süresi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Tüf tabakası",
           "decision": "PASS",
-          "reason": "Tüf tabakası, Peri bacaları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yumuşak kaya katmanı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Açık hava müzesi",
           "decision": "PASS",
-          "reason": "Açık hava müzesi, Peri bacaları ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Bölgedeki gezi bağlamı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Yerleşim oyukları",
+          "hint": "Güvercinlik",
           "decision": "PASS",
-          "reason": "Yerleşim oyukları, Peri bacaları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Kapadokya tüflerine oyulmuş, ev ve kiliseden farklı kuş barınağı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Oyuk odalar",
-          "decision": "REVISE",
-          "reason": "Yerleşim oyuklarıyla yakın eş anlamlı."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Yağmurun yontusu",
+          "hint": "Kaya kilisesi",
           "decision": "PASS",
-          "reason": "Yağmurun yontusu, Peri bacaları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Bölgedeki tüf kayaya oyulmuş farklı tarihsel yapıdır. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sel",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Şiddetli yüzey akışının tüf kayayı aşındırabilmesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Volkan külü",
           "decision": "PASS",
-          "reason": "Volkan külü, Peri bacaları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Tüfün kökeni. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Gölgeli sütunlar",
+          "hint": "Çömlek",
           "decision": "PASS",
-          "reason": "Gölgeli sütunlar, Peri bacaları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Kapadokya Avanos çömlekçiliği, peri bacalarıyla aynı bölgenin farklı kültürel çağrışımıdır. Doğrulama: https://goturkiye.com/culturaljourneys/pottery-making ; sayfa lisansı belirtilmedi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Avanos çömlekçiliği aynı Kapadokya bölgesinin farklı kültürel çağrışımıdır; doğrudan jeolojik bağ değildir. https://goturkiye.com/culturaljourneys/pottery-making"
         },
         {
           "difficulty": "hard",
           "hint": "Yumuşak kaya",
           "decision": "PASS",
-          "reason": "Yumuşak kaya, Peri bacaları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Aşınmaya yatkın malzeme. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Kırmızı vadi",
           "decision": "PASS",
-          "reason": "Kırmızı vadi, Peri bacaları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Bölgedeki manzara. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Taşta yaşam",
+          "hint": "Keşiş",
           "decision": "PASS",
-          "reason": "Taşta yaşam, Peri bacaları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Bölgede kaya oyma mekânlarda yaşamış dinî kişi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Kapadokya yerleşim/kaya kültürü üzerinden dolaylı bağ."
         },
         {
           "difficulty": "hard",
-          "hint": "Volkan sonrası",
+          "hint": "Lav",
           "decision": "PASS",
-          "reason": "Volkan sonrası, Peri bacaları ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Volkanik sert üst katmanla ilişkili kaya malzemesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         }
       ]
     },
     {
       "record_id": "911659e3d9aeb0e35a01bd2ef57661dac9a3eeae61f5c5171edcf4edd305c117",
-      "record_sha256": "05d1aed8b33cef37de302bfdbe78280bfb4f5504e3d814fef4fc1eff018db232",
-      "decision": "REVISE",
+      "record_sha256": "8cde79f122feaa9a55a3a28368e102d250a870be75c682a73f80b3b7d73dd7e8",
+      "decision": "PASS",
       "word": "İz sürme",
       "word_review": {
         "decision": "PASS",
-        "reason": "İz sürme, Doğa ve kamp kapsamında bilinir ve hard düzeyinde dolaylı anlatım gerektiren bir kavram; kategori ve zorluk uygun."
+        "reason": "Açık havada belirtileri yorumlama etkinliği; araç, çevre ve davranış bağlarıyla hard anlatıma uygundur."
       },
       "hint_reviews": [
         {
           "difficulty": "easy",
-          "hint": "Ayak izi",
-          "decision": "REVISE",
-          "reason": "Cevaptaki iz kökünü doğrudan içeriyor; cevap sızıntısı."
-        },
-        {
-          "difficulty": "easy",
-          "hint": "Hayvan izi",
-          "decision": "REVISE",
-          "reason": "Cevaptaki iz kökünü doğrudan içeriyor; cevap sızıntısı."
-        },
-        {
-          "difficulty": "easy",
-          "hint": "Takip etmek",
+          "hint": "Takip",
           "decision": "PASS",
-          "reason": "Takip etmek, İz sürme ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "easy",
-          "hint": "Hayvan patikası",
-          "decision": "REVISE",
-          "reason": "Hayvan izi ve Küçük pençe ile aynı takip nesnesine yakın."
+          "reason": "Bağımsız inceleme: Birinin veya bir hayvanın geçtiği yolu anlamaya çalışma. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Kayıp kişi",
           "decision": "PASS",
-          "reason": "Kayıp kişi, İz sürme ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "easy",
-          "hint": "Çamur",
-          "decision": "PASS",
-          "reason": "Çamur, İz sürme ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "easy",
-          "hint": "İz haritası",
-          "decision": "REVISE",
-          "reason": "Cevaptaki iz kökünü doğrudan içeriyor; cevap sızıntısı."
+          "reason": "Bağımsız inceleme: Arama etkinliğinin olası hedefi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
           "hint": "Dedektif",
           "decision": "PASS",
-          "reason": "Dedektif, İz sürme ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Belirtilerden hareketle birini arayan kültürel figür. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "easy",
-          "hint": "İpucu toplama",
+          "hint": "Çamur",
           "decision": "PASS",
-          "reason": "İpucu toplama, İz sürme ile easy düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Geçiş belirtilerini üzerinde tutabilen zemin. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
-          "difficulty": "medium",
+          "difficulty": "easy",
           "hint": "Kırık dal",
           "decision": "PASS",
-          "reason": "Kırık dal, İz sürme ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Geçiş sırasında değişmiş olabilecek orman nesnesi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
-          "difficulty": "medium",
-          "hint": "Yön bulma",
+          "difficulty": "easy",
+          "hint": "Ayakkabı tabanı",
           "decision": "PASS",
-          "reason": "Yön bulma, İz sürme ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Yerde desen bırakabilen insan eşyası. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
-          "difficulty": "medium",
-          "hint": "Taze iz",
-          "decision": "REVISE",
-          "reason": "Cevaptaki iz kökünü doğrudan içeriyor; cevap sızıntısı."
-        },
-        {
-          "difficulty": "medium",
-          "hint": "Ağaç kabuğu",
+          "difficulty": "easy",
+          "hint": "Pençe",
           "decision": "PASS",
-          "reason": "Ağaç kabuğu, İz sürme ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Hayvanın zeminde belirti bırakabilen organı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Büyüteç",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Küçük ayrıntıları görmek için kullanılan araç. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Arama alanını ve olası güzergâhı belirleyen araç. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Koku",
           "decision": "PASS",
-          "reason": "Koku, İz sürme ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Arama köpeğinin takip edebildiği belirti. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
           "hint": "Tüy parçası",
           "decision": "PASS",
-          "reason": "Tüy parçası, İz sürme ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Geçen hayvandan kalabilecek fiziksel belirti. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "Kamp araması",
-          "decision": "REVISE",
-          "reason": "Doğal Türkçe değil; kamp alanında arama mı kamp aramak mı belirsiz."
-        },
-        {
-          "difficulty": "medium",
-          "hint": "Büyüteç",
+          "hint": "Yön bulma",
           "decision": "PASS",
-          "reason": "Büyüteç, İz sürme ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Bulunan belirtileri bir güzergâha çevirmek için gereken beceri. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "medium",
-          "hint": "İşaret okuma",
+          "hint": "Arama kurtarma",
           "decision": "PASS",
-          "reason": "İşaret okuma, İz sürme ile medium düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Kayıp kişiyi bulma çalışmalarındaki uygulama alanı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eğitimli köpek",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Koku yoluyla aramaya yardım eden canlı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pusula",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Arama sırasında yönü korumaya yarayan araç. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Telsiz",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Arama ekibi arasında iletişim aracı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Orman",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Doğal belirtilerin aranabildiği açık hava ortamı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gözlem",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Küçük çevresel değişiklikleri fark etme becerisi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Sabah çiği",
           "decision": "PASS",
-          "reason": "Sabah çiği, İz sürme ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Sessiz yürüyüş",
-          "decision": "PASS",
-          "reason": "Sessiz yürüyüş, İz sürme ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Yerdeki kırıntı",
-          "decision": "REVISE",
-          "reason": "Takip için açıklanabilir bağ çok belirsiz; insan/av hayvanı izi açısından özgül değil."
+          "reason": "Bağımsız inceleme: Geçişten sonra bozulmuş yüzeyi gösterebilen nem örtüsü. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Sürüklenmiş ot",
           "decision": "PASS",
-          "reason": "Sürüklenmiş ot, İz sürme ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
-        },
-        {
-          "difficulty": "hard",
-          "hint": "Geçiş yönü",
-          "decision": "PASS",
-          "reason": "Geçiş yönü, İz sürme ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Birinin geçtiğini düşündürebilen bitki değişimi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
           "hint": "Dalların açısı",
           "decision": "PASS",
-          "reason": "Dalların açısı, İz sürme ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Eğilmiş dallardan hareket yönü çıkarma imkânı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı.",
+          "hesitation": "Eğilmiş dallar olası geçişi gösterebilir, her durumda güvenilir değil."
         },
         {
           "difficulty": "hard",
-          "hint": "Küçük pençe",
+          "hint": "Sessiz yürüyüş",
           "decision": "PASS",
-          "reason": "Küçük pençe, İz sürme ile hard düzeyinde açıklanabilir bir çağrışım kuruyor; ifade kısa, bu kayıtta ayrı bir ilişki sunuyor ve cevap türevi içermiyor."
+          "reason": "Bağımsız inceleme: Aranan canlıyı ürkütmeden yaklaşma davranışı. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Yağmur izi",
-          "decision": "REVISE",
-          "reason": "Cevaptaki iz kökünü doğrudan içeriyor; cevap sızıntısı."
+          "hint": "Dağılmış taş",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Bir geçişle yerinden oynamış olabilecek zemin parçaları. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         },
         {
           "difficulty": "hard",
-          "hint": "Yerdeki tüy",
-          "decision": "REVISE",
-          "reason": "Tüy parçası ile aynı kanıt nesnesinin tekrarı."
+          "hint": "Yırtık kumaş",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Aranan kişinin bitkiye takılıp bırakabileceği parça. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rüzgâr yönü",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Koku yolunun yönünü etkileyen çevresel etken. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kar örtüsü",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Geçiş belirtilerini görünür tutan başka bir zemin. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zaman tahmini",
+          "decision": "PASS",
+          "reason": "Bağımsız inceleme: Belirtinin ne kadar yeni olduğunu yorumlama işi. İlişki açıklanabilir; cevap kökü, yapay ifade veya aynı kavramın yeniden ifadesi saptanmadı."
         }
       ]
     }
   ],
   "summary": {
     "words": {
-      "PASS": 10
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
     },
     "hints": {
-      "PASS": 216,
-      "REVISE": 52,
-      "REJECT": 2
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
     },
-    "scope": "10 kelime ve 270 ipucunun bağımsız semantik incelemesi; oyuncu testi veya embedding ölçümü değildir."
-  }
+    "scope": "Güncel checkpoint için 10 kelime ve 270 ipucunun bağımsız kalibre semantik incelemesi; oyuncu testi değildir."
+  },
+  "hesitations": [
+    {
+      "word": "Volkanik patlama",
+      "difficulty": "hard",
+      "hint": "Tektonik levha",
+      "reason": "Her patlama levha sınırında olmaz; genel volkanizma bağı olarak kabul."
+    },
+    {
+      "word": "Volkanik patlama",
+      "difficulty": "hard",
+      "hint": "İklim soğuması",
+      "reason": "Büyük patlamalarda olabilir; her patlama için geçerli değil."
+    },
+    {
+      "word": "Volkanik patlama",
+      "difficulty": "hard",
+      "hint": "Tsunami",
+      "reason": "Bazı denizaltı/ada patlamalarında görülebilir."
+    },
+    {
+      "word": "Obruk",
+      "difficulty": "medium",
+      "hint": "Gölcük",
+      "reason": "Bazı obruklar suyla dolar; tüm obruklar gölcük değildir."
+    },
+    {
+      "word": "Obruk",
+      "difficulty": "hard",
+      "hint": "Çöküntü gölü",
+      "reason": "Su dolu obruk örneği; her obruk için geçerli değil."
+    },
+    {
+      "word": "Obruk",
+      "difficulty": "hard",
+      "hint": "Uyarı levhası",
+      "reason": "Obruk kenarı güvenlik önlemiyle ilişkili; tüm obruklarda levha bulunmaz."
+    },
+    {
+      "word": "Serap",
+      "difficulty": "easy",
+      "hint": "Deve",
+      "reason": "Çöl ortamı ve yolculuk bağlamı; serabın nedeni değildir."
+    },
+    {
+      "word": "Serap",
+      "difficulty": "easy",
+      "hint": "Kervan",
+      "reason": "Çöl yolculuğu kültürel bağlamı; serabın nedeni değildir."
+    },
+    {
+      "word": "Serap",
+      "difficulty": "medium",
+      "hint": "Mercek",
+      "reason": "Kırılma benzetmesidir; gerçek mercek gerektirmez."
+    },
+    {
+      "word": "Serap",
+      "difficulty": "hard",
+      "hint": "Termometre",
+      "reason": "Isı koşulunu ölçen araçtır; serabı doğrudan göstermez ve bağlantı dolaylıdır."
+    },
+    {
+      "word": "Traverten",
+      "difficulty": "hard",
+      "hint": "UNESCO",
+      "reason": "UNESCO Hierapolis-Pamukkale alanını listeler; ipucu geniş ama doğrulanmış kültürel/koruma bağlantısıdır. https://whc.unesco.org/en/list/485/"
+    },
+    {
+      "word": "Traverten",
+      "difficulty": "hard",
+      "hint": "Kireç perdesi",
+      "reason": "Katmanlı çökelti benzetmesi; yerleşik adlandırma sınırlı."
+    },
+    {
+      "word": "Kuzey ışıkları",
+      "difficulty": "hard",
+      "hint": "Pusula sapması",
+      "reason": "Aynı jeomanyetik etkinlikle bağlantılıdır; her aurorada gözlenmez."
+    },
+    {
+      "word": "Gelgit",
+      "difficulty": "medium",
+      "hint": "Kıyı taşkını",
+      "reason": "Yüksek su bazı kıyıları basar; fırtına taşkınıyla karışabilir."
+    },
+    {
+      "word": "Gelgit",
+      "difficulty": "hard",
+      "hint": "Sörf",
+      "reason": "Bazı kıyılarda gelgit sörf koşullarını değiştirir."
+    },
+    {
+      "word": "Gelgit",
+      "difficulty": "hard",
+      "hint": "Tuzlu bataklık",
+      "reason": "Gelgitle beslenen kıyı habitatı olabilir; tüm bataklıklar için geçerli değil."
+    },
+    {
+      "word": "Gündönümü",
+      "difficulty": "hard",
+      "hint": "Yaz ateşi",
+      "reason": "Bazı kültürlerde yaz gündönümü töreni; evrensel değil."
+    },
+    {
+      "word": "Peri bacaları",
+      "difficulty": "hard",
+      "hint": "Çömlek",
+      "reason": "Avanos çömlekçiliği aynı Kapadokya bölgesinin farklı kültürel çağrışımıdır; doğrudan jeolojik bağ değildir. https://goturkiye.com/culturaljourneys/pottery-making"
+    },
+    {
+      "word": "Peri bacaları",
+      "difficulty": "hard",
+      "hint": "Keşiş",
+      "reason": "Kapadokya yerleşim/kaya kültürü üzerinden dolaylı bağ."
+    },
+    {
+      "word": "İz sürme",
+      "difficulty": "hard",
+      "hint": "Dalların açısı",
+      "reason": "Eğilmiş dallar olası geçişi gösterebilir, her durumda güvenilir değil."
+    }
+  ]
 }

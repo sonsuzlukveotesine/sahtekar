@@ -31,6 +31,8 @@ Orchestrator `plan_batches.py --dry-run` ile hedef ve mevcut manifestleri okur; 
 
 ## İnceleme, geri dönüş ve merge
 
+Kelime adaylarında zorluk ile hintability ayrı değerlendirilir; seçim ve ipucu üretimi birlikte sınanır. Hintability HIGH/MEDIUM/LOW nitel karardır, matematiksel skor değildir. Hint Agent varsayılan olarak doğrudan 9/9/9 gerekçeli ipucu üretir; yalnız gerektiğinde 36–45 adaylık alternatif havuz kullanır. Artan adaylar runtime'a girmez. Aynı kavramın çekim/eş anlam/yeniden ifadeleri tekrar, aynı ilişki türündeki farklı nesne ve olaylar otomatik tekrar değildir. İlişkili ipuçları sırf ilişkili diye reddedilmez; zayıf bağ, cevap sızıntısı ve yapay ifade denetimi sürer. Zorluk nitel ve kısmen özneldir. Revizyonda yalnız sorunlu ipuçları değiştirilir; geçerli ipuçları korunur. 27 güvenilir ipucu çıkmayan kelime Word Agent'a geri döner. Üretimden ayrı native Quality Agent nihai batch'in tamamını güncel checkpoint hash'ine bağlı olarak inceler; eski review yeni içeriğe taşınmaz.
+
 Orchestrator tamamlanan dosyaların varlığını, şemasını, programatik sayımlarını, görev kapsamını ve rapor kanıtını doğrular. Quality Agent'ın `REVISE` veya `REJECT` kararı ilgili üretim agent'ına gerekçeyle geri verilir. Revize edilen batch tekrar bağımsız incelemeden geçer; reddedilenler onaylı havuza girmez. Sadece PASS kararı ve gerekli yapısal kontrolü geçmiş kayıtlar kontrollü, tekrarlanabilir merge ile ana veri setine alınır. Nihai production için ayrıca strict doğrulama ve oyun testleri gerekir. LLM incelemesi gerçek oyuncu testi olarak sunulmaz.
 
 ## Kesinti ve yetki sınırları
