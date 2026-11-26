@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "2bfb037bb6ae9f8d254e63b9101dc7c30c4db5c75324f6c0f89b3e59a1c8853b",
+    "batch_id": "c-659a9fdfcebf-easy-b0002",
+    "runtime": {
+      "word": "Bulut",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Gökyüzü",
+          "Yağmur",
+          "Beyaz",
+          "Gölge",
+          "Rüzgâr",
+          "Güneş",
+          "Gri",
+          "Pamuk",
+          "Sis"
+        ],
+        "medium": [
+          "Fırtına",
+          "Ufuk",
+          "Nem",
+          "Şemsiye",
+          "Uçak",
+          "Hava durumu",
+          "Gün batımı",
+          "Dağ tepesi",
+          "Serinlik"
+        ],
+        "hard": [
+          "Su buharı",
+          "Yoğuşma",
+          "Buz kristali",
+          "Pilot",
+          "Uydu görüntüsü",
+          "Koyun sürüsü",
+          "Göl yansıması",
+          "Işık halesi",
+          "Gökkuşağı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:47:55.617038+00:00",
+      "rationale": "Easy: Gökte görülen, günlük dilde tanınan hava oluşumu; gölge, yağış, biçim, gökyüzü ve gözlem ilişkileriyle ipucu üretilebilirliği HIGH. İpucu ilişki gerekçeleri: easy/Gökyüzü: Gökte görülen oluşumdur || easy/Yağmur: Yağışı taşıyabilir || easy/Beyaz: Sık görülen açık rengidir || easy/Gölge: Güneşi kapatınca yerde oluşur || easy/Rüzgâr: Gökte sürükler || easy/Güneş: Önünü kapatabilir || easy/Gri: Yağış öncesi koyu rengi || easy/Pamuk: Kabarık biçimine benzetilir || easy/Sis: Yere yakın benzer su damlacıklarıdır || medium/Fırtına: Yoğun hava olayıyla birlikte görülür || medium/Ufuk: Uzakta kümelenebilir || medium/Nem: Oluşumu için gereken su içeriği || medium/Şemsiye: Yağış olasılığına hazırlıktır || medium/Uçak: İçinden veya üstünden geçer || medium/Hava durumu: Tahminlerde görünümü izlenir || medium/Gün batımı: Akşam renklerini taşır || medium/Dağ tepesi: Zirvenin çevresini sarabilir || medium/Serinlik: Güneşi perdelediğinde hissedilir || hard/Su buharı: Oluşumun görünmeyen öncülü || hard/Yoğuşma: Damlacıkların oluşma süreci || hard/Buz kristali: Yüksek katmanlarda bulunabilir || hard/Pilot: Uçuşta içinden geçişi gözler || hard/Uydu görüntüsü: Geniş dağılımını gösterir || hard/Koyun sürüsü: Parçalı beyaz görünümüne benzetme || hard/Göl yansıması: Su yüzeyinde görünümü izlenebilir || hard/Işık halesi: İnce tabakada optik halka oluşturabilir || hard/Gökkuşağı: Yağışlı görünümle güneş birleşince görülebilir"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f9eb5ca02f8b78b1199539c74b46d825a8cdbe7d32e59e930c820395f6e40899",
+    "batch_id": "c-659a9fdfcebf-easy-b0002",
+    "runtime": {
+      "word": "Kar",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kış",
+          "Beyaz örtü",
+          "Soğuk",
+          "Lapa lapa",
+          "Buz",
+          "Kayak",
+          "Kızak",
+          "Atkı",
+          "Erime"
+        ],
+        "medium": [
+          "Yağış",
+          "Dağ zirvesi",
+          "Çatı",
+          "Ayak izi",
+          "Sessizlik",
+          "Trafik",
+          "Okul tatili",
+          "Çam ağacı",
+          "Eldiven"
+        ],
+        "hard": [
+          "Su kristali",
+          "Çığ",
+          "Tuzlama",
+          "Çatı yükü",
+          "Buğulu cam",
+          "Ayaz",
+          "Güneş parıltısı",
+          "Patika kaybı",
+          "Bahar seli"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:47:55.617038+00:00",
+      "rationale": "Easy: Kışın yaygın, kolay tanınan yağış ve örtü; hava, etkinlik, soğuk, güvenlik ve manzara ilişkileriyle HIGH. İpucu ilişki gerekçeleri: easy/Kış: En yaygın mevsimi || easy/Beyaz örtü: Yeri kaplayan görünümü || easy/Soğuk: Oluştuğu hava koşulu || easy/Lapa lapa: Yağışının doğal betimi || easy/Buz: Yakın donmuş su hali || easy/Kayak: Üzerinde yapılan spor || easy/Kızak: Üzerinde kullanılan araç || easy/Atkı: Soğuk havada giyilir || easy/Erime: Isınınca suya dönüşür || medium/Yağış: Havadan düşen türüdür || medium/Dağ zirvesi: Yükseklerde uzun kalabilir || medium/Çatı: Üzerinde birikir || medium/Ayak izi: Yumuşak örtüde belirir || medium/Sessizlik: Yağdıktan sonra dış ortamı bastırabilir || medium/Trafik: Yağışta yavaşlayabilir || medium/Okul tatili: Yoğun yağışla ilan edilebilir || medium/Çam ağacı: Dallarında birikir || medium/Eldiven: Soğukta elleri korur || hard/Su kristali: Tanelerin fiziksel yapısı || hard/Çığ: Yamaçta biriken örtünün kayması || hard/Tuzlama: Buzlanan yola karşı uygulanır || hard/Çatı yükü: Birikim yapılarda ağırlık oluşturur || hard/Buğulu cam: Dışarıdaki soğuğun iç mekândaki izi || hard/Ayaz: Yağışa eşlik edebilen dondurucu hava || hard/Güneş parıltısı: Beyaz yüzey ışığı yansıtır || hard/Patika kaybı: Örtü zemindeki yolu gizler || hard/Bahar seli: Eriyen birikim akışı artırabilir"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "45fae6e95d6788c4069fc4a2a3d4f06a40844d98dc4bf003fe27f0884579a5a7",
+    "batch_id": "c-659a9fdfcebf-easy-b0002",
+    "runtime": {
+      "word": "Çiçek",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yaprak",
+          "Koku",
+          "Renk",
+          "Bahçe",
+          "Arı",
+          "Vazo",
+          "Tomurcuk",
+          "Buket",
+          "Bahar"
+        ],
+        "medium": [
+          "Polen",
+          "Kelebek",
+          "Tohum",
+          "Toprak",
+          "Bal",
+          "Düğün",
+          "Sulama",
+          "Saksı",
+          "Çayır"
+        ],
+        "hard": [
+          "Nektar",
+          "Taç yaprak",
+          "Çelenk",
+          "Sera",
+          "Parfüm",
+          "Papatya",
+          "Kurutma",
+          "Mezarlık",
+          "Fotoğraf makinesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:47:55.617038+00:00",
+      "rationale": "Easy: Gündelik ve tanınan bitki kavramı; renk, koku, mevsim, böcek, toprak ve doğa gözlemiyle HIGH. İpucu ilişki gerekçeleri: easy/Yaprak: Bitki parçası || easy/Koku: Birçoğunun hoş özelliği || easy/Renk: Görsel çeşitliliği || easy/Bahçe: Yetiştirildiği yer || easy/Arı: Nektar için ziyaret eder || easy/Vazo: Kesileni içine konur || easy/Tomurcuk: Açmadan önceki evre || easy/Buket: Bir araya getirilen demet || easy/Bahar: Birçoğunun açtığı mevsim || medium/Polen: Üreme taneciği || medium/Kelebek: Nektar için uğrar || medium/Tohum: Üreme sonunda oluşabilir || medium/Toprak: Kökün büyüdüğü ortam || medium/Bal: Arının nektardan yaptığı ürün || medium/Düğün: Törenlerde taşınır || medium/Sulama: Yetiştirmede bakım || medium/Saksı: Evde yetiştirme kabı || medium/Çayır: Doğal yaşam alanı || hard/Nektar: Arıları çekebilen tatlı sıvı || hard/Taç yaprak: Renkli dış bölüm || hard/Çelenk: Törensel düzenleme biçimi || hard/Sera: Kontrollü yetiştirme yeri || hard/Parfüm: Kokusu bir esansa kaynak olabilir || hard/Papatya: Tanınır örnek tür || hard/Kurutma: Hatıra olarak saklama yöntemi || hard/Mezarlık: Anma için bırakılabildiği yer || hard/Fotoğraf makinesi: Yakın çekim konusu olabilir"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3acc5bca4fbb9aa2b65ebf92ee97d645b72249c7ba120a537e7a0f3db8009c5e",
+    "batch_id": "c-659a9fdfcebf-easy-b0002",
+    "runtime": {
+      "word": "Kuş",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kanat",
+          "Tüy",
+          "Gaga",
+          "Uçuş",
+          "Yuva",
+          "Yumurta",
+          "Cıvıltı",
+          "Ağaç",
+          "Göç"
+        ],
+        "medium": [
+          "Dal",
+          "Yem",
+          "Dürbün",
+          "Sabah",
+          "Sürü",
+          "Gökyüzü",
+          "Orman",
+          "Kafes",
+          "Pençe"
+        ],
+        "hard": [
+          "Korkuluk",
+          "Sulak alan",
+          "Rüzgâr akımı",
+          "Tüy dökümü",
+          "Halkalama",
+          "Tarla",
+          "Çalı",
+          "Sahil",
+          "Koro"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:47:55.617038+00:00",
+      "rationale": "Easy: Yaygın hayvan kavramı; ses, uçuş, yuva, göç, tüy ve gözlem ilişkileriyle HIGH. İpucu ilişki gerekçeleri: easy/Kanat: Uçuş organı || easy/Tüy: Vücudunu örter || easy/Gaga: Beslenmede kullandığı organ || easy/Uçuş: Hareket biçimi || easy/Yuva: Barınma ve üreme yeri || easy/Yumurta: Üreme ürünü || easy/Cıvıltı: Çıkardığı tanınır ses || easy/Ağaç: Konup yuva kurabilir || easy/Göç: Mevsimsel yer değiştirme || medium/Dal: Konabileceği yer || medium/Yem: Besin için bırakılır || medium/Dürbün: Uzaktan gözlem aracı || medium/Sabah: Sesinin sık duyulduğu zaman || medium/Sürü: Birlikte hareket eden grup || medium/Gökyüzü: Uçuş alanı || medium/Orman: Çok türün yaşam alanı || medium/Kafes: Evcil olanın tutulduğu yer || medium/Pençe: Tutunma ve avlanma organı || hard/Korkuluk: Tarladan uzak tutmak için kurulur || hard/Sulak alan: Suya bağlı türlerin yaşam yeri || hard/Rüzgâr akımı: Uçarken yararlanabilir || hard/Tüy dökümü: Mevsimsel vücut değişimi || hard/Halkalama: Göçünü izlemek için işaretleme || hard/Tarla: Tohum ve böcek aradığı alan || hard/Çalı: Saklanma ve yuva alanı || hard/Sahil: Kıyı türlerinin görüldüğü yer || hard/Koro: Birçok ötüşün birlikte duyulmasına benzetme"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c55c36c0be18e804b40eaf311354d4c0626b306934754488aa8fc01b17c07f40",
+    "batch_id": "c-659a9fdfcebf-easy-b0002",
+    "runtime": {
+      "word": "Gökkuşağı",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Renkler",
+          "Yağmur",
+          "Güneş",
+          "Gökyüzü",
+          "Yay",
+          "Yedi",
+          "Işık",
+          "Bulut",
+          "Ufuk"
+        ],
+        "medium": [
+          "Damla",
+          "Prizma",
+          "Islak yol",
+          "Fırtına sonrası",
+          "Çocuk resmi",
+          "Renk şeridi",
+          "Göl yansıması",
+          "Uzak dağ",
+          "Fotoğraf"
+        ],
+        "hard": [
+          "Işık kırılması",
+          "Spektrum",
+          "Şelale",
+          "Su püskürtme",
+          "Çift yay",
+          "Nuh'un gemisi",
+          "Altın kazanı",
+          "Umut",
+          "Sabun köpüğü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:47:55.617038+00:00",
+      "rationale": "Easy: Çocukluktan beri bilinen doğa olayı; yağmur, güneş, renk, gökyüzü, optik ve manzarayla HIGH. İpucu ilişki gerekçeleri: easy/Renkler: Görünümün temel özelliği || easy/Yağmur: Damlaları gerekli || easy/Güneş: Işığı gerekli || easy/Gökyüzü: Görüldüğü alan || easy/Yay: Kavisli biçimi || easy/Yedi: Geleneksel renk sayısı || easy/Işık: Optik kaynağı || easy/Bulut: Yağışla birlikte bulunabilir || easy/Ufuk: Göründüğü yön || medium/Damla: Işığı ayıran su tanesi || medium/Prizma: Benzer renk ayrışmasını gösterir || medium/Islak yol: Yağış sonrası gözlem bağlamı || medium/Fırtına sonrası: Açan güneşle görülebilir || medium/Çocuk resmi: Sık çizilen doğa motifi || medium/Renk şeridi: Görüntünün çok renkli dizilimi || medium/Göl yansıması: Su yüzeyinde görünümü yansıyabilir || medium/Uzak dağ: Yağış perdesi önündeki manzara || medium/Fotoğraf: Anlık görünüm kaydedilir || hard/Işık kırılması: Damlada gerçekleşen optik olay || hard/Spektrum: Ayrılan renk dizisi || hard/Şelale: Püsküren damlada görülebilir || hard/Su püskürtme: Yapay damlacıklarla gözlenebilir || hard/Çift yay: Bazen ikincil kavis de oluşur || hard/Nuh'un gemisi: Kültürel anlatıda doğa olayıyla bağlantı || hard/Altın kazanı: Ucuna ilişkin masal motifi || hard/Umut: Yağış sonrası görünümün simgesel çağrışımı || hard/Sabun köpüğü: Benzer çok renkli ışık etkisi gösterebilir"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "849a45952c13bb532a7002f0e54b7c641eaa347f7a6ad92ca6208822328cbee4",
+    "batch_id": "c-659a9fdfcebf-easy-b0002",
+    "runtime": {
+      "word": "Fener",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Işık",
+          "Karanlık",
+          "Pil",
+          "Gece",
+          "El",
+          "Aydınlatma",
+          "Kamp",
+          "Lamba",
+          "Düğme"
+        ],
+        "medium": [
+          "Çadır",
+          "Patika",
+          "Elektrik kesintisi",
+          "Bilek askısı",
+          "Gölgeler",
+          "Su geçirmezlik",
+          "Baş lambası",
+          "Güvenlik",
+          "Gece yürüyüşü"
+        ],
+        "hard": [
+          "Morse kodu",
+          "Mağara",
+          "Nöbet",
+          "Kırmızı ışık",
+          "Işık huzmesi",
+          "Sinyal",
+          "Şarj",
+          "Karanlıkta okuma",
+          "Acil durum"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:47:55.617038+00:00",
+      "rationale": "Easy: Kamp ve yürüyüşte kullanılan tanınır ışık aracı; karanlık, pil, güvenlik, çadır ve gece etkinlikleriyle HIGH. İpucu ilişki gerekçeleri: easy/Işık: Ürettiği şey || easy/Karanlık: Kullanıldığı ortam || easy/Pil: Taşınabilir türünün enerji kaynağı || easy/Gece: Kullanım zamanı || easy/El: Elde taşınır || easy/Aydınlatma: Temel işlevi || easy/Kamp: Açık hava kullanım bağlamı || easy/Lamba: Yakın ama farklı ışık aracı || easy/Düğme: Açıp kapatmaya yarar || medium/Çadır: İçinde veya yanında kullanılır || medium/Patika: Gece yolu görmeye yarar || medium/Elektrik kesintisi: Alternatif ışık sağlar || medium/Bilek askısı: Elde taşınan modelin düşmesini önleyen bağ || medium/Gölgeler: Işık tuttuğunda belirir || medium/Su geçirmezlik: Açık hava modelinin yağışta kullanılmasını sağlayan özellik || medium/Baş lambası: Başa takılan farklı biçimi || medium/Güvenlik: Karanlıkta görünürlüğü artırır || medium/Gece yürüyüşü: Taşınarak yapılan etkinlik || hard/Morse kodu: Işığı yanıp söndürerek sinyal verilebilir || hard/Mağara: Girişte ışık gerektiren yer || hard/Nöbet: Gece gözetiminde taşınabilir || hard/Kırmızı ışık: Gece görüşünü koruyan kullanım || hard/Işık huzmesi: Yönlü ışığın görünümü || hard/Sinyal: Uzaktan dikkat çekme işi || hard/Şarj: Yeniden dolan pil türünün gereği || hard/Karanlıkta okuma: Yakından aydınlatma kullanımı || hard/Acil durum: Hazırlık çantasında yer alır"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "62ab78d6f2bd476bd989b1e5b0e8d5e253a5a1cce1b9b3c2d90c3078e24aacdd",
+    "batch_id": "c-659a9fdfcebf-easy-b0002",
+    "runtime": {
+      "word": "Mat",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Çadır",
+          "Uyku tulumu",
+          "Zemin",
+          "Yatmak",
+          "Katlamak",
+          "İnce",
+          "Köpük",
+          "Kamp",
+          "Yalıtım"
+        ],
+        "medium": [
+          "Sırt çantası",
+          "Taşlı toprak",
+          "Kaygan zemin",
+          "Konfor",
+          "Piknik",
+          "Spor salonu",
+          "Rulo",
+          "Ter",
+          "Gece"
+        ],
+        "hard": [
+          "Basınç noktası",
+          "Nem",
+          "Yoga",
+          "Şişirme",
+          "Hafif yük",
+          "Diken",
+          "Çam iğnesi",
+          "Askı kayışı",
+          "Bel ağrısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:47:55.617038+00:00",
+      "rationale": "Easy: Kamp zemininde kullanılan tanınır eşya; uyku, yalıtım, zemin, katlama, çadır ve taşıma ilişkileriyle MEDIUM; kelimenin spor anlamı belirsizliği oyunda kabul edilebilir. İpucu ilişki gerekçeleri: easy/Çadır: İçine serilir || easy/Uyku tulumu: Altına yerleştirilir || easy/Zemin: Üzerine serilen yüzey || easy/Yatmak: Üzerinde yapılan eylem || easy/Katlamak: Taşımak için toplanır || easy/İnce: Yaygın fiziksel biçimi || easy/Köpük: Üretilebildiği malzeme || easy/Kamp: Kullanım bağlamı || easy/Yalıtım: Soğuk yerden korur || medium/Sırt çantası: Dışına bağlanarak taşınabilir || medium/Taşlı toprak: Sert zeminde konfor sağlar || medium/Kaygan zemin: Spor için kullanılan modelde tutunması önemli yüzey || medium/Konfor: Sert yüzeyi yumuşatır || medium/Piknik: Yere serilerek kullanılabilir || medium/Spor salonu: Egzersiz türü de burada bulunur || medium/Rulo: Taşıma için sarılma biçimi || medium/Ter: Egzersiz sırasında yüzeyinde birikebilir || medium/Gece: Kamp uykusunda kullanılır || hard/Basınç noktası: Yatan kişinin ağırlığını zemine dağıtırken rahatlatılan bölge || hard/Nem: Yerden gelen ıslaklığa karşı engeldir || hard/Yoga: Başka kullanım etkinliği || hard/Şişirme: Havalı türünün hazırlanması || hard/Hafif yük: Taşınabilir kamp eşyası niteliği || hard/Diken: Yere serilen yüzeyi delebilir || hard/Çam iğnesi: Orman zemininde altında kalabilir || hard/Askı kayışı: Sarıldığında çantaya sabitler || hard/Bel ağrısı: Sert zeminde uyumayı azaltma motivasyonu"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c07dc18c585c983e2e3f6f2a6c911a79e2ff30683034dcd24bb1e0901522c852",
+    "batch_id": "c-659a9fdfcebf-easy-b0002",
+    "runtime": {
+      "word": "Yürüyüş",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Adım",
+          "Ayakkabı",
+          "Patika",
+          "Yol",
+          "Park",
+          "Hareket",
+          "Bacak",
+          "Tempo",
+          "Doğa"
+        ],
+        "medium": [
+          "Sırt çantası",
+          "Mola",
+          "Manzara",
+          "Ter",
+          "Rota",
+          "Mesafe",
+          "Arkadaş",
+          "Sabah",
+          "Sağlık"
+        ],
+        "hard": [
+          "Nabız",
+          "Su matarası",
+          "Harita",
+          "Yokuş",
+          "Pusula",
+          "Sessizlik",
+          "Çakıl",
+          "Gün doğumu",
+          "Isınma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:47:55.617038+00:00",
+      "rationale": "Easy: Doğada kolay tanınan etkinlik; patika, ayakkabı, rota, tempo, mola, manzara ve beden deneyimiyle HIGH. İpucu ilişki gerekçeleri: easy/Adım: Etkinliğin temel hareketi || easy/Ayakkabı: Ayağa giyilen gereç || easy/Patika: Doğadaki güzergâh || easy/Yol: İlerlenen alan || easy/Park: Yapıldığı yer || easy/Hareket: Bedensel niteliği || easy/Bacak: Hareket eden uzuv || easy/Tempo: Hızının düzeni || easy/Doğa: Açık hava bağlamı || medium/Sırt çantası: Uzun etkinlikte taşınır || medium/Mola: Yorulunca verilir || medium/Manzara: Güzergâhta izlenir || medium/Ter: Eforun bedensel sonucu || medium/Rota: Önceden çizilen güzergâh || medium/Mesafe: Kat edilen uzunluk || medium/Arkadaş: Birlikte yapılabilir || medium/Sabah: Serin saatte başlanabilir || medium/Sağlık: Düzenli yapmanın yararı || hard/Nabız: Eforla hızlanır || hard/Su matarası: Uzun rotada sıvı gereksinimi || hard/Harita: Bilinmeyen rotayı buldurur || hard/Yokuş: Eforu artıran arazi || hard/Pusula: Yön için taşınabilir || hard/Sessizlik: Doğadaki deneyim olabilir || hard/Çakıl: Yolda ayak altında hissedilir || hard/Gün doğumu: Erken başlayan rota manzarası || hard/Isınma: Başlamadan önce bedeni hazırlar"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4bce547887bf978ce8ea2cdded61defc0e05e8a41a98ec81beecd73d84ad1050",
+    "batch_id": "c-659a9fdfcebf-easy-b0002",
+    "runtime": {
+      "word": "Mantar",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Orman",
+          "Şapka",
+          "Toprak",
+          "Yağmur",
+          "Sepet",
+          "Yemek",
+          "Zehir",
+          "Nem",
+          "Ağaç"
+        ],
+        "medium": [
+          "Toplama",
+          "Çorba",
+          "Gölge",
+          "Çürük odun",
+          "Sonbahar",
+          "Sote",
+          "Küf",
+          "Pazar",
+          "Bıçak"
+        ],
+        "hard": [
+          "Spor",
+          "Ayrıştırıcı",
+          "Ağaç kökü",
+          "Böcek",
+          "Nemli kütük",
+          "Büyüteç",
+          "Rehber kitap",
+          "Kamp tavası",
+          "Kurutma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:47:55.617038+00:00",
+      "rationale": "Easy: Doğada tanınan canlı; orman, yağmur, toprak, toplama, yemek, zehir ve ayrıştırma ilişkileriyle HIGH. İpucu ilişki gerekçeleri: easy/Orman: Yetişebildiği doğal ortam || easy/Şapka: Üst bölümünün biçimi || easy/Toprak: Yetiştiği zemin || easy/Yağmur: Nemli dönemden sonra belirir || easy/Sepet: Toplayan kişi içine koyar || easy/Yemek: Yenebilir türü pişirilir || easy/Zehir: Bazı türlerinin tehlikesi || easy/Nem: Gelişmesi için elverişli koşul || easy/Ağaç: Kökü veya gövdesi yakınında çıkabilir || medium/Toplama: Doğada yapılan edinme eylemi || medium/Çorba: Yenebilir türle yapılan yemek || medium/Gölge: Doğrudan güneş almayan yerde çıkar || medium/Çürük odun: Üzerinde büyüyebilir || medium/Sonbahar: Birçok tür için yaygın mevsim || medium/Sote: Pişirme yöntemi || medium/Küf: Aynı canlılar âleminden yakın örnek || medium/Pazar: Yenebilir türü satılabilir || medium/Bıçak: Toplarken kesmek için kullanılabilir || hard/Spor: Üremede yayılan tanecik || hard/Ayrıştırıcı: Organik maddeyi parçalama rolü || hard/Ağaç kökü: Bazı türlerle karşılıklı yaşam ilişkisi || hard/Böcek: Üzerinde veya yanında bulunabilir || hard/Nemli kütük: Bazı türlerin büyüdüğü yüzey || hard/Büyüteç: Türü inceleme aracı || hard/Rehber kitap: Yenebilir türleri tanımak için kullanılır || hard/Kamp tavası: Toplanan yenebilir tür pişirilebilir || hard/Kurutma: Bazı yenebilir türleri saklama yöntemi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3051d4e7d80cff869c766755d7e496146ada7e8dc39a98b23526684fa2015bab",
+    "batch_id": "c-659a9fdfcebf-easy-b0002",
+    "runtime": {
+      "word": "Kaya",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Taş",
+          "Dağ",
+          "Sert",
+          "Tırmanış",
+          "Yamaç",
+          "Kırık",
+          "Ağırlık",
+          "Mağara",
+          "Toprak"
+        ],
+        "medium": [
+          "Çakıl",
+          "Zirve",
+          "Oyuk",
+          "Dere yatağı",
+          "Erozyon",
+          "Gölge",
+          "Patika",
+          "Islak yüzey",
+          "Deniz kıyısı"
+        ],
+        "hard": [
+          "Fosil",
+          "Jeoloji",
+          "Heykel",
+          "Kireçtaşı",
+          "Granit",
+          "Mineraller",
+          "Deprem",
+          "Buzul",
+          "Kurumuş yosun"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:47:55.617038+00:00",
+      "rationale": "Easy: Doğada tanınan nesne; dağ, tırmanış, yüzey, ağırlık, aşınma, oyuk ve manzarayla HIGH. İpucu ilişki gerekçeleri: easy/Taş: Yakın ama daha küçük doğal nesne || easy/Dağ: Büyük oluşumun parçası || easy/Sert: Fiziksel niteliği || easy/Tırmanış: Üzerinde yapılan etkinlik || easy/Yamaç: Bulunduğu arazi || easy/Kırık: Parçalanmış yüzey görünümü || easy/Ağırlık: Kütlesinin hissedilen özelliği || easy/Mağara: İçinde boşluk oluşabilir || easy/Toprak: Çevresindeki zemin || medium/Çakıl: Ufalanmış küçük parçası || medium/Zirve: Dağlık yerde bulunduğu nokta || medium/Oyuk: Yüzeyinde oluşabilir || medium/Dere yatağı: Akış içinde yuvarlanabilir || medium/Erozyon: Zamanla aşınma süreci || medium/Gölge: Güneşi kesen büyük parça oluşturur || medium/Patika: Yol üzerinde engel olabilir || medium/Islak yüzey: Yağmurda kayganlaşabilir || medium/Deniz kıyısı: Dalgalarla aşınabilir || hard/Fosil: İçinde korunabilir || hard/Jeoloji: Onu inceleyen bilim alanı || hard/Heykel: Yontularak yapılabilir || hard/Kireçtaşı: Bir örnek türü || hard/Granit: Bir başka örnek türü || hard/Mineraller: Yapısını oluşturan bileşenler || hard/Deprem: Büyük kütleleri yerinden oynatabilir || hard/Buzul: Yüzeyini aşındırabilir || hard/Kurumuş yosun: Üzerinde bitkisel örtü izi olabilir"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

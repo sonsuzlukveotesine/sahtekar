@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "c65dcdb0693d883409ca41fb278f5284fb175bbfb6f2ea5abb5c0f01b9690305",
+    "batch_id": "c-659a9fdfcebf-hard-b0003",
+    "runtime": {
+      "word": "Hortum",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Fırtına",
+          "Dönen rüzgâr",
+          "Huni",
+          "Bulut",
+          "Kasırga",
+          "Çatı",
+          "Uyarı",
+          "Toz",
+          "Sığınak"
+        ],
+        "medium": [
+          "Alçalan bulut",
+          "Savrulan dal",
+          "Açık ova",
+          "Şiddetli yağış",
+          "Pencere",
+          "Elektrik kesintisi",
+          "Hava radarı",
+          "Siren",
+          "Dolu"
+        ],
+        "hard": [
+          "Basınç farkı",
+          "Yıkılan ahır",
+          "Karavan",
+          "Kopmuş tabela",
+          "Afet çantası",
+          "Dönen enkaz",
+          "Güvenli bodrum",
+          "Dar hasar şeridi",
+          "Uçan saman balyası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:31:33.210666+00:00",
+      "rationale": "Hard: Şiddetli hava olayı tanınır; oluşumu ve etkileri üzerine dolaylı konuşma gerektirir. Hintability HIGH: rüzgâr, fırtına, dönüş, hasar, uyarı ve güvenlik bağları. İpucu ilişkileri:\neasy/Fırtına: Görülebildiği sert hava\neasy/Dönen rüzgâr: Dairesel hareketli hava\neasy/Huni: Görünüşünü andıran biçim\neasy/Bulut: Üstünde bağlı olduğu oluşum\neasy/Kasırga: Benzer ama daha geniş fırtına türü\neasy/Çatı: Şiddetli olduğunda zarar verebildiği yapı\neasy/Uyarı: Öncesinde verilen güvenlik bilgisi\neasy/Toz: Yerden havaya kaldırdığı madde\neasy/Sığınak: Yaklaşınca gidilmesi gereken güvenli yer\nmedium/Alçalan bulut: Gökyüzünden yere uzanan görünüm\nmedium/Savrulan dal: Kuvvetli dönüşün doğadaki etkisi\nmedium/Açık ova: Bazı olayların görüldüğü geniş arazi\nmedium/Şiddetli yağış: Aynı fırtınada eşlik edebilen hava\nmedium/Pencere: Güvenlik için uzak durulması gereken yer\nmedium/Elektrik kesintisi: Hasar sonrası olası sonuç\nmedium/Hava radarı: Fırtına hücresini izleyen araç\nmedium/Siren: Yaklaşan tehlikenin duyurusu\nmedium/Dolu: Aynı güçlü bulutta oluşabilen yağış\nhard/Basınç farkı: Dönüşü besleyen hava koşulu\nhard/Yıkılan ahır: Kırsalda verebildiği hasar\nhard/Karavan: Açık alanda savrulabilecek araç\nhard/Kopmuş tabela: Şiddetli rüzgârın savurabileceği nesne\nhard/Afet çantası: Tehlike öncesi hazırlık\nhard/Dönen enkaz: Çevreye saçılan tehlikeli parçalar\nhard/Güvenli bodrum: Şiddetli hava sırasında sığınılan alt kat\nhard/Dar hasar şeridi: Dönen fırtınanın geçişinde bırakabildiği belirgin yıkım çizgisi\nhard/Uçan saman balyası: Kuvvetli dönel rüzgârın savurabildiği çiftlik nesnesi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "db33774e10faff77c49c71aa744bedf099d8ee7b7f45c30fd68918db91462e03",
+    "batch_id": "c-659a9fdfcebf-hard-b0003",
+    "runtime": {
+      "word": "Biyolojik çeşitlilik",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Tür",
+          "Orman",
+          "Hayvan",
+          "Bitki",
+          "Doğa koruma",
+          "Yaşam alanı",
+          "Kuş",
+          "Böcek",
+          "Denge"
+        ],
+        "medium": [
+          "Endemik",
+          "Mercan",
+          "Tozlaşma",
+          "Milli park",
+          "Gözlem defteri",
+          "Nesli tükenenler",
+          "Tohum yayılımı",
+          "Sulak alan",
+          "Besin ağı"
+        ],
+        "hard": [
+          "Gen havuzu",
+          "Habitat kaybı",
+          "Arı popülasyonu",
+          "Toprak mikrobu",
+          "Göç koridoru",
+          "İstilacı tür",
+          "Orman katmanı",
+          "Ekolojik niş",
+          "Koruma listesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:31:33.210666+00:00",
+      "rationale": "Hard: Bilinen çevre kavramı fakat tür ve ekosistem ilişkisini kurmak daha yaratıcı açıklama ister. Hintability HIGH: tür, yaşam alanı, koruma, denge ve gözlem alanları. İpucu ilişkileri:\neasy/Tür: Bir alandaki canlı grupları\neasy/Orman: Çok sayıda canlının yaşadığı ortam\neasy/Hayvan: Canlılar grubunun bir bölümü\neasy/Bitki: Canlılar grubunun başka bölümü\neasy/Doğa koruma: Canlı zenginliğini sürdürme çabası\neasy/Yaşam alanı: Türlerin barındığı çevre\neasy/Kuş: Kolay gözlenen canlı grubu\neasy/Böcek: Sayıca zengin canlı grubu\neasy/Denge: Canlı toplulukları arasındaki ilişki\nmedium/Endemik: Yalnız belli bölgede yaşayan tür niteliği\nmedium/Mercan: Deniz yaşamına barınak sağlayan canlı\nmedium/Tozlaşma: Canlı grupları arası işbirliği\nmedium/Milli park: Yaşam alanlarını koruyan bölge\nmedium/Gözlem defteri: Görülen türlerin kaydı\nmedium/Nesli tükenenler: Canlı zenginliğindeki kaybın örnekleri\nmedium/Tohum yayılımı: Bitki ve hayvan etkileşimi\nmedium/Sulak alan: Birçok türün buluştuğu ortam\nmedium/Besin ağı: Canlılar arasındaki tüketim ilişkisi\nhard/Gen havuzu: Topluluk içi kalıtsal zenginlik\nhard/Habitat kaybı: Tür sayısını azaltan süreç\nhard/Arı popülasyonu: Tozlaşmada önemli topluluk\nhard/Toprak mikrobu: Gözle zor seçilen canlı bileşeni\nhard/Göç koridoru: Türlerin hareketini sürdüren alan\nhard/İstilacı tür: Yerel canlı dengesini bozabilen unsur\nhard/Orman katmanı: Canlıların farklı yüksekliklerde yaşaması\nhard/Ekolojik niş: Türün sistemdeki işlevi\nhard/Koruma listesi: Riskli türlerin izlenmesi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "cd3f9886815edd2ca2a999cf64247de1c250f4d26fb1650a8cfc49dd080fc3f6",
+    "batch_id": "c-659a9fdfcebf-hard-b0003",
+    "runtime": {
+      "word": "Yeraltı suyu",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kuyu",
+          "İçme",
+          "Pınar",
+          "Pompa",
+          "Yağmur",
+          "Tarla",
+          "Toprak",
+          "Kuraklık",
+          "Çeşme"
+        ],
+        "medium": [
+          "Sondaj",
+          "Akifer",
+          "Geçirgen kaya",
+          "Çakıl tabakası",
+          "Debi ölçer",
+          "Kuruyan tarla",
+          "Filtrasyon",
+          "Kireçtaşı",
+          "Tuzlanma"
+        ],
+        "hard": [
+          "Sızma",
+          "Çöken zemin",
+          "Artesyen",
+          "Çatlaklı kaya",
+          "Kirletici sızıntı",
+          "Kuyunun kuruması",
+          "Tarım pompası",
+          "Nitrat",
+          "Seviye ölçümü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:31:33.210666+00:00",
+      "rationale": "Hard: Yaygın bilinen fakat görünmeyen doğal kaynak; oluşum ve kullanım bağları düşünme ister. Hintability HIGH: kuyu, yağış, katman, kaynak, tarım ve içme suyu ilişkileri. İpucu ilişkileri:\neasy/Kuyu: Toprağın altındaki kaynağa ulaşma yapısı\neasy/İçme: Çıkarılan kaynağın kullanım amacı\neasy/Pınar: Yüzeye kendiliğinden çıktığı yer\neasy/Pompa: Derinden çekmeye yarayan aygıt\neasy/Yağmur: Birikmesini sağlayan yağış\neasy/Tarla: Sulamada kullanıldığı alan\neasy/Toprak: İçine sızdığı katman\neasy/Kuraklık: Azaldığında hissedilen durum\neasy/Çeşme: Bazen buradan beslenen çıkış\nmedium/Sondaj: Derin kaynağa erişmek için delme\nmedium/Akifer: Akışın biriktiği geçirgen tabaka\nmedium/Geçirgen kaya: İçinden sızabildiği malzeme\nmedium/Çakıl tabakası: Yağışın sızıp birikebildiği geçirgen tortul katman\nmedium/Debi ölçer: Çekilen akışın miktarını izleyen aygıt\nmedium/Kuruyan tarla: Azalmasının tarımdaki görünür sonucu\nmedium/Filtrasyon: Toprak içinden geçerken süzülme\nmedium/Kireçtaşı: Birikebildiği geçirgen kaya türü\nmedium/Tuzlanma: Kıyıda aşırı çekimin olası sonucu\nhard/Sızma: Yağışın toprak ve kaya aralıklarından aşağı inmesi\nhard/Çöken zemin: Aşırı çekimin bazı yerlerdeki sonucu\nhard/Artesyen: Basınçla yükselen kuyu türü\nhard/Çatlaklı kaya: Saklanabildiği boşluklu yapı\nhard/Kirletici sızıntı: Topraktan aşağı taşınan tehdit\nhard/Kuyunun kuruması: Seviyenin düşmesinin görünür sonucu\nhard/Tarım pompası: Tarlaya çıkarmada kullanılan araç\nhard/Nitrat: Tarımsal gübreden derindeki kaynağa karışabilen kirletici\nhard/Seviye ölçümü: Depodaki miktarı izleme işi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6d122f0d0d13a93996dc2f986aa0243b6dcc6d85e2beb67afa18b08f53d57b90",
+    "batch_id": "c-659a9fdfcebf-hard-b0003",
+    "runtime": {
+      "word": "Kumul",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Çöl",
+          "Rüzgâr",
+          "Tepe",
+          "Sahil",
+          "Ayak izi",
+          "Kuru zemin",
+          "Dalga",
+          "Güneş",
+          "Çöl yürüyüşü"
+        ],
+        "medium": [
+          "Savrulma",
+          "Kıyı otu",
+          "Çıplak ayak",
+          "Deve",
+          "Rüzgâr izi",
+          "Erozyon",
+          "Koruma şeridi",
+          "Yamaç",
+          "Fırtına sonrası"
+        ],
+        "hard": [
+          "Hilal biçimi",
+          "Yer değiştirme",
+          "Bitki kökü",
+          "Sırt çizgisi",
+          "Kıyı kuşu",
+          "Rüzgâr yönü",
+          "Ayakların batması",
+          "Aşınan kaya",
+          "Kamp çivisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:31:33.210666+00:00",
+      "rationale": "Hard: Çöl ve kıyıda oluşan kum tepesi genel kültürde tanınır, fakat sıradan kumdan ayrımı düşündürür. Hintability HIGH: rüzgâr, kıyı, çöl, bitki, göç ve yürüyüş bağları. İpucu ilişkileri:\neasy/Çöl: Sık görüldüğü kurak bölge\neasy/Rüzgâr: Yığılmasını sağlayan taşıyıcı\neasy/Tepe: Yerden yükselen biçimi\neasy/Sahil: Kıyıda da oluşabildiği yer\neasy/Ayak izi: Yumuşak yüzeyde kalan işaret\neasy/Kuru zemin: Üzerinde yürürken hissedilen ortam\neasy/Dalga: Kıyıdaki oluşumla yakın çevre\neasy/Güneş: Açık arazide hissedilen ısı\neasy/Çöl yürüyüşü: Üzerinden geçilen etkinlik\nmedium/Savrulma: Tanelerin hava ile hareketi\nmedium/Kıyı otu: Yığıntıyı sabitleyebilen bitki\nmedium/Çıplak ayak: Yüzeyinde yürüyüş deneyimi\nmedium/Deve: Çöl çevresinin bilinen hayvanı\nmedium/Rüzgâr izi: Yüzeyde oluşan çizgiler\nmedium/Erozyon: Malzemenin taşınma süreci\nmedium/Koruma şeridi: Kıyıdaki oluşumu koruyan alan\nmedium/Yamaç: Bir yüzünün eğimli biçimi\nmedium/Fırtına sonrası: Şeklin değişebildiği zaman\nhard/Hilal biçimi: Bazı örneklerin üstten görünüşü\nhard/Yer değiştirme: Zamanla konumunun kayması\nhard/Bitki kökü: Taneleri yerinde tutan unsur\nhard/Sırt çizgisi: Tepesinin uzanan kesimi\nhard/Kıyı kuşu: Bu habitatta görülebilen canlı\nhard/Rüzgâr yönü: Asimetrik biçimini etkileyen etken\nhard/Ayakların batması: Yürüyüşteki direnç\nhard/Aşınan kaya: Tanelerinin uzun süreçteki kaynağı\nhard/Kamp çivisi: Yumuşak zeminde tutması zorlaşır"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "05bbe3eda8ba43fe719956e29484db72c570666ecff8ef608807dd309a771687",
+    "batch_id": "c-659a9fdfcebf-hard-b0003",
+    "runtime": {
+      "word": "Tundra",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kutup",
+          "Soğuk",
+          "Yosun",
+          "Ren geyiği",
+          "Kar",
+          "Kısa yaz",
+          "Ağaçsız alan",
+          "Kuzey",
+          "Don"
+        ],
+        "medium": [
+          "Liken",
+          "Kutup tilkisi",
+          "Donmuş zemin",
+          "Alçak çalı",
+          "Sivrisinek",
+          "Göçmen kuş",
+          "Gün ışığı",
+          "Batak yüzey",
+          "Rüzgârlı düzlük"
+        ],
+        "hard": [
+          "Permafrost",
+          "Çözülme dönemi",
+          "Kutup tavşanı",
+          "Kutup gelinciği",
+          "Cüce söğüt",
+          "Metan salımı",
+          "Yaz çiçeği",
+          "Kutup çizgisi",
+          "Uzun gece"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:31:33.210666+00:00",
+      "rationale": "Hard: Kutup çevresinin bitki örtüsü genel kültürde bilinir; iklim ve canlı bağları dolaylıdır. Hintability MEDIUM: donmuş toprak, kısa yaz, yosun, ren geyiği, kuzey ve iklim ilişkileri. İpucu ilişkileri:\neasy/Kutup: Bulunduğu soğuk kuşak\neasy/Soğuk: Baskın iklimi\neasy/Yosun: Yetişebilen alçak bitki\neasy/Ren geyiği: Bölgede yaşayabilen hayvan\neasy/Kar: Uzun süre görülen örtü\neasy/Kısa yaz: Büyüme mevsiminin süresi\neasy/Ağaçsız alan: Görünüşünün temel niteliği\neasy/Kuzey: Yaygın coğrafi konumu\neasy/Don: Toprak ve hava koşulu\nmedium/Liken: Yüzeyi kaplayan dayanıklı canlı\nmedium/Kutup tilkisi: Bölgede yaşayabilen memeli\nmedium/Donmuş zemin: Yıl boyu soğuk kalan katman\nmedium/Alçak çalı: Yetişebilen bitki biçimi\nmedium/Sivrisinek: Kısa yazda çoğalabilen böcek\nmedium/Göçmen kuş: Yazın bölgeye gelen canlı\nmedium/Gün ışığı: Mevsime göre çok değişen süre\nmedium/Batak yüzey: Üst katman çözülünce oluşabilir\nmedium/Rüzgârlı düzlük: Açık arazinin hava koşulu\nhard/Permafrost: Kalıcı donmuş toprak adı\nhard/Çözülme dönemi: Yüzeyin yazın yumuşaması\nhard/Kutup tavşanı: Soğuk açık arazide yaşayabilen farklı hayvan\nhard/Kutup gelinciği: Soğuk çevreye uyumlu küçük memeli\nhard/Cüce söğüt: Alçak büyüyen bitki örneği\nhard/Metan salımı: Çözülen zeminden çıkabilen gaz\nhard/Yaz çiçeği: Kısa sıcak dönemde açan bitki\nhard/Kutup çizgisi: Yaygın görüldüğü enlem çevresi\nhard/Uzun gece: Kışın ışık süresinin kısalması"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "906470f0f9df893082c5477d68b1719f56218321bdfcf6d67a438118377b2439",
+    "batch_id": "c-659a9fdfcebf-hard-b0003",
+    "runtime": {
+      "word": "Geyzer",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Sıcak su",
+          "Buhar",
+          "Fışkırma",
+          "Yer kabuğu",
+          "İzlanda",
+          "Doğal kaynak",
+          "Volkan",
+          "Kaynar",
+          "Turist"
+        ],
+        "medium": [
+          "Basınç",
+          "Jeotermal",
+          "Aralıklı patlama",
+          "Sıcak havuz",
+          "Toprak çatlağı",
+          "Kükürt kokusu",
+          "Fotoğraf",
+          "Koruma sınırı",
+          "Yeraltı kanalı"
+        ],
+        "hard": [
+          "Old Faithful",
+          "Kaynama noktası",
+          "Su sütunu",
+          "Volkanik zemin",
+          "Mineral birikimi",
+          "Kaynar çamur",
+          "Ritim",
+          "Isı transferi",
+          "Ahşap yürüyüş yolu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:31:33.210666+00:00",
+      "rationale": "Hard: Sıcak su fışkırtan doğal oluşum tanınır ama mekanizması ve örnekleri düşünme ister. Hintability HIGH: buhar, basınç, yeraltı ısısı, havuz, ritim ve coğrafya. İpucu ilişkileri:\neasy/Sıcak su: Dışarı fışkıran sıvı\neasy/Buhar: Yükselen görünür gaz\neasy/Fışkırma: Belirgin hareketi\neasy/Yer kabuğu: Altındaki ısının geldiği katman\neasy/İzlanda: Görülebildiği ülke\neasy/Doğal kaynak: İnsan yapımı olmayan oluşum\neasy/Volkan: Jeotermal çevre bağlantısı\neasy/Kaynar: Çıkışındaki yüksek sıcaklık\neasy/Turist: Görmek için gelen kişi\nmedium/Basınç: Ani yükselmeye katkı sağlayan durum\nmedium/Jeotermal: Yerkürenin iç ısısıyla ilgili alan\nmedium/Aralıklı patlama: Tekrarlayan çıkış davranışı\nmedium/Sıcak havuz: Yakın çevrede oluşabilen su birikimi\nmedium/Toprak çatlağı: Akışın çıkabildiği açıklık\nmedium/Kükürt kokusu: Bazı jeotermal alanların duyumu\nmedium/Fotoğraf: Ziyaretçilerin görüntülediği olay\nmedium/Koruma sınırı: Yanına yaklaşmayı sınırlayan güvenlik\nmedium/Yeraltı kanalı: Isınan sıvının geçtiği boşluk\nhard/Old Faithful: Yellowstone'daki bilinen örnek\nhard/Kaynama noktası: Çıkış öncesi ısınma eşiği\nhard/Su sütunu: Yükselen dik biçim\nhard/Volkanik zemin: Yer içi ısıyla ilişkili çevre\nhard/Mineral birikimi: Çıkış ağzı çevresindeki tortu\nhard/Kaynar çamur: Aynı jeotermal alanda görülebilen oluşum\nhard/Ritim: Tekrarlayan püskürmelerin aralığı\nhard/Isı transferi: Kaya ve sıvı arasındaki enerji geçişi\nhard/Ahşap yürüyüş yolu: Sıcak alanı güvenle gezme yapısı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b067b706216d4afc1df8f6cc3355b1ffb553ef70019a3c5f630158ba8e8a12b1",
+    "batch_id": "c-659a9fdfcebf-hard-b0003",
+    "runtime": {
+      "word": "Göç yolu",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kuş sürüsü",
+          "Mevsim",
+          "Kanat",
+          "Harita",
+          "Kuzey",
+          "Güney",
+          "Uzak mesafe",
+          "Leylek",
+          "Durak"
+        ],
+        "medium": [
+          "Boğaz geçişi",
+          "Sulak alan",
+          "Halka takma",
+          "Yön bulma",
+          "Rüzgâr akımı",
+          "Kışlama",
+          "Üreme alanı",
+          "Sürü düzeni",
+          "Gözlem kulesi"
+        ],
+        "hard": [
+          "V biçimi",
+          "Enerji molası",
+          "Manyetik alan",
+          "Turna",
+          "Sınır aşmak",
+          "Uydu vericisi",
+          "Kuş sayımı",
+          "Gece uçuşu",
+          "Kıyı şeridi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:31:33.210666+00:00",
+      "rationale": "Hard: Hayvanların mevsimlik hareket güzergâhı bilinir, fakat kavramın bağlantıları çok katmanlıdır. Hintability HIGH: kuş, mevsim, yön, durak, harita ve koruma ilişkileri. İpucu ilişkileri:\neasy/Kuş sürüsü: Mevsimsel hareket eden canlılar\neasy/Mevsim: Hareket zamanını belirleyen döngü\neasy/Kanat: Uçan türlerin hareket aracı\neasy/Harita: İzlenen güzergâhın gösterimi\neasy/Kuzey: İlkbaharda yaygın hareket yönü\neasy/Güney: Sonbaharda yaygın hareket yönü\neasy/Uzak mesafe: Kat edilen geniş alan\neasy/Leylek: Bilinen göçmen kuş örneği\neasy/Durak: Yolculukta dinlenilen alan\nmedium/Boğaz geçişi: Türkiye'de kuşların yoğun kullandığı nokta\nmedium/Sulak alan: Beslenme ve dinlenme durağı\nmedium/Halka takma: Kuş hareketini izleme yöntemi\nmedium/Yön bulma: Uzun yolculuk için gereken beceri\nmedium/Rüzgâr akımı: Uçuşu kolaylaştıran hava hareketi\nmedium/Kışlama: Soğuk mevsimin geçirildiği dönem\nmedium/Üreme alanı: Dönüşte ulaşılan bölge\nmedium/Sürü düzeni: Birlikte uçuş biçimi\nmedium/Gözlem kulesi: Geçişi izlemeye yarayan yer\nhard/V biçimi: Bazı kuşların uçuş dizilişi\nhard/Enerji molası: Uzun uçuşta beslenme ihtiyacı\nhard/Manyetik alan: Bazı türlerin yön algısına katkı\nhard/Turna: Uzun mesafe hareket eden farklı kuş\nhard/Sınır aşmak: Birden çok ülkeyi geçme durumu\nhard/Uydu vericisi: Hayvan hareketini izleme aygıtı\nhard/Kuş sayımı: Mevsimlik geçişi izleme etkinliği\nhard/Gece uçuşu: Bazı türlerin seyahat zamanı\nhard/Kıyı şeridi: Bazı türlerin izlediği coğrafi çizgi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "664c186b876b14b6815588a8e6213f0e6f05aa1086dc1fa9a48ad4a0ad068c14",
+    "batch_id": "c-659a9fdfcebf-hard-b0003",
+    "runtime": {
+      "word": "Sera etkisi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Küresel ısınma",
+          "Güneş",
+          "Isı",
+          "Dünya",
+          "İklim",
+          "Karbondioksit",
+          "Cam",
+          "Atmosfer",
+          "Sıcaklık"
+        ],
+        "medium": [
+          "Metan",
+          "Fosil yakıt",
+          "Gece serinliği",
+          "Enerji dengesi",
+          "Buz erimesi",
+          "Orman kaybı",
+          "Sığır",
+          "Yansıma",
+          "Karbon ayak izi"
+        ],
+        "hard": [
+          "Kızılötesi",
+          "Isı battaniyesi",
+          "Su buharı",
+          "Venüs",
+          "Bulut örtüsü",
+          "Sanayi bacası",
+          "Radyatif denge",
+          "Deniz seviyesi",
+          "Karbon döngüsü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:31:33.210666+00:00",
+      "rationale": "Hard: İklimle ilgili bilinen kavram; ısı ve atmosfer mekanizmasını açıklamak düşünme gerektirir. Hintability HIGH: güneş, cam, gaz, sıcaklık, iklim ve gece bağları. İpucu ilişkileri:\neasy/Küresel ısınma: Fazlasının ilişkilendirildiği sonuç\neasy/Güneş: Gelen enerjinin kaynağı\neasy/Isı: Tutulan enerji biçimi\neasy/Dünya: Yaşandığı gezegen\neasy/İklim: Etkilediği uzun süreli hava düzeni\neasy/Karbondioksit: Katkı yapan gazlardan biri\neasy/Cam: Adındaki kapalı yetiştirme alanının benzetmesi\neasy/Atmosfer: Isıyı tutan gazların bulunduğu katman\neasy/Sıcaklık: Değişimini açıkladığı büyüklük\nmedium/Metan: Isı tutan başka gaz\nmedium/Fosil yakıt: Salımı artırabilen enerji kaynağı\nmedium/Gece serinliği: Isı tutulunca azalan soğuma\nmedium/Enerji dengesi: Giriş ve çıkışın karşılaştırılması\nmedium/Buz erimesi: Artan sıcaklığın sonucu\nmedium/Orman kaybı: Karbon tutmayı azaltan süreç\nmedium/Sığır: Sindiriminden çıkan metanla ısı tutan gazlara katkı veren hayvan\nmedium/Yansıma: Bir bölümünün geri dönmesi\nmedium/Karbon ayak izi: İnsan faaliyetinin salım göstergesi\nhard/Kızılötesi: Yerküreden yayılan ışınım türü\nhard/Isı battaniyesi: Gaz katmanına benzetme\nhard/Su buharı: Isı tutabilen doğal gaz\nhard/Venüs: Çok güçlü örneğiyle bilinen gezegen\nhard/Bulut örtüsü: Gece ısısının kaçışını yavaşlatabilen katman\nhard/Sanayi bacası: Salımın insan kaynaklı simgesi\nhard/Radyatif denge: Enerji giriş ve çıkışının durumu\nhard/Deniz seviyesi: Eriyen kara buzuyla yükselebilen düzey\nhard/Karbon döngüsü: Gazların çevredeki hareketi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fbf4846faf72d75324470e648f1b6d4a8bc8623eb73b0535e6685aaf2fa950de",
+    "batch_id": "c-659a9fdfcebf-hard-b0003",
+    "runtime": {
+      "word": "Atmosfer basıncı",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Barometre",
+          "Hava durumu",
+          "Yükseklik",
+          "Kulak tıkanması",
+          "Rüzgâr",
+          "Fırtına",
+          "Deniz seviyesi",
+          "Dağ",
+          "Hava haritası"
+        ],
+        "medium": [
+          "Alçak merkez",
+          "Yüksek merkez",
+          "İzobar",
+          "Altimetre",
+          "Uçak kabini",
+          "Soğuk cephe",
+          "Hava yoğunluğu",
+          "Yağış tahmini",
+          "Aneroid"
+        ],
+        "hard": [
+          "Cıva sütunu",
+          "Hektopaskal",
+          "Kapalı şişe",
+          "Yükselen balon",
+          "Rüzgâr yönü",
+          "Meteoroloji raporu",
+          "Kulak zarı",
+          "Kasırga gözü",
+          "Fırtına öncesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:31:33.210666+00:00",
+      "rationale": "Hard: Hava durumunda duyulan bilimsel kavram; günlük deneyimle ilişkilendirme zordur. Hintability HIGH: barometre, yükseklik, rüzgâr, kulak, hava haritası ve fırtına ilişkileri. İpucu ilişkileri:\neasy/Barometre: Ölçüm aracı\neasy/Hava durumu: Takip edildiği alan\neasy/Yükseklik: Arttıkça değerin azaldığı etken\neasy/Kulak tıkanması: Değişiminde hissedilen durum\neasy/Rüzgâr: Farklardan doğan hava hareketi\neasy/Fırtına: Düşük değerle eşlik edebilen olay\neasy/Deniz seviyesi: Karşılaştırma için kullanılan düzey\neasy/Dağ: Yükselince değişimin hissedildiği yer\neasy/Hava haritası: Değerlerin çizildiği gösterim\nmedium/Alçak merkez: Yağışlı havayla ilişkilendirilen bölge\nmedium/Yüksek merkez: Açık havayla ilişkilendirilen bölge\nmedium/İzobar: Eş değerleri birleştiren çizgi\nmedium/Altimetre: Yüksekliği bu değişimden hesaplayan araç\nmedium/Uçak kabini: Dengelemesi gereken kapalı alan\nmedium/Soğuk cephe: Geçişi sırasında ölçüm değerini değiştirebilen hava sınırı\nmedium/Hava yoğunluğu: Değerle ilişkili fiziksel özellik\nmedium/Yağış tahmini: Ölçüm değişiminden yararlanan öngörü\nmedium/Aneroid: Sıvı yerine esnek metal kapsülle ölçen barometre türü\nhard/Cıva sütunu: Geleneksel ölçümde yükselen sıvı\nhard/Hektopaskal: Ölçü birimi\nhard/Kapalı şişe: Değişimle ezilebilen kap örneği\nhard/Yükselen balon: Üst katmanda farklılaşmayı gösterir\nhard/Rüzgâr yönü: Değer farkının etkilediği hareket\nhard/Meteoroloji raporu: Günlük değerlerin sunulduğu yayın\nhard/Kulak zarı: Ani değişimde hissedilen organ\nhard/Kasırga gözü: Çok düşük değerin görülebildiği merkez\nhard/Fırtına öncesi: Değerin düşebildiği zaman"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e8653242a5d640ef3917398a4ec9da7a352c5af59e53fb96b2be473585d865a6",
+    "batch_id": "c-659a9fdfcebf-hard-b0003",
+    "runtime": {
+      "word": "Ağaç halkaları",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Gövde",
+          "Yaş",
+          "Kesit",
+          "Testere",
+          "Yıl",
+          "Odun",
+          "Kütük",
+          "Daire",
+          "Orman"
+        ],
+        "medium": [
+          "Kuraklık",
+          "Yağış",
+          "Mevsim",
+          "Dış kabuk",
+          "Çap",
+          "İklim kaydı",
+          "Merkez",
+          "Ormancılık",
+          "Büyüme hızı"
+        ],
+        "hard": [
+          "Dendrokronoloji",
+          "Yangın izi",
+          "Don yarası",
+          "Yaşlı meşe",
+          "Bahar büyümesi",
+          "Antik yapı",
+          "Dar çizgi",
+          "İlkbahar odunu",
+          "Böcek istilası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:31:33.210666+00:00",
+      "rationale": "Hard: Kesit görüntüsü tanınır; yaş, iklim ve büyüme bilgisini okumak daha yaratıcıdır. Hintability HIGH: gövde, kesit, yıl, kuraklık, testere ve ormancılık ilişkileri. İpucu ilişkileri:\neasy/Gövde: Kesitinde göründüğü kısım\neasy/Yaş: Sayılarak tahmin edilen bilgi\neasy/Kesit: Görüldüğü düz yüzey\neasy/Testere: Kesiti ortaya çıkaran araç\neasy/Yıl: Her çizginin temsil ettiği dönem\neasy/Odun: Görüldüğü malzeme\neasy/Kütük: Kesilmiş gövde parçası\neasy/Daire: İç içe görünüşü\neasy/Orman: İncelenen bitkilerin ortamı\nmedium/Kuraklık: Dar çizgi bırakabilen koşul\nmedium/Yağış: Geniş büyümeyle ilişkilenen etken\nmedium/Mevsim: Büyümenin değiştiği döngü\nmedium/Dış kabuk: Çizgilerin dışındaki katman\nmedium/Çap: Yıllar içinde büyüyen ölçü\nmedium/İklim kaydı: Geçmiş koşullara dair iz\nmedium/Merkez: En eski bölümün bulunduğu yer\nmedium/Ormancılık: İnceleme yapan çalışma alanı\nmedium/Büyüme hızı: Çizgi aralıklarından çıkarılan özellik\nhard/Dendrokronoloji: Çizgilerle yaş tarihleme alanı\nhard/Yangın izi: Kesitte kalabilen hasar kaydı\nhard/Don yarası: Soğuk olayın büyümeye etkisi\nhard/Yaşlı meşe: Çok sayıda çizgi taşıyabilen örnek\nhard/Bahar büyümesi: Yıllık çizginin oluştuğu dönem\nhard/Antik yapı: Eski ahşabın yaşını tahmin etmede kullanımı\nhard/Dar çizgi: Zor büyüme yılının işareti\nhard/İlkbahar odunu: Hızlı büyümenin oluşturduğu açık renkli bölüm\nhard/Böcek istilası: Büyümeyi kesintiye uğratarak kesitte iz bırakabilen olay"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

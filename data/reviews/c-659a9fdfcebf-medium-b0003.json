@@ -1,0 +1,1778 @@
+{
+  "batch_id": "c-659a9fdfcebf-medium-b0003",
+  "checkpoint_sha256": "074c22ceacb5d2ffbaac5f9b33f755fccdc245e924c9ca25ace2603eaaaf6fae",
+  "reviewer": "native-quality-agent-medium-b0003-rereview",
+  "decision": "PASS",
+  "records": [
+    {
+      "record_id": "c52cee2afa04bdcac91b465d35f5332f494c381174974a32ddd0406a25b4afe5",
+      "record_sha256": "8987655c25a04e52eb124100815d67f5dedd144112503b4869056cfcbae76b90",
+      "decision": "PASS",
+      "word": "Fırtına",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Şiddetli hava olayı; doğa kategorisi doğrudan, belirtisi ve sonuçları üzerine konuşma medium için uygun."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Fırtına için Rüzgâr: doğrudan hava belirtisi ve yakın deneyim. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yağmur",
+          "decision": "PASS",
+          "reason": "Fırtına için Yağmur: doğrudan hava belirtisi ve yakın deneyim. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gök gürültüsü",
+          "decision": "PASS",
+          "reason": "Fırtına için Gök gürültüsü: doğrudan hava belirtisi ve yakın deneyim. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şimşek",
+          "decision": "PASS",
+          "reason": "Fırtına için Şimşek: doğrudan hava belirtisi ve yakın deneyim. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kara bulut",
+          "decision": "PASS",
+          "reason": "Fırtına için Kara bulut: doğrudan hava belirtisi ve yakın deneyim. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şemsiye",
+          "decision": "PASS",
+          "reason": "Fırtına için Şemsiye: doğrudan hava belirtisi ve yakın deneyim. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sallanan ağaç",
+          "decision": "PASS",
+          "reason": "Fırtına için Sallanan ağaç: doğrudan hava belirtisi ve yakın deneyim. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Islanmak",
+          "decision": "PASS",
+          "reason": "Fırtına için Islanmak: doğrudan hava belirtisi ve yakın deneyim. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Deniz",
+          "decision": "PASS",
+          "reason": "Fırtına için Deniz: doğrudan hava belirtisi ve yakın deneyim. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dalga",
+          "decision": "PASS",
+          "reason": "Fırtına için Dalga: şiddetli havanın etkisi veya korunma. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Elektrik kesintisi",
+          "decision": "PASS",
+          "reason": "Fırtına için Elektrik kesintisi: şiddetli havanın etkisi veya korunma. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çatı",
+          "decision": "PASS",
+          "reason": "Fırtına için Çatı: şiddetli havanın etkisi veya korunma. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uyarı",
+          "decision": "PASS",
+          "reason": "Fırtına için Uyarı: şiddetli havanın etkisi veya korunma. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sığınak",
+          "decision": "PASS",
+          "reason": "Fırtına için Sığınak: şiddetli havanın etkisi veya korunma. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Savrulmak",
+          "decision": "PASS",
+          "reason": "Fırtına için Savrulmak: şiddetli havanın etkisi veya korunma. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dolu",
+          "decision": "PASS",
+          "reason": "Fırtına için Dolu: şiddetli havanın etkisi veya korunma. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kapanan yollar",
+          "decision": "PASS",
+          "reason": "Şiddetli rüzgâr, düşen ağaç veya su baskını fırtınada yolu kapatabilir; somut sonuç."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hava durumu",
+          "decision": "PASS",
+          "reason": "Fırtına için Hava durumu: şiddetli havanın etkisi veya korunma. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Açık deniz",
+          "decision": "PASS",
+          "reason": "Fırtına için Açık deniz: deniz, basınç ve olay sonrası dolaylı bağ. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kırık dal",
+          "decision": "PASS",
+          "reason": "Fırtına için Kırık dal: deniz, basınç ve olay sonrası dolaylı bağ. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Liman",
+          "decision": "PASS",
+          "reason": "Fırtına için Liman: deniz, basınç ve olay sonrası dolaylı bağ. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ufuk çizgisi",
+          "decision": "PASS",
+          "reason": "Fırtına için Ufuk çizgisi: deniz, basınç ve olay sonrası dolaylı bağ. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Cam titreşimi",
+          "decision": "PASS",
+          "reason": "Fırtına için Cam titreşimi: deniz, basınç ve olay sonrası dolaylı bağ. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Alçak basınç",
+          "decision": "PASS",
+          "reason": "Fırtına için Alçak basınç: deniz, basınç ve olay sonrası dolaylı bağ. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Köpük",
+          "decision": "PASS",
+          "reason": "Fırtına için Köpük: deniz, basınç ve olay sonrası dolaylı bağ. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yelken",
+          "decision": "PASS",
+          "reason": "Fırtına için Yelken: deniz, basınç ve olay sonrası dolaylı bağ. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Toprak kokusu",
+          "decision": "PASS",
+          "reason": "Fırtına için Toprak kokusu: deniz, basınç ve olay sonrası dolaylı bağ. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "dac4caff77b99c731c3fa99676f4c5ed7da43ebe464d2d47ad0cb89d1b864c33",
+      "record_sha256": "6da36ad62643975e9b795484fbc793bac8e3642396f5c495d38696522cafb031",
+      "decision": "PASS",
+      "word": "Ayaz",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Tanınır soğuk hava durumu; çadır, tarım ve beden deneyimi bağları orta düzey konuşma sağlar."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Soğuk",
+          "decision": "PASS",
+          "reason": "Ayaz için Soğuk: bedende hissedilen temel soğuk. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sabah",
+          "decision": "PASS",
+          "reason": "Ayaz için Sabah: bedende hissedilen temel soğuk. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gece",
+          "decision": "PASS",
+          "reason": "Ayaz için Gece: bedende hissedilen temel soğuk. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Don",
+          "decision": "PASS",
+          "reason": "Ayaz için Don: bedende hissedilen temel soğuk. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Üşümek",
+          "decision": "PASS",
+          "reason": "Ayaz için Üşümek: bedende hissedilen temel soğuk. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kış",
+          "decision": "PASS",
+          "reason": "Ayaz için Kış: bedende hissedilen temel soğuk. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Buz",
+          "decision": "PASS",
+          "reason": "Ayaz için Buz: bedende hissedilen temel soğuk. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Nefes buharı",
+          "decision": "PASS",
+          "reason": "Ayaz için Nefes buharı: bedende hissedilen temel soğuk. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eldiven",
+          "decision": "PASS",
+          "reason": "Ayaz için Eldiven: bedende hissedilen temel soğuk. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kırağı",
+          "decision": "PASS",
+          "reason": "Ayaz için Kırağı: soğuk sabah ve kamp deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Açık gökyüzü",
+          "decision": "PASS",
+          "reason": "Ayaz için Açık gökyüzü: soğuk sabah ve kamp deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sessizlik",
+          "decision": "PASS",
+          "reason": "Ayaz için Sessizlik: soğuk sabah ve kamp deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Termos",
+          "decision": "PASS",
+          "reason": "Ayaz için Termos: soğuk sabah ve kamp deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çadır fermuarı",
+          "decision": "PASS",
+          "reason": "Ayaz için Çadır fermuarı: soğuk sabah ve kamp deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuru hava",
+          "decision": "PASS",
+          "reason": "Ayaz için Kuru hava: soğuk sabah ve kamp deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yanak",
+          "decision": "PASS",
+          "reason": "Ayaz için Yanak: soğuk sabah ve kamp deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kalın mont",
+          "decision": "PASS",
+          "reason": "Ayazda vücut ısısını korumak için kalın mont giyilir; farklı giysi türleri otomatik tekrar değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kamp ateşi",
+          "decision": "PASS",
+          "reason": "Ayaz için Kamp ateşi: soğuk sabah ve kamp deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Camdaki desen",
+          "decision": "PASS",
+          "reason": "Ayaz için Camdaki desen: don, tarım ve uzun gece etkisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tarladaki zarar",
+          "decision": "PASS",
+          "reason": "Ayaz için Tarladaki zarar: don, tarım ve uzun gece etkisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gün doğumu",
+          "decision": "PASS",
+          "reason": "Ayaz için Gün doğumu: don, tarım ve uzun gece etkisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yün çorap",
+          "decision": "PASS",
+          "reason": "Ayaz için Yün çorap: don, tarım ve uzun gece etkisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su matarası",
+          "decision": "PASS",
+          "reason": "Ayaz için Su matarası: don, tarım ve uzun gece etkisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rüzgârsız gece",
+          "decision": "PASS",
+          "reason": "Ayaz için Rüzgârsız gece: don, tarım ve uzun gece etkisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Beyaz çatı",
+          "decision": "PASS",
+          "reason": "Ayaz için Beyaz çatı: don, tarım ve uzun gece etkisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çatlayan dudak",
+          "decision": "PASS",
+          "reason": "Ayaz için Çatlayan dudak: don, tarım ve uzun gece etkisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Boru donması",
+          "decision": "PASS",
+          "reason": "Keskin gece soğuğunda açık su borusu donabilir; somut dolaylı etki."
+        }
+      ]
+    },
+    {
+      "record_id": "175f89b837ff998feb0e06c5f4fb1f1008d57ed611ef39cdb3c1d13e15eb79fd",
+      "record_sha256": "0c2917b092e3684db2fede110308c6893c6feb1f8ef0b3b4aa054029ec424b92",
+      "decision": "PASS",
+      "word": "Kuş göçü",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Doğadaki mevsimsel hareket; Hayvanlar ile örtüşse de doğa olayı olarak kategoriye uygun, orta düzey."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Sürü",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Sürü: uçan sürünün görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kanat",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Kanat: uçan sürünün görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gökyüzü",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Gökyüzü: uçan sürünün görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sonbahar",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Sonbahar: uçan sürünün görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İlkbahar",
+          "decision": "PASS",
+          "reason": "Kuş göçü için İlkbahar: uçan sürünün görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Leylek",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Leylek: uçan sürünün görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Uçuş",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Uçuş: uçan sürünün görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yuva",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Yuva: uçan sürünün görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mevsim",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Mevsim: uçan sürünün görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "V düzeni",
+          "decision": "PASS",
+          "reason": "Kuş göçü için V düzeni: mevsimsel rota ve gözlem. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıcak iklim",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Sıcak iklim: mevsimsel rota ve gözlem. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uzun yol",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Uzun yol: mevsimsel rota ve gözlem. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Konaklama",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Konaklama: mevsimsel rota ve gözlem. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sulak alan",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Sulak alan: mevsimsel rota ve gözlem. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pusula",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Pusula: mevsimsel rota ve gözlem. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rota",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Rota: mevsimsel rota ve gözlem. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Halka",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Halka: mevsimsel rota ve gözlem. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Turna",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Turna: mevsimsel rota ve gözlem. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Manyetik alan",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Manyetik alan: yön bulma, enerji ve uzun yol ekolojisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Enerji birikimi",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Enerji birikimi: yön bulma, enerji ve uzun yol ekolojisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kıtalar",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Kıtalar: yön bulma, enerji ve uzun yol ekolojisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kıyı hattı",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Kıyı hattı: yön bulma, enerji ve uzun yol ekolojisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gözlem dürbünü",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Gözlem dürbünü: yön bulma, enerji ve uzun yol ekolojisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rüzgâr akımı",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Rüzgâr akımı: yön bulma, enerji ve uzun yol ekolojisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Besin arayışı",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Besin arayışı: yön bulma, enerji ve uzun yol ekolojisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gün uzunluğu",
+          "decision": "PASS",
+          "reason": "Kuş göçü için Gün uzunluğu: yön bulma, enerji ve uzun yol ekolojisi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sığ göl",
+          "decision": "PASS",
+          "reason": "Göçmen kuşların beslenme ve mola için kullandığı alan; Sulak alan üst kavramından farklı somut habitat."
+        }
+      ]
+    },
+    {
+      "record_id": "9f604e0b8f7e77952cdc9e8e174d6be51ba655b41057daf95887366c37ed4e0f",
+      "record_sha256": "20cf203d436a115c8c42ef78b72279decdd745f63a787c63cc820a71da0d03cc",
+      "decision": "PASS",
+      "word": "Sulak alan",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Doğal yaşam alanı; canlı, su ve koruma ilişkileri çeşitli, medium aşinalığı makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Sulak alan için Su: suya bağlı canlı veya yüzey. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sazlık",
+          "decision": "PASS",
+          "reason": "Sulak alan için Sazlık: suya bağlı canlı veya yüzey. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kurbağa",
+          "decision": "PASS",
+          "reason": "Sulak alan için Kurbağa: suya bağlı canlı veya yüzey. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kuş",
+          "decision": "PASS",
+          "reason": "Sulak alan için Kuş: suya bağlı canlı veya yüzey. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çamur",
+          "decision": "PASS",
+          "reason": "Sulak alan için Çamur: suya bağlı canlı veya yüzey. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kamış",
+          "decision": "PASS",
+          "reason": "Sulak alan için Kamış: suya bağlı canlı veya yüzey. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Göl",
+          "decision": "PASS",
+          "reason": "Sulak alan için Göl: suya bağlı canlı veya yüzey. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sivrisinek",
+          "decision": "PASS",
+          "reason": "Sulak alan için Sivrisinek: suya bağlı canlı veya yüzey. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kıyı",
+          "decision": "PASS",
+          "reason": "Sulak alan için Kıyı: suya bağlı canlı veya yüzey. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nilüfer",
+          "decision": "PASS",
+          "reason": "Sulak alan için Nilüfer: sığ su ekolojisi ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Balık",
+          "decision": "PASS",
+          "reason": "Sulak alan için Balık: sığ su ekolojisi ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tahta yürüyüş yolu",
+          "decision": "PASS",
+          "reason": "Sulak alan için Tahta yürüyüş yolu: sığ su ekolojisi ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Turna",
+          "decision": "PASS",
+          "reason": "Sulak alan için Turna: sığ su ekolojisi ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Su seviyesi",
+          "decision": "PASS",
+          "reason": "Sulak alan için Su seviyesi: sığ su ekolojisi ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koruma",
+          "decision": "PASS",
+          "reason": "Sulak alan için Koruma: sığ su ekolojisi ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gözlem kulesi",
+          "decision": "PASS",
+          "reason": "Sulak alan için Gözlem kulesi: sığ su ekolojisi ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sığlık",
+          "decision": "PASS",
+          "reason": "Sulak alan için Sığlık: sığ su ekolojisi ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yosun",
+          "decision": "PASS",
+          "reason": "Sulak alan için Yosun: sığ su ekolojisi ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Göç molası",
+          "decision": "PASS",
+          "reason": "Sulak alan için Göç molası: koruma, mevsim ve ekolojik işlev. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Turba",
+          "decision": "PASS",
+          "reason": "Sulak alan için Turba: koruma, mevsim ve ekolojik işlev. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Filtreleme",
+          "decision": "PASS",
+          "reason": "Sulak alan için Filtreleme: koruma, mevsim ve ekolojik işlev. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saz hasadı",
+          "decision": "PASS",
+          "reason": "Sulak alan için Saz hasadı: koruma, mevsim ve ekolojik işlev. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Taşkın",
+          "decision": "PASS",
+          "reason": "Sulak alan için Taşkın: koruma, mevsim ve ekolojik işlev. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kıyı seti",
+          "decision": "PASS",
+          "reason": "Sulak alan için Kıyı seti: koruma, mevsim ve ekolojik işlev. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Böcek larvası",
+          "decision": "PASS",
+          "reason": "Sulak alan için Böcek larvası: koruma, mevsim ve ekolojik işlev. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kuru mevsim",
+          "decision": "PASS",
+          "reason": "Sulak alan için Kuru mevsim: koruma, mevsim ve ekolojik işlev. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Biyoçeşitlilik",
+          "decision": "PASS",
+          "reason": "Sulak alan için Biyoçeşitlilik: koruma, mevsim ve ekolojik işlev. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "a3144475c86e80c4b6938ab0d138c51e6f4301f6273c8db3707532349890f8c5",
+      "record_sha256": "7e7edfdc3c6e937e2e77af9db551e524f68118ab9641db33019a4bd2027a3778",
+      "decision": "PASS",
+      "word": "Yaban keçisi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Dağ yaşamıyla sıkı bağlantılı tanınır canlı; Hayvanlar ile örtüşmesi tek başına ret değil, doğa bağlamı güçlü."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Boynuz",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Boynuz: dağ hayvanının görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dağ",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Dağ: dağ hayvanının görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kayalık",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Kayalık: dağ hayvanının görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sürü",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Sürü: dağ hayvanının görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ot",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Ot: dağ hayvanının görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tırmanmak",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Tırmanmak: dağ hayvanının görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Toynak",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Toynak: dağ hayvanının görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yavru",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Yavru: dağ hayvanının görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Doğa",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Doğa: dağ hayvanının görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sarp yamaç",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Sarp yamaç: kayalık yaşamı ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dürbün",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Dürbün: kayalık yaşamı ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Avcı",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Avcı: kayalık yaşamı ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mağara ağzı",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Mağara ağzı: kayalık yaşamı ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Otlak",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Otlak: kayalık yaşamı ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaya çıkıntısı",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Kaya çıkıntısı: kayalık yaşamı ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İz",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için İz: kayalık yaşamı ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıçrama",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Sıçrama: kayalık yaşamı ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koruma alanı",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Koruma alanı: kayalık yaşamı ve gözlemi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dik uçurum",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Dik uçurum: otlama, tehlike ve mevsimsel davranış. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kış otlağı",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Kış otlağı: otlama, tehlike ve mevsimsel davranış. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Boynuz tokuşturma",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Boynuz tokuşturma: otlama, tehlike ve mevsimsel davranış. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kaya gölgesi",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Kaya gölgesi: otlama, tehlike ve mevsimsel davranış. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tuz taşı",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Tuz taşı: otlama, tehlike ve mevsimsel davranış. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sessiz gözlem",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Sessiz gözlem: otlama, tehlike ve mevsimsel davranış. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yırtıcı",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Yırtıcı: otlama, tehlike ve mevsimsel davranış. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dağ sırtı",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Dağ sırtı: otlama, tehlike ve mevsimsel davranış. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sabah otlaması",
+          "decision": "PASS",
+          "reason": "Yaban keçisi için Sabah otlaması: otlama, tehlike ve mevsimsel davranış. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "028a859ecf9b09b316cfc97553a68331d9bd912d316d550cda0072bc659cc85d",
+      "record_sha256": "575bde38ea568e2c374cdaeabe3564a473657a0a2f69810d68a50ba7598c87d0",
+      "decision": "PASS",
+      "word": "Bitki örtüsü",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Doğal çevrenin kapsayıcı kavramı; tür, iklim ve ekoloji bağlarıyla medium makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Ağaç",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Ağaç: görünür bitki ve çevre öğesi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çimen",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Çimen: görünür bitki ve çevre öğesi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Orman",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Orman: görünür bitki ve çevre öğesi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çalı",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Çalı: görünür bitki ve çevre öğesi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yaprak",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Yaprak: görünür bitki ve çevre öğesi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Toprak",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Toprak: görünür bitki ve çevre öğesi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yeşil",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Yeşil: görünür bitki ve çevre öğesi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çiçek",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Çiçek: görünür bitki ve çevre öğesi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çayır",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Çayır: görünür bitki ve çevre öğesi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İklim",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için İklim: büyümeyi etkileyen koşul veya yaşam alanı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yağış",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Yağış: büyümeyi etkileyen koşul veya yaşam alanı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kök",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Kök: büyümeyi etkileyen koşul veya yaşam alanı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gölge",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Gölge: büyümeyi etkileyen koşul veya yaşam alanı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mera",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Mera: büyümeyi etkileyen koşul veya yaşam alanı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuraklık",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Kuraklık: büyümeyi etkileyen koşul veya yaşam alanı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yükseklik",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Yükseklik: büyümeyi etkileyen koşul veya yaşam alanı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çöl",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Çöl: büyümeyi etkileyen koşul veya yaşam alanı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuş yuvası",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Kuş yuvası: büyümeyi etkileyen koşul veya yaşam alanı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Erozyon",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Erozyon: toprak, iklim ve ekolojik süreç. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uydu görüntüsü",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Uydu görüntüsü: toprak, iklim ve ekolojik süreç. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yangın sonrası",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Yangın sonrası: toprak, iklim ve ekolojik süreç. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mikroiklim",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Mikroiklim: toprak, iklim ve ekolojik süreç. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Biyoçeşitlilik",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Biyoçeşitlilik: toprak, iklim ve ekolojik süreç. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mevsim değişimi",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Mevsim değişimi: toprak, iklim ve ekolojik süreç. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nem tutma",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Nem tutma: toprak, iklim ve ekolojik süreç. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tohum yayılımı",
+          "decision": "PASS",
+          "reason": "Bitkilerin çoğalma ve alanı kaplama süreci; bitki örtüsünün oluşumuyla açıklanabilir bağ."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yamaç yönü",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü için Yamaç yönü: toprak, iklim ve ekolojik süreç. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "8de2561d831065c0a2cff5e9abbbc59e64e2d0b66ab7a5608eea00c03615880f",
+      "record_sha256": "453ce2c2ea239556e6028620178cb842b21d363e270f6ba4a759fa68c97e51f0",
+      "decision": "PASS",
+      "word": "İlk yardım çantası",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kamp ve yürüyüş güvenliğinde kullanılan somut donanım; içerik ve kullanım alanları yeterli."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Bandaj",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Bandaj: temel bakım malzemesi veya kullanım durumu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yara",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Yara: temel bakım malzemesi veya kullanım durumu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sargı bezi",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Sargı bezi: temel bakım malzemesi veya kullanım durumu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Makas",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Makas: temel bakım malzemesi veya kullanım durumu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yara bandı",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Yara bandı: temel bakım malzemesi veya kullanım durumu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Acil durum",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Acil durum: temel bakım malzemesi veya kullanım durumu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sağlık",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Sağlık: temel bakım malzemesi veya kullanım durumu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kamp",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Kamp: temel bakım malzemesi veya kullanım durumu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çanta",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Çanta: temel bakım malzemesi veya kullanım durumu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gazlı bez",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Gazlı bez: çanta içeriği ve hazırlık. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antiseptik",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Antiseptik: çanta içeriği ve hazırlık. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yanık",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Yanık: çanta içeriği ve hazırlık. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Termometre",
+          "decision": "PASS",
+          "reason": "Ateşi ölçen küçük araç bazı ilk yardım çantalarında bulunabilir; el fenerinden daha doğrudan sağlık bağı."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eldiven",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Eldiven: çanta içeriği ve hazırlık. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Cımbız",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Cımbız: çanta içeriği ve hazırlık. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Acil numara",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Acil numara: çanta içeriği ve hazırlık. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sırt çantası",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Sırt çantası: çanta içeriği ve hazırlık. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kontrol listesi",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Kontrol listesi: çanta içeriği ve hazırlık. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su toplaması",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Su toplaması: doğadaki risk ve özel müdahale. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Üçgen bez",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Üçgen bez: doğadaki risk ve özel müdahale. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Alerji",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Alerji: doğadaki risk ve özel müdahale. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Soğuk kompres",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Soğuk kompres: doğadaki risk ve özel müdahale. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Steril paket",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Steril paket: doğadaki risk ve özel müdahale. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kene",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Kene: doğadaki risk ve özel müdahale. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nabız",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Nabız: doğadaki risk ve özel müdahale. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Isı battaniyesi",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Isı battaniyesi: doğadaki risk ve özel müdahale. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tarih kontrolü",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası için Tarih kontrolü: doğadaki risk ve özel müdahale. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "6a850c4d946ff462c1e0854bac7eed752c87d8ddda474627eaceb2313a9f64d4",
+      "record_sha256": "431b150aab8be67227cb1ec6146e6d2bb7dad0eeb350714165d69d8b2a65bd7d",
+      "decision": "PASS",
+      "word": "Dağ geçidi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Doğal topoğrafya ve yürüyüş/ulaşım kavramı; medium için yeterli tanınırlık ve konuşma çabası."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Dağ",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Dağ: dağ yolunun görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yol",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Yol: dağ yolunun görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Zirve",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Zirve: dağ yolunun görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yamaç",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Yamaç: dağ yolunun görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Vadiler",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Vadiler: dağ yolunun görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tırmanış",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Tırmanış: dağ yolunun görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kar",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Kar: dağ yolunun görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Harita: dağ yolunun görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rota",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Rota: dağ yolunun görünür özelliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eyer biçimi",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Eyer biçimi: hava, irtifa ve ulaşım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Rüzgâr: hava, irtifa ve ulaşım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İrtifa",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için İrtifa: hava, irtifa ve ulaşım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sis",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Sis: hava, irtifa ve ulaşım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Viraj",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Viraj: hava, irtifa ve ulaşım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kervan",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Kervan: hava, irtifa ve ulaşım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sınır",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Sınır: hava, irtifa ve ulaşım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tünel",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Tünel: hava, irtifa ve ulaşım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yol kapanması",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Yol kapanması: hava, irtifa ve ulaşım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su bölümü",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Su bölümü: coğrafya, tarih ve yol güvenliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eğim çizgisi",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Eğim çizgisi: coğrafya, tarih ve yol güvenliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nöbet noktası",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Nöbet noktası: coğrafya, tarih ve yol güvenliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yol tabelası",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Yol tabelası: coğrafya, tarih ve yol güvenliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kış lastiği",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Kış lastiği: coğrafya, tarih ve yol güvenliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dağ sırtı",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Dağ sırtı: coğrafya, tarih ve yol güvenliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sığınma kulübesi",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Sığınma kulübesi: coğrafya, tarih ve yol güvenliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çığ riski",
+          "decision": "PASS",
+          "reason": "Karlı dağ geçidinden geçişte çığ tehlikesi güzergâh güvenliğini etkiler."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rakım ölçer",
+          "decision": "PASS",
+          "reason": "Dağ geçidi için Rakım ölçer: coğrafya, tarih ve yol güvenliği. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "2b0090b962ddad8415ff5247518a8878b19746b73215bac0abc443c360ee00d7",
+      "record_sha256": "1b610d847063f9a512f880637af0bb46d0014c39a24f34658026d18f1a3650cf",
+      "decision": "PASS",
+      "word": "Kıyı şeridi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Deniz-karanın buluştuğu doğal alan; açık hava, jeomorfoloji ve canlı ilişkileri çeşitli."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Deniz",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Deniz: kara ve su sınırındaki görünür öğe. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kum",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Kum: kara ve su sınırındaki görünür öğe. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dalga",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Dalga: kara ve su sınırındaki görünür öğe. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Plaj",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Plaj: kara ve su sınırındaki görünür öğe. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İskele",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için İskele: kara ve su sınırındaki görünür öğe. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yürüyüş",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Yürüyüş: kara ve su sınırındaki görünür öğe. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Martı",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Martı: kara ve su sınırındaki görünür öğe. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Liman",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Liman: kara ve su sınırındaki görünür öğe. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kayalık",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Kayalık: kara ve su sınırındaki görünür öğe. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gelgit",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Gelgit: kıyı biçimi veya kullanım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Falez",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Falez: kıyı biçimi veya kullanım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koy",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Koy: kıyı biçimi veya kullanım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Balıkçı",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Balıkçı: kıyı biçimi veya kullanım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deniz kabuğu",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Deniz kabuğu: kıyı biçimi veya kullanım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kıyı yolu",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Kıyı yolu: kıyı biçimi veya kullanım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Erozyon",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Erozyon: kıyı biçimi veya kullanım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ufuk",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Ufuk: kıyı biçimi veya kullanım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kum tepesi",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Kum tepesi: kıyı biçimi veya kullanım. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yüksek su çizgisi",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Yüksek su çizgisi: akıntı, koruma ve kıyı canlısı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Akıntı",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Akıntı: akıntı, koruma ve kıyı canlısı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tuz serpintisi",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Tuz serpintisi: akıntı, koruma ve kıyı canlısı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dalgakıran",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Dalgakıran: akıntı, koruma ve kıyı canlısı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yengeç izi",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Yengeç izi: akıntı, koruma ve kıyı canlısı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kumul bitkisi",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Kumul bitkisi: akıntı, koruma ve kıyı canlısı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Balıkçı barınağı",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Balıkçı barınağı: akıntı, koruma ve kıyı canlısı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fener ışığı",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Fener ışığı: akıntı, koruma ve kıyı canlısı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kumsal temizliği",
+          "decision": "PASS",
+          "reason": "Kıyı şeridi için Kumsal temizliği: akıntı, koruma ve kıyı canlısı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "e625aafcc4c977803385e21ffeb9701e4ddb617566cd7fc94de8871c97a5ba62",
+      "record_sha256": "8f53323b02cd67dd7747ec87397f48fc6b2670d2212611ce2d715226e09ccbe3",
+      "decision": "PASS",
+      "word": "Yıldız gözlemi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Açık hava/kamp etkinliği; araç, ışık ve deneyim bağlarıyla kategoriye ve medium düzeyine uygun."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Gece",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Gece: gece göğünü izleme aracı veya koşulu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gökyüzü",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Gökyüzü: gece göğünü izleme aracı veya koşulu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Teleskop",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Teleskop: gece göğünü izleme aracı veya koşulu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Karanlık",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Karanlık: gece göğünü izleme aracı veya koşulu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takımyıldız",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Takımyıldız: gece göğünü izleme aracı veya koşulu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kamp",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Kamp: gece göğünü izleme aracı veya koşulu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ay",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Ay: gece göğünü izleme aracı veya koşulu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dürbün",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Dürbün: gece göğünü izleme aracı veya koşulu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Parıltı",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Parıltı: gece göğünü izleme aracı veya koşulu. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Işık kirliliği",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Işık kirliliği: görüş, yön ve gök olayı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Açık hava",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Açık hava: görüş, yön ve gök olayı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kutup Yıldızı",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Kutup Yıldızı: görüş, yön ve gök olayı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gökyüzü haritası",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Gökyüzü haritası: görüş, yön ve gök olayı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Meteor",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Meteor: görüş, yön ve gök olayı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ufuk",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Ufuk: görüş, yön ve gök olayı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bulutsuzluk",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Bulutsuzluk: görüş, yön ve gök olayı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Göz alışması",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Göz alışması: görüş, yön ve gök olayı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Termos",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Termos: görüş, yön ve gök olayı. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kırmızı ışık",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Kırmızı ışık: gece fotoğrafı ve uzun gözlem deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pozlama",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Pozlama: gece fotoğrafı ve uzun gözlem deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Samanyolu",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Samanyolu: gece fotoğrafı ve uzun gözlem deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ay ışığı",
+          "decision": "PASS",
+          "reason": "Ay ışığı zayıf yıldızların görünürlüğünü azaltır; Ay nesnesinden farklı gözlem koşulu."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şehirden uzaklık",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Şehirden uzaklık: gece fotoğrafı ve uzun gözlem deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uydu geçişi",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Uydu geçişi: gece fotoğrafı ve uzun gözlem deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çiy",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Çiy: gece fotoğrafı ve uzun gözlem deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gecenin yarısı",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Gecenin yarısı: gece fotoğrafı ve uzun gözlem deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Boyun ağrısı",
+          "decision": "PASS",
+          "reason": "Yıldız gözlemi için Boyun ağrısı: gece fotoğrafı ve uzun gözlem deneyimi. Tam yeniden incelemede cevap türevi, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "scope": "Güncel checkpoint üzerinde 10 kelime ve 270 ipucunun tam bağımsız semantik yeniden incelemesi; yapısal validator veya oyuncu testi değildir."
+  },
+  "hesitations": [
+    {
+      "word": "Kuş göçü",
+      "hint": "Sığ göl / Sulak alan",
+      "reason": "Sığ göl belirli habitat, sulak alan üst sınıf; aynı ilişkinin farklı kavramları, otomatik tekrar değil."
+    },
+    {
+      "word": "Yıldız gözlemi",
+      "hint": "Ay / Ay ışığı",
+      "reason": "Ay gözlenen gök cismi, ay ışığı zayıf yıldız görünürlüğünü etkileyen koşul; ilişki yönü ayrı."
+    },
+    {
+      "word": "İlk yardım çantası",
+      "hint": "Termometre",
+      "reason": "Her standart çantada bulunmaz; taşınabilir sağlık ekipmanı olarak yeterli ilişki."
+    }
+  ]
+}

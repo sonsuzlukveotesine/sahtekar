@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "684218e891b53bb2cb30fcb8072c49a21daa1d81913c05eb7a2908f12a2488a2",
+    "batch_id": "c-659a9fdfcebf-easy-b0003",
+    "runtime": {
+      "word": "Kozalak",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Çam",
+          "Tohum",
+          "Orman",
+          "Kabuk",
+          "Dal",
+          "Düşmek",
+          "Sincap",
+          "Kahverengi",
+          "Toplamak"
+        ],
+        "medium": [
+          "Reçine",
+          "Pullar",
+          "Çam fıstığı",
+          "Kış süsü",
+          "Ateş başlatma",
+          "Ağaç tepesi",
+          "Kuru dal",
+          "Filiz",
+          "Sepet"
+        ],
+        "hard": [
+          "Eşeyli üreme",
+          "Kuş gagası",
+          "Rüzgârla yayılım",
+          "Kuş yemliği",
+          "Çam iğnesi",
+          "Odunsu doku",
+          "Açılan pullar",
+          "Avuçta batma",
+          "Ormancılık"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:55:11.747917+00:00",
+      "rationale": "Easy: Çam ağacının yaygın ve kolay tanınan ürünü. Hintability HIGH: ağaç, tohum, orman, doku, oyun ve mevsim çağrışımları. İpucu ilişkileri:\neasy/Çam: Üzerinde yetiştiği yaygın ağaç\neasy/Tohum: İçinde barındırdığı üreme birimi\neasy/Orman: Sıklıkla yerde görüldüğü ortam\neasy/Kabuk: Sert pullu dış yüzeyi\neasy/Dal: Ağaca bağlı bulunduğu bölüm\neasy/Düşmek: Olgunlaşınca yere inmesi\neasy/Sincap: Tohumunu yiyebilen hayvan\neasy/Kahverengi: Olgun örneğin yaygın rengi\neasy/Toplamak: Orman gezisinde yapılan eylem\nmedium/Reçine: Çam çevresindeki yapışkan salgı\nmedium/Pullar: Dış yüzeyinin parçaları\nmedium/Çam fıstığı: Bazı türlerdeki yenebilir tohum\nmedium/Kış süsü: Dekorasyonda kullanımı\nmedium/Ateş başlatma: Kuru örneğin tutuşturucu kullanımı\nmedium/Ağaç tepesi: Oluştuğu yüksek konum\nmedium/Kuru dal: Yerde beraber bulunabilen parça\nmedium/Filiz: Tohumundan çıkabilecek genç bitki\nmedium/Sepet: Toplananların taşındığı kap\nhard/Eşeyli üreme: Tohumlu bitkinin çoğalma süreci\nhard/Kuş gagası: Pullar arasından tohum çıkarabilir\nhard/Rüzgârla yayılım: Tohumun dağılma yolu\nhard/Kuş yemliği: Tohumları kuşlar için besin olabilir\nhard/Çam iğnesi: Aynı ağacın yaprağı\nhard/Odunsu doku: Sert yapısının malzemesi\nhard/Açılan pullar: Kurudukça biçim değişimi\nhard/Avuçta batma: Sert pullarına dokununca hissedilen pürüz\nhard/Ormancılık: Ağaç türlerini inceleme alanı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "35a16867bf16451113872d75e8a13cae660c1b2502246796487438ee4a7a2b92",
+    "batch_id": "c-659a9fdfcebf-easy-b0003",
+    "runtime": {
+      "word": "Sis",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Beyazlık",
+          "Görüş",
+          "Sabah",
+          "Yol",
+          "Nem",
+          "Far",
+          "Bulut",
+          "Dağ",
+          "Serinlik"
+        ],
+        "medium": [
+          "Cam buğusu",
+          "Vadi tabanı",
+          "Uçuş gecikmesi",
+          "Liman",
+          "Yavaş sürüş",
+          "Nem ölçer",
+          "Orman yolu",
+          "Şafak",
+          "Siluet"
+        ],
+        "hard": [
+          "Yoğuşma",
+          "Sıcaklık farkı",
+          "Güneş ışını",
+          "Deniz feneri",
+          "Damlacık",
+          "Gemi düdüğü",
+          "Yamaç",
+          "Rüzgârsızlık",
+          "Pilot"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:55:11.747917+00:00",
+      "rationale": "Easy: Görüşü kapatan yaygın hava olayı. Hintability HIGH: görünürlük, yol, sabah, nem, ışık ve deneyim bağları. İpucu ilişkileri:\neasy/Beyazlık: Görüşte oluşturduğu açık örtü\neasy/Görüş: Azalttığı duyusal mesafe\neasy/Sabah: Sık görüldüğü zaman\neasy/Yol: Sürüşü etkilediği ortam\neasy/Nem: Oluşumuyla ilişkili su buharı\neasy/Far: Görüş azalınca kullanılan araç ışığı\neasy/Bulut: Yere yakın benzer oluşum\neasy/Dağ: Yüksekte çevreyi sarabildiği yer\neasy/Serinlik: Sık eşlik eden hava hissi\nmedium/Cam buğusu: Yoğuşmanın tanıdık benzeri\nmedium/Vadi tabanı: Havanın tutulabildiği alçak yer\nmedium/Uçuş gecikmesi: Görüş düşüklüğünün ulaşım sonucu\nmedium/Liman: Seyri güçleştirdiği yer\nmedium/Yavaş sürüş: Azalan görüşte gereken davranış\nmedium/Nem ölçer: Oluşum koşulunu izleyen araç\nmedium/Orman yolu: Görüşün kısaldığı yürüyüş çevresi\nmedium/Şafak: Sık görülebildiği gün başlangıcı\nmedium/Siluet: İçinde belirsizleşen şekil\nhard/Yoğuşma: Havadan damlacık oluşumu\nhard/Sıcaklık farkı: Oluşumunu tetikleyen etken\nhard/Güneş ışını: Dağılınca yumuşayan aydınlık\nhard/Deniz feneri: Düşük görüşte yol gösteren yapı\nhard/Damlacık: Havada asılı duran küçük su birimi\nhard/Gemi düdüğü: Düşük görüşte uyarı sesi\nhard/Yamaç: Üzerinden geçerken örtü oluşabilen yer\nhard/Rüzgârsızlık: Dağılmasını geciktirebilen durum\nhard/Pilot: Görüş koşullarını izlemek zorunda olan kişi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4456b538453fe37157450f628773bf487325daae1a0e298ab3365a5ab6310c91",
+    "batch_id": "c-659a9fdfcebf-easy-b0003",
+    "runtime": {
+      "word": "Yaprak",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Yeşil",
+          "Dal",
+          "Sonbahar",
+          "Rüzgâr",
+          "Damla",
+          "Gölge",
+          "Toplamak",
+          "Orman"
+        ],
+        "medium": [
+          "Damar",
+          "Kırağı",
+          "Çıtırdama",
+          "Kompost",
+          "Klorofil",
+          "Çay",
+          "Tırtıl",
+          "Yağmur sesi",
+          "Bitki presi"
+        ],
+        "hard": [
+          "Fotosentez",
+          "Terleme",
+          "Sap",
+          "Mevsim döngüsü",
+          "Gözenek",
+          "Herbaryum",
+          "Işık emilimi",
+          "Toprak örtüsü",
+          "Taç"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:55:11.747917+00:00",
+      "rationale": "Easy: Ağaçların yaygın bilinen bölümü. Hintability HIGH: biçim, renk, mevsim, fotosentez, rüzgâr ve ses bağları. İpucu ilişkileri:\neasy/Ağaç: Üzerinde bulunduğu bitki\neasy/Yeşil: Yaygın canlı rengi\neasy/Dal: Bağlandığı ağaç kolu\neasy/Sonbahar: Döküldüğü mevsim\neasy/Rüzgâr: Havada savurabilen etki\neasy/Damla: Üzerinde birikebilen yağmur suyu\neasy/Gölge: Ağacı gölgeleyen yüzey\neasy/Toplamak: Yerdekini ele alma eylemi\neasy/Orman: Bol bulunduğu çevre\nmedium/Damar: Üzerindeki iletim çizgisi\nmedium/Kırağı: Soğukta yüzeyini kaplayabilir\nmedium/Çıtırdama: Kuruyunca ayakta çıkardığı ses\nmedium/Kompost: Çürüyerek katıldığı karışım\nmedium/Klorofil: Yeşil rengin pigmenti\nmedium/Çay: Bazı bitki türlerinin demlenen kısmı\nmedium/Tırtıl: Üzerinden beslenen canlı\nmedium/Yağmur sesi: Damlaların yüzeye vuruşu\nmedium/Bitki presi: Kurutulmuş örnek saklama yöntemi\nhard/Fotosentez: Işıktan besin üretme işlemi\nhard/Terleme: Bitkinin suyu buharlaştırması\nhard/Sap: Gövdeye bağlayan ince kısım\nhard/Mevsim döngüsü: Renk ve dökülme değişimi\nhard/Gözenek: Gaz alışverişindeki küçük açıklık\nhard/Herbaryum: Kurutulmuş bitki örnekleri koleksiyonu\nhard/Işık emilimi: Besin üretimini sağlayan enerji alımı\nhard/Toprak örtüsü: Dökülünce yerde oluşturduğu katman\nhard/Taç: Ağacın üstteki geniş kısmına katkısı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d864e2cbbf151dc48a99838a1cd7b1e316cc6eefecadc81681efc4ca8aad3528",
+    "batch_id": "c-659a9fdfcebf-easy-b0003",
+    "runtime": {
+      "word": "Dere",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Su",
+          "Akış",
+          "Taş",
+          "Köprü",
+          "Balık",
+          "Kıyı",
+          "Şırıltı",
+          "Orman",
+          "Ayak ıslatmak"
+        ],
+        "medium": [
+          "Yatak",
+          "Çakıl",
+          "Kaynak",
+          "Söğüt",
+          "Kurbağa",
+          "Set",
+          "Su değirmeni",
+          "Köprü altı",
+          "Olta"
+        ],
+        "hard": [
+          "Kıvrım",
+          "Taşkın",
+          "Erozyon",
+          "Yosun",
+          "Su samuru",
+          "Su böceği",
+          "Kum birikimi",
+          "Alabalık",
+          "Menfez"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:55:11.747917+00:00",
+      "rationale": "Easy: Küçük akan su yolu; medium b0002 Dere geçişi etkinliğinden farklı doğal oluşum. Hintability HIGH: akış, kıyı, canlı, yürüyüş, ses ve taş bağları. İpucu ilişkileri:\neasy/Su: Akan temel madde\neasy/Akış: Su yolundaki hareket\neasy/Taş: Yatağında bulunan nesne\neasy/Köprü: Üzerinden geçmeyi sağlayan yapı\neasy/Balık: İçinde yaşayabilen canlı\neasy/Kıyı: İki yanındaki kenar\neasy/Şırıltı: Akarken çıkardığı ses\neasy/Orman: İçinden geçebildiği doğal alan\neasy/Ayak ıslatmak: Sığ suda yapılan deneyim\nmedium/Yatak: Aktığı zemin\nmedium/Çakıl: Dipte biriken küçük taş\nmedium/Kaynak: Başlangıcındaki su çıkışı\nmedium/Söğüt: Kıyısında yetişebilen ağaç\nmedium/Kurbağa: Kıyı canlısı\nmedium/Set: Akışı yavaşlatan engel\nmedium/Su değirmeni: Akıştan güç alan eski yapı\nmedium/Köprü altı: Geçiş yapısının çevresi\nmedium/Olta: Bazılarında kullanılan balıkçılık aracı\nhard/Kıvrım: Yatağın yön değişimi\nhard/Taşkın: Yağmurla yatağın dolup aşması\nhard/Erozyon: Akışın zemini aşındırması\nhard/Yosun: Taşlarda büyüyen canlı\nhard/Su samuru: Akarsu çevresinde yaşayabilen memeli\nhard/Su böceği: Akan tatlı suda yaşayabilen küçük canlı\nhard/Kum birikimi: Akışın taşıyıp bıraktığı tortu\nhard/Alabalık: Bazı temiz akarsularda yaşayabilen balık\nhard/Menfez: Yol altındaki su geçidi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f1469723d40b58011255d631a97d0d792f987f3d2d975c140e2540e9927a2e89",
+    "batch_id": "c-659a9fdfcebf-easy-b0003",
+    "runtime": {
+      "word": "Çimen",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yeşil",
+          "Bahçe",
+          "Piknik",
+          "Biçmek",
+          "Ayak",
+          "Yağmur",
+          "Park",
+          "Toprak",
+          "Koku"
+        ],
+        "medium": [
+          "Çiğ",
+          "Çıplak ayak",
+          "Futbol",
+          "Çekirge",
+          "Filiz",
+          "Kök",
+          "Saman",
+          "Alerji",
+          "Yeşil alan"
+        ],
+        "hard": [
+          "Fotosentez",
+          "Otlatma",
+          "Sulama",
+          "Toprak tutma",
+          "Tohum serpme",
+          "Yağmur kokusu",
+          "Sabah serinliği",
+          "Papatya",
+          "Oyun alanı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:55:11.747917+00:00",
+      "rationale": "Easy: Yaygın yeşil örtü. Hintability HIGH: bahçe, piknik, koku, biçme, yağmur ve oyun bağları. İpucu ilişkileri:\neasy/Yeşil: Yaygın rengi\neasy/Bahçe: Yetiştiği yer\neasy/Piknik: Üzerine oturulan etkinlik\neasy/Biçmek: Bakım eylemi\neasy/Ayak: Üzerinde yürür\neasy/Yağmur: Büyümesini besleyen su\neasy/Park: Geniş örtü oluşturduğu yer\neasy/Toprak: Kök saldığı zemin\neasy/Koku: Biçildikten sonra duyulan his\nmedium/Çiğ: Sabah üstünde beliren damlalar\nmedium/Çıplak ayak: Üzerinde hissedilen deneyim\nmedium/Futbol: Saha zemini olarak kullanımı\nmedium/Çekirge: Otların arasında yaşayabilen sıçrayan böcek\nmedium/Filiz: Büyümenin genç evresi\nmedium/Kök: Zemine tutunan bölümü\nmedium/Saman: Biçilip kurutulmuş ot\nmedium/Alerji: Polenin yol açabileceği tepki\nmedium/Yeşil alan: Kentte bulunduğu açık yer\nhard/Fotosentez: Işıkla besin üretimi\nhard/Otlatma: Hayvanların yemesi\nhard/Sulama: Bakım için verilen su\nhard/Toprak tutma: Köklerin erozyonu azaltması\nhard/Tohum serpme: Yeni örtü oluşturma yolu\nhard/Yağmur kokusu: Islak zeminle ilişkili duyum\nhard/Sabah serinliği: Üzerinde hissedilen erken saat deneyimi\nhard/Papatya: Çimenli alanda yetişebilen kır çiçeği\nhard/Oyun alanı: Üzerinde koşulup oynanan yer"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e8dc31796720a7ce5b6527d83854e36de3811a4e46107053541571c60b29a33b",
+    "batch_id": "c-659a9fdfcebf-easy-b0003",
+    "runtime": {
+      "word": "Kelebek",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kanat",
+          "Renk",
+          "Çiçek",
+          "Uçmak",
+          "Tırtıl",
+          "Bahar",
+          "Bahçe",
+          "Nektar",
+          "Hafiflik"
+        ],
+        "medium": [
+          "Koza",
+          "Antencik",
+          "Polen",
+          "Göç",
+          "Kır çiçeği",
+          "Desen",
+          "Güneşlenme",
+          "İpek böceği",
+          "Kanat pulu"
+        ],
+        "hard": [
+          "Metamorfoz",
+          "Tırtıl yaprağı",
+          "Yumurta",
+          "Rüzgâr yönü",
+          "Taklit desen",
+          "Kuş gagası",
+          "Sabah ısısı",
+          "Kır gezisi",
+          "Doğa gözlemi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:55:11.747917+00:00",
+      "rationale": "Easy: Yaygın tanınan kanatlı canlı. Hintability HIGH: dönüşüm, çiçek, renk, uçuş, bahar ve yaşam döngüsü. İpucu ilişkileri:\neasy/Kanat: Uçmasını sağlayan bölüm\neasy/Renk: Desenlerinin belirgin niteliği\neasy/Çiçek: Beslenmek için konduğu bitki\neasy/Uçmak: Temel hareketi\neasy/Tırtıl: Yaşam döngüsündeki önceki evre\neasy/Bahar: Sık gözlendiği mevsim\neasy/Bahçe: Görülebildiği ortam\neasy/Nektar: Çiçeklerden aldığı besin\neasy/Hafiflik: Uçuşundaki görünüm\nmedium/Koza: Dönüşüm sürecindeki koruyucu yapı\nmedium/Antencik: Başındaki duyu organı\nmedium/Polen: Çiçekler arasında taşıyabildiği madde\nmedium/Göç: Bazı türlerin uzak hareketi\nmedium/Kır çiçeği: Beslendiği açık alan bitkisi\nmedium/Desen: Kanadındaki işaretler\nmedium/Güneşlenme: Kanatlarını ısıtma davranışı\nmedium/İpek böceği: Benzer dönüşüm geçiren başka canlı\nmedium/Kanat pulu: Renkli yüzeyini oluşturan küçük yapı\nhard/Metamorfoz: Yaşam evreleri arasındaki dönüşüm\nhard/Tırtıl yaprağı: Önceki evresinin besini\nhard/Yumurta: Dişinin bitki üzerine bıraktığı yaşam başlangıcı\nhard/Rüzgâr yönü: Uçuşunu etkileyen çevre etmeni\nhard/Taklit desen: Bazı türlerin korunma görünümü\nhard/Kuş gagası: Karşılaştığı avcı tehdidi\nhard/Sabah ısısı: Uçuş öncesi bedeni ısıtma gereği\nhard/Kır gezisi: İnsanların onu gözlemlediği etkinlik\nhard/Doğa gözlemi: Türünü izleme faaliyeti"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3d10f3074eb358127354a702b54485f96a1473fb654497a67e62770167038d95",
+    "batch_id": "c-659a9fdfcebf-easy-b0003",
+    "runtime": {
+      "word": "Termos",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Sıcak çay",
+          "Kapak",
+          "Kamp",
+          "Çanta",
+          "Kahve",
+          "Isı",
+          "Mola",
+          "Şişe",
+          "Kış"
+        ],
+        "medium": [
+          "Çelik",
+          "Vakum",
+          "Buhar",
+          "Dökme",
+          "Piknik",
+          "Conta",
+          "Yürüyüş",
+          "Soğuk su",
+          "Sızdırmazlık"
+        ],
+        "hard": [
+          "Çift duvar",
+          "Çorba",
+          "Sıcaklık farkı",
+          "Dar boğaz",
+          "Dağ yolu",
+          "Bebek maması",
+          "Kupa",
+          "Buz parçası",
+          "Uzun yol"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:55:11.747917+00:00",
+      "rationale": "Easy: Kamp ve yürüyüşte sık kullanılan ısı koruyan kap. Hintability HIGH: içecek, sıcaklık, çanta, kapak, mola ve kış bağları. İpucu ilişkileri:\neasy/Sıcak çay: İçine konan yaygın içecek\neasy/Kapak: Ağzını kapatan parça\neasy/Kamp: Yanına alındığı etkinlik\neasy/Çanta: Taşındığı eşya\neasy/Kahve: İçinde taşınan içecek\neasy/Isı: Korumaya çalıştığı özellik\neasy/Mola: Açılıp içildiği zaman\neasy/Şişe: Benzer kap biçimi\neasy/Kış: Sıcak içeceğin arandığı mevsim\nmedium/Çelik: Yaygın gövde malzemesi\nmedium/Vakum: Yalıtımda kullanılan boşluk\nmedium/Buhar: Sıcak içecekten çıkan gaz\nmedium/Dökme: İçeceği bardağa aktarma\nmedium/Piknik: Taşındığı dışarı etkinliği\nmedium/Conta: Kapağında sızıntıyı önleyen parça\nmedium/Yürüyüş: Taşınabildiği etkinlik\nmedium/Soğuk su: Serin tutulabilen içerik\nmedium/Sızdırmazlık: Çantada dökülmeyi önleme\nhard/Çift duvar: Isı geçişini azaltan yapı\nhard/Çorba: Sıcak tutulup taşınabilen farklı içerik\nhard/Sıcaklık farkı: Dış ortamdan içeriği ayırma nedeni\nhard/Dar boğaz: Isı kaybını azaltabilen kap ağzı biçimi\nhard/Dağ yolu: Yanına alınabildiği rota\nhard/Bebek maması: Sıcak tutulan suyla yolculukta hazırlanabilir\nhard/Kupa: İçeriğin aktarıldığı kap\nhard/Buz parçası: Soğuğu korumak için konabilir\nhard/Uzun yol: Taşınmasının pratik olduğu durum"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "06b3ff29a7126751d5cb14fb84c26e5799906cf379b57ce7d6be8d603e743da2",
+    "batch_id": "c-659a9fdfcebf-easy-b0003",
+    "runtime": {
+      "word": "Yağmurluk",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Bulut",
+          "Kapüşon",
+          "Islanmak",
+          "Ceket",
+          "Yürüyüş",
+          "Damla",
+          "Fermuar",
+          "Rüzgâr",
+          "Çanta"
+        ],
+        "medium": [
+          "Su geçirmez kumaş",
+          "Cep",
+          "Kamp",
+          "Çamur",
+          "Hava tahmini",
+          "Bisiklet",
+          "Dikiş bandı",
+          "Şemsiye",
+          "Katlanmak"
+        ],
+        "hard": [
+          "Nefes alan kumaş",
+          "Sağanak",
+          "Rüzgârlı yağış",
+          "Ani hava değişimi",
+          "Rüzgâr kesmek",
+          "Kurutma askısı",
+          "Dış katman",
+          "Hafif paket",
+          "Bilek lastiği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:55:11.747917+00:00",
+      "rationale": "Easy: Yağışta giyilen tanınır giysi. Hintability HIGH: korunma, kapüşon, yürüyüş, kumaş, ıslaklık ve hava bağları. İpucu ilişkileri:\neasy/Bulut: Giyilmesini gerektiren yağışın habercisi\neasy/Kapüşon: Başı örten bölümü\neasy/Islanmak: Önlemeyi amaçladığı durum\neasy/Ceket: Giysi türü\neasy/Yürüyüş: Dışarıda kullanıldığı etkinlik\neasy/Damla: Üzerine düşen su\neasy/Fermuar: Önünü kapatan parça\neasy/Rüzgâr: Hava koşulu olarak eşlik edebilir\neasy/Çanta: Katlanıp taşınabildiği yer\nmedium/Su geçirmez kumaş: Koruyucu malzeme\nmedium/Cep: Eşyayı saklayan bölüm\nmedium/Kamp: Hava değişiminde işe yaradığı etkinlik\nmedium/Çamur: Yağışta karşılaşılan zemin\nmedium/Hava tahmini: Yanına alma kararını etkiler\nmedium/Bisiklet: Sürüşte kullanılan giysi\nmedium/Dikiş bandı: Su sızmasını önleyen parça\nmedium/Şemsiye: Aynı hava koşulunda kullanılan farklı araç\nmedium/Katlanmak: Taşınmasını kolaylaştıran özellik\nhard/Nefes alan kumaş: Terlemeyi azaltan malzeme\nhard/Sağanak: Özellikle ihtiyaç duyulan yağış\nhard/Rüzgârlı yağış: Korunmayı gerektiren hava\nhard/Ani hava değişimi: Açık havada çantadan çıkarılıp giyilme nedeni\nhard/Rüzgâr kesmek: Bazı modellerin ek işlevi\nhard/Kurutma askısı: Kullanım sonrası asıldığı yer\nhard/Dış katman: Katmanlı giyimdeki konumu\nhard/Hafif paket: Sırt çantasında taşınan biçimi\nhard/Bilek lastiği: Suyun kol içine girmesini azaltan parça"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0d2c20fe1fd07b4aabbae34f686f637b59efc474d3ccc84a90bb3f6d9c713f37",
+    "batch_id": "c-659a9fdfcebf-easy-b0003",
+    "runtime": {
+      "word": "Kütük",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Odun",
+          "Kesmek",
+          "Gövde",
+          "Ateş",
+          "Balta",
+          "Orman",
+          "Oturmak",
+          "Halka"
+        ],
+        "medium": [
+          "Testere",
+          "Kabuk",
+          "Yosun",
+          "Çürümek",
+          "Odun yığını",
+          "Mantar",
+          "Sincap",
+          "Kamp ateşi",
+          "Yaş sayımı"
+        ],
+        "hard": [
+          "Kömürleşme",
+          "Böcek yuvası",
+          "Toprak besini",
+          "Nemli kesit",
+          "Ağaç işçiliği",
+          "Yıllık büyüme",
+          "Ağaçkakan",
+          "Talaş",
+          "Yarma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:55:11.747917+00:00",
+      "rationale": "Easy: Kesilmiş ağaç gövdesi, kamp çevresinde tanınır. Hintability HIGH: odun, halka, ateş, oturma, ağaç ve kesim bağları. İpucu ilişkileri:\neasy/Ağaç: Geldiği bitki\neasy/Odun: Malzemesi\neasy/Kesmek: Oluşmasına yol açan eylem\neasy/Gövde: Ağacın ana kısmı\neasy/Ateş: Yakılabildiği yer\neasy/Balta: Parçalamada kullanılan araç\neasy/Orman: Bulunabildiği çevre\neasy/Oturmak: Kamp alanında kullanım\neasy/Halka: Kesitinde görülen çizgi\nmedium/Testere: Kesim aracı\nmedium/Kabuk: Dışındaki katman\nmedium/Yosun: Nemli yüzeyde büyüyebilir\nmedium/Çürümek: Zamanla geçirdiği süreç\nmedium/Odun yığını: Birikmiş biçimi\nmedium/Mantar: Üzerinde büyüyebilen canlı\nmedium/Sincap: Üzerinde koşabilen orman canlısı\nmedium/Kamp ateşi: Yakacak olarak kullanımı\nmedium/Yaş sayımı: Kesit halkalarından yapılabilir\nhard/Kömürleşme: Yanarken geçirdiği dönüşüm\nhard/Böcek yuvası: Oyuklarında barınak oluşabilir\nhard/Toprak besini: Çürürken doğaya katılan madde\nhard/Nemli kesit: Yeni kesilmiş ağacın yüzeyi\nhard/Ağaç işçiliği: Malzeme olarak kullanıldığı alan\nhard/Yıllık büyüme: Kesit çizgilerinin temsil ettiği süreç\nhard/Ağaçkakan: Ölü ağaç gövdesindeki böcekleri arayabilen kuş\nhard/Talaş: Kesilip işlendiğinde ortaya çıkan küçük parçalar\nhard/Yarma: Yakacak için küçültme eylemi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "19f54aecfcf1278f602879009cd18918a604a4626685d1f239eebc5855fed07e",
+    "batch_id": "c-659a9fdfcebf-easy-b0003",
+    "runtime": {
+      "word": "Gölge",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Güneş",
+          "Ağaç",
+          "Serinlik",
+          "Işık",
+          "Karanlık",
+          "Duvar",
+          "Şapka",
+          "Öğle",
+          "Dinlenmek"
+        ],
+        "medium": [
+          "Siluet",
+          "Uzamak",
+          "Yer değiştirme",
+          "Ağaç altı",
+          "Çadır tentesi",
+          "Güneş saati",
+          "Perde",
+          "Bulut geçişi",
+          "Fotoğraf"
+        ],
+        "hard": [
+          "Açı",
+          "Gün batımı",
+          "Ay ışığı",
+          "Serin toprak",
+          "Yaprak deseni",
+          "Fener ışığı",
+          "Çocuk oyunu",
+          "Hacivat",
+          "Sokak lambası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0003 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:55:11.747917+00:00",
+      "rationale": "Easy: Işığı kesen nesnenin oluşturduğu karanlık alan. Hintability HIGH: güneş, serinlik, ağaç, siluet, yön ve zaman bağları. İpucu ilişkileri:\neasy/Güneş: Oluşmasını sağlayan ışık\neasy/Ağaç: Altında serin yer oluşturur\neasy/Serinlik: Yazın verdiği his\neasy/Işık: Engellenen kaynak\neasy/Karanlık: Aydınlığın azaldığı durum\neasy/Duvar: Önüne düştüğü yüzey\neasy/Şapka: Yüz için oluşturan nesne\neasy/Öğle: Boyunun değiştiği gün zamanı\neasy/Dinlenmek: Sıcakta altında yapılan eylem\nmedium/Siluet: Biçim olarak görülen şekil\nmedium/Uzamak: Akşama doğru biçim değişimi\nmedium/Yer değiştirme: Güneş açısıyla konum değişimi\nmedium/Ağaç altı: Serin bir bekleme yeri\nmedium/Çadır tentesi: Kamp alanında oluşturan örtü\nmedium/Güneş saati: Konumundan zamanı gösteren araç\nmedium/Perde: İçeri giren ışığı kesen eşya\nmedium/Bulut geçişi: Kısa süreli kararma nedeni\nmedium/Fotoğraf: Işık düzeninde yararlanılan etki\nhard/Açı: Boyunu belirleyen geometrik etken\nhard/Gün batımı: Uzadığı gün sonu\nhard/Ay ışığı: Geceleri de nesnelerin arkasında oluşabilen aydınlık kaynağı\nhard/Serin toprak: Örtülü yerdeki zemin hissi\nhard/Yaprak deseni: Ağaç altındaki ışık kesilince zeminde görülebilen biçim\nhard/Fener ışığı: Gece de oluşabileceği aydınlatma\nhard/Çocuk oyunu: Duvardaki şekillerle oynanır\nhard/Hacivat: Karagöz ile birlikte perdeye yansıtılan gölge oyunu kişisi\nhard/Sokak lambası: Gece nesnelerin arkasında karanlık şekiller oluşturabilen ışık"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "c52cee2afa04bdcac91b465d35f5332f494c381174974a32ddd0406a25b4afe5",
+    "batch_id": "c-659a9fdfcebf-medium-b0003",
+    "runtime": {
+      "word": "Fırtına",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Rüzgâr",
+          "Yağmur",
+          "Gök gürültüsü",
+          "Şimşek",
+          "Kara bulut",
+          "Şemsiye",
+          "Sallanan ağaç",
+          "Islanmak",
+          "Deniz"
+        ],
+        "medium": [
+          "Dalga",
+          "Elektrik kesintisi",
+          "Çatı",
+          "Uyarı",
+          "Sığınak",
+          "Savrulmak",
+          "Dolu",
+          "Kapanan yollar",
+          "Hava durumu"
+        ],
+        "hard": [
+          "Açık deniz",
+          "Kırık dal",
+          "Liman",
+          "Ufuk çizgisi",
+          "Cam titreşimi",
+          "Alçak basınç",
+          "Köpük",
+          "Yelken",
+          "Toprak kokusu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0003 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:34:32.161791+00:00",
+      "rationale": "Kelime zorluğu: Şiddetli hava olayı bilinir; belirtileri ve sonuçlarıyla konuşma orta çaba ister. Hintability: HIGH: hava, deniz, güvenlik ve sonuç ilişkileri. İpucu ilişkileri:\neasy/Rüzgâr: doğrudan hava belirtisi ve yakın deneyim\neasy/Yağmur: doğrudan hava belirtisi ve yakın deneyim\neasy/Gök gürültüsü: doğrudan hava belirtisi ve yakın deneyim\neasy/Şimşek: doğrudan hava belirtisi ve yakın deneyim\neasy/Kara bulut: doğrudan hava belirtisi ve yakın deneyim\neasy/Şemsiye: doğrudan hava belirtisi ve yakın deneyim\neasy/Sallanan ağaç: doğrudan hava belirtisi ve yakın deneyim\neasy/Islanmak: doğrudan hava belirtisi ve yakın deneyim\neasy/Deniz: doğrudan hava belirtisi ve yakın deneyim\nmedium/Dalga: şiddetli havanın etkisi veya korunma\nmedium/Elektrik kesintisi: şiddetli havanın etkisi veya korunma\nmedium/Çatı: şiddetli havanın etkisi veya korunma\nmedium/Uyarı: şiddetli havanın etkisi veya korunma\nmedium/Sığınak: şiddetli havanın etkisi veya korunma\nmedium/Savrulmak: şiddetli havanın etkisi veya korunma\nmedium/Dolu: şiddetli havanın etkisi veya korunma\nmedium/Kapanan yollar: Şiddetli havanın ulaşımı durdurabilen somut sonucu\nmedium/Hava durumu: şiddetli havanın etkisi veya korunma\nhard/Açık deniz: deniz, basınç ve olay sonrası dolaylı bağ\nhard/Kırık dal: deniz, basınç ve olay sonrası dolaylı bağ\nhard/Liman: deniz, basınç ve olay sonrası dolaylı bağ\nhard/Ufuk çizgisi: deniz, basınç ve olay sonrası dolaylı bağ\nhard/Cam titreşimi: deniz, basınç ve olay sonrası dolaylı bağ\nhard/Alçak basınç: deniz, basınç ve olay sonrası dolaylı bağ\nhard/Köpük: deniz, basınç ve olay sonrası dolaylı bağ\nhard/Yelken: deniz, basınç ve olay sonrası dolaylı bağ\nhard/Toprak kokusu: deniz, basınç ve olay sonrası dolaylı bağ"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "dac4caff77b99c731c3fa99676f4c5ed7da43ebe464d2d47ad0cb89d1b864c33",
+    "batch_id": "c-659a9fdfcebf-medium-b0003",
+    "runtime": {
+      "word": "Ayaz",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Soğuk",
+          "Sabah",
+          "Gece",
+          "Don",
+          "Üşümek",
+          "Kış",
+          "Buz",
+          "Nefes buharı",
+          "Eldiven"
+        ],
+        "medium": [
+          "Kırağı",
+          "Açık gökyüzü",
+          "Sessizlik",
+          "Termos",
+          "Çadır fermuarı",
+          "Kuru hava",
+          "Yanak",
+          "Kalın mont",
+          "Kamp ateşi"
+        ],
+        "hard": [
+          "Camdaki desen",
+          "Tarladaki zarar",
+          "Gün doğumu",
+          "Yün çorap",
+          "Su matarası",
+          "Rüzgârsız gece",
+          "Beyaz çatı",
+          "Çatlayan dudak",
+          "Boru donması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0003 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:34:32.161791+00:00",
+      "rationale": "Kelime zorluğu: Kuru ve keskin soğuk bilinir; kamp ve hava çağrışımlarını bulmak orta çaba ister. Hintability: HIGH: gece, beden, don, tarım ve kamp. İpucu ilişkileri:\neasy/Soğuk: bedende hissedilen temel soğuk\neasy/Sabah: bedende hissedilen temel soğuk\neasy/Gece: bedende hissedilen temel soğuk\neasy/Don: bedende hissedilen temel soğuk\neasy/Üşümek: bedende hissedilen temel soğuk\neasy/Kış: bedende hissedilen temel soğuk\neasy/Buz: bedende hissedilen temel soğuk\neasy/Nefes buharı: bedende hissedilen temel soğuk\neasy/Eldiven: bedende hissedilen temel soğuk\nmedium/Kırağı: soğuk sabah ve kamp deneyimi\nmedium/Açık gökyüzü: soğuk sabah ve kamp deneyimi\nmedium/Sessizlik: soğuk sabah ve kamp deneyimi\nmedium/Termos: soğuk sabah ve kamp deneyimi\nmedium/Çadır fermuarı: soğuk sabah ve kamp deneyimi\nmedium/Kuru hava: soğuk sabah ve kamp deneyimi\nmedium/Yanak: soğuk sabah ve kamp deneyimi\nmedium/Kalın mont: Keskin soğukta bedeni koruyan giysi\nmedium/Kamp ateşi: soğuk sabah ve kamp deneyimi\nhard/Camdaki desen: don, tarım ve uzun gece etkisi\nhard/Tarladaki zarar: don, tarım ve uzun gece etkisi\nhard/Gün doğumu: don, tarım ve uzun gece etkisi\nhard/Yün çorap: don, tarım ve uzun gece etkisi\nhard/Su matarası: don, tarım ve uzun gece etkisi\nhard/Rüzgârsız gece: don, tarım ve uzun gece etkisi\nhard/Beyaz çatı: don, tarım ve uzun gece etkisi\nhard/Çatlayan dudak: don, tarım ve uzun gece etkisi\nhard/Boru donması: Uzun süren keskin soğuğun su tesisatındaki etkisi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "175f89b837ff998feb0e06c5f4fb1f1008d57ed611ef39cdb3c1d13e15eb79fd",
+    "batch_id": "c-659a9fdfcebf-medium-b0003",
+    "runtime": {
+      "word": "Kuş göçü",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sürü",
+          "Kanat",
+          "Gökyüzü",
+          "Sonbahar",
+          "İlkbahar",
+          "Leylek",
+          "Uçuş",
+          "Yuva",
+          "Mevsim"
+        ],
+        "medium": [
+          "V düzeni",
+          "Sıcak iklim",
+          "Uzun yol",
+          "Konaklama",
+          "Sulak alan",
+          "Pusula",
+          "Rota",
+          "Halka",
+          "Turna"
+        ],
+        "hard": [
+          "Manyetik alan",
+          "Enerji birikimi",
+          "Kıtalar",
+          "Kıyı hattı",
+          "Gözlem dürbünü",
+          "Rüzgâr akımı",
+          "Besin arayışı",
+          "Gün uzunluğu",
+          "Sığ göl"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0003 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:34:32.161791+00:00",
+      "rationale": "Kelime zorluğu: Bilinir doğal hareketin zaman, yön ve neden ilişkileri medium çaba ister. Hintability: HIGH: rota, sürü, mevsim ve beslenme. İpucu ilişkileri:\neasy/Sürü: uçan sürünün görünür özelliği\neasy/Kanat: uçan sürünün görünür özelliği\neasy/Gökyüzü: uçan sürünün görünür özelliği\neasy/Sonbahar: uçan sürünün görünür özelliği\neasy/İlkbahar: uçan sürünün görünür özelliği\neasy/Leylek: uçan sürünün görünür özelliği\neasy/Uçuş: uçan sürünün görünür özelliği\neasy/Yuva: uçan sürünün görünür özelliği\neasy/Mevsim: uçan sürünün görünür özelliği\nmedium/V düzeni: mevsimsel rota ve gözlem\nmedium/Sıcak iklim: mevsimsel rota ve gözlem\nmedium/Uzun yol: mevsimsel rota ve gözlem\nmedium/Konaklama: mevsimsel rota ve gözlem\nmedium/Sulak alan: mevsimsel rota ve gözlem\nmedium/Pusula: mevsimsel rota ve gözlem\nmedium/Rota: mevsimsel rota ve gözlem\nmedium/Halka: mevsimsel rota ve gözlem\nmedium/Turna: mevsimsel rota ve gözlem\nhard/Manyetik alan: yön bulma, enerji ve uzun yol ekolojisi\nhard/Enerji birikimi: yön bulma, enerji ve uzun yol ekolojisi\nhard/Kıtalar: yön bulma, enerji ve uzun yol ekolojisi\nhard/Kıyı hattı: yön bulma, enerji ve uzun yol ekolojisi\nhard/Gözlem dürbünü: yön bulma, enerji ve uzun yol ekolojisi\nhard/Rüzgâr akımı: yön bulma, enerji ve uzun yol ekolojisi\nhard/Besin arayışı: yön bulma, enerji ve uzun yol ekolojisi\nhard/Gün uzunluğu: yön bulma, enerji ve uzun yol ekolojisi\nhard/Sığ göl: Göç sırasında kuşların konup beslendiği doğal mola alanı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9f604e0b8f7e77952cdc9e8e174d6be51ba655b41057daf95887366c37ed4e0f",
+    "batch_id": "c-659a9fdfcebf-medium-b0003",
+    "runtime": {
+      "word": "Sulak alan",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Su",
+          "Sazlık",
+          "Kurbağa",
+          "Kuş",
+          "Çamur",
+          "Kamış",
+          "Göl",
+          "Sivrisinek",
+          "Kıyı"
+        ],
+        "medium": [
+          "Nilüfer",
+          "Balık",
+          "Tahta yürüyüş yolu",
+          "Turna",
+          "Su seviyesi",
+          "Koruma",
+          "Gözlem kulesi",
+          "Sığlık",
+          "Yosun"
+        ],
+        "hard": [
+          "Göç molası",
+          "Turba",
+          "Filtreleme",
+          "Saz hasadı",
+          "Taşkın",
+          "Kıyı seti",
+          "Böcek larvası",
+          "Kuru mevsim",
+          "Biyoçeşitlilik"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0003 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:34:32.161791+00:00",
+      "rationale": "Kelime zorluğu: Su ve karanın kesişimindeki yaşam alanı bilinir; ekolojik bağlar medium çaba ister. Hintability: HIGH: bitki, kuş, su, koruma ve mevsim. İpucu ilişkileri:\neasy/Su: suya bağlı canlı veya yüzey\neasy/Sazlık: suya bağlı canlı veya yüzey\neasy/Kurbağa: suya bağlı canlı veya yüzey\neasy/Kuş: suya bağlı canlı veya yüzey\neasy/Çamur: suya bağlı canlı veya yüzey\neasy/Kamış: suya bağlı canlı veya yüzey\neasy/Göl: suya bağlı canlı veya yüzey\neasy/Sivrisinek: suya bağlı canlı veya yüzey\neasy/Kıyı: suya bağlı canlı veya yüzey\nmedium/Nilüfer: sığ su ekolojisi ve gözlemi\nmedium/Balık: sığ su ekolojisi ve gözlemi\nmedium/Tahta yürüyüş yolu: sığ su ekolojisi ve gözlemi\nmedium/Turna: sığ su ekolojisi ve gözlemi\nmedium/Su seviyesi: sığ su ekolojisi ve gözlemi\nmedium/Koruma: sığ su ekolojisi ve gözlemi\nmedium/Gözlem kulesi: sığ su ekolojisi ve gözlemi\nmedium/Sığlık: sığ su ekolojisi ve gözlemi\nmedium/Yosun: sığ su ekolojisi ve gözlemi\nhard/Göç molası: koruma, mevsim ve ekolojik işlev\nhard/Turba: koruma, mevsim ve ekolojik işlev\nhard/Filtreleme: koruma, mevsim ve ekolojik işlev\nhard/Saz hasadı: koruma, mevsim ve ekolojik işlev\nhard/Taşkın: koruma, mevsim ve ekolojik işlev\nhard/Kıyı seti: koruma, mevsim ve ekolojik işlev\nhard/Böcek larvası: koruma, mevsim ve ekolojik işlev\nhard/Kuru mevsim: koruma, mevsim ve ekolojik işlev\nhard/Biyoçeşitlilik: koruma, mevsim ve ekolojik işlev"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a3144475c86e80c4b6938ab0d138c51e6f4301f6273c8db3707532349890f8c5",
+    "batch_id": "c-659a9fdfcebf-medium-b0003",
+    "runtime": {
+      "word": "Yaban keçisi",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Boynuz",
+          "Dağ",
+          "Kayalık",
+          "Sürü",
+          "Ot",
+          "Tırmanmak",
+          "Toynak",
+          "Yavru",
+          "Doğa"
+        ],
+        "medium": [
+          "Sarp yamaç",
+          "Dürbün",
+          "Avcı",
+          "Mağara ağzı",
+          "Otlak",
+          "Kaya çıkıntısı",
+          "İz",
+          "Sıçrama",
+          "Koruma alanı"
+        ],
+        "hard": [
+          "Dik uçurum",
+          "Kış otlağı",
+          "Boynuz tokuşturma",
+          "Kaya gölgesi",
+          "Tuz taşı",
+          "Sessiz gözlem",
+          "Yırtıcı",
+          "Dağ sırtı",
+          "Sabah otlaması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0003 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:34:32.161791+00:00",
+      "rationale": "Kelime zorluğu: Tanıdık dağ hayvanının özel yaşamı ve davranışı medium çaba ister. Hintability: HIGH: kayalık, sürü, otlama, boynuz ve iz. İpucu ilişkileri:\neasy/Boynuz: dağ hayvanının görünür özelliği\neasy/Dağ: dağ hayvanının görünür özelliği\neasy/Kayalık: dağ hayvanının görünür özelliği\neasy/Sürü: dağ hayvanının görünür özelliği\neasy/Ot: dağ hayvanının görünür özelliği\neasy/Tırmanmak: dağ hayvanının görünür özelliği\neasy/Toynak: dağ hayvanının görünür özelliği\neasy/Yavru: dağ hayvanının görünür özelliği\neasy/Doğa: dağ hayvanının görünür özelliği\nmedium/Sarp yamaç: kayalık yaşamı ve gözlemi\nmedium/Dürbün: kayalık yaşamı ve gözlemi\nmedium/Avcı: kayalık yaşamı ve gözlemi\nmedium/Mağara ağzı: kayalık yaşamı ve gözlemi\nmedium/Otlak: kayalık yaşamı ve gözlemi\nmedium/Kaya çıkıntısı: kayalık yaşamı ve gözlemi\nmedium/İz: kayalık yaşamı ve gözlemi\nmedium/Sıçrama: kayalık yaşamı ve gözlemi\nmedium/Koruma alanı: kayalık yaşamı ve gözlemi\nhard/Dik uçurum: otlama, tehlike ve mevsimsel davranış\nhard/Kış otlağı: otlama, tehlike ve mevsimsel davranış\nhard/Boynuz tokuşturma: otlama, tehlike ve mevsimsel davranış\nhard/Kaya gölgesi: otlama, tehlike ve mevsimsel davranış\nhard/Tuz taşı: otlama, tehlike ve mevsimsel davranış\nhard/Sessiz gözlem: otlama, tehlike ve mevsimsel davranış\nhard/Yırtıcı: otlama, tehlike ve mevsimsel davranış\nhard/Dağ sırtı: otlama, tehlike ve mevsimsel davranış\nhard/Sabah otlaması: otlama, tehlike ve mevsimsel davranış"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "028a859ecf9b09b316cfc97553a68331d9bd912d316d550cda0072bc659cc85d",
+    "batch_id": "c-659a9fdfcebf-medium-b0003",
+    "runtime": {
+      "word": "Bitki örtüsü",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Çimen",
+          "Orman",
+          "Çalı",
+          "Yaprak",
+          "Toprak",
+          "Yeşil",
+          "Çiçek",
+          "Çayır"
+        ],
+        "medium": [
+          "İklim",
+          "Yağış",
+          "Kök",
+          "Gölge",
+          "Mera",
+          "Kuraklık",
+          "Yükseklik",
+          "Çöl",
+          "Kuş yuvası"
+        ],
+        "hard": [
+          "Erozyon",
+          "Uydu görüntüsü",
+          "Yangın sonrası",
+          "Mikroiklim",
+          "Biyoçeşitlilik",
+          "Mevsim değişimi",
+          "Nem tutma",
+          "Tohum yayılımı",
+          "Yamaç yönü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0003 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:34:32.161791+00:00",
+      "rationale": "Kelime zorluğu: Çevreyi kaplayan bitki topluluğu bilinir; coğrafya ve mevsim bağları medium. Hintability: HIGH: orman, çayır, iklim, su ve toprak. İpucu ilişkileri:\neasy/Ağaç: görünür bitki ve çevre öğesi\neasy/Çimen: görünür bitki ve çevre öğesi\neasy/Orman: görünür bitki ve çevre öğesi\neasy/Çalı: görünür bitki ve çevre öğesi\neasy/Yaprak: görünür bitki ve çevre öğesi\neasy/Toprak: görünür bitki ve çevre öğesi\neasy/Yeşil: görünür bitki ve çevre öğesi\neasy/Çiçek: görünür bitki ve çevre öğesi\neasy/Çayır: görünür bitki ve çevre öğesi\nmedium/İklim: büyümeyi etkileyen koşul veya yaşam alanı\nmedium/Yağış: büyümeyi etkileyen koşul veya yaşam alanı\nmedium/Kök: büyümeyi etkileyen koşul veya yaşam alanı\nmedium/Gölge: büyümeyi etkileyen koşul veya yaşam alanı\nmedium/Mera: büyümeyi etkileyen koşul veya yaşam alanı\nmedium/Kuraklık: büyümeyi etkileyen koşul veya yaşam alanı\nmedium/Yükseklik: büyümeyi etkileyen koşul veya yaşam alanı\nmedium/Çöl: büyümeyi etkileyen koşul veya yaşam alanı\nmedium/Kuş yuvası: büyümeyi etkileyen koşul veya yaşam alanı\nhard/Erozyon: toprak, iklim ve ekolojik süreç\nhard/Uydu görüntüsü: toprak, iklim ve ekolojik süreç\nhard/Yangın sonrası: toprak, iklim ve ekolojik süreç\nhard/Mikroiklim: toprak, iklim ve ekolojik süreç\nhard/Biyoçeşitlilik: toprak, iklim ve ekolojik süreç\nhard/Mevsim değişimi: toprak, iklim ve ekolojik süreç\nhard/Nem tutma: toprak, iklim ve ekolojik süreç\nhard/Tohum yayılımı: Bitkilerin çevreye çoğalma yoluyla dağılması\nhard/Yamaç yönü: toprak, iklim ve ekolojik süreç"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8de2561d831065c0a2cff5e9abbbc59e64e2d0b66ab7a5608eea00c03615880f",
+    "batch_id": "c-659a9fdfcebf-medium-b0003",
+    "runtime": {
+      "word": "İlk yardım çantası",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Bandaj",
+          "Yara",
+          "Sargı bezi",
+          "Makas",
+          "Yara bandı",
+          "Acil durum",
+          "Sağlık",
+          "Kamp",
+          "Çanta"
+        ],
+        "medium": [
+          "Gazlı bez",
+          "Antiseptik",
+          "Yanık",
+          "Termometre",
+          "Eldiven",
+          "Cımbız",
+          "Acil numara",
+          "Sırt çantası",
+          "Kontrol listesi"
+        ],
+        "hard": [
+          "Su toplaması",
+          "Üçgen bez",
+          "Alerji",
+          "Soğuk kompres",
+          "Steril paket",
+          "Kene",
+          "Nabız",
+          "Isı battaniyesi",
+          "Tarih kontrolü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0003 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:34:32.161791+00:00",
+      "rationale": "Kelime zorluğu: Kamp güvenlik donanımı bilinir; içerik ve kullanım bağları medium. Hintability: HIGH: yara, malzeme, yolculuk, önlem ve yardım. İpucu ilişkileri:\neasy/Bandaj: temel bakım malzemesi veya kullanım durumu\neasy/Yara: temel bakım malzemesi veya kullanım durumu\neasy/Sargı bezi: temel bakım malzemesi veya kullanım durumu\neasy/Makas: temel bakım malzemesi veya kullanım durumu\neasy/Yara bandı: temel bakım malzemesi veya kullanım durumu\neasy/Acil durum: temel bakım malzemesi veya kullanım durumu\neasy/Sağlık: temel bakım malzemesi veya kullanım durumu\neasy/Kamp: temel bakım malzemesi veya kullanım durumu\neasy/Çanta: temel bakım malzemesi veya kullanım durumu\nmedium/Gazlı bez: çanta içeriği ve hazırlık\nmedium/Antiseptik: çanta içeriği ve hazırlık\nmedium/Yanık: çanta içeriği ve hazırlık\nmedium/Termometre: Sağlık durumunu ölçmek için çantada bulunabilen araç\nmedium/Eldiven: çanta içeriği ve hazırlık\nmedium/Cımbız: çanta içeriği ve hazırlık\nmedium/Acil numara: çanta içeriği ve hazırlık\nmedium/Sırt çantası: çanta içeriği ve hazırlık\nmedium/Kontrol listesi: çanta içeriği ve hazırlık\nhard/Su toplaması: doğadaki risk ve özel müdahale\nhard/Üçgen bez: doğadaki risk ve özel müdahale\nhard/Alerji: doğadaki risk ve özel müdahale\nhard/Soğuk kompres: doğadaki risk ve özel müdahale\nhard/Steril paket: doğadaki risk ve özel müdahale\nhard/Kene: doğadaki risk ve özel müdahale\nhard/Nabız: doğadaki risk ve özel müdahale\nhard/Isı battaniyesi: doğadaki risk ve özel müdahale\nhard/Tarih kontrolü: doğadaki risk ve özel müdahale"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6a850c4d946ff462c1e0854bac7eed752c87d8ddda474627eaceb2313a9f64d4",
+    "batch_id": "c-659a9fdfcebf-medium-b0003",
+    "runtime": {
+      "word": "Dağ geçidi",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Dağ",
+          "Yol",
+          "Zirve",
+          "Yamaç",
+          "Vadiler",
+          "Tırmanış",
+          "Kar",
+          "Harita",
+          "Rota"
+        ],
+        "medium": [
+          "Eyer biçimi",
+          "Rüzgâr",
+          "İrtifa",
+          "Sis",
+          "Viraj",
+          "Kervan",
+          "Sınır",
+          "Tünel",
+          "Yol kapanması"
+        ],
+        "hard": [
+          "Su bölümü",
+          "Eğim çizgisi",
+          "Nöbet noktası",
+          "Yol tabelası",
+          "Kış lastiği",
+          "Dağ sırtı",
+          "Sığınma kulübesi",
+          "Çığ riski",
+          "Rakım ölçer"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0003 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:34:32.161791+00:00",
+      "rationale": "Kelime zorluğu: Dağlar arasındaki yol bilinir; arazi, hava ve ulaşım bağları medium. Hintability: HIGH: rota, eğim, ulaşım, kar ve tarih. İpucu ilişkileri:\neasy/Dağ: dağ yolunun görünür özelliği\neasy/Yol: dağ yolunun görünür özelliği\neasy/Zirve: dağ yolunun görünür özelliği\neasy/Yamaç: dağ yolunun görünür özelliği\neasy/Vadiler: dağ yolunun görünür özelliği\neasy/Tırmanış: dağ yolunun görünür özelliği\neasy/Kar: dağ yolunun görünür özelliği\neasy/Harita: dağ yolunun görünür özelliği\neasy/Rota: dağ yolunun görünür özelliği\nmedium/Eyer biçimi: hava, irtifa ve ulaşım\nmedium/Rüzgâr: hava, irtifa ve ulaşım\nmedium/İrtifa: hava, irtifa ve ulaşım\nmedium/Sis: hava, irtifa ve ulaşım\nmedium/Viraj: hava, irtifa ve ulaşım\nmedium/Kervan: hava, irtifa ve ulaşım\nmedium/Sınır: hava, irtifa ve ulaşım\nmedium/Tünel: hava, irtifa ve ulaşım\nmedium/Yol kapanması: hava, irtifa ve ulaşım\nhard/Su bölümü: coğrafya, tarih ve yol güvenliği\nhard/Eğim çizgisi: coğrafya, tarih ve yol güvenliği\nhard/Nöbet noktası: coğrafya, tarih ve yol güvenliği\nhard/Yol tabelası: coğrafya, tarih ve yol güvenliği\nhard/Kış lastiği: coğrafya, tarih ve yol güvenliği\nhard/Dağ sırtı: coğrafya, tarih ve yol güvenliği\nhard/Sığınma kulübesi: coğrafya, tarih ve yol güvenliği\nhard/Çığ riski: Karlı yüksek geçişlerdeki özgül tehlike\nhard/Rakım ölçer: coğrafya, tarih ve yol güvenliği"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2b0090b962ddad8415ff5247518a8878b19746b73215bac0abc443c360ee00d7",
+    "batch_id": "c-659a9fdfcebf-medium-b0003",
+    "runtime": {
+      "word": "Kıyı şeridi",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Deniz",
+          "Kum",
+          "Dalga",
+          "Plaj",
+          "İskele",
+          "Yürüyüş",
+          "Martı",
+          "Liman",
+          "Kayalık"
+        ],
+        "medium": [
+          "Gelgit",
+          "Falez",
+          "Koy",
+          "Balıkçı",
+          "Deniz kabuğu",
+          "Kıyı yolu",
+          "Erozyon",
+          "Ufuk",
+          "Kum tepesi"
+        ],
+        "hard": [
+          "Yüksek su çizgisi",
+          "Akıntı",
+          "Tuz serpintisi",
+          "Dalgakıran",
+          "Yengeç izi",
+          "Kumul bitkisi",
+          "Balıkçı barınağı",
+          "Fener ışığı",
+          "Kumsal temizliği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0003 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:34:32.161791+00:00",
+      "rationale": "Kelime zorluğu: Kara ile suyun uzun sınırı bilinir; yer şekli ve kullanım ilişkileri medium. Hintability: HIGH: dalga, kum, canlı, yerleşim ve değişim. İpucu ilişkileri:\neasy/Deniz: kara ve su sınırındaki görünür öğe\neasy/Kum: kara ve su sınırındaki görünür öğe\neasy/Dalga: kara ve su sınırındaki görünür öğe\neasy/Plaj: kara ve su sınırındaki görünür öğe\neasy/İskele: kara ve su sınırındaki görünür öğe\neasy/Yürüyüş: kara ve su sınırındaki görünür öğe\neasy/Martı: kara ve su sınırındaki görünür öğe\neasy/Liman: kara ve su sınırındaki görünür öğe\neasy/Kayalık: kara ve su sınırındaki görünür öğe\nmedium/Gelgit: kıyı biçimi veya kullanım\nmedium/Falez: kıyı biçimi veya kullanım\nmedium/Koy: kıyı biçimi veya kullanım\nmedium/Balıkçı: kıyı biçimi veya kullanım\nmedium/Deniz kabuğu: kıyı biçimi veya kullanım\nmedium/Kıyı yolu: kıyı biçimi veya kullanım\nmedium/Erozyon: kıyı biçimi veya kullanım\nmedium/Ufuk: kıyı biçimi veya kullanım\nmedium/Kum tepesi: kıyı biçimi veya kullanım\nhard/Yüksek su çizgisi: akıntı, koruma ve kıyı canlısı\nhard/Akıntı: akıntı, koruma ve kıyı canlısı\nhard/Tuz serpintisi: akıntı, koruma ve kıyı canlısı\nhard/Dalgakıran: akıntı, koruma ve kıyı canlısı\nhard/Yengeç izi: akıntı, koruma ve kıyı canlısı\nhard/Kumul bitkisi: akıntı, koruma ve kıyı canlısı\nhard/Balıkçı barınağı: akıntı, koruma ve kıyı canlısı\nhard/Fener ışığı: akıntı, koruma ve kıyı canlısı\nhard/Kumsal temizliği: akıntı, koruma ve kıyı canlısı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e625aafcc4c977803385e21ffeb9701e4ddb617566cd7fc94de8871c97a5ba62",
+    "batch_id": "c-659a9fdfcebf-medium-b0003",
+    "runtime": {
+      "word": "Yıldız gözlemi",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Gece",
+          "Gökyüzü",
+          "Teleskop",
+          "Karanlık",
+          "Takımyıldız",
+          "Kamp",
+          "Ay",
+          "Dürbün",
+          "Parıltı"
+        ],
+        "medium": [
+          "Işık kirliliği",
+          "Açık hava",
+          "Kutup Yıldızı",
+          "Gökyüzü haritası",
+          "Meteor",
+          "Ufuk",
+          "Bulutsuzluk",
+          "Göz alışması",
+          "Termos"
+        ],
+        "hard": [
+          "Kırmızı ışık",
+          "Pozlama",
+          "Samanyolu",
+          "Ay ışığı",
+          "Şehirden uzaklık",
+          "Uydu geçişi",
+          "Çiy",
+          "Gecenin yarısı",
+          "Boyun ağrısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0003 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:34:32.161791+00:00",
+      "rationale": "Kelime zorluğu: Gece göğünü izleme bilinir; araç, koşul ve deneyim bağları medium. Hintability: HIGH: gece, ışık, gökyüzü, kamp ve harita. İpucu ilişkileri:\neasy/Gece: gece göğünü izleme aracı veya koşulu\neasy/Gökyüzü: gece göğünü izleme aracı veya koşulu\neasy/Teleskop: gece göğünü izleme aracı veya koşulu\neasy/Karanlık: gece göğünü izleme aracı veya koşulu\neasy/Takımyıldız: gece göğünü izleme aracı veya koşulu\neasy/Kamp: gece göğünü izleme aracı veya koşulu\neasy/Ay: gece göğünü izleme aracı veya koşulu\neasy/Dürbün: gece göğünü izleme aracı veya koşulu\neasy/Parıltı: gece göğünü izleme aracı veya koşulu\nmedium/Işık kirliliği: görüş, yön ve gök olayı\nmedium/Açık hava: görüş, yön ve gök olayı\nmedium/Kutup Yıldızı: görüş, yön ve gök olayı\nmedium/Gökyüzü haritası: görüş, yön ve gök olayı\nmedium/Meteor: görüş, yön ve gök olayı\nmedium/Ufuk: görüş, yön ve gök olayı\nmedium/Bulutsuzluk: görüş, yön ve gök olayı\nmedium/Göz alışması: görüş, yön ve gök olayı\nmedium/Termos: görüş, yön ve gök olayı\nhard/Kırmızı ışık: gece fotoğrafı ve uzun gözlem deneyimi\nhard/Pozlama: gece fotoğrafı ve uzun gözlem deneyimi\nhard/Samanyolu: gece fotoğrafı ve uzun gözlem deneyimi\nhard/Ay ışığı: Gece göğündeki sönük cisimlerin görünürlüğünü azaltan doğal ışık\nhard/Şehirden uzaklık: gece fotoğrafı ve uzun gözlem deneyimi\nhard/Uydu geçişi: gece fotoğrafı ve uzun gözlem deneyimi\nhard/Çiy: gece fotoğrafı ve uzun gözlem deneyimi\nhard/Gecenin yarısı: gece fotoğrafı ve uzun gözlem deneyimi\nhard/Boyun ağrısı: gece fotoğrafı ve uzun gözlem deneyimi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

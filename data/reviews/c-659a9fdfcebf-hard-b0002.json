@@ -1,0 +1,1773 @@
+{
+  "batch_id": "c-659a9fdfcebf-hard-b0002",
+  "checkpoint_sha256": "f026f8ee0a5e88f8e7687c0319ef0cafbb1ba103c783f71da857360ea67d057c",
+  "reviewer": "native-quality-agent-hard-b0002-rereview",
+  "decision": "PASS",
+  "records": [
+    {
+      "record_id": "12a5d1910f0c978d789edab7828c82caa1a9faedeabf536c96894b746cfea26f",
+      "record_sha256": "a827fccd35a9196fc7d0b138f0ce77e49b1ee23a66e0a0aa129f0364702e74eb",
+      "decision": "PASS",
+      "word": "Kuraklık",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Genel kültürde tanınan doğa olayı; su, tarım ve canlı etkilerini yaratıcı biçimde konuşturmak hard için makul, hintability HIGH."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yağmursuzluk",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Yağmursuzluk arasında açıklanabilir ilişki; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çatlak toprak",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Çatlak toprak arasında nemini yitiren zeminin görünümü; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Boş baraj",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Boş baraj arasında su birikiminin azalması; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Solmuş ot",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Solmuş ot arasında bitkinin su eksikliğine tepkisi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sarı tarla",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Sarı tarla arasında ürünün su sıkıntısıyla renk değiştirmesi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Azalan dere",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Azalan dere arasında akışın yağış eksikliğinde düşmesi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Susuz hayvan",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Susuz hayvan arasında canlıların içme suyu bulma güçlüğü; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıcak rüzgâr",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Sıcak rüzgâr arasında buharlaşmayı artıran hava; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Toz",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Toz arasında nemini yitirmiş zeminden kalkar; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ürün kaybı",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Ürün kaybı arasında tarımın uzun susuz dönemden etkilenmesi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuyu",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Kuyu arasında çekilen yeraltı suyunun arandığı yer; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gölet",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Gölet arasında seviyesi düşen küçük su kaynağı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sulama",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Sulama arasında çiftçinin eksik yağışı telafi etmesi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yangın riski",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Yangın riski arasında kuru bitki örtüsü daha kolay tutuşur; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Göç",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Göç arasında geçim kaybı yer değiştirmeye yol açabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fidan",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Fidan arasında su yetersizliğine duyarlı genç bitki; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Akarsu yatağı",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Akarsu yatağı arasında akış azalınca açıkta kalabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tasarruf",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Tasarruf arasında su kullanımı kısıtlanır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Toprak nemi",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Toprak nemi arasında su eksikliğini gösteren ölçüm; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yağmur duası",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Yağmur duası arasında yağış beklentisine yönelik kültürel davranış; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tarım sigortası",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Tarım sigortası arasında ürün zararına karşı ekonomik önlem; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çoban",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Çoban arasında ot ve su bulmakta zorlanabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yağmur ölçer",
+          "decision": "PASS",
+          "reason": "Yağış miktarını kaydederek uzun yağış eksikliğini görünür kılan araç; meteoroloji alanından farklı somut ölçüm çağrışımı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su kotası",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Su kotası arasında kıt kaynak için kullanım sınırı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tanker",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Tanker arasında su dağıtımında kullanılabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Meteoroloji",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Meteoroloji arasında uzun yağış eksikliğini izler; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Buharlaşma",
+          "decision": "PASS",
+          "reason": "Kuraklık ile Buharlaşma arasında sıcak dönemde su kaybını artırır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "b5650c2d2092eefa86c055fbf62d29f93419bc37dd8fe371a03bcd236d0496cf",
+      "record_sha256": "8fc953a0533d87ca45142ba689c92212cac37f1097f396e810cd060861785b16",
+      "decision": "PASS",
+      "word": "Çölleşme",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Uzun dönemli toprak bozulması, kuraklıktan farklı; doğa kategorisi ve hard kavramsallığı uygun, hintability HIGH."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kum",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Kum arasında açıklanabilir ilişki; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kuraklık",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Kuraklık arasında uzun süren su eksikliği süreci hızlandırır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Erozyon",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Erozyon arasında üst toprağın aşınması; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Verimsiz tarla",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Verimsiz tarla arasında üretim gücü azalan alan; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çıplak yamaç",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Çıplak yamaç arasında bitki örtüsü kaybı görünümü; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Rüzgâr arasında korunmasız toprağı taşır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Göç",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Göç arasında geçim kaybının insan sonucu; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Susuz otlak",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Susuz otlak arasında hayvanların ot bulmakta zorlandığı alan; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ağaç kaybı",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Ağaç kaybı arasında kök ve gölge desteğinin azalması; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Aşırı otlatma",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Aşırı otlatma arasında bitki örtüsünü tüketen baskı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toprak tuzu",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Toprak tuzu arasında yanlış sulama sonucu birikerek verimi azaltır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toz fırtınası",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Toz fırtınası arasında gevşek toprağın havaya kalkması; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fidan dikimi",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Fidan dikimi arasında bozulmuş alanı onarma eylemi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Damla sulama",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Damla sulama arasında suyu verimli kullanma yöntemi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yağış azalması",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Yağış azalması arasında uzun dönemli iklim baskısı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Köy boşalması",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Köy boşalması arasında geçim zorluğunun yerleşim sonucu; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Meralar",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Meralar arasında bozulma riski taşıyan otlaklar; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toprak verimi",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Toprak verimi arasında sürecin azalttığı üretim özelliği; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rüzgâr perdesi",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Rüzgâr perdesi arasında toprak taşınmasını azaltan ağaç sırası; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bitki örtüsü",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Bitki örtüsü arasında toprağı tutan bitkilerin bütünü; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yanlış sulama",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Yanlış sulama arasında tuzlanmaya yol açabilen insan etkisi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tarım politikası",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Tarım politikası arasında arazi kullanımını yönlendirir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İklim krizi",
+          "decision": "PASS",
+          "reason": "Çölleşme ile İklim krizi arasında uzun vadeli çevresel baskıyla ilişkilidir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uydu haritası",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Uydu haritası arasında arazi örtüsü değişimi izlenebilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Arazi restorasyonu",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Arazi restorasyonu arasında bozulmuş alanı iyileştirme çalışması; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bozkır",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Bozkır arasında hassas kurak ekosistem örneği; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su havzası",
+          "decision": "PASS",
+          "reason": "Çölleşme ile Su havzası arasında korunması gereken ortak kaynak alanı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "1bac95180a87d28206759c2f171893038c5cfd1ae277acb26d064435ef1fafb8",
+      "record_sha256": "bde50178b4b4ab3ec45c92a257c654ce5e4e40bc89f9d1533411416a3de1ce19",
+      "decision": "PASS",
+      "word": "Kamuflaj",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Av-avcı, çevre ve renk bağları doğa kapsamına girer; çoklu bağlamı dolaylı konuşturma hard için makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Gizlenme",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Gizlenme arasında açıklanabilir ilişki; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Haki",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Haki arasında arazide kullanılan renk; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Desen",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Desen arasında yüzeyi arka plana uydurur; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Asker",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Asker arasında giyimde kullanan kişi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yaprak",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Yaprak arasında doğal örtü olabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Avcı",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Avcı arasında görünmemek için yararlanabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Renk",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Renk arasında çevreyle uyum unsuru; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Orman",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Orman arasında uygulanan doğal ortam; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çevreye uyum",
+          "decision": "PASS",
+          "reason": "Görsel olarak çevrede kaybolmaya yarayan renk/desen uyumu; görünmezlik iddiası içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bukalemun",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Bukalemun arasında renk uyumuyla bilinen canlı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çalı",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Çalı arasında arkasında saklanılır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Üniforma",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Üniforma arasında desenli giyim biçimi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Av",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Av arasında yaklaşırken fark edilmemek istenir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çamur",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Çamur arasında yüzeye sürülerek renk değiştirilebilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gölge",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Gölge arasında vücudun seçilmesini azaltır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Benek",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Benek arasında hayvan postundaki desen türü; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dal",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Dal arasında vücudu örtmek için kullanılabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuş gözlemi",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Kuş gözlemi arasında ürkek hayvanı fark edilmeden izleme etkinliği; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kar örtüsü",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Kar örtüsü arasında beyaz çevreye uygun renk gerekir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zürafa deseni",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Zürafa deseni arasında hayvanın görsel örüntü örneği; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fotoğrafçı",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Fotoğrafçı arasında yaban hayatını fark edilmeden izleyebilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hareketsizlik",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Hareketsizlik arasında görsel fark edilmeyi azaltır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sessiz bekleyiş",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Sessiz bekleyiş arasında saklı kalma davranışı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Böcek kanadı",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Böcek kanadı arasında çevreye benzeyen türlerde örnek; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tuzak",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Tuzak arasında gizli kalma av hazırlığında kullanılabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yırtıcı",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Yırtıcı arasında avını fark edilmeden izleyebilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ağaç kabuğu",
+          "decision": "PASS",
+          "reason": "Kamuflaj ile Ağaç kabuğu arasında desen ve renk için doğal model; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "f19f0c418e2f55aad85ce6580f6c67645b7506e9b2a8bf80f0068c455ee78c0d",
+      "record_sha256": "df406214a03c5921c360a1a179f500e163cc73bfe007c055919c50038735fedc",
+      "decision": "PASS",
+      "word": "Hayatta kalma",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kamp/doğa bağlamında su, yön ve barınma kararlarını kapsar; genel kültürce bilinir, ipucu çeşitliliği yüksek."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Su arasında açıklanabilir ilişki; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Barınak",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Barınak arasında dış koşullardan korunma yeri; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ateş",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Ateş arasında isı ve pişirme kaynağı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yiyecek",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Yiyecek arasında enerji gereksinimi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yardım",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Yardım arasında tehlikeden çıkmak için istenir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tehlike",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Tehlike arasında beceri gerektiren durum; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Soğuk",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Soğuk arasında korunulması gereken hava etkisi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bıçak",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Bıçak arasında açık havada çok amaçlı araç; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Harita arasında yol bulmayı destekler; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İlk yardım",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile İlk yardım arasında yaralanmaya ilk müdahale; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pusula",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Pusula arasında yön bulma aracı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sinyal",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Sinyal arasında bulunmak için gönderilen işaret; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yara",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Yara arasında müdahale gerektiren beden durumu; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fırtına",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Fırtına arasında barınma kararını zorlaştırır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Düğüm",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Düğüm arasında i̇p ve barınak kurma becerisi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıcaklık",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Sıcaklık arasında vücut ve hava takibi gerekir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Enerji",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Enerji arasında çabanın sınırlı kaynağı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rota",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Rota arasında güvenli çıkış için plan; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su arıtma",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Su arıtma arasında i̇çilebilir kaynak hazırlama becerisi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yenilebilir bitki",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Yenilebilir bitki arasında güvenli besin bulma bilgisi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Acil çanta",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Acil çanta arasında gerekli malzemeleri önceden toplar; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hipotermi",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Hipotermi arasında soğukta ciddi beden riski; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Panik",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Panik arasında karar vermeyi zorlaştırır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Grup dayanışması",
+          "decision": "PASS",
+          "reason": "Açık havada zor koşullarda görev paylaşımı ve karşılıklı destek yaşama şansını artırır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "SOS",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile SOS arasında uluslararası yardım çağrısı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Islak odun",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Islak odun arasında ateş yakmayı zorlaştıran koşul; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Doğa bilgisi",
+          "decision": "PASS",
+          "reason": "Hayatta kalma ile Doğa bilgisi arasında arazi koşullarını doğru yorumlama; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "f1cfdf62b5b335d10b8528bd99f895b5724b8aff400bbd0e45497babacfe881d",
+      "record_sha256": "aa8178f9874b09b4d5a69bf4e4387b10a7f97918c302cddca05d19f45a6ed775",
+      "decision": "PASS",
+      "word": "Arama kurtarma",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Dağ ve orman afetlerinde somut ekipli faaliyet; genel kültürce bilinir ve dolaylı koordinasyon ipuçlarıyla hard makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kayıp kişi",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Kayıp kişi arasında açıklanabilir ilişki; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ekip",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Ekip arasında birlikte çalışan grup; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Helikopter",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Helikopter arasında ulaşılması zor bölgeye hava aracı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Köpek",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Köpek arasında kokuyla kişiyi bulmaya yardım eder; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yardım",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Yardım arasında temel amaç; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Afet",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Afet arasında çalışmayı gerektiren olay; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Telsiz",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Telsiz arasında ekip içi iletişim aracı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sedye",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Sedye arasında yaralıyı taşıma aracı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Acil durum",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Acil durum arasında hızlı müdahale bağlamı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İhbar",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile İhbar arasında görevi başlatan bildirim; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koordinat",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Koordinat arasında konumu belirten bilgi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Harita arasında alan taramasını planlatır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dağ",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Dağ arasında zorlu açık hava çalışma alanı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Enkaz",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Enkaz arasında göçükte tarama alanı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Düdük",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Düdük arasında konum bildirme sesi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fener",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Fener arasında karanlıkta tarama aracı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gönüllü",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Gönüllü arasında sahada destek veren kişi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Termal kamera",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Termal kamera arasında isı izini uzaktan tespit eder; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "AKUT",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile AKUT arasında türkiye’de tanınan gönüllü müdahale kuruluşu; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Drone",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Drone arasında havadan alan tarayabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Battaniye",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Battaniye arasında bulunan kişiyi sıcak tutabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Toplanma noktası",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Toplanma noktası arasında ekiplerin buluşma yeri; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Canlı tespiti",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Canlı tespiti arasında göçükte insan bulma işi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İp inişi",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile İp inişi arasında sarp yerde erişim yöntemi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İlk 72 saat",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile İlk 72 saat arasında afet sonrasında kritik zaman ifadesi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sinyal fişeği",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Sinyal fişeği arasında uzaktan konum bildirir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nöbet",
+          "decision": "PASS",
+          "reason": "Arama kurtarma ile Nöbet arasında uzun operasyonda görev sırası; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "1a8ea8e5d8c21b3c1aa09e49eaa693c26913081e3ee967508a3bf776f96dd107",
+      "record_sha256": "24617661f6e72e206f5ed52c4caa02790e5dc2db2063a214694c029549c0fe5d",
+      "decision": "PASS",
+      "word": "Rakım",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Doğa yürüyüşü ve dağ ölçüsü; hava, fizyoloji, harita bağlarını dolaylı anlatma hard için makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yükseklik",
+          "decision": "PASS",
+          "reason": "Rakım ile Yükseklik arasında açıklanabilir ilişki; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Deniz seviyesi",
+          "decision": "PASS",
+          "reason": "Rakım ile Deniz seviyesi arasında ölçünün başlangıç noktası; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dağ",
+          "decision": "PASS",
+          "reason": "Rakım ile Dağ arasında yüksek arazi örneği; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Zirve",
+          "decision": "PASS",
+          "reason": "Rakım ile Zirve arasında en yüksek nokta; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Metre",
+          "decision": "PASS",
+          "reason": "Rakım ile Metre arasında ölçü birimi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Rakım ile Harita arasında değeri üzerinde gösterilebilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tepe",
+          "decision": "PASS",
+          "reason": "Rakım ile Tepe arasında yükselti biçimi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yokuş",
+          "decision": "PASS",
+          "reason": "Rakım ile Yokuş arasında çıkıldıkça değer artar; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Vadi",
+          "decision": "PASS",
+          "reason": "Rakım ile Vadi arasında daha alçak arazi örneği; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İnce hava",
+          "decision": "PASS",
+          "reason": "Rakım ile İnce hava arasında yüksekte havanın seyrekleşmesi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nefes",
+          "decision": "PASS",
+          "reason": "Rakım ile Nefes arasında yüksekte daha zorlaşabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tabela",
+          "decision": "PASS",
+          "reason": "Rakım ile Tabela arasında dağ yolunda değer yazabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "GPS",
+          "decision": "PASS",
+          "reason": "Rakım ile GPS arasında konuma bağlı değeri gösterebilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uçak",
+          "decision": "PASS",
+          "reason": "Rakım ile Uçak arasında uçuş yüksekliğiyle ilişkilidir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıcaklık",
+          "decision": "PASS",
+          "reason": "Rakım ile Sıcaklık arasında yükseğe çıkınca düşme eğilimindedir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bulut",
+          "decision": "PASS",
+          "reason": "Rakım ile Bulut arasında yüksek yerde yakından görülebilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tırmanış",
+          "decision": "PASS",
+          "reason": "Rakım ile Tırmanış arasında çıkış boyunca değişir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Basınç",
+          "decision": "PASS",
+          "reason": "Rakım ile Basınç arasında yükseğe çıkınca azalır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Oksijen",
+          "decision": "PASS",
+          "reason": "Rakım ile Oksijen arasında yüksekte kısmi basıncı düşer; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Barometre",
+          "decision": "PASS",
+          "reason": "Rakım ile Barometre arasında hava basıncından yükseklik hesaplanabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dağ evi",
+          "decision": "PASS",
+          "reason": "Rakım ile Dağ evi arasında yüksek konumdaki barınma yeri; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Orman sınırı",
+          "decision": "PASS",
+          "reason": "Rakım ile Orman sınırı arasında yükseğe bağlı bitki örtüsü çizgisi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kaynama noktası",
+          "decision": "PASS",
+          "reason": "Yüksekte hava basıncı düşer ve suyun kaynama sıcaklığı değişir; açıklanabilir dolaylı bilimsel bağ."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kalp atışı",
+          "decision": "PASS",
+          "reason": "Rakım ile Kalp atışı arasında yükseğe uyumda hızlanabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kar çizgisi",
+          "decision": "PASS",
+          "reason": "Rakım ile Kar çizgisi arasında yükseğe bağlı kalıcı örtü sınırı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulak tıkanması",
+          "decision": "PASS",
+          "reason": "Rakım ile Kulak tıkanması arasında basınç değişiminde hissedilebilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yayla",
+          "decision": "PASS",
+          "reason": "Rakım ile Yayla arasında yüksek arazi yaşam alanı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "93cf66b84d7038bbb349e97b8f99c844b06d0b96f07dfca590e6da606a62d608",
+      "record_sha256": "5876841096616fc085151e347090fedbd24b5bdfed04cbe30a323209621d958a",
+      "decision": "PASS",
+      "word": "Kutup gecesi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yüksek enlem doğal ışık olayı; genel kültürde tanınır, gündelik deneyim dışı, hintability MEDIUM."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Karanlık",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Karanlık arasında açıklanabilir ilişki; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kış",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Kış arasında gerçekleştiği mevsim; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kuzey",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Kuzey arasında kuzey enlemlerindeki gözlem yönü; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Güneşsiz gün",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Güneşsiz gün arasında güneşin ufkun üstüne çıkmaması; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Soğuk",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Soğuk arasında sık görülen iklim koşulu; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alaska",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Alaska arasında görülebildiği bölge; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Aurora",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Aurora arasında karanlık gökte belirgin görülebilen olay; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Norveç",
+          "decision": "PASS",
+          "reason": "Kuzey kesimleri kutup dairesi içinde olan ülke; olayı deneyimleyen ayrı coğrafi örnek."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Fener",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Fener arasında işık eksikliğinde kullanılan araç; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yüksek enlem",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Yüksek enlem arasında görüldüğü coğrafi kuşak; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Aylarca",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Aylarca arasında bazı yerlerde süresinin uzunluğu; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yazın tersi",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Yazın tersi arasında uzun aydınlık dönemin karşıtı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kar örtüsü",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Kar örtüsü arasında kış manzarasına eşlik edebilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yapay ışık",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Yapay ışık arasında gün ışığı eksikliğini telafi eder; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uyku düzeni",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Uyku düzeni arasında işık azlığı etkileyebilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Takvim",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Takvim arasında günler geçse de güneş görünmeyebilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Alacakaranlık",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Alacakaranlık arasında bazı enlemlerde gün ortasındaki loş geçiş; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Finlandiya",
+          "decision": "PASS",
+          "reason": "Kuzey kesimleri kutup dairesi içinde olan ülke; Norveç ve Alaska ile farklı yer, otomatik tekrar değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eksen eğikliği",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Eksen eğikliği arasında olayın astronomik nedeni; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ufuk altında",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Ufuk altında arasında güneşin konumu; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kış gündönümü",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Kış gündönümü arasında dönemin merkezindeki takvim olayı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Biyolojik saat",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Biyolojik saat arasında uzun karanlıkla zorlanabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Svalbard",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Svalbard arasında olayla bilinen yer; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "D vitamini",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile D vitamini arasında güneş eksikliğinde önem kazanır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mevsimsel depresyon",
+          "decision": "PASS",
+          "reason": "Uzun karanlık dönemde ışık azlığıyla ilişkili ruh hâli etkisi; dolaylı ama açıklanabilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zaman algısı",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Zaman algısı arasında gün ışığı olmadan değişebilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Işık terapisi",
+          "decision": "PASS",
+          "reason": "Kutup gecesi ile Işık terapisi arasında uzun karanlığa karşı uygulama; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "3a2206077f01cbcf2f93e53be01c417304ef926c4929ee91e06899902a3dc167",
+      "record_sha256": "609742ac34ee3fc57534ef268239c51e4f513b31e7dbc0979faca8264d9cd1a0",
+      "decision": "PASS",
+      "word": "Ekinoks",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Mevsim/gün süresi doğa olayı; tanınır genel kültür kavramı, dolaylı bilimsel ve kültürel bağlar harda uygun."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Gece gündüz",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Gece gündüz arasında açıklanabilir ilişki; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eşitlik",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Eşitlik arasında temel zaman ilişkisi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mart",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Mart arasında i̇lk gerçekleşme ayı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eylül",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Eylül arasında i̇kinci gerçekleşme ayı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Güneş",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Güneş arasında dünya’ya göre konumu belirleyici; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İlkbahar",
+          "decision": "PASS",
+          "reason": "Ekinoks ile İlkbahar arasında bir yarımkürede başlayan mevsim; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sonbahar",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Sonbahar arasında öteki mevsim geçişi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takvim",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Takvim arasında yılda iki kez işaretlenir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mevsim",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Mevsim arasında dönüm noktasıdır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dünya ekseni",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Dünya ekseni arasında işık dağılımıyla ilişkili duruş; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ekvator",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Ekvator arasında güneş ışığının dik açıyla ulaştığı kuşak; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "12 saat",
+          "decision": "PASS",
+          "reason": "Ekinoks ile 12 saat arasında gündüz ve gece süresine yakın değer; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gün doğumu",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Gün doğumu arasında işığın doğu yönüyle ilişki; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gölge",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Gölge arasında güneş açısının izi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yarımküre",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Yarımküre arasında mevsimler zıt yönde değişir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Doğu",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Doğu arasında güneşin doğduğu ana yön; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Batı",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Batı arasında güneşin battığı ana yön; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saat",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Saat arasında gündüz uzunluğu izlenir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yörünge",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Yörünge arasında dünya’nın Güneş çevresindeki konumu; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kuzey yarımküre",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Kuzey yarımküre arasında mevsim değişiminin bir tarafı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güney yarımküre",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Güney yarımküre arasında zıt mevsim değişiminin tarafı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nevruz",
+          "decision": "PASS",
+          "reason": "21 Mart çevresindeki ekinoksla ilişkili kültürel bahar kutlaması; özgül tarih bağı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dik ışınlar",
+          "decision": "PASS",
+          "reason": "Ekinoks günlerinde Güneş ışınları Ekvator çevresine dik gelir; fiziksel ilişki açık."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Göçmen kuşlar",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Göçmen kuşlar arasında mevsim değişimindeki hareket; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gündönümü",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Gündönümü arasında yılın farklı ışık dönüm olayı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güneş saati",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Güneş saati arasında gölgeden zaman izlemenin aracı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kutuplar",
+          "decision": "PASS",
+          "reason": "Ekinoks ile Kutuplar arasında güneşin uzun aydınlık/karanlık dönem sınırı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "f2951fc830fe84fd04701275c679875b7df57ca85f7515904cb4390322a4f430",
+      "record_sha256": "f5d5f3a780df4ef42af93ecdc23ff3e65376a69b174e14abd1e302793c9d0540",
+      "decision": "PASS",
+      "word": "Orman yangını",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Doğa kategorisi doğrudan; neden, müdahale ve ekolojik sonuçları üzerinden yaratıcı anlatım hard için makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Duman",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Duman arasında açıklanabilir ilişki; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alev",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Alev arasında yanmanın sıcak görünümü; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çam ağacı",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Çam ağacı arasında tehlikeye açık bitki örneği; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İtfaiye",
+          "decision": "PASS",
+          "reason": "Orman yangını ile İtfaiye arasında müdahale ekibi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıcaklık",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Sıcaklık arasında yayılımı etkileyen hava koşulu; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kül",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Kül arasında yanma sonrası kalan madde; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Rüzgâr arasında alevi hızla taşıyabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tahliye",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Tahliye arasında i̇nsanların güvenlik için ayrılması; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Su arasında söndürmede kullanılır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuru dal",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Kuru dal arasında kolay tutuşan yakıt; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Helikopter",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Helikopter arasında havadan su bırakabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hortum",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Hortum arasında su püskürtme aracı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kıvılcım",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Kıvılcım arasında başlatabilecek küçük ateş parçası; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yol kapatma",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Yol kapatma arasında tehlikeli bölgeye girişi önler; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hayvanlar",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Hayvanlar arasında yaşam alanı kaybından etkilenir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Siren",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Siren arasında acil uyarı sesi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ateş yasağı",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Ateş yasağı arasında önleme kuralı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Su tankeri",
+          "decision": "PASS",
+          "reason": "Söndürme çalışmalarında sahaya su taşıyan araç; helikopterden ayrı müdahale ekipmanı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kozalak",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Kozalak arasında kuru orman yakıtı olabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çam reçinesi",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Çam reçinesi arasında yanıcı bitki maddesi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nem oranı",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Nem oranı arasında düşük olduğunda tutuşma kolaylaşır; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hava kalitesi",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Hava kalitesi arasında dumanla bozulur; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yeniden yeşerme",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Yeniden yeşerme arasında zarar sonrası ekolojik toparlanma; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kömürleşme",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Kömürleşme arasında yanmış gövdelerin hali; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İhbar hattı",
+          "decision": "PASS",
+          "reason": "Orman yangını ile İhbar hattı arasında duman görüldüğünde aranan iletişim; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uydu görüntüsü",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Uydu görüntüsü arasında geniş yayılımı izleme aracı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Erozyon",
+          "decision": "PASS",
+          "reason": "Orman yangını ile Erozyon arasında bitki örtüsü yokluğunda sonradan artabilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "a1693a57d537b41f7fbde9760b3cb0a0c4ca6edafcca2c7f1f1ac231df97f3a5",
+      "record_sha256": "be6c2890c09a6fc32419da29ace81b4a264605f64ed1f85590e36a2e3029e7d9",
+      "decision": "PASS",
+      "word": "Buzul çağı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Tanınan geçmiş iklim dönemi; canlı, coğrafya ve bilimsel izleriyle hard ve hintability MEDIUM."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Mamut",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Mamut arasında açıklanabilir ilişki; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Soğuk",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Soğuk arasında i̇klim niteliği; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Donma",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Donma arasında suyun katılaşması; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kar",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Kar arasında geniş alanda görülen yağış; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kutup",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Kutup arasında soğuk bölge çağrışımı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kıtalar",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Kıtalar arasında geniş çaplı çevre etkisi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mağara insanı",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Mağara insanı arasında döneme ilişkin insan anlatısı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kalın kürk",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Kalın kürk arasında soğuğa uyum; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taş devri",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Taş devri arasında kısmen örtüşen tarih öncesi dönem; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Buz tabakası",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Buz tabakası arasında geniş araziyi örten katman; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deniz seviyesi",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Deniz seviyesi arasında donmuş su artınca düşebilir; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Göç",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Göç arasında canlıların alan değiştirmesi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hayvan izleri",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Hayvan izleri arasında geçmiş canlıların bıraktığı bulgu; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eski iklim",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Eski iklim arasında geçmiş çevre koşulları; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mağara resmi",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Mağara resmi arasında tarih öncesi insan izi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Avcılık",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Avcılık arasında besin bulma yolu; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Erime",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Erime arasında dönem sonundaki ısınma belirtisi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuzey yarımküre",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Kuzey yarımküre arasında büyük örtülerin yayıldığı bölge; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fosil",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Fosil arasında geçmiş canlılara ilişkin kanıt; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Soy tükenmesi",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Soy tükenmesi arasında bazı türlerin dönem sonunda kaybı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Göl tortusu",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Göl tortusu arasında geçmiş iklimi saklayan katman; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Antik polen",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Antik polen arasında geçmiş bitki örtüsü kanıtı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kaya çizikleri",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Kaya çizikleri arasında hareket eden örtünün zemindeki izi; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kara köprüsü",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Kara köprüsü arasında düşük denizle açılan geçiş; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sibirya",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Sibirya arasında soğuk dönem canlı ve insan coğrafyası; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İklim kaydı",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile İklim kaydı arasında eski sıcaklık değişimini gösteren bulgu; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mamut dişi",
+          "decision": "PASS",
+          "reason": "Buzul çağı ile Mamut dişi arasında döneme ait hayvan kalıntısı; yeniden bağımsız incelemede cevap kökü, zayıf bağ veya gerçek anlamsal tekrar görülmedi."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "scope": "Güncel checkpoint üzerinde 10 kelime ve 270 ipucunun tam bağımsız kalibre semantik yeniden incelemesi; yapısal validator ve oyuncu testi değildir."
+  },
+  "hesitations": [
+    {
+      "word": "Kutup gecesi",
+      "hint": "Norveç / Finlandiya / Alaska",
+      "reason": "Aynı coğrafya ilişkisi türündeki farklı ülkeler/bölge; eş anlam veya yeniden ifade olmadıkları için PASS."
+    },
+    {
+      "word": "Ekinoks",
+      "hint": "Dik ışınlar",
+      "reason": "Ekvator bağlamında doğru; kayıt gerekçesi bu koşulu açıklar, PASS."
+    }
+  ]
+}

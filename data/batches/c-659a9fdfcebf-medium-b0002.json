@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "41fd796e49f3c65f4a7005dfd12da1823dcd7a1a1f6514b3dcb61e2bb9a380b9",
+    "batch_id": "c-659a9fdfcebf-medium-b0002",
+    "runtime": {
+      "word": "Bataklık",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Çamur",
+          "Sazlık",
+          "Sivrisinek",
+          "Kurbağa",
+          "Yumuşak zemin",
+          "Nem",
+          "Kamış",
+          "Gölcük",
+          "Çizme"
+        ],
+        "medium": [
+          "Nilüfer",
+          "Sülük",
+          "Ahşap geçit",
+          "Su kuşu",
+          "Yosun",
+          "Kökler",
+          "Sığlık",
+          "Turna",
+          "Böcek sesi"
+        ],
+        "hard": [
+          "Turba",
+          "Metan",
+          "Kuş gözlemcisi",
+          "Akşam sisi",
+          "Koruma bölgesi",
+          "Oksijensiz toprak",
+          "Çürüyen yaprak",
+          "Su seviyesi",
+          "Kıyı otları"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0002 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:47:59.604136+00:00",
+      "rationale": "Kelime zorluğu: Suya doymuş arazi herkesçe bilinir; yaşam, geçiş güçlüğü ve doğal denge bağlarıyla medium konuşma çabası ister. Hintability: HIGH: su, saz, canlılar, geçiş, koruma ve deneyim ilişkileri çeşitlidir. İpucu ilişkileri:\neasy/Çamur: Suya doymuş zeminin yapısı\neasy/Sazlık: Sulu arazide yetişen bitki topluluğu\neasy/Sivrisinek: Durgun su çevresinde çoğalan canlı\neasy/Kurbağa: Nemli alanda görülebilen hayvan\neasy/Yumuşak zemin: Üzerinde yürümeyi zorlaştıran toprak\neasy/Nem: Havadaki ve zemindeki ıslaklık\neasy/Kamış: Sulu zeminde büyüyen uzun bitki\neasy/Gölcük: Arazideki küçük durgun su\neasy/Çizme: Islak zeminde kullanılan ayakkabı\nmedium/Nilüfer: Durgun sulu ve ıslak alanlarda yetişebilen bitki\nmedium/Sülük: Sığ sularda bulunabilen canlı\nmedium/Ahşap geçit: Islak zemini aşmak için kurulan yol\nmedium/Su kuşu: Bu habitatta beslenebilen kuş\nmedium/Yosun: Nemli yüzeyde büyüyebilen canlı\nmedium/Kökler: Sulu toprakta tutunan bitki bölümü\nmedium/Sığlık: Az derinlikli su alanı\nmedium/Turna: Sulak bölgelerde görülebilen kuş\nmedium/Böcek sesi: Canlıların yoğun olduğu ortam deneyimi\nhard/Turba: Suya doymuş toprakta biriken bitki kalıntısı\nhard/Metan: Oksijensiz ayrışmada çıkabilen gaz\nhard/Kuş gözlemcisi: Sulu alandaki kuşları izleyen kişi\nhard/Akşam sisi: Nemli bölgede görülebilen hava olayı\nhard/Koruma bölgesi: Hassas habitatın korunma statüsü\nhard/Oksijensiz toprak: Suya doygun zeminde havanın azalması\nhard/Çürüyen yaprak: Sulu zeminde yavaş ayrışan bitki parçası\nhard/Su seviyesi: Mevsime göre değişen ıslaklık sınırı\nhard/Kıyı otları: Suyun kenarında büyüyen farklı bitkiler"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9c31743b3bc461b7be6f46f7877ae774900c2f1ace77d8904e406198c8d37ae9",
+    "batch_id": "c-659a9fdfcebf-medium-b0002",
+    "runtime": {
+      "word": "Yayla",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Dağ",
+          "Çayır",
+          "Sürü",
+          "Çoban",
+          "Serinlik",
+          "Yaz",
+          "Yükseklik",
+          "Süt",
+          "Pınar"
+        ],
+        "medium": [
+          "Göç",
+          "Kıl çadır",
+          "İnek",
+          "Tereyağı",
+          "Patika",
+          "Sis",
+          "Kaval",
+          "Odun sobası",
+          "Şenlik"
+        ],
+        "hard": [
+          "Yörük",
+          "Kır çiçeği",
+          "Gece ayazı",
+          "Keçi peyniri",
+          "Köy yolu",
+          "Sac ekmeği",
+          "Sabah çiyi",
+          "Arıcılık",
+          "Mevsimlik ev"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0002 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:47:59.604136+00:00",
+      "rationale": "Kelime zorluğu: Türkçe konuşanlarca tanınan yüksek yazlık yerleşim/doğa alanıdır; iklim, göç ve yaşam bağlantıları medium düzeyde anlatılır. Hintability: HIGH: yükseklik, hayvancılık, serinlik, kamp ve kültür ilişkileri vardır. İpucu ilişkileri:\neasy/Dağ: Yüksek yerleşim çevresi\neasy/Çayır: Hayvanların otladığı açıklık\neasy/Sürü: Yazın otlatılan hayvan topluluğu\neasy/Çoban: Sürüyü yöneten kişi\neasy/Serinlik: Yüksekte hissedilen hava\neasy/Yaz: Mevsimlik kullanım zamanı\neasy/Yükseklik: Alçak ova karşısındaki konum\neasy/Süt: Otlayan hayvanlardan elde edilen içecek\neasy/Pınar: Yüksekte bulunabilen su çıkışı\nmedium/Göç: Mevsim başında yapılan yer değiştirme\nmedium/Kıl çadır: Mevsimlik konaklama barınağı\nmedium/İnek: Süt sağlayan otlayan hayvan\nmedium/Tereyağı: Sütten yapılan yerel yiyecek\nmedium/Patika: Yamaçtaki yürüyüş yolu\nmedium/Sis: Sabah dağ başında görülebilen hava\nmedium/Kaval: Çobanla ilişkilendirilen çalgı\nmedium/Odun sobası: Serin gecede ısınma aracı\nmedium/Şenlik: Yazın düzenlenebilen yerel etkinlik\nhard/Yörük: Mevsimlik hayvancılık kültürünün topluluğu\nhard/Kır çiçeği: Yüksek çayırda görülebilen bitki\nhard/Gece ayazı: Yüksekte yazın bile hissedilen soğuk\nhard/Keçi peyniri: Otlayan hayvandan elde edilen ürün\nhard/Köy yolu: Yerleşime ulaşan yol\nhard/Sac ekmeği: Yayla ve Yörük yaşamında açık havada pişirilen yiyecek\nhard/Sabah çiyi: Serin yüksek çayırda oluşan nem\nhard/Arıcılık: Yayla çiçeklerinden yararlanılan bal üretimi\nhard/Mevsimlik ev: Yalnız belirli dönem kullanılan yapı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8316cf5aba8cf3615bcbb5d979fa234f5904b09eb8aa91f2ba248da0ad467b81",
+    "batch_id": "c-659a9fdfcebf-medium-b0002",
+    "runtime": {
+      "word": "Sağanak",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Şemsiye",
+          "Islanmak",
+          "Damlalar",
+          "Bulut",
+          "Gök gürültüsü",
+          "Su birikintisi",
+          "Yağmurluk",
+          "Sel",
+          "Çatı sesi"
+        ],
+        "medium": [
+          "Silecek",
+          "Trafik",
+          "Şimşek",
+          "Çamur",
+          "Dere",
+          "Oluk",
+          "Koşu",
+          "Görüş azalması",
+          "Islak ayakkabı"
+        ],
+        "hard": [
+          "Yağış radarı",
+          "Toprak kokusu",
+          "Nehir debisi",
+          "Yağmur ölçer",
+          "Açık çadır",
+          "Telefon uyarısı",
+          "Köprü altı",
+          "Islak harita",
+          "Kanal taşması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0002 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:47:59.604136+00:00",
+      "rationale": "Kelime zorluğu: Yaygın bilinen ama belirli şiddetteki yağış olayıdır; etkileri ve deneyimleri üzerinden konuşmak gerekir. Hintability: MEDIUM: gök, ses, zemin, korunma ve sonrasına dair farklı çağrışımlar vardır. İpucu ilişkileri:\neasy/Şemsiye: Yoğun yağışta açılan koruyucu eşya\neasy/Islanmak: Dışarıdaki kişinin yaşayabildiği durum\neasy/Damlalar: Hızla düşen su parçaları\neasy/Bulut: Yağışı taşıyan gök oluşumu\neasy/Gök gürültüsü: Bazen eşlik eden ses\neasy/Su birikintisi: Yağış sonrası zemindeki su\neasy/Yağmurluk: Giyilen koruyucu eşya\neasy/Sel: Aşırı yağışın yol açabildiği olay\neasy/Çatı sesi: Damlanın yüzeye vurmasıyla duyulan ses\nmedium/Silecek: Araç camını temizleyen parça\nmedium/Trafik: Yağışta yavaşlayabilen ulaşım\nmedium/Şimşek: Fırtınada görülebilen ışık olayı\nmedium/Çamur: Toprağın yağışla aldığı hâl\nmedium/Dere: Suyu hızla artabilen akış\nmedium/Oluk: Çatı suyunu uzaklaştıran yapı\nmedium/Koşu: Açıkta kalan kişinin sığınağa yönelmesi\nmedium/Görüş azalması: Yoğun damlaların görmeyi zorlaştırması\nmedium/Islak ayakkabı: Dışarıda yürüyenin deneyimi\nhard/Yağış radarı: Yaklaşan yoğun yağışı gösteren araç\nhard/Toprak kokusu: İlk güçlü yağışta hissedilebilen koku\nhard/Nehir debisi: Yoğun yağıştan sonra artabilen akış miktarı\nhard/Yağmur ölçer: Düşen su miktarını ölçen araç\nhard/Açık çadır: Kampçı için hızla korunması gereken barınak\nhard/Telefon uyarısı: Şiddetli hava için gönderilebilen bildirim\nhard/Köprü altı: Sığınma için seçilebilen ama selde riskli yer\nhard/Islak harita: Açık hava yolculuğunda korunması gereken eşya\nhard/Kanal taşması: Drenajın yetişemediği durumda oluşan sonuç"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "61a57a71b66fa38c5368984f454c694bfd969045cd5bd1ae1b6f8c4491df80f9",
+    "batch_id": "c-659a9fdfcebf-medium-b0002",
+    "runtime": {
+      "word": "Dere geçişi",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Akıntı",
+          "Taş",
+          "Köprü",
+          "Çizme",
+          "Denge",
+          "Ayak",
+          "Kıyı",
+          "Çamur",
+          "Sığlık"
+        ],
+        "medium": [
+          "Baton",
+          "Islak çorap",
+          "Kaygan kaya",
+          "Yürüyüş rotası",
+          "Sırt çantası",
+          "İp",
+          "Soğuk su",
+          "Yedek kıyafet",
+          "Karşı yaka"
+        ],
+        "hard": [
+          "Akıntı yönü",
+          "Kütük",
+          "Su seviyesi",
+          "Taşkın",
+          "Ağırlık merkezi",
+          "Su geçirmez kılıf",
+          "Grup yardımı",
+          "Çakıl",
+          "Bilek"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0002 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:47:59.604136+00:00",
+      "rationale": "Kelime zorluğu: Açık hava güzergâhında uygulamalı bir engel aşma etkinliğidir; malzeme, güvenlik ve çevre üzerinden anlatılır. Hintability: HIGH: su, taş, denge, rota ve deneyim ilişkileri çeşitlidir. İpucu ilişkileri:\neasy/Akıntı: Aşılması gereken hareketli su\neasy/Taş: Üzerine basılabilen doğal dayanak\neasy/Köprü: Geçişi sağlayan yapı\neasy/Çizme: Ayağı kuru tutan eşya\neasy/Denge: Kaymadan ilerleme becerisi\neasy/Ayak: Zemini yoklayan beden bölümü\neasy/Kıyı: Başlangıç ve bitiş sınırı\neasy/Çamur: Yaklaşımda karşılaşılan zemin\neasy/Sığlık: Güvenli rota için aranan az derin nokta\nmedium/Baton: Yürürken üçüncü dayanak sağlayan araç\nmedium/Islak çorap: Başarısız adımın deneyimsel sonucu\nmedium/Kaygan kaya: Su altında tutuşu zor yüzey\nmedium/Yürüyüş rotası: Doğal engelin parçası olduğu güzergâh\nmedium/Sırt çantası: Islanmadan korunması gereken yük\nmedium/İp: Grupça emniyet için kullanılabilen araç\nmedium/Soğuk su: Ayağın hissettiği sıcaklık\nmedium/Yedek kıyafet: Islanma olasılığı için taşınan eşya\nmedium/Karşı yaka: Ulaşılmak istenen taraf\nhard/Akıntı yönü: Ayağın sürüklenmesini etkileyen etken\nhard/Kütük: Geçici doğal köprü olabilen parça\nhard/Su seviyesi: Geçiş noktasının güvenliğini belirleyen ölçü\nhard/Taşkın: Geçişi tehlikeli hâle getiren yüksek su\nhard/Ağırlık merkezi: Dengeyi korumada beden mekaniği\nhard/Su geçirmez kılıf: Geçiş sırasında elektronik eşyayı kuru tutan doğal ekipman adı\nhard/Grup yardımı: Birbirine destek olarak aşma davranışı\nhard/Çakıl: Ayak altında kayabilen küçük taş\nhard/Bilek: Su derinliğini adımda hissettiren bölüm"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e89cfac5ffeff83354fcf87ca5046fdfc39ab99f7c6ca498fddfe7072088c1de",
+    "batch_id": "c-659a9fdfcebf-medium-b0002",
+    "runtime": {
+      "word": "Su arıtma",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Filtre",
+          "Kaynatma",
+          "İçme",
+          "Şişe",
+          "Mikroplar",
+          "Pınar",
+          "Tablet",
+          "Tencere",
+          "Berraklık"
+        ],
+        "medium": [
+          "Bulanıklık",
+          "Aktif karbon",
+          "Bez",
+          "Pompa",
+          "Damıtma",
+          "Koku",
+          "Tortu",
+          "Seramik",
+          "Kamp ocağı"
+        ],
+        "hard": [
+          "Patojen",
+          "Dezenfeksiyon",
+          "İshal",
+          "Ağır metal",
+          "Çökelme",
+          "Klor",
+          "Bidon",
+          "Yağmur deposu",
+          "Kaynak kontrolü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0002 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:47:59.604136+00:00",
+      "rationale": "Kelime zorluğu: Kampta bilinen fakat araç/yöntem/sağlık bağlantılarını düşünmeyi gerektiren beceridir. Hintability: HIGH: filtre, kaynatma, kaynak, kap ve güvenlik ilişkileri vardır. İpucu ilişkileri:\neasy/Filtre: İstenmeyen parçacıkları ayıran araç\neasy/Kaynatma: Isıyla mikropları azaltma yöntemi\neasy/İçme: Güvenli hâle getirilen sıvının kullanımı\neasy/Şişe: Temiz sıvının taşındığı kap\neasy/Mikroplar: Giderilmesi istenen canlılar\neasy/Pınar: Açık havada yararlanılan doğal çıkış\neasy/Tablet: Kampa taşınan kimyasal temizleme aracı\neasy/Tencere: Isıtma işleminde kullanılan kap\neasy/Berraklık: Görünür temizlik özelliği\nmedium/Bulanıklık: Ayıklanması gereken görünüm\nmedium/Aktif karbon: Koku ve bazı maddeleri tutabilen malzeme\nmedium/Bez: Kaba süzme için kullanılan kumaş\nmedium/Pompa: Akışı filtreden geçirebilen araç\nmedium/Damıtma: Buharla ayırmaya dayanan yöntem\nmedium/Koku: Temizlik ihtiyacını hissettiren duyusal belirti\nmedium/Tortu: Kabın dibinde biriken parçacık\nmedium/Seramik: Bazı taşınabilir filtrelerin malzemesi\nmedium/Kamp ocağı: Kaynatma için ısı sağlayan araç\nhard/Patojen: Hastalık yapabilen mikrop\nhard/Dezenfeksiyon: Mikropları etkisizleştirme işlemi\nhard/İshal: Kirli içecekten doğabilecek sağlık sonucu\nhard/Ağır metal: Yalnız mikropla sınırlı olmayan kirletici\nhard/Çökelme: Askıdaki parçacığın dibe inmesi\nhard/Klor: Kimyasal mikrop giderme maddesi\nhard/Bidon: Temiz sıvıyı toplu saklama kabı\nhard/Yağmur deposu: Toplanan yağışın kullanımdan önce işlenebileceği kap\nhard/Kaynak kontrolü: Toplama noktasının güvenilirliğini değerlendirme adımı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "cf38e7893492a9f10f3b303ddf5f66b7d69c98b1b2dd1550e11073e946474032",
+    "batch_id": "c-659a9fdfcebf-medium-b0002",
+    "runtime": {
+      "word": "Doğa fotoğrafçılığı",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kamera",
+          "Manzara",
+          "Kuş",
+          "Ağaç",
+          "Işık",
+          "Objektif",
+          "Tripod",
+          "Gün doğumu",
+          "Orman"
+        ],
+        "medium": [
+          "Makro",
+          "Telefoto",
+          "Sessizlik",
+          "Bekleyiş",
+          "Yansıma",
+          "Kadraj",
+          "Patika",
+          "Yağmur",
+          "Gölge"
+        ],
+        "hard": [
+          "Kamuflaj",
+          "Altın saat",
+          "Deklanşör",
+          "Pozlama",
+          "Alan derinliği",
+          "Filtre",
+          "Islak lens",
+          "Seri çekim",
+          "Rüzgâr"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0002 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:47:59.604136+00:00",
+      "rationale": "Kelime zorluğu: Tanıdık açık hava etkinliği; ışık, araç, canlı, kompozisyon ve sabır bağlantıları medium zorluk sağlar. Hintability: HIGH: ekipman, çevre, zaman, teknik ve deneyim ilişkileri çeşitlidir. İpucu ilişkileri:\neasy/Kamera: Görüntü kaydeden temel araç\neasy/Manzara: Açık havada çekilen geniş görünüm\neasy/Kuş: Canlı konu örneği\neasy/Ağaç: Bitki konu örneği\neasy/Işık: Görüntüyü belirleyen çevresel koşul\neasy/Objektif: Kameranın görüntüyü toplayan parçası\neasy/Tripod: Kamerayı sabit tutan ayaklık\neasy/Gün doğumu: Çekim için sevilen ışık zamanı\neasy/Orman: Çekim yapılabilen doğal ortam\nmedium/Makro: Küçük canlı veya ayrıntıyı yakın çekme biçimi\nmedium/Telefoto: Uzak hayvanı çekmeye yarayan objektif türü\nmedium/Sessizlik: Canlıyı ürkütmeden bekleme koşulu\nmedium/Bekleyiş: Doğru anı yakalamak için gereken sabır\nmedium/Yansıma: Suda görülebilen görsel düzen\nmedium/Kadraj: Görüntünün sınırını seçme işlemi\nmedium/Patika: Çekim noktasına yürüyerek ulaşma yolu\nmedium/Yağmur: Hem konu hem ekipman için zorluk olan hava\nmedium/Gölge: Işıkla biçimlenen görsel öğe\nhard/Kamuflaj: Yaban hayvanına yaklaşırken görünmez kalma yöntemi\nhard/Altın saat: Yumuşak ışıklı kısa çekim zamanı\nhard/Deklanşör: Görüntüyü kaydeden düğme\nhard/Pozlama: Işık miktarını kayda ayarlama\nhard/Alan derinliği: Ön ve arka planın netlik ilişkisi\nhard/Filtre: Işığın kameraya girişini değiştiren aksesuar\nhard/Islak lens: Açık havada ekipmanın korunması gereken durumu\nhard/Seri çekim: Hareketli canlıyı art arda kaydetme yöntemi\nhard/Rüzgâr: Çiçek veya dalların çekimde hareket etmesine neden olan etken"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b502083c994502043effb8855fa02bd9f110ff50a5a733bc80ab6368303e6af6",
+    "batch_id": "c-659a9fdfcebf-medium-b0002",
+    "runtime": {
+      "word": "Barınak kurma",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Çadır",
+          "İp",
+          "Direk",
+          "Yağmur",
+          "Rüzgâr",
+          "Gölge",
+          "Çatı",
+          "Uyku",
+          "Sığınma"
+        ],
+        "medium": [
+          "Düğüm",
+          "Tente",
+          "Kazık",
+          "Ağaç",
+          "Zemin",
+          "Battaniye",
+          "Su birikintisi",
+          "Yer seçimi",
+          "Ateş"
+        ],
+        "hard": [
+          "Su geçirmezlik",
+          "Yalıtım",
+          "Hava boşluğu",
+          "Rüzgâr yönü",
+          "Kapı",
+          "Eğim",
+          "Sabah güneşi",
+          "Gece ayazı",
+          "Düşen dal"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0002 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:47:59.604136+00:00",
+      "rationale": "Kelime zorluğu: Açık havada korunma becerisi; yer seçimi, malzeme ve hava koşullarıyla düşünme gerektirir. Hintability: HIGH: yapı, araç, güvenlik, çevre ve deneyim ilişkileri vardır. İpucu ilişkileri:\neasy/Çadır: Açık havadaki hazır yapı örneği\neasy/İp: Parçaları bağlayan araç\neasy/Direk: Üst örtüyü taşıyan parça\neasy/Yağmur: Korunulmak istenen hava olayı\neasy/Rüzgâr: Yapının dayanması gereken hava etkisi\neasy/Gölge: Güneşten korunma sonucu\neasy/Çatı: Üstten koruyan bölüm\neasy/Uyku: Yapı altında geçirilen dinlenme\neasy/Sığınma: Dış koşullardan korunma amacı\nmedium/Düğüm: İpi sağlam bağlama işlemi\nmedium/Tente: Açık havada gerilen örtü\nmedium/Kazık: Yapıyı zemine sabitleyen parça\nmedium/Ağaç: Destek veya yer seçimi öğesi\nmedium/Zemin: Yapının kurulduğu yüzey\nmedium/Battaniye: İçeride sıcak tutan eşya\nmedium/Su birikintisi: Yer seçerken kaçınılan ıslak nokta\nmedium/Yer seçimi: Güvenli konum bulma kararı\nmedium/Ateş: Yakınlık ve güvenlik dengesi kurulan ısı kaynağı\nhard/Su geçirmezlik: Örtünün yağışa karşı niteliği\nhard/Yalıtım: İç ortam sıcaklığını koruma\nhard/Hava boşluğu: Katmanlar arasındaki ısı tutan alan\nhard/Rüzgâr yönü: Açıklığın konumunu belirleyen etken\nhard/Kapı: Girişin tasarlanan bölümü\nhard/Eğim: Yağmur akışı için dikkate alınan zemin biçimi\nhard/Sabah güneşi: Konum seçimini etkileyen gün ışığı\nhard/Gece ayazı: Yapının koruması gereken soğuk\nhard/Düşen dal: Ağaç altında yer seçerken gözetilen tehlike"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "76e02ce30671357539b35aaec894b95d22cebefb26e55a8a8a5637ccbe7ea029",
+    "batch_id": "c-659a9fdfcebf-medium-b0002",
+    "runtime": {
+      "word": "Fosil",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Dinozor",
+          "Kemik",
+          "Kaya",
+          "Geçmiş",
+          "Kazı",
+          "Müze",
+          "Kalıntı",
+          "Deniz kabuğu",
+          "Taşlaşma"
+        ],
+        "medium": [
+          "Jeolog",
+          "Katman",
+          "İskelet",
+          "Yaprak baskısı",
+          "Kehribar",
+          "Milyon yıl",
+          "Deniz canlısı",
+          "Kil",
+          "Sergi"
+        ],
+        "hard": [
+          "Paleontolog",
+          "Yaş tayini",
+          "Ammonit",
+          "Çökelti",
+          "Tarih öncesi",
+          "Evrim",
+          "Diş",
+          "Taşlaşmış ağaç",
+          "Deniz tabanı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0002 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:47:59.604136+00:00",
+      "rationale": "Kelime zorluğu: Eski canlı kalıntısı genel kültürde tanınır; kaya, zaman, kazı ve geçmiş yaşam bağlantıları medium oyunda düşünme ister. Hintability: HIGH: canlı, jeoloji, müze, zaman ve keşif ilişkileri çeşitlidir. İpucu ilişkileri:\neasy/Dinozor: Eski canlı örneği\neasy/Kemik: Taşlaşarak korunabilen beden parçası\neasy/Kaya: Kalıntının bulunabildiği ortam\neasy/Geçmiş: Canlının yaşadığı eski zaman\neasy/Kazı: Topraktan çıkarma işi\neasy/Müze: Buluntuların sergilendiği yer\neasy/Kalıntı: Geçmiş canlıdan kalan parça\neasy/Deniz kabuğu: Taş içinde korunabilen canlı dış yapısı\neasy/Taşlaşma: Kalıntının mineralce korunma süreci\nmedium/Jeolog: Kaya katmanlarını inceleyen uzman\nmedium/Katman: Buluntunun yaşını bağlama oturtan kaya sırası\nmedium/İskelet: Kemiklerin birlikte oluşturduğu yapı\nmedium/Yaprak baskısı: Eski bitkinin taşta kalmış biçimi\nmedium/Kehribar: Küçük canlıyı koruyabilen sertleşmiş reçine\nmedium/Milyon yıl: Jeolojik ölçekte geçen uzun süre\nmedium/Deniz canlısı: Eskiden su altında yaşamış örnek\nmedium/Kil: Ayrıntıyı kaplayıp koruyabilen tortu\nmedium/Sergi: Buluntunun halka gösterilmesi\nhard/Paleontolog: Eski canlı kalıntılarını inceleyen uzman\nhard/Yaş tayini: Buluntunun hangi döneme ait olduğunu belirleme\nhard/Ammonit: Taşta sık bulunan eski kabuklu canlı\nhard/Çökelti: Kalıntıyı gömen birikmiş malzeme\nhard/Tarih öncesi: Birçok buluntunun ait olduğu uzun dönem\nhard/Evrim: Eski canlıların değişimini anlamaya yarayan süreç\nhard/Diş: Taşlaşarak korunabilen ayrı beden parçası\nhard/Taşlaşmış ağaç: Eski bitkinin taş gibi korunduğu örnek\nhard/Deniz tabanı: Birçok canlı kalıntısının tortuyla gömüldüğü yer"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9c9442a654b0a70d1a6395988de81e21bed473d4e5693d0a18dde477affc077d",
+    "batch_id": "c-659a9fdfcebf-medium-b0002",
+    "runtime": {
+      "word": "Termal kaynak",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sıcak su",
+          "Buhar",
+          "Kaplıca",
+          "Yeraltı",
+          "Havuz",
+          "Mineral",
+          "Şifa",
+          "Kaynama",
+          "Pınar"
+        ],
+        "medium": [
+          "Fay",
+          "Kükürt",
+          "Banyo",
+          "Otel",
+          "Dağ eteği",
+          "Akış",
+          "Çamur banyosu",
+          "Kaya çatlağı",
+          "Sıcaklık ölçer"
+        ],
+        "hard": [
+          "Yer kabuğu",
+          "Traverten",
+          "Enerji",
+          "Tuz birikimi",
+          "Soğuma",
+          "Pompa",
+          "Tarihi hamam",
+          "Volkanik alan",
+          "Yeraltı basıncı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0002 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:47:59.604136+00:00",
+      "rationale": "Kelime zorluğu: Doğal sıcak su çıkışı bilinir; jeoloji, kullanım, mineral ve seyahat bağlantılarını kurmak gerekir. Hintability: MEDIUM: sıcak su, yeraltı, sağlık, enerji ve turizm ilişkileri vardır. İpucu ilişkileri:\neasy/Sıcak su: Yeraltından ısınmış çıkan sıvı\neasy/Buhar: Sıcak çıkışın üzerindeki gaz görünümü\neasy/Kaplıca: Bu suyun kullanıldığı tesis\neasy/Yeraltı: Suyun geldiği yön\neasy/Havuz: Çıkan suyun biriktirildiği alan\neasy/Mineral: Suyun taşıdığı çözünmüş madde\neasy/Şifa: Halk arasında suya yüklenen sağlık çağrışımı\neasy/Kaynama: Yüzeye çıkan sıcak suyun görünümü\neasy/Pınar: Doğal su çıkışına benzer yer\nmedium/Fay: Sıcak suyun yükselmesini kolaylaştıran yer çatlağı\nmedium/Kükürt: Bazı sıcak sularda duyulan madde kokusu\nmedium/Banyo: Suyun insanlarca kullanımı\nmedium/Otel: Sıcak su çevresindeki konaklama\nmedium/Dağ eteği: Suyun ortaya çıkabildiği yamaç çevresi\nmedium/Akış: Suyun zeminden çıkıp ilerlemesi\nmedium/Çamur banyosu: Mineralli çamurla yapılan başka uygulama\nmedium/Kaya çatlağı: Suyun yüzeye çıktığı yol\nmedium/Sıcaklık ölçer: Suyun derecesini belirleyen araç\nhard/Yer kabuğu: Suyun ısındığı jeolojik bölüm\nhard/Traverten: Mineralli sıcak suyun oluşturabildiği kaya\nhard/Enerji: Yer ısısından yararlanma alanı\nhard/Tuz birikimi: Mineralli suyun bırakabileceği tortu\nhard/Soğuma: Yüzeye çıkan suyun havayla yaşadığı değişim\nhard/Pompa: Suyun kontrollü çıkarılmasında kullanılan araç\nhard/Tarihi hamam: Sıcak doğal suyla ilişkili kültürel yapı\nhard/Volkanik alan: Yer ısısının yüksek olabildiği çevre\nhard/Yeraltı basıncı: Suyun yükselmesine yardım edebilen etken"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b8bd8e0ca9705dc6a7d9297a934910728365fb1f91c08407727f06755a11a64d",
+    "batch_id": "c-659a9fdfcebf-medium-b0002",
+    "runtime": {
+      "word": "Milli park",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Orman",
+          "Yürüyüş",
+          "Ağaç",
+          "Koruma",
+          "Giriş",
+          "Harita",
+          "Kamp",
+          "Rehber",
+          "Doğa"
+        ],
+        "medium": [
+          "Patika",
+          "Görevli",
+          "Bilet",
+          "Ziyaretçi",
+          "Uyarı levhası",
+          "Yangın yasağı",
+          "Kuş gözlemi",
+          "Göl",
+          "Piknik"
+        ],
+        "hard": [
+          "Kaçak av",
+          "Ekosistem",
+          "Çöp toplama",
+          "Seyir noktası",
+          "Yaban hayatı",
+          "Rota işareti",
+          "Tür sayımı",
+          "Sessizlik",
+          "Sınır taşı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0002 native joint word/hint agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T08:47:59.604136+00:00",
+      "rationale": "Kelime zorluğu: Korunan doğal alan tanınır; kurallar, ziyaret, canlılar ve kamp deneyimi üzerinden anlatılır. Hintability: HIGH: koruma, rota, görevli, canlılar ve ziyaretçi ilişkileri çeşitlidir. İpucu ilişkileri:\neasy/Orman: Korunan doğal habitat örneği\neasy/Yürüyüş: Ziyaretçinin açık havadaki etkinliği\neasy/Ağaç: Korunan bitki örneği\neasy/Koruma: Alan yönetiminin temel amacı\neasy/Giriş: Ziyaretin başladığı nokta\neasy/Harita: Rotaları gösteren araç\neasy/Kamp: Bazı alanlarda izin verilen konaklama\neasy/Rehber: Ziyaretçiye alanı anlatan kişi\neasy/Doğa: Korunan çevrenin genel niteliği\nmedium/Patika: İşaretli yürüyüş yolu\nmedium/Görevli: Kuralları ve alanı gözeten kişi\nmedium/Bilet: Bazı alanlarda giriş belgesi\nmedium/Ziyaretçi: Alanda gezen kişi\nmedium/Uyarı levhası: Kuralları bildiren nesne\nmedium/Yangın yasağı: Hassas alanı koruyan güvenlik kuralı\nmedium/Kuş gözlemi: Ziyaretçinin canlı izleme etkinliği\nmedium/Göl: Korunan alan içindeki doğal su örneği\nmedium/Piknik: İzinli bölgede yapılan açık hava etkinliği\nhard/Kaçak av: Koruma kurallarını ihlal eden eylem\nhard/Ekosistem: Birlikte korunan canlı ve çevre sistemi\nhard/Çöp toplama: Ziyaretçi etkisini azaltan bakım işi\nhard/Seyir noktası: Manzara izlemek için ayrılan yer\nhard/Yaban hayatı: Koruma altındaki serbest yaşayan canlılar\nhard/Rota işareti: Yürüyüş yönünü gösteren belirti\nhard/Tür sayımı: Koruma için yapılan canlı izleme işi\nhard/Sessizlik: Canlıları rahatsız etmeme davranışı\nhard/Sınır taşı: Korunan alanın sınırını belirleyen nesne"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

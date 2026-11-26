@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "12a5d1910f0c978d789edab7828c82caa1a9faedeabf536c96894b746cfea26f",
+    "batch_id": "c-659a9fdfcebf-hard-b0002",
+    "runtime": {
+      "word": "Kuraklık",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Yağmursuzluk",
+          "Çatlak toprak",
+          "Boş baraj",
+          "Solmuş ot",
+          "Sarı tarla",
+          "Azalan dere",
+          "Susuz hayvan",
+          "Sıcak rüzgâr",
+          "Toz"
+        ],
+        "medium": [
+          "Ürün kaybı",
+          "Kuyu",
+          "Gölet",
+          "Sulama",
+          "Yangın riski",
+          "Göç",
+          "Fidan",
+          "Akarsu yatağı",
+          "Tasarruf"
+        ],
+        "hard": [
+          "Toprak nemi",
+          "Yağmur duası",
+          "Tarım sigortası",
+          "Çoban",
+          "Yağmur ölçer",
+          "Su kotası",
+          "Tanker",
+          "Meteoroloji",
+          "Buharlaşma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:53:38.894618+00:00",
+      "rationale": "Hard: uzun süreli yağış eksikliğinin su, tarım, bitki ve yaban hayatı etkilerini birlikte düşünmek gerekir. Hintability HIGH: gökyüzü, su kaynakları, toprak, canlılar, yangın ve insan deneyimi ayrı çağrışım alanlarıdır. İpucu ilişki gerekçeleri: easy/Yağmursuzluk: Uzun süre yağış görülmemesi || easy/Çatlak toprak: Nemini yitiren zeminin görünümü || easy/Boş baraj: Su birikiminin azalması || easy/Solmuş ot: Bitkinin su eksikliğine tepkisi || easy/Sarı tarla: Ürünün su sıkıntısıyla renk değiştirmesi || easy/Azalan dere: Akışın yağış eksikliğinde düşmesi || easy/Susuz hayvan: Canlıların içme suyu bulma güçlüğü || easy/Sıcak rüzgâr: Buharlaşmayı artıran hava || easy/Toz: Nemini yitirmiş zeminden kalkar || medium/Ürün kaybı: Tarımın uzun susuz dönemden etkilenmesi || medium/Kuyu: Çekilen yeraltı suyunun arandığı yer || medium/Gölet: Seviyesi düşen küçük su kaynağı || medium/Sulama: Çiftçinin eksik yağışı telafi etmesi || medium/Yangın riski: Kuru bitki örtüsü daha kolay tutuşur || medium/Göç: Geçim kaybı yer değiştirmeye yol açabilir || medium/Fidan: Su yetersizliğine duyarlı genç bitki || medium/Akarsu yatağı: Akış azalınca açıkta kalabilir || medium/Tasarruf: Su kullanımı kısıtlanır || hard/Toprak nemi: Su eksikliğini gösteren ölçüm || hard/Yağmur duası: Yağış beklentisine yönelik kültürel davranış || hard/Tarım sigortası: Ürün zararına karşı ekonomik önlem || hard/Çoban: Ot ve su bulmakta zorlanabilir || hard/Yağmur ölçer: Uzun yağış eksikliğini kayda geçiren araç || hard/Su kotası: Kıt kaynak için kullanım sınırı || hard/Tanker: Su dağıtımında kullanılabilir || hard/Meteoroloji: Uzun yağış eksikliğini izler || hard/Buharlaşma: Sıcak dönemde su kaybını artırır"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b5650c2d2092eefa86c055fbf62d29f93419bc37dd8fe371a03bcd236d0496cf",
+    "batch_id": "c-659a9fdfcebf-hard-b0002",
+    "runtime": {
+      "word": "Çölleşme",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kum",
+          "Kuraklık",
+          "Erozyon",
+          "Verimsiz tarla",
+          "Çıplak yamaç",
+          "Rüzgâr",
+          "Göç",
+          "Susuz otlak",
+          "Ağaç kaybı"
+        ],
+        "medium": [
+          "Aşırı otlatma",
+          "Toprak tuzu",
+          "Toz fırtınası",
+          "Fidan dikimi",
+          "Damla sulama",
+          "Yağış azalması",
+          "Köy boşalması",
+          "Meralar",
+          "Toprak verimi"
+        ],
+        "hard": [
+          "Rüzgâr perdesi",
+          "Bitki örtüsü",
+          "Yanlış sulama",
+          "Tarım politikası",
+          "İklim krizi",
+          "Uydu haritası",
+          "Arazi restorasyonu",
+          "Bozkır",
+          "Su havzası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:53:38.894618+00:00",
+      "rationale": "Hard: yalnız sıcaklık değil toprağın ve yaşam alanının uzun vadeli bozulmasıdır, anlatımı kavramsal düşünme ister. Hintability HIGH: toprak, bitki, rüzgâr, tarım, göç ve koruma eylemleri ilişki sağlar; Kuraklık ile aynı kavram değildir. İpucu ilişki gerekçeleri: easy/Kum: Bozulmuş kurak arazinin çağrışımı || easy/Kuraklık: Uzun süren su eksikliği süreci hızlandırır || easy/Erozyon: Üst toprağın aşınması || easy/Verimsiz tarla: Üretim gücü azalan alan || easy/Çıplak yamaç: Bitki örtüsü kaybı görünümü || easy/Rüzgâr: Korunmasız toprağı taşır || easy/Göç: Geçim kaybının insan sonucu || easy/Susuz otlak: Hayvanların ot bulmakta zorlandığı alan || easy/Ağaç kaybı: Kök ve gölge desteğinin azalması || medium/Aşırı otlatma: Bitki örtüsünü tüketen baskı || medium/Toprak tuzu: Yanlış sulama sonucu birikerek verimi azaltır || medium/Toz fırtınası: Gevşek toprağın havaya kalkması || medium/Fidan dikimi: Bozulmuş alanı onarma eylemi || medium/Damla sulama: Suyu verimli kullanma yöntemi || medium/Yağış azalması: Uzun dönemli iklim baskısı || medium/Köy boşalması: Geçim zorluğunun yerleşim sonucu || medium/Meralar: Bozulma riski taşıyan otlaklar || medium/Toprak verimi: Sürecin azalttığı üretim özelliği || hard/Rüzgâr perdesi: Toprak taşınmasını azaltan ağaç sırası || hard/Bitki örtüsü: Toprağı tutan bitkilerin bütünü || hard/Yanlış sulama: Tuzlanmaya yol açabilen insan etkisi || hard/Tarım politikası: Arazi kullanımını yönlendirir || hard/İklim krizi: Uzun vadeli çevresel baskıyla ilişkilidir || hard/Uydu haritası: Arazi örtüsü değişimi izlenebilir || hard/Arazi restorasyonu: Bozulmuş alanı iyileştirme çalışması || hard/Bozkır: Hassas kurak ekosistem örneği || hard/Su havzası: Korunması gereken ortak kaynak alanı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "1bac95180a87d28206759c2f171893038c5cfd1ae277acb26d064435ef1fafb8",
+    "batch_id": "c-659a9fdfcebf-hard-b0002",
+    "runtime": {
+      "word": "Kamuflaj",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Gizlenme",
+          "Haki",
+          "Desen",
+          "Asker",
+          "Yaprak",
+          "Avcı",
+          "Renk",
+          "Orman",
+          "Çevreye uyum"
+        ],
+        "medium": [
+          "Bukalemun",
+          "Çalı",
+          "Üniforma",
+          "Av",
+          "Çamur",
+          "Gölge",
+          "Benek",
+          "Dal",
+          "Kuş gözlemi"
+        ],
+        "hard": [
+          "Kar örtüsü",
+          "Zürafa deseni",
+          "Fotoğrafçı",
+          "Hareketsizlik",
+          "Sessiz bekleyiş",
+          "Böcek kanadı",
+          "Tuzak",
+          "Yırtıcı",
+          "Ağaç kabuğu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:53:38.894618+00:00",
+      "rationale": "Hard: hayvan, insan ve arazi arasında saklanma yönteminin dolaylı anlatımı gerekir. Hintability HIGH: renk, desen, av-avcı, kıyafet, gölge ve gözlem farklı ilişkilerdir. İpucu ilişki gerekçeleri: easy/Gizlenme: Temel işlevi || easy/Haki: Arazide kullanılan renk || easy/Desen: Yüzeyi arka plana uydurur || easy/Asker: Giyimde kullanan kişi || easy/Yaprak: Doğal örtü olabilir || easy/Avcı: Görünmemek için yararlanabilir || easy/Renk: Çevreyle uyum unsuru || easy/Orman: Uygulanan doğal ortam || easy/Çevreye uyum: Renk ve desenin arka plana benzemesi || medium/Bukalemun: Renk uyumuyla bilinen canlı || medium/Çalı: Arkasında saklanılır || medium/Üniforma: Desenli giyim biçimi || medium/Av: Yaklaşırken fark edilmemek istenir || medium/Çamur: Yüzeye sürülerek renk değiştirilebilir || medium/Gölge: Vücudun seçilmesini azaltır || medium/Benek: Hayvan postundaki desen türü || medium/Dal: Vücudu örtmek için kullanılabilir || medium/Kuş gözlemi: Ürkek hayvanı fark edilmeden izleme etkinliği || hard/Kar örtüsü: Beyaz çevreye uygun renk gerekir || hard/Zürafa deseni: Hayvanın görsel örüntü örneği || hard/Fotoğrafçı: Yaban hayatını fark edilmeden izleyebilir || hard/Hareketsizlik: Görsel fark edilmeyi azaltır || hard/Sessiz bekleyiş: Saklı kalma davranışı || hard/Böcek kanadı: Çevreye benzeyen türlerde örnek || hard/Tuzak: Gizli kalma av hazırlığında kullanılabilir || hard/Yırtıcı: Avını fark edilmeden izleyebilir || hard/Ağaç kabuğu: Desen ve renk için doğal model"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f19f0c418e2f55aad85ce6580f6c67645b7506e9b2a8bf80f0068c455ee78c0d",
+    "batch_id": "c-659a9fdfcebf-hard-b0002",
+    "runtime": {
+      "word": "Hayatta kalma",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Su",
+          "Barınak",
+          "Ateş",
+          "Yiyecek",
+          "Yardım",
+          "Tehlike",
+          "Soğuk",
+          "Bıçak",
+          "Harita"
+        ],
+        "medium": [
+          "İlk yardım",
+          "Pusula",
+          "Sinyal",
+          "Yara",
+          "Fırtına",
+          "Düğüm",
+          "Sıcaklık",
+          "Enerji",
+          "Rota"
+        ],
+        "hard": [
+          "Su arıtma",
+          "Yenilebilir bitki",
+          "Acil çanta",
+          "Hipotermi",
+          "Panik",
+          "Grup dayanışması",
+          "SOS",
+          "Islak odun",
+          "Doğa bilgisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:53:38.894618+00:00",
+      "rationale": "Hard: yaygın söz öbeği olsa da açık havada birden çok karar ve beceriyi birlikte düşündürür. Hintability HIGH: su, barınma, yön, ateş, yiyecek, hava ve yardım ilişkileri çeşitlidir. İpucu ilişki gerekçeleri: easy/Su: Temel bedensel gereksinim || easy/Barınak: Dış koşullardan korunma yeri || easy/Ateş: Isı ve pişirme kaynağı || easy/Yiyecek: Enerji gereksinimi || easy/Yardım: Tehlikeden çıkmak için istenir || easy/Tehlike: Beceri gerektiren durum || easy/Soğuk: Korunulması gereken hava etkisi || easy/Bıçak: Açık havada çok amaçlı araç || easy/Harita: Yol bulmayı destekler || medium/İlk yardım: Yaralanmaya ilk müdahale || medium/Pusula: Yön bulma aracı || medium/Sinyal: Bulunmak için gönderilen işaret || medium/Yara: Müdahale gerektiren beden durumu || medium/Fırtına: Barınma kararını zorlaştırır || medium/Düğüm: İp ve barınak kurma becerisi || medium/Sıcaklık: Vücut ve hava takibi gerekir || medium/Enerji: Çabanın sınırlı kaynağı || medium/Rota: Güvenli çıkış için plan || hard/Su arıtma: İçilebilir kaynak hazırlama becerisi || hard/Yenilebilir bitki: Güvenli besin bulma bilgisi || hard/Acil çanta: Gerekli malzemeleri önceden toplar || hard/Hipotermi: Soğukta ciddi beden riski || hard/Panik: Karar vermeyi zorlaştırır || hard/Grup dayanışması: Zor koşullarda insanların kaynak ve becerilerini paylaşması || hard/SOS: Uluslararası yardım çağrısı || hard/Islak odun: Ateş yakmayı zorlaştıran koşul || hard/Doğa bilgisi: Arazi koşullarını doğru yorumlama"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f1cfdf62b5b335d10b8528bd99f895b5724b8aff400bbd0e45497babacfe881d",
+    "batch_id": "c-659a9fdfcebf-hard-b0002",
+    "runtime": {
+      "word": "Arama kurtarma",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kayıp kişi",
+          "Ekip",
+          "Helikopter",
+          "Köpek",
+          "Yardım",
+          "Afet",
+          "Telsiz",
+          "Sedye",
+          "Acil durum"
+        ],
+        "medium": [
+          "İhbar",
+          "Koordinat",
+          "Harita",
+          "Dağ",
+          "Enkaz",
+          "Düdük",
+          "Fener",
+          "Gönüllü",
+          "Termal kamera"
+        ],
+        "hard": [
+          "AKUT",
+          "Drone",
+          "Battaniye",
+          "Toplanma noktası",
+          "Canlı tespiti",
+          "İp inişi",
+          "İlk 72 saat",
+          "Sinyal fişeği",
+          "Nöbet"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:53:38.894618+00:00",
+      "rationale": "Hard: açık havada kayıp ve afet durumundaki koordineli etkinliği dolaylı çağrışımlarla anlatmak gerekir. Hintability HIGH: ekip, araç, sinyal, konum, zaman, ilk yardım ve güvenlik ilişkileri bulunur. İpucu ilişki gerekçeleri: easy/Kayıp kişi: Bulunması hedeflenen insan || easy/Ekip: Birlikte çalışan grup || easy/Helikopter: Ulaşılması zor bölgeye hava aracı || easy/Köpek: Kokuyla kişiyi bulmaya yardım eder || easy/Yardım: Temel amaç || easy/Afet: Çalışmayı gerektiren olay || easy/Telsiz: Ekip içi iletişim aracı || easy/Sedye: Yaralıyı taşıma aracı || easy/Acil durum: Hızlı müdahale bağlamı || medium/İhbar: Görevi başlatan bildirim || medium/Koordinat: Konumu belirten bilgi || medium/Harita: Alan taramasını planlatır || medium/Dağ: Zorlu açık hava çalışma alanı || medium/Enkaz: Göçükte tarama alanı || medium/Düdük: Konum bildirme sesi || medium/Fener: Karanlıkta tarama aracı || medium/Gönüllü: Sahada destek veren kişi || medium/Termal kamera: Isı izini uzaktan tespit eder || hard/AKUT: Türkiye’de tanınan gönüllü müdahale kuruluşu || hard/Drone: Havadan alan tarayabilir || hard/Battaniye: Bulunan kişiyi sıcak tutabilir || hard/Toplanma noktası: Ekiplerin buluşma yeri || hard/Canlı tespiti: Göçükte insan bulma işi || hard/İp inişi: Sarp yerde erişim yöntemi || hard/İlk 72 saat: Afet sonrasında kritik zaman ifadesi || hard/Sinyal fişeği: Uzaktan konum bildirir || hard/Nöbet: Uzun operasyonda görev sırası"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "1a8ea8e5d8c21b3c1aa09e49eaa693c26913081e3ee967508a3bf776f96dd107",
+    "batch_id": "c-659a9fdfcebf-hard-b0002",
+    "runtime": {
+      "word": "Rakım",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Yükseklik",
+          "Deniz seviyesi",
+          "Dağ",
+          "Zirve",
+          "Metre",
+          "Harita",
+          "Tepe",
+          "Yokuş",
+          "Vadi"
+        ],
+        "medium": [
+          "İnce hava",
+          "Nefes",
+          "Tabela",
+          "GPS",
+          "Uçak",
+          "Sıcaklık",
+          "Bulut",
+          "Tırmanış",
+          "Basınç"
+        ],
+        "hard": [
+          "Oksijen",
+          "Barometre",
+          "Dağ evi",
+          "Orman sınırı",
+          "Kaynama noktası",
+          "Kalp atışı",
+          "Kar çizgisi",
+          "Kulak tıkanması",
+          "Yayla"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:53:38.894618+00:00",
+      "rationale": "Hard: bilinen coğrafi ölçüyü deniz seviyesi, dağ, hava ve bedensel etkilerle bağlamak yaratıcılık ister. Hintability MEDIUM: harita, zirve, nefes, sıcaklık, bulut ve yol tabelası ilişki sağlar. İpucu ilişki gerekçeleri: easy/Yükseklik: Ölçtüğü arazi özelliği || easy/Deniz seviyesi: Ölçünün başlangıç noktası || easy/Dağ: Yüksek arazi örneği || easy/Zirve: En yüksek nokta || easy/Metre: Ölçü birimi || easy/Harita: Değeri üzerinde gösterilebilir || easy/Tepe: Yükselti biçimi || easy/Yokuş: Çıkıldıkça değer artar || easy/Vadi: Daha alçak arazi örneği || medium/İnce hava: Yüksekte havanın seyrekleşmesi || medium/Nefes: Yüksekte daha zorlaşabilir || medium/Tabela: Dağ yolunda değer yazabilir || medium/GPS: Konuma bağlı değeri gösterebilir || medium/Uçak: Uçuş yüksekliğiyle ilişkilidir || medium/Sıcaklık: Yükseğe çıkınca düşme eğilimindedir || medium/Bulut: Yüksek yerde yakından görülebilir || medium/Tırmanış: Çıkış boyunca değişir || medium/Basınç: Yükseğe çıkınca azalır || hard/Oksijen: Yüksekte kısmi basıncı düşer || hard/Barometre: Hava basıncından yükseklik hesaplanabilir || hard/Dağ evi: Yüksek konumdaki barınma yeri || hard/Orman sınırı: Yükseğe bağlı bitki örtüsü çizgisi || hard/Kaynama noktası: Yüksekte hava basıncı düşünce suyun kaynama sıcaklığı değişir || hard/Kalp atışı: Yükseğe uyumda hızlanabilir || hard/Kar çizgisi: Yükseğe bağlı kalıcı örtü sınırı || hard/Kulak tıkanması: Basınç değişiminde hissedilebilir || hard/Yayla: Yüksek arazi yaşam alanı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "93cf66b84d7038bbb349e97b8f99c844b06d0b96f07dfca590e6da606a62d608",
+    "batch_id": "c-659a9fdfcebf-hard-b0002",
+    "runtime": {
+      "word": "Kutup gecesi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Karanlık",
+          "Kış",
+          "Kuzey",
+          "Güneşsiz gün",
+          "Soğuk",
+          "Alaska",
+          "Aurora",
+          "Norveç",
+          "Fener"
+        ],
+        "medium": [
+          "Yüksek enlem",
+          "Aylarca",
+          "Yazın tersi",
+          "Kar örtüsü",
+          "Yapay ışık",
+          "Uyku düzeni",
+          "Takvim",
+          "Alacakaranlık",
+          "Finlandiya"
+        ],
+        "hard": [
+          "Eksen eğikliği",
+          "Ufuk altında",
+          "Kış gündönümü",
+          "Biyolojik saat",
+          "Svalbard",
+          "D vitamini",
+          "Mevsimsel depresyon",
+          "Zaman algısı",
+          "Işık terapisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:53:38.894618+00:00",
+      "rationale": "Hard: okul genel kültüründe bilinen yüksek enlem doğa olayıdır, gündelik yaşamda deneyimlenmez. Hintability MEDIUM: mevsim, ışık, coğrafya, canlılar, seyahat ve gözlem ilişkileri vardır. İpucu ilişki gerekçeleri: easy/Karanlık: Uzun süren ışık yokluğu || easy/Kış: Gerçekleştiği mevsim || easy/Kuzey: Kuzey enlemlerindeki gözlem yönü || easy/Güneşsiz gün: Güneşin ufkun üstüne çıkmaması || easy/Soğuk: Sık görülen iklim koşulu || easy/Alaska: Görülebildiği bölge || easy/Aurora: Karanlık gökte belirgin görülebilen olay || easy/Norveç: Kuzey bölgelerinde olayın görülebildiği ülke || easy/Fener: Işık eksikliğinde kullanılan araç || medium/Yüksek enlem: Görüldüğü coğrafi kuşak || medium/Aylarca: Bazı yerlerde süresinin uzunluğu || medium/Yazın tersi: Uzun aydınlık dönemin karşıtı || medium/Kar örtüsü: Kış manzarasına eşlik edebilir || medium/Yapay ışık: Gün ışığı eksikliğini telafi eder || medium/Uyku düzeni: Işık azlığı etkileyebilir || medium/Takvim: Günler geçse de güneş görünmeyebilir || medium/Alacakaranlık: Bazı enlemlerde gün ortasındaki loş geçiş || medium/Finlandiya: Kuzey bölgelerinde uzun karanlık dönemin yaşandığı ülke || hard/Eksen eğikliği: Olayın astronomik nedeni || hard/Ufuk altında: Güneşin konumu || hard/Kış gündönümü: Dönemin merkezindeki takvim olayı || hard/Biyolojik saat: Uzun karanlıkla zorlanabilir || hard/Svalbard: Olayla bilinen yer || hard/D vitamini: Güneş eksikliğinde önem kazanır || hard/Mevsimsel depresyon: Uzun güneş ışığı eksikliğinin insan ruh hâlindeki olası etkisi || hard/Zaman algısı: Gün ışığı olmadan değişebilir || hard/Işık terapisi: Uzun karanlığa karşı uygulama"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3a2206077f01cbcf2f93e53be01c417304ef926c4929ee91e06899902a3dc167",
+    "batch_id": "c-659a9fdfcebf-hard-b0002",
+    "runtime": {
+      "word": "Ekinoks",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Gece gündüz",
+          "Eşitlik",
+          "Mart",
+          "Eylül",
+          "Güneş",
+          "İlkbahar",
+          "Sonbahar",
+          "Takvim",
+          "Mevsim"
+        ],
+        "medium": [
+          "Dünya ekseni",
+          "Ekvator",
+          "12 saat",
+          "Gün doğumu",
+          "Gölge",
+          "Yarımküre",
+          "Doğu",
+          "Batı",
+          "Saat"
+        ],
+        "hard": [
+          "Yörünge",
+          "Kuzey yarımküre",
+          "Güney yarımküre",
+          "Nevruz",
+          "Dik ışınlar",
+          "Göçmen kuşlar",
+          "Gündönümü",
+          "Güneş saati",
+          "Kutuplar"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:53:38.894618+00:00",
+      "rationale": "Hard: okulda öğrenilen gece-gündüz eşitliği olayıdır, aşırı uzmanlık terimi değildir. Hintability MEDIUM: takvim, mevsim, Güneş, gölge, yarımküre ve gün uzunluğu ilişki alanlarıdır. İpucu ilişki gerekçeleri: easy/Gece gündüz: İki sürenin eşitlenmesi || easy/Eşitlik: Temel zaman ilişkisi || easy/Mart: İlk gerçekleşme ayı || easy/Eylül: İkinci gerçekleşme ayı || easy/Güneş: Dünya’ya göre konumu belirleyici || easy/İlkbahar: Bir yarımkürede başlayan mevsim || easy/Sonbahar: Öteki mevsim geçişi || easy/Takvim: Yılda iki kez işaretlenir || easy/Mevsim: Dönüm noktasıdır || medium/Dünya ekseni: Işık dağılımıyla ilişkili duruş || medium/Ekvator: Güneş ışığının dik açıyla ulaştığı kuşak || medium/12 saat: Gündüz ve gece süresine yakın değer || medium/Gün doğumu: Işığın doğu yönüyle ilişki || medium/Gölge: Güneş açısının izi || medium/Yarımküre: Mevsimler zıt yönde değişir || medium/Doğu: Güneşin doğduğu ana yön || medium/Batı: Güneşin battığı ana yön || medium/Saat: Gündüz uzunluğu izlenir || hard/Yörünge: Dünya’nın Güneş çevresindeki konumu || hard/Kuzey yarımküre: Mevsim değişiminin bir tarafı || hard/Güney yarımküre: Zıt mevsim değişiminin tarafı || hard/Nevruz: Marttaki mevsim geçişiyle ilişkilendirilen kültürel bayram || hard/Dik ışınlar: Olay sırasında Güneş ışınlarının Ekvator üzerine geliş biçimi || hard/Göçmen kuşlar: Mevsim değişimindeki hareket || hard/Gündönümü: Yılın farklı ışık dönüm olayı || hard/Güneş saati: Gölgeden zaman izlemenin aracı || hard/Kutuplar: Güneşin uzun aydınlık/karanlık dönem sınırı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f2951fc830fe84fd04701275c679875b7df57ca85f7515904cb4390322a4f430",
+    "batch_id": "c-659a9fdfcebf-hard-b0002",
+    "runtime": {
+      "word": "Orman yangını",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Duman",
+          "Alev",
+          "Çam ağacı",
+          "İtfaiye",
+          "Sıcaklık",
+          "Kül",
+          "Rüzgâr",
+          "Tahliye",
+          "Su"
+        ],
+        "medium": [
+          "Kuru dal",
+          "Helikopter",
+          "Hortum",
+          "Kıvılcım",
+          "Yol kapatma",
+          "Hayvanlar",
+          "Siren",
+          "Ateş yasağı",
+          "Su tankeri"
+        ],
+        "hard": [
+          "Kozalak",
+          "Çam reçinesi",
+          "Nem oranı",
+          "Hava kalitesi",
+          "Yeniden yeşerme",
+          "Kömürleşme",
+          "İhbar hattı",
+          "Uydu görüntüsü",
+          "Erozyon"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:53:38.894618+00:00",
+      "rationale": "Hard: tanınır doğa olayıdır ama doğal ve insan kaynaklı nedenleri, yayılımı, sonuçları ve müdahaleyi birlikte anlatmak gerekir. Hintability HIGH: duman, hava, canlılar, tahliye, su, toprak ve yeniden büyüme alanları vardır. İpucu ilişki gerekçeleri: easy/Duman: Yanmanın görünür ürünü || easy/Alev: Yanmanın sıcak görünümü || easy/Çam ağacı: Tehlikeye açık bitki örneği || easy/İtfaiye: Müdahale ekibi || easy/Sıcaklık: Yayılımı etkileyen hava koşulu || easy/Kül: Yanma sonrası kalan madde || easy/Rüzgâr: Alevi hızla taşıyabilir || easy/Tahliye: İnsanların güvenlik için ayrılması || easy/Su: Söndürmede kullanılır || medium/Kuru dal: Kolay tutuşan yakıt || medium/Helikopter: Havadan su bırakabilir || medium/Hortum: Su püskürtme aracı || medium/Kıvılcım: Başlatabilecek küçük ateş parçası || medium/Yol kapatma: Tehlikeli bölgeye girişi önler || medium/Hayvanlar: Yaşam alanı kaybından etkilenir || medium/Siren: Acil uyarı sesi || medium/Ateş yasağı: Önleme kuralı || medium/Su tankeri: Arazide söndürme için su taşıyan araç || hard/Kozalak: Kuru orman yakıtı olabilir || hard/Çam reçinesi: Yanıcı bitki maddesi || hard/Nem oranı: Düşük olduğunda tutuşma kolaylaşır || hard/Hava kalitesi: Dumanla bozulur || hard/Yeniden yeşerme: Zarar sonrası ekolojik toparlanma || hard/Kömürleşme: Yanmış gövdelerin hali || hard/İhbar hattı: Duman görüldüğünde aranan iletişim || hard/Uydu görüntüsü: Geniş yayılımı izleme aracı || hard/Erozyon: Bitki örtüsü yokluğunda sonradan artabilir"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a1693a57d537b41f7fbde9760b3cb0a0c4ca6edafcca2c7f1f1ac231df97f3a5",
+    "batch_id": "c-659a9fdfcebf-hard-b0002",
+    "runtime": {
+      "word": "Buzul çağı",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Mamut",
+          "Soğuk",
+          "Donma",
+          "Kar",
+          "Kutup",
+          "Kıtalar",
+          "Mağara insanı",
+          "Kalın kürk",
+          "Taş devri"
+        ],
+        "medium": [
+          "Buz tabakası",
+          "Deniz seviyesi",
+          "Göç",
+          "Hayvan izleri",
+          "Eski iklim",
+          "Mağara resmi",
+          "Avcılık",
+          "Erime",
+          "Kuzey yarımküre"
+        ],
+        "hard": [
+          "Fosil",
+          "Soy tükenmesi",
+          "Göl tortusu",
+          "Antik polen",
+          "Kaya çizikleri",
+          "Kara köprüsü",
+          "Sibirya",
+          "İklim kaydı",
+          "Mamut dişi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0002 / native joint word-hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native agent; word-generation + word-classification + hint-generation",
+      "created_at": "2026-11-26T08:53:38.894618+00:00",
+      "rationale": "Hard: genel kültürde bilinen uzun jeolojik iklim dönemi, yaratıcı dolaylı bağlantı gerektirir. Hintability MEDIUM: soğuk, canlılar, kıtalar, izler, arkeoloji ve iklim ilişki alanlarıdır. İpucu ilişki gerekçeleri: easy/Mamut: Dönemle ilişkilendirilen hayvan || easy/Soğuk: İklim niteliği || easy/Donma: Suyun katılaşması || easy/Kar: Geniş alanda görülen yağış || easy/Kutup: Soğuk bölge çağrışımı || easy/Kıtalar: Geniş çaplı çevre etkisi || easy/Mağara insanı: Döneme ilişkin insan anlatısı || easy/Kalın kürk: Soğuğa uyum || easy/Taş devri: Kısmen örtüşen tarih öncesi dönem || medium/Buz tabakası: Geniş araziyi örten katman || medium/Deniz seviyesi: Donmuş su artınca düşebilir || medium/Göç: Canlıların alan değiştirmesi || medium/Hayvan izleri: Geçmiş canlıların bıraktığı bulgu || medium/Eski iklim: Geçmiş çevre koşulları || medium/Mağara resmi: Tarih öncesi insan izi || medium/Avcılık: Besin bulma yolu || medium/Erime: Dönem sonundaki ısınma belirtisi || medium/Kuzey yarımküre: Büyük örtülerin yayıldığı bölge || hard/Fosil: Geçmiş canlılara ilişkin kanıt || hard/Soy tükenmesi: Bazı türlerin dönem sonunda kaybı || hard/Göl tortusu: Geçmiş iklimi saklayan katman || hard/Antik polen: Geçmiş bitki örtüsü kanıtı || hard/Kaya çizikleri: Hareket eden örtünün zemindeki izi || hard/Kara köprüsü: Düşük denizle açılan geçiş || hard/Sibirya: Soğuk dönem canlı ve insan coğrafyası || hard/İklim kaydı: Eski sıcaklık değişimini gösteren bulgu || hard/Mamut dişi: Döneme ait hayvan kalıntısı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]
