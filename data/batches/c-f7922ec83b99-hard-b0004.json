@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "79d8f2a93928bde4fdb25a0e2dffadc98cf799efe219038a0c65bac9d84f5dfc",
+    "batch_id": "c-f7922ec83b99-hard-b0004",
+    "runtime": {
+      "word": "Derbi",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Farklı renkler",
+          "Ezeli rakip",
+          "Şehir",
+          "Tribün",
+          "Taraftar",
+          "Rekabet",
+          "Stadyum",
+          "Forma",
+          "Gerginlik"
+        ],
+        "medium": [
+          "Bilet kuyruğu",
+          "Büyük maç",
+          "Güvenlik",
+          "Bilet",
+          "Koreografi",
+          "Pankart",
+          "Polis",
+          "Canlı yayın",
+          "Maç haftası"
+        ],
+        "hard": [
+          "İç saha",
+          "Misafir tribünü",
+          "Yerel basın",
+          "Kulüp tarihi",
+          "Marş",
+          "Hakem baskısı",
+          "Kent hafızası",
+          "Emniyet şeridi",
+          "Aile bölünmesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0004 native agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:18.212637+00:00",
+      "rationale": "Hard: Derbi, genel kültürde tanınan fakat konuşmada dolaylı çağrışım gerektiren Spor kavramı. Hintability HIGH: nesne, kişi, kural, olay ve kültürel bağlamlar üzerinden 27 ipucu mümkündür.\neasy/Komşu kulüpler: “Komşu kulüpler”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Ezeli rakip: “Ezeli rakip”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Şehir: “Şehir”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Tribün: “Tribün”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Taraftar: “Taraftar”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Rekabet: “Rekabet”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Stadyum: “Stadyum”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Forma: “Forma”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Gerginlik: “Gerginlik”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Aynı semt: “Aynı semt”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Büyük maç: “Büyük maç”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Güvenlik: “Güvenlik”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Bilet: “Bilet”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Koreografi: “Koreografi”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Pankart: “Pankart”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Polis: “Polis”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Canlı yayın: “Canlı yayın”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Maç haftası: “Maç haftası”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/İç saha: “İç saha”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Misafir tribünü: “Misafir tribünü”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Yerel basın: “Yerel basın”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Kulüp tarihi: “Kulüp tarihi”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Marş: “Marş”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Tansiyon: “Tansiyon”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Kent hafızası: “Kent hafızası”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Emniyet şeridi: “Emniyet şeridi”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Başlama saati: “Başlama saati”, aynı kent veya bölgeden kulüplerin tarihî karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\n\nHedefli ilk QA revizyonları: easy/Komşu kulüpler → Farklı renkler; medium/Aynı semt → Bilet kuyruğu; hard/Tansiyon → Hakem baskısı; hard/Başlama saati → Aile bölünmesi. Sorunlu doğrudan tanım, zayıf ilişki veya tekrar yerine ayrı somut çağrışımlar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9651579e2a43761a3fc7b02d6e9590727fb57781ddab624d00cd4507328891da",
+    "batch_id": "c-f7922ec83b99-hard-b0004",
+    "runtime": {
+      "word": "Rövanş",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Bir şans daha",
+          "Taraftar",
+          "Bilet",
+          "Rakip",
+          "Stadyum",
+          "Sonuç",
+          "Saha",
+          "Kupa",
+          "Telafi"
+        ],
+        "medium": [
+          "İlk maç",
+          "Deplasman",
+          "İç saha",
+          "Toplam skor",
+          "Turu geçme",
+          "Eşleşme",
+          "Geri dönüş",
+          "Avantaj",
+          "Beraberlik"
+        ],
+        "hard": [
+          "İki ayak",
+          "İlk maç videosu",
+          "Aynı rakip",
+          "Saha değişimi",
+          "Skor dezavantajı",
+          "Deplasman golü",
+          "Eleme ağacı",
+          "Penaltı olasılığı",
+          "Uzatma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0004 native agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:18.212637+00:00",
+      "rationale": "Hard: Rövanş, genel kültürde tanınan fakat konuşmada dolaylı çağrışım gerektiren Spor kavramı. Hintability HIGH: nesne, kişi, kural, olay ve kültürel bağlamlar üzerinden 27 ipucu mümkündür.\neasy/İkinci maç: “İkinci maç”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/İlk yenilgi: “İlk yenilgi”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Tekrar: “Tekrar”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Rakip: “Rakip”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Karşılaşma: “Karşılaşma”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Sonuç: “Sonuç”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Saha: “Saha”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Kupa: “Kupa”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Telafi: “Telafi”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/İlk maç: “İlk maç”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Deplasman: “Deplasman”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/İç saha: “İç saha”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Toplam skor: “Toplam skor”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Turu geçme: “Turu geçme”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Eşleşme: “Eşleşme”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Geri dönüş: “Geri dönüş”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Avantaj: “Avantaj”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Beraberlik: “Beraberlik”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/İki ayak: “İki ayak”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Maç takvimi: “Maç takvimi”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Aynı rakip: “Aynı rakip”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Saha değişimi: “Saha değişimi”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/İlk skor: “İlk skor”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Karar günü: “Karar günü”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Eleme ağacı: “Eleme ağacı”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Son düdük: “Son düdük”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Uzatma: “Uzatma”, ilk karşılaşmadan sonra aynı rakiple oynanan ikinci maç bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\n\nHedefli ilk QA revizyonları: easy/İkinci maç → Bir şans daha; easy/İlk yenilgi → Taraftar; easy/Tekrar → Bilet; easy/Karşılaşma → Stadyum; hard/Karar günü → Deplasman golü; hard/Son düdük → Penaltı olasılığı. Sorunlu doğrudan tanım, zayıf ilişki veya tekrar yerine ayrı somut çağrışımlar.\nHedefli revizyon hard/İlk maç videosu: Aynı rakiple oynanan önceki karşılaşmanın görüntüsü sonraki maç için incelenir.\nHedefli revizyon hard/Skor dezavantajı: İlk karşılaşmadan kalan açık ikinci maçtaki stratejiyi belirler."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "83c286aef693dbe32194f8a7c4797202dad78de247c21341d669d4114965a3d3",
+    "batch_id": "c-f7922ec83b99-hard-b0004",
+    "runtime": {
+      "word": "Şike",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Para",
+          "Maç",
+          "Anlaşma",
+          "Bahis",
+          "Hile",
+          "Hakem",
+          "Takım",
+          "Ceza",
+          "Skandal"
+        ],
+        "medium": [
+          "Gizli görüşme",
+          "Şüpheli skor",
+          "Telefon kaydı",
+          "Kulüp yöneticisi",
+          "Savcılık",
+          "Tanık",
+          "İddia",
+          "Disiplin kurulu",
+          "Oyuncu talimatı"
+        ],
+        "hard": [
+          "Banka havalesi",
+          "Mesajlaşma",
+          "Lisans iptali",
+          "Puan silme",
+          "İtiraf",
+          "Soruşturma",
+          "Federasyon dosyası",
+          "Sahadaki isteksizlik",
+          "Aracı kişi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0004 native agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:18.212637+00:00",
+      "rationale": "Hard: Şike, genel kültürde tanınan fakat konuşmada dolaylı çağrışım gerektiren Spor kavramı. Hintability HIGH: nesne, kişi, kural, olay ve kültürel bağlamlar üzerinden 27 ipucu mümkündür.\neasy/Para: “Para”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Maç: “Maç”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Anlaşma: “Anlaşma”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Bahis: “Bahis”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Hile: “Hile”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Hakem: “Hakem”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Takım: “Takım”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Ceza: “Ceza”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Skandal: “Skandal”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Gizli görüşme: “Gizli görüşme”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Şüpheli skor: “Şüpheli skor”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Telefon kaydı: “Telefon kaydı”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Kulüp yöneticisi: “Kulüp yöneticisi”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Savcılık: “Savcılık”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Tanık: “Tanık”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/İddia: “İddia”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Disiplin kurulu: “Disiplin kurulu”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Saha içi tercih: “Saha içi tercih”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Banka havalesi: “Banka havalesi”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Mesajlaşma: “Mesajlaşma”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Lisans iptali: “Lisans iptali”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Puan silme: “Puan silme”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/İtiraf: “İtiraf”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Soruşturma: “Soruşturma”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Federasyon dosyası: “Federasyon dosyası”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Sahadaki isteksizlik: “Sahadaki isteksizlik”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Kasıtlı faul: “Kasıtlı faul”, müsabaka sonucunu uygunsuz menfaat için etkileme girişimi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\n\nHedefli ilk QA revizyonları: medium/Saha içi tercih → Oyuncu talimatı; hard/Kasıtlı faul → Aracı kişi. Sorunlu doğrudan tanım, zayıf ilişki veya tekrar yerine ayrı somut çağrışımlar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2004c1a012513bc2fce617b63c4382194024addc6adeced71dba0c564d6f5c95",
+    "batch_id": "c-f7922ec83b99-hard-b0004",
+    "runtime": {
+      "word": "Jübile",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Efsane oyuncu",
+          "Futbolcu",
+          "Kariyer",
+          "Tribün",
+          "Alkış",
+          "Emeklilik",
+          "Forma",
+          "Hatıra",
+          "Tören"
+        ],
+        "medium": [
+          "Eski takım arkadaşları",
+          "Eski rakipler",
+          "Çiçek",
+          "Onur",
+          "Kaptan",
+          "Taraftar pankartı",
+          "Konuk oyuncu",
+          "Anı plaketi",
+          "Aile"
+        ],
+        "hard": [
+          "İmzalı forma",
+          "Fotoğraf karesi",
+          "Efsane kadro",
+          "Gözyaşı",
+          "Eski numara",
+          "Kulüp arşivi",
+          "Kısa konuşma",
+          "Hatıra bileti",
+          "Onur turu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0004 native agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:18.212637+00:00",
+      "rationale": "Hard: Jübile, genel kültürde tanınan fakat konuşmada dolaylı çağrışım gerektiren Spor kavramı. Hintability HIGH: nesne, kişi, kural, olay ve kültürel bağlamlar üzerinden 27 ipucu mümkündür.\neasy/Veda maçı: “Veda maçı”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Futbolcu: “Futbolcu”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Kariyer: “Kariyer”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Tribün: “Tribün”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Alkış: “Alkış”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Emeklilik: “Emeklilik”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Forma: “Forma”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Hatıra: “Hatıra”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Tören: “Tören”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Eski takım arkadaşları: “Eski takım arkadaşları”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Sahaya giriş: “Sahaya giriş”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Çiçek: “Çiçek”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Onur: “Onur”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Kaptan: “Kaptan”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Taraftar pankartı: “Taraftar pankartı”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Konuk oyuncu: “Konuk oyuncu”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Son düdük: “Son düdük”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Aile: “Aile”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/İmzalı forma: “İmzalı forma”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Fotoğraf karesi: “Fotoğraf karesi”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Efsane kadro: “Efsane kadro”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Gözyaşı: “Gözyaşı”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Eski numara: “Eski numara”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Başlama vuruşu: “Başlama vuruşu”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Kısa konuşma: “Kısa konuşma”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Hatıra bileti: “Hatıra bileti”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Onur turu: “Onur turu”, sporcunun kariyer sonunda onurlandırıldığı veda karşılaşması bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\n\nHedefli ilk QA revizyonları: easy/Veda maçı → Efsane oyuncu; medium/Son düdük → Anı plaketi; hard/Başlama vuruşu → Kulüp arşivi. Sorunlu doğrudan tanım, zayıf ilişki veya tekrar yerine ayrı somut çağrışımlar.\nHedefli revizyon medium/Eski rakipler: Veda karşılaşmasında sporcuyu onurlandırmak için eski rakipler davet edilebilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e8e8910f5d9fe126a571e568bdda1e2b44b3d299843b753f27ace159b5de5938",
+    "batch_id": "c-f7922ec83b99-hard-b0004",
+    "runtime": {
+      "word": "Şampiyonlar Ligi",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Avrupa",
+          "Futbol",
+          "Kulüp",
+          "Final",
+          "Kupa",
+          "Taraftar",
+          "Stadyum",
+          "Takım",
+          "Marş"
+        ],
+        "medium": [
+          "Grup aşaması",
+          "Eleme",
+          "Deplasman",
+          "Çeyrek final",
+          "Seri başı",
+          "Kura",
+          "İki ayak",
+          "Gol",
+          "Kupayı kaldırma"
+        ],
+        "hard": [
+          "Yıldızlı top",
+          "Kupa kulakları",
+          "UEFA",
+          "Tarafsız saha",
+          "UEFA katsayısı",
+          "Sezon takvimi",
+          "Gelir payı",
+          "Gece maçı",
+          "Ülke kontenjanı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0004 native agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:18.212637+00:00",
+      "rationale": "Hard: Şampiyonlar Ligi, genel kültürde tanınan fakat konuşmada dolaylı çağrışım gerektiren Spor kavramı. Hintability HIGH: nesne, kişi, kural, olay ve kültürel bağlamlar üzerinden 27 ipucu mümkündür.\neasy/Avrupa: “Avrupa”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Futbol: “Futbol”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Kulüp: “Kulüp”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Final: “Final”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Kupa: “Kupa”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Taraftar: “Taraftar”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Stadyum: “Stadyum”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Takım: “Takım”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Marş: “Marş”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Grup aşaması: “Grup aşaması”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Eleme: “Eleme”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Deplasman: “Deplasman”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Çeyrek final: “Çeyrek final”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Seri başı: “Seri başı”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Kura: “Kura”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/İki ayak: “İki ayak”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Gol: “Gol”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Kupayı kaldırma: “Kupayı kaldırma”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Yıldızlı top: “Yıldızlı top”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Kupa kulakları: “Kupa kulakları”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/UEFA: “UEFA”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Şehir finali: “Şehir finali”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Devre arası: “Devre arası”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Sezon takvimi: “Sezon takvimi”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Gelir payı: “Gelir payı”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Gece maçı: “Gece maçı”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Ülke kontenjanı: “Ülke kontenjanı”, Avrupa kulüplerinin üst düzey futbol turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\n\nHedefli ilk QA revizyonları: hard/Şehir finali → Tarafsız saha; hard/Devre arası → UEFA katsayısı. Sorunlu doğrudan tanım, zayıf ilişki veya tekrar yerine ayrı somut çağrışımlar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "900528b2f4cdc445ca0f9b1e87d2648d87f437c34520a54ccc5f7aa7f3b54e9e",
+    "batch_id": "c-f7922ec83b99-hard-b0004",
+    "runtime": {
+      "word": "Dünya Kupası",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Milli takım",
+          "Futbol",
+          "Final",
+          "Ülkeler",
+          "Stadyum",
+          "Taraftar",
+          "Gol",
+          "Şampiyon",
+          "Marş"
+        ],
+        "medium": [
+          "Kıta elemeleri",
+          "Dört yıl",
+          "Ev sahibi",
+          "Grup maçı",
+          "Penaltı",
+          "Teknik direktör",
+          "Forma",
+          "Bayrak",
+          "Açılış"
+        ],
+        "hard": [
+          "FIFA",
+          "Altın top",
+          "Maskot",
+          "Kura torbası",
+          "Uzatma",
+          "Fan bölgesi",
+          "Kupa töreni",
+          "Resmî maç topu",
+          "Televizyon hakları"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0004 native agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:18.212637+00:00",
+      "rationale": "Hard: Dünya Kupası, genel kültürde tanınan fakat konuşmada dolaylı çağrışım gerektiren Spor kavramı. Hintability HIGH: nesne, kişi, kural, olay ve kültürel bağlamlar üzerinden 27 ipucu mümkündür.\neasy/Milli takım: “Milli takım”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Futbol: “Futbol”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Final: “Final”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Ülkeler: “Ülkeler”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Stadyum: “Stadyum”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Taraftar: “Taraftar”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Gol: “Gol”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Şampiyon: “Şampiyon”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Marş: “Marş”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Kıta elemeleri: “Kıta elemeleri”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Dört yıl: “Dört yıl”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Ev sahibi: “Ev sahibi”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Grup maçı: “Grup maçı”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Penaltı: “Penaltı”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Teknik direktör: “Teknik direktör”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Forma: “Forma”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Bayrak: “Bayrak”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Açılış: “Açılış”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/FIFA: “FIFA”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Altın top: “Altın top”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Maç takvimi: “Maç takvimi”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Kura torbası: “Kura torbası”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Uzatma: “Uzatma”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Fan bölgesi: “Fan bölgesi”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Final düdüğü: “Final düdüğü”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Hakem ataması: “Hakem ataması”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Televizyon hakları: “Televizyon hakları”, millî futbol takımlarının küresel turnuvası bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\n\nHedefli ilk QA revizyonları: hard/Final düdüğü → Kupa töreni. Sorunlu doğrudan tanım, zayıf ilişki veya tekrar yerine ayrı somut çağrışımlar.\nHedefli revizyon hard/Maskot: Turnuvanın kendine özgü tanıtım karakteri.\nHedefli revizyon hard/Resmî maç topu: Turnuvada kullanılan özel tasarımlı oyun nesnesi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "1034ea1a6495586f01fec3f021474070436fe302a677827596072da46d5a0ca2",
+    "batch_id": "c-f7922ec83b99-hard-b0004",
+    "runtime": {
+      "word": "Kış Olimpiyatları",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kar",
+          "Buz",
+          "Kayak",
+          "Paten",
+          "Sporcu",
+          "Madalya",
+          "Meşale",
+          "Yarış",
+          "Dağ"
+        ],
+        "medium": [
+          "Kızak",
+          "Biatlon",
+          "Buz hokeyi",
+          "Artistik patinaj",
+          "Alp disiplini",
+          "Kayakla atlama",
+          "Açılış",
+          "Milli takım",
+          "Soğuk hava"
+        ],
+        "hard": [
+          "Curling taşı",
+          "Buz pisti",
+          "Soçi",
+          "Pekin",
+          "Beş halka",
+          "Zaman kapısı",
+          "Olimpiyat köyü",
+          "Buz temizleme",
+          "Bayrak geçidi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0004 native agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:18.212637+00:00",
+      "rationale": "Hard: Kış Olimpiyatları, genel kültürde tanınan fakat konuşmada dolaylı çağrışım gerektiren Spor kavramı. Hintability HIGH: nesne, kişi, kural, olay ve kültürel bağlamlar üzerinden 27 ipucu mümkündür.\neasy/Kar: “Kar”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Buz: “Buz”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Kayak: “Kayak”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Paten: “Paten”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Sporcu: “Sporcu”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Madalya: “Madalya”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Meşale: “Meşale”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Yarış: “Yarış”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Dağ: “Dağ”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Kızak: “Kızak”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Biatlon: “Biatlon”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Buz hokeyi: “Buz hokeyi”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Artistik patinaj: “Artistik patinaj”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Alp disiplini: “Alp disiplini”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Kayakla atlama: “Kayakla atlama”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Açılış: “Açılış”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Milli takım: “Milli takım”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Soğuk hava: “Soğuk hava”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Curling taşı: “Curling taşı”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Buz pisti: “Buz pisti”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Soçi: “Soçi”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Pekin: “Pekin”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Beş halka: “Beş halka”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Zaman kapısı: “Zaman kapısı”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Olimpiyat köyü: “Olimpiyat köyü”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Buz temizleme: “Buz temizleme”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Bayrak geçidi: “Bayrak geçidi”, kar ve buz sporlarının uluslararası çok branşlı organizasyonu bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\n"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "98539f8641c56b79a7c5f49248c273cfc86203fba80d7ee1ed66cfe76468cd33",
+    "batch_id": "c-f7922ec83b99-hard-b0004",
+    "runtime": {
+      "word": "Altın ayakkabı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Golcü",
+          "Ödül",
+          "Futbol",
+          "Sezon",
+          "Forvet",
+          "Futbolcu",
+          "Gol",
+          "Sıralama",
+          "Tören"
+        ],
+        "medium": [
+          "Gol sayısı",
+          "Lig",
+          "Avrupa",
+          "Podyum",
+          "Maç raporu",
+          "Skor tabelası",
+          "İstatistik",
+          "Sezon kapanışı",
+          "Lig katsayısı"
+        ],
+        "hard": [
+          "Vitrin",
+          "Geçmiş kazananlar",
+          "Kulüp müzesi",
+          "Basın toplantısı",
+          "Gol arşivi",
+          "Avrupa Spor Medyası",
+          "Rekabet",
+          "Farklı ligler",
+          "Eşit puan"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0004 native agent original generation; no external source; factual verification UEFA: https://www.uefa.com/news-media/news/0192-0e6a622799e4-41161eeefe59-1000--esm-golden-shoe-makaay-crowned/",
+      "license": "UEFA page copyrighted; fact only, no text reproduced"
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:18.212637+00:00",
+      "rationale": "Hard: Altın ayakkabı, genel kültürde tanınan fakat konuşmada dolaylı çağrışım gerektiren Spor kavramı. Hintability HIGH: nesne, kişi, kural, olay ve kültürel bağlamlar üzerinden 27 ipucu mümkündür.\neasy/Golcü: “Golcü”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Ödül: “Ödül”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Futbol: “Futbol”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Sezon: “Sezon”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Forvet: “Forvet”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Şampiyon: “Şampiyon”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Gol: “Gol”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Sıralama: “Sıralama”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Tören: “Tören”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Gol sayısı: “Gol sayısı”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Lig: “Lig”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Avrupa: “Avrupa”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Podyum: “Podyum”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Maç raporu: “Maç raporu”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Skor tabelası: “Skor tabelası”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/İstatistik: “İstatistik”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Final haftası: “Final haftası”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Rakip fileleri: “Rakip fileleri”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Vitrin: “Vitrin”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Kariyer basamağı: “Kariyer basamağı”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Kulüp müzesi: “Kulüp müzesi”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/İmza günü: “İmza günü”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Gol dakikaları: “Gol dakikaları”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Forma numarası: “Forma numarası”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Rekabet: “Rekabet”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Gümüş rakip: “Gümüş rakip”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Sezon toplamı: “Sezon toplamı”, sezonda çok gol atan futbolcuya verilen bireysel ödül bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\n\nHedefli ilk QA revizyonları: easy/Şampiyon → Futbolcu; medium/Rakip fileleri → Lig katsayısı; hard/Kariyer basamağı → Geçmiş kazananlar; hard/İmza günü → Basın toplantısı; hard/Gümüş rakip → Farklı ligler; hard/Sezon toplamı → Eşit puan. Sorunlu doğrudan tanım, zayıf ilişki veya tekrar yerine ayrı somut çağrışımlar.\nHedefli revizyon medium/Sezon kapanışı: Bireysel gol ödülünün kesinleştiği lig sezonu sonu.\nHedefli revizyon hard/Gol arşivi: Sezon boyunca atılan gollerin geriye dönük kayıtları ve görüntüleri.\nHedefli revizyon hard/Rakip kaleci: Gol sayısına katkı sağlayan her golün karşısındaki oyuncu rolü.\nHedefli revizyon hard/Avrupa Spor Medyası: European Sports Media (ESM) bu bireysel Avrupa gol ödülünü verir; genel maç aktörü değil, ödülün kurumsal bağıdır. Fakt doğrulama kaynağı: https://www.uefa.com/news-media/news/0192-0e6a622799e4-41161eeefe59-1000--esm-golden-shoe-makaay-crowned/ ; UEFA telifli sayfa, yalnız olgu doğrulandı, metin kullanılmadı."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4885fef9afbd3adecc779469065cb48e0996987452cfabba367b81a9be2dc4b1",
+    "batch_id": "c-f7922ec83b99-hard-b0004",
+    "runtime": {
+      "word": "Küme düşme",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Alt lig",
+          "Son sıra",
+          "Puan",
+          "Takım",
+          "Sezon",
+          "Futbol",
+          "Mağlubiyet",
+          "Taraftar",
+          "Üzüntü"
+        ],
+        "medium": [
+          "Baraj hattı",
+          "Son hafta",
+          "Averaj",
+          "Rakip",
+          "Lig tablosu",
+          "Kalan maç",
+          "Teknik direktör",
+          "Deplasman",
+          "Beraberlik"
+        ],
+        "hard": [
+          "Matematiksel ihtimal",
+          "Puan silme",
+          "Fikstür",
+          "Son düdük",
+          "Gelecek sezon",
+          "Gelir kaybı",
+          "Transfer planı",
+          "Yönetim istifası",
+          "Rakibin sonucu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0004 native agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:18.212637+00:00",
+      "rationale": "Hard: Küme düşme, genel kültürde tanınan fakat konuşmada dolaylı çağrışım gerektiren Spor kavramı. Hintability HIGH: nesne, kişi, kural, olay ve kültürel bağlamlar üzerinden 27 ipucu mümkündür.\neasy/Alt lig: “Alt lig”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Son sıra: “Son sıra”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Puan: “Puan”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Takım: “Takım”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Sezon: “Sezon”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Futbol: “Futbol”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Mağlubiyet: “Mağlubiyet”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Taraftar: “Taraftar”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Üzüntü: “Üzüntü”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Baraj hattı: “Baraj hattı”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Son hafta: “Son hafta”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Averaj: “Averaj”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Rakip: “Rakip”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Lig tablosu: “Lig tablosu”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Kalan maç: “Kalan maç”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Teknik direktör: “Teknik direktör”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Deplasman: “Deplasman”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Beraberlik: “Beraberlik”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Matematiksel ihtimal: “Matematiksel ihtimal”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Puan silme: “Puan silme”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Fikstür: “Fikstür”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Son düdük: “Son düdük”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Gelecek sezon: “Gelecek sezon”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Gelir kaybı: “Gelir kaybı”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Transfer planı: “Transfer planı”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Statü: “Statü”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Üç puan: “Üç puan”, takımın lig basamağından alt lige gerilemesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\n\nHedefli ilk QA revizyonları: hard/Statü → Yönetim istifası; hard/Üç puan → Rakibin sonucu. Sorunlu doğrudan tanım, zayıf ilişki veya tekrar yerine ayrı somut çağrışımlar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "baed40dd35f8007fee0f5288478ef75d1570ab6d7bde61cb2311a3af9ca08cfb",
+    "batch_id": "c-f7922ec83b99-hard-b0004",
+    "runtime": {
+      "word": "Penaltı serisi",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kaleci",
+          "Şut",
+          "Kale",
+          "Gol",
+          "Hakem",
+          "Top",
+          "Maç",
+          "Eşitlik",
+          "Futbol"
+        ],
+        "medium": [
+          "Beş atış",
+          "Hakem işareti",
+          "Uzatma",
+          "İki takım",
+          "On bir metre",
+          "Kurtarış",
+          "Kaçırmak",
+          "Son vuruş",
+          "Final"
+        ],
+        "hard": [
+          "Kalecinin çizgisi",
+          "Madeni para",
+          "Saha ortası",
+          "Psikoloji",
+          "Kale seçimi",
+          "Son düdük",
+          "Atıcı listesi",
+          "Dönüşümlü vuruş",
+          "Ani ölüm"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0004 native agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:18.212637+00:00",
+      "rationale": "Hard: Penaltı serisi, genel kültürde tanınan fakat konuşmada dolaylı çağrışım gerektiren Spor kavramı. Hintability HIGH: nesne, kişi, kural, olay ve kültürel bağlamlar üzerinden 27 ipucu mümkündür.\neasy/Kaleci: “Kaleci”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Şut: “Şut”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Kale: “Kale”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Gol: “Gol”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Hakem: “Hakem”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Top: “Top”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Maç: “Maç”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Eşitlik: “Eşitlik”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\neasy/Futbol: “Futbol”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Beş atış: “Beş atış”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Sıra: “Sıra”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Uzatma: “Uzatma”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/İki takım: “İki takım”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Nokta: “Nokta”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Kurtarış: “Kurtarış”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Kaçırmak: “Kaçırmak”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Son vuruş: “Son vuruş”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nmedium/Final: “Final”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Kalecinin çizgisi: “Kalecinin çizgisi”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Madeni para: “Madeni para”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Saha ortası: “Saha ortası”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Psikoloji: “Psikoloji”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Kale seçimi: “Kale seçimi”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Son düdük: “Son düdük”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Atıcı listesi: “Atıcı listesi”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Dönüşümlü vuruş: “Dönüşümlü vuruş”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\nhard/Ani ölüm: “Ani ölüm”, eşit biten eleme maçında dönüşümlü atışlarla kazananın belirlenmesi bağlamında bir nesne, kişi, yer, aşama veya sonuç olarak ilişkilidir.\n\nHedefli ilk QA revizyonları: medium/Sıra → Hakem işareti; medium/Nokta → On bir metre. Sorunlu doğrudan tanım, zayıf ilişki veya tekrar yerine ayrı somut çağrışımlar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "b9347d43d8a846381de52ba5d73a0f00f57557478f05c7bf083edd96d49ed342",
+    "batch_id": "c-f7922ec83b99-easy-b0003",
+    "runtime": {
+      "word": "Turnuva",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Takım",
+          "Maç",
+          "Kupa",
+          "Rakip",
+          "Kazanan",
+          "Final",
+          "Saha",
+          "Hakem",
+          "Ödül"
+        ],
+        "medium": [
+          "Fikstür",
+          "Eleme",
+          "Gruplar",
+          "Puan",
+          "Seri başı",
+          "Kura",
+          "Sezon",
+          "Yarı final",
+          "Şampiyon"
+        ],
+        "hard": [
+          "Ön eleme",
+          "Üçüncülük maçı",
+          "Çapraz eşleşme",
+          "Averaj",
+          "Çeyrek final",
+          "Bay geçme",
+          "Ev sahibi",
+          "Kupaya uzanmak",
+          "Madalya töreni"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0003 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:10.962017+00:00",
+      "rationale": "Kelime zorluğu easy: Farklı takımların birincilik için yarıştığı yaygın spor düzeni. Hintability HIGH: mekân, kişi, ekipman, eylem ve deneyim ilişkileriyle 27 farklı kısa ipucu kurulabilir. İpucu ilişkileri:\neasy/Takım: Turnuva için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Maç: Turnuva için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Kupa: Turnuva için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Rakip: Turnuva için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Kazanan: Turnuva için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Final: Turnuva için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Saha: Turnuva için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Hakem: Turnuva için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Ödül: Turnuva için doğrudan ve güçlü bir spor çağrışımı kurar.\nmedium/Fikstür: Turnuva için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Eleme: Turnuva için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Gruplar: Turnuva için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Puan: Turnuva için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Seri başı: Turnuva için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kura: Turnuva için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Sezon: Turnuva için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Yarı final: Turnuva için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Şampiyon: Turnuva için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nhard/Ön eleme: Turnuva için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Seri başı listesi: Turnuva için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Çapraz eşleşme: Turnuva için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Averaj: Turnuva için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Çeyrek final: Turnuva için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Bay geçme: Turnuva için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Ev sahibi: Turnuva için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Kupaya uzanmak: Turnuva için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Madalya töreni: Turnuva için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nHedefli revizyon hard/Kapanış konuşması: Turnuvanın sonunda sonuçların ilan edildiği ayrı bir törensel olay.\nSon hedefli revizyon hard/Kapanış konuşması → Üçüncülük maçı: turnuvalardaki ayrı sıralama karşılaşması."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0126de4a9ae8ebd1b10d25cd4d982e3d526dc78f2dc1c3fcbe52a7ae9f3d8d80",
+    "batch_id": "c-f7922ec83b99-easy-b0003",
+    "runtime": {
+      "word": "Gol",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kale",
+          "Şut",
+          "Top",
+          "Ağ",
+          "Futbol",
+          "Sevinç",
+          "Skor",
+          "Taraftar",
+          "Maç"
+        ],
+        "medium": [
+          "Asist",
+          "Direk",
+          "Penaltı",
+          "Korner",
+          "Ofsayt",
+          "Vuruş",
+          "Kaleci",
+          "Hakem işareti",
+          "Uzatma"
+        ],
+        "hard": [
+          "Altıpas",
+          "Çizgi teknolojisi",
+          "İkinci direk",
+          "Ceza yayı",
+          "Vuruş açısı",
+          "Boş kale",
+          "Kafa vuruşu",
+          "Son dakika",
+          "Skor tabelası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0003 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:10.962237+00:00",
+      "rationale": "Kelime zorluğu easy: Topun rakip kaleye girmesiyle sonuçlanan, çoğu oyuncunun bildiği spor olayı. Hintability HIGH: mekân, kişi, ekipman, eylem ve deneyim ilişkileriyle 27 farklı kısa ipucu kurulabilir. İpucu ilişkileri:\neasy/Kale: Gol için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Şut: Gol için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Top: Gol için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Ağ: Gol için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Futbol: Gol için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Sevinç: Gol için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Skor: Gol için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Taraftar: Gol için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Maç: Gol için doğrudan ve güçlü bir spor çağrışımı kurar.\nmedium/Asist: Gol için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Direk: Gol için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Penaltı: Gol için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Korner: Gol için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Ofsayt: Gol için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Vuruş: Gol için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kaleci: Gol için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/File: Gol için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Uzatma: Gol için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nhard/Altıpas: Gol için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Çizgi teknolojisi: Gol için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/İkinci direk: Gol için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Ceza yayı: Gol için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Vuruş açısı: Gol için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Boş kale: Gol için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Kafa vuruşu: Gol için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Son dakika: Gol için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Skor tabelası: Gol için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nHedefli revizyon medium/Hakem işareti: Hakem, sayı geçerli olduğunda orta noktayı gösterir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "db4e51dcac0bb3c52a070d909d5b6f8dddc684f90eb097991edcd4ce713d9a0e",
+    "batch_id": "c-f7922ec83b99-easy-b0003",
+    "runtime": {
+      "word": "Forma",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Takım",
+          "Oyuncu",
+          "Renk",
+          "Numara",
+          "Maç",
+          "Kumaş",
+          "Ter",
+          "Sırt",
+          "Taraftar"
+        ],
+        "medium": [
+          "Arma",
+          "Sponsor",
+          "Yaka",
+          "Deplasman",
+          "Kaptan",
+          "İmza",
+          "Koleksiyon",
+          "Yıkama",
+          "Tasarım"
+        ],
+        "hard": [
+          "İsim baskısı",
+          "Şerit deseni",
+          "Yedek takım",
+          "İkinci renk",
+          "Kumaş etiketi",
+          "Sırt baskısı",
+          "Sezon lansmanı",
+          "Kulüp mağazası",
+          "Numara emekliliği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0003 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:10.962303+00:00",
+      "rationale": "Kelime zorluğu easy: Takım veya sporcunun tanınmasını sağlayan yaygın spor giysisi. Hintability HIGH: mekân, kişi, ekipman, eylem ve deneyim ilişkileriyle 27 farklı kısa ipucu kurulabilir. İpucu ilişkileri:\neasy/Takım: Forma için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Oyuncu: Forma için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Renk: Forma için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Numara: Forma için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Maç: Forma için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Kumaş: Forma için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Ter: Forma için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Sırt: Forma için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Taraftar: Forma için doğrudan ve güçlü bir spor çağrışımı kurar.\nmedium/Arma: Forma için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Sponsor: Forma için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Yaka: Forma için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Deplasman: Forma için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kaptan: Forma için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/İmza: Forma için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Koleksiyon: Forma için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Yıkama: Forma için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Tasarım: Forma için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nhard/İsim baskısı: Forma için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Şerit deseni: Forma için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Yedek takım: Forma için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/İkinci renk: Forma için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Kumaş etiketi: Forma için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Sırt baskısı: Forma için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Sezon lansmanı: Forma için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Kulüp mağazası: Forma için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Numara emekliliği: Forma için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6985937cfe80ab8d3bf9a3a96d1f68efee62ef1fdf9aca91524ae5216628c7f1",
+    "batch_id": "c-f7922ec83b99-easy-b0003",
+    "runtime": {
+      "word": "Tribün",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Seyirci",
+          "Stadyum",
+          "Maç",
+          "Alkış",
+          "Bağırmak",
+          "Koltuk",
+          "Kalabalık",
+          "Taraftar",
+          "Bilet"
+        ],
+        "medium": [
+          "Tezahürat",
+          "Marş",
+          "Dalga",
+          "Pankart",
+          "Merdiven",
+          "Giriş kapısı",
+          "Kamera",
+          "Güvenlik",
+          "Üst kat"
+        ],
+        "hard": [
+          "Kale arkası",
+          "Deplasman bölümü",
+          "Koltuk sırası",
+          "Akustik",
+          "Kapalı alan",
+          "Açık alan",
+          "Bilet kontrolü",
+          "Çatı örtüsü",
+          "Toplu sevinç"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0003 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:10.962370+00:00",
+      "rationale": "Kelime zorluğu easy: Seyircilerin maç izlediği, gündelik dilde bilinen spor alanı. Hintability HIGH: mekân, kişi, ekipman, eylem ve deneyim ilişkileriyle 27 farklı kısa ipucu kurulabilir. İpucu ilişkileri:\neasy/Seyirci: Tribün için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Stadyum: Tribün için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Maç: Tribün için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Alkış: Tribün için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Bağırmak: Tribün için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Koltuk: Tribün için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Kalabalık: Tribün için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Taraftar: Tribün için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Bilet: Tribün için doğrudan ve güçlü bir spor çağrışımı kurar.\nmedium/Tezahürat: Tribün için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Marş: Tribün için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Dalga: Tribün için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Pankart: Tribün için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Merdiven: Tribün için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Giriş kapısı: Tribün için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kamera: Tribün için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Güvenlik: Tribün için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Üst kat: Tribün için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nhard/Kale arkası: Tribün için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Deplasman bölümü: Tribün için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Koltuk sırası: Tribün için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Akustik: Tribün için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Kapalı alan: Tribün için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Açık alan: Tribün için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Bilet kontrolü: Tribün için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Çatı örtüsü: Tribün için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Toplu sevinç: Tribün için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e7e5b88fd363dc4add8e1fc42d8977b1907253c378c8e89e8e10bcfafdb0a6bc",
+    "batch_id": "c-f7922ec83b99-easy-b0003",
+    "runtime": {
+      "word": "Hakem",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Düdük",
+          "Kural",
+          "Maç",
+          "Kart",
+          "Faul",
+          "Karar",
+          "Oyuncu",
+          "Saha",
+          "Ceza"
+        ],
+        "medium": [
+          "Yardımcı",
+          "Sarı kart",
+          "Kırmızı kart",
+          "Avantaj",
+          "İtiraz",
+          "Ofsayt",
+          "Kronometre",
+          "İşaret",
+          "Orta çizgi"
+        ],
+        "hard": [
+          "Dördüncü görevli",
+          "Video incelemesi",
+          "Disiplin raporu",
+          "Taç yönü",
+          "Temas yorumu",
+          "Uyarı",
+          "Pozisyon açısı",
+          "Kulaklık",
+          "Penaltı noktası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0003 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:10.962437+00:00",
+      "rationale": "Kelime zorluğu easy: Müsabakanın kurallarını uygulayan herkesçe tanınan görevli. Hintability HIGH: mekân, kişi, ekipman, eylem ve deneyim ilişkileriyle 27 farklı kısa ipucu kurulabilir. İpucu ilişkileri:\neasy/Düdük: Hakem için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Kural: Hakem için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Maç: Hakem için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Kart: Hakem için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Faul: Hakem için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Karar: Hakem için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Oyuncu: Hakem için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Saha: Hakem için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Ceza: Hakem için doğrudan ve güçlü bir spor çağrışımı kurar.\nmedium/Yardımcı: Hakem için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Sarı kart: Hakem için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kırmızı kart: Hakem için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Avantaj: Hakem için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/İtiraz: Hakem için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Ofsayt: Hakem için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kronometre: Hakem için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/İşaret: Hakem için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Orta çizgi: Hakem için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nhard/Dördüncü görevli: Hakem için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Video incelemesi: Hakem için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Disiplin raporu: Hakem için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Taç yönü: Hakem için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Temas yorumu: Hakem için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Uyarı: Hakem için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Pozisyon açısı: Hakem için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Kulaklık: Hakem için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Penaltı noktası: Hakem için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c6cc1df6b4ebcc0ca7a82316ccf5df6addeb817ada6c58581cf75f8c62b952b7",
+    "batch_id": "c-f7922ec83b99-easy-b0003",
+    "runtime": {
+      "word": "Madalya",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Altın",
+          "Gümüş",
+          "Bronz",
+          "Ödül",
+          "Sporcu",
+          "Birincilik",
+          "Boyun",
+          "Tören",
+          "Yarış"
+        ],
+        "medium": [
+          "Podyum",
+          "Kurdele",
+          "Derece",
+          "Final",
+          "Bayrak",
+          "Şampiyon",
+          "Hatıra",
+          "Tasarım",
+          "Kazanan"
+        ],
+        "hard": [
+          "Marş",
+          "Ülke tablosu",
+          "Metal döküm",
+          "Ağırlık",
+          "Gravür",
+          "Sergilemek",
+          "Kadife kutu",
+          "Darphane",
+          "Hatıra fotoğrafı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0003 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:10.962518+00:00",
+      "rationale": "Kelime zorluğu easy: Spor başarısında verilen, kolay tanınan ödül nesnesi. Hintability HIGH: mekân, kişi, ekipman, eylem ve deneyim ilişkileriyle 27 farklı kısa ipucu kurulabilir. İpucu ilişkileri:\neasy/Altın: Madalya için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Gümüş: Madalya için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Bronz: Madalya için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Ödül: Madalya için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Sporcu: Madalya için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Birincilik: Madalya için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Boyun: Madalya için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Tören: Madalya için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Yarış: Madalya için doğrudan ve güçlü bir spor çağrışımı kurar.\nmedium/Podyum: Madalya için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kurdele: Madalya için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Derece: Madalya için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Final: Madalya için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Bayrak: Madalya için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Şampiyon: Madalya için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Hatıra: Madalya için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Tasarım: Madalya için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kazanan: Madalya için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nhard/Marş: Madalya için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Ülke tablosu: Madalya için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Ödül kürsüsü: Madalya için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Ağırlık: Madalya için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Gravür: Madalya için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Sergilemek: Madalya için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Seremoni: Madalya için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Ülke sıralaması: Madalya için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Hatıra fotoğrafı: Madalya için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nHedefli revizyon hard/Metal döküm: Ödülün fiziksel üretiminde kullanılan işlem.\nHedefli revizyon hard/Kadife kutu: Ödülün korunup sunulabildiği kap.\nHedefli revizyon hard/Sporcu kafilesi: Uluslararası yarışlarda ödül kazanan ülke temsilcileri.\nSon hedefli revizyon hard/Sporcu kafilesi → Darphane: metal spor ödüllerinin basıldığı veya üretildiği kurum."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a253a8aaa6dacbf4045fb9d8b978bd7f84d37009b580028bb9f09a30f2ecbe3f",
+    "batch_id": "c-f7922ec83b99-easy-b0003",
+    "runtime": {
+      "word": "Stadyum",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Saha",
+          "Tribün",
+          "Maç",
+          "Seyirci",
+          "Çim",
+          "Işık",
+          "Bilet",
+          "Kapı",
+          "Takım"
+        ],
+        "medium": [
+          "Soyunma odası",
+          "Skor tabelası",
+          "Tünel",
+          "Kale",
+          "Güvenlik",
+          "Loca",
+          "Basın",
+          "Anons",
+          "Çatı"
+        ],
+        "hard": [
+          "Turnike",
+          "Zemin bakımı",
+          "Çıkış koridoru",
+          "Basın tribünü",
+          "Projektör",
+          "Akustik",
+          "Kapasite",
+          "Devre arası",
+          "Koltuk planı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0003 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:10.962580+00:00",
+      "rationale": "Kelime zorluğu easy: Büyük spor karşılaşmalarının yapıldığı, geniş kitlelerin bildiği mekân. Hintability HIGH: mekân, kişi, ekipman, eylem ve deneyim ilişkileriyle 27 farklı kısa ipucu kurulabilir. İpucu ilişkileri:\neasy/Saha: Stadyum için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Tribün: Stadyum için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Maç: Stadyum için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Seyirci: Stadyum için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Çim: Stadyum için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Işık: Stadyum için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Bilet: Stadyum için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Kapı: Stadyum için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Takım: Stadyum için doğrudan ve güçlü bir spor çağrışımı kurar.\nmedium/Soyunma odası: Stadyum için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Skor tabelası: Stadyum için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Tünel: Stadyum için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kale: Stadyum için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Güvenlik: Stadyum için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Loca: Stadyum için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Basın: Stadyum için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Anons: Stadyum için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Çatı: Stadyum için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nhard/Turnike: Stadyum için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Zemin bakımı: Stadyum için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Çıkış koridoru: Stadyum için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Basın tribünü: Stadyum için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Projektör: Stadyum için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Akustik: Stadyum için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Kapasite: Stadyum için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Devre arası: Stadyum için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Koltuk planı: Stadyum için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fe9ed444cdccf335d06a582c9b759b5aac421129fc78311ddaf410aef87499ca",
+    "batch_id": "c-f7922ec83b99-easy-b0003",
+    "runtime": {
+      "word": "Taraftar",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Takım",
+          "Maç",
+          "Alkış",
+          "Sevinç",
+          "Tribün",
+          "Bağırmak",
+          "Atkı",
+          "Forma",
+          "Destek"
+        ],
+        "medium": [
+          "Marş",
+          "Pankart",
+          "Deplasman",
+          "Bilet",
+          "Renk",
+          "Kulüp",
+          "Tezahürat",
+          "Sadakat",
+          "Kalabalık"
+        ],
+        "hard": [
+          "Sezon bileti",
+          "Kale arkası",
+          "Dış saha yolculuğu",
+          "Maç günü ritüeli",
+          "Tribün koreografisi",
+          "Kuyruk",
+          "Başlama düdüğü",
+          "Son dakika heyecanı",
+          "Çocukluk takımı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0003 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:10.962640+00:00",
+      "rationale": "Kelime zorluğu easy: Bir takımı veya sporcuyu destekleyen kolay bilinir kişi. Hintability HIGH: mekân, kişi, ekipman, eylem ve deneyim ilişkileriyle 27 farklı kısa ipucu kurulabilir. İpucu ilişkileri:\neasy/Takım: Taraftar için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Maç: Taraftar için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Alkış: Taraftar için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Sevinç: Taraftar için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Tribün: Taraftar için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Bağırmak: Taraftar için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Atkı: Taraftar için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Forma: Taraftar için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Destek: Taraftar için doğrudan ve güçlü bir spor çağrışımı kurar.\nmedium/Marş: Taraftar için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Pankart: Taraftar için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Deplasman: Taraftar için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Bilet: Taraftar için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Renk: Taraftar için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kulüp: Taraftar için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Tezahürat: Taraftar için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Sadakat: Taraftar için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kalabalık: Taraftar için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nhard/Sezon bileti: Taraftar için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Kale arkası: Taraftar için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Dış saha yolculuğu: Taraftar için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Maç günü ritüeli: Taraftar için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Tribün koreografisi: Taraftar için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Kuyruk: Taraftar için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Başlama düdüğü: Taraftar için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Son dakika heyecanı: Taraftar için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Çocukluk takımı: Taraftar için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0577c91d99401da3d6986c219ade126d24cae3ed85d27fcdcfdfecae812657bd",
+    "batch_id": "c-f7922ec83b99-easy-b0003",
+    "runtime": {
+      "word": "Kupa",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ödül",
+          "Şampiyon",
+          "Takım",
+          "Final",
+          "Kazanan",
+          "Kaldırmak",
+          "Altın",
+          "Tören",
+          "Sevinç"
+        ],
+        "medium": [
+          "Vitrin",
+          "Kaptan",
+          "Kulüp",
+          "Turnuva",
+          "Podyum",
+          "Kurdele",
+          "Koleksiyon",
+          "Hatıra",
+          "Müze"
+        ],
+        "hard": [
+          "Kulplar",
+          "İsim kazıma",
+          "Final gecesi",
+          "Replika",
+          "Kasa",
+          "Takım fotoğrafı",
+          "Yıllık yarış",
+          "Şampiyonluk turu",
+          "Gümüş kaplama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0003 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:10.962692+00:00",
+      "rationale": "Kelime zorluğu easy: Bir spor başarısını simgeleyen yaygın ödül nesnesi. Hintability HIGH: mekân, kişi, ekipman, eylem ve deneyim ilişkileriyle 27 farklı kısa ipucu kurulabilir. İpucu ilişkileri:\neasy/Ödül: Kupa için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Şampiyon: Kupa için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Takım: Kupa için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Final: Kupa için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Kazanan: Kupa için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Kaldırmak: Kupa için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Altın: Kupa için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Tören: Kupa için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Sevinç: Kupa için doğrudan ve güçlü bir spor çağrışımı kurar.\nmedium/Vitrin: Kupa için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kaptan: Kupa için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kulüp: Kupa için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Turnuva: Kupa için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Podyum: Kupa için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kurdele: Kupa için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Koleksiyon: Kupa için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Hatıra: Kupa için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Müze: Kupa için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nhard/Kulplar: Kupa için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/İsim kazıma: Kupa için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Final gecesi: Kupa için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Replika: Kupa için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Kasa: Kupa için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Seremoni: Kupa için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Yıllık yarış: Kupa için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Şampiyonluk turu: Kupa için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Gümüş kaplama: Kupa için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nHedefli revizyon hard/Takım fotoğrafı: Şampiyonluk ödülüyle çekilen ortak kutlama fotoğrafı."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "05a598f93bc9ba09872f8370180960f22b44da038ef475117a9271a5bc233856",
+    "batch_id": "c-f7922ec83b99-easy-b0003",
+    "runtime": {
+      "word": "Pas",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Top",
+          "Takım arkadaşı",
+          "Futbol",
+          "Basketbol",
+          "Vermek",
+          "Almak",
+          "Oyun",
+          "Ayak",
+          "El"
+        ],
+        "medium": [
+          "Asist",
+          "Yön",
+          "Hız",
+          "İsabet",
+          "Boş alan",
+          "Koşu",
+          "Rakip",
+          "Savunma",
+          "Kısa mesafe"
+        ],
+        "hard": [
+          "Ara top",
+          "Tek dokunuş",
+          "Çapraz yön",
+          "Geriye oynama",
+          "Duvar oyunu",
+          "Havadan aktarım",
+          "Zamanlama",
+          "Oyun kurucu",
+          "Baskı kırma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0003 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:10.962747+00:00",
+      "rationale": "Kelime zorluğu easy: Topu takım arkadaşına aktarma eylemi, spor dilinde çok yaygın. Hintability HIGH: mekân, kişi, ekipman, eylem ve deneyim ilişkileriyle 27 farklı kısa ipucu kurulabilir. İpucu ilişkileri:\neasy/Top: Pas için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Takım arkadaşı: Pas için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Futbol: Pas için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Basketbol: Pas için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Vermek: Pas için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Almak: Pas için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Oyun: Pas için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/Ayak: Pas için doğrudan ve güçlü bir spor çağrışımı kurar.\neasy/El: Pas için doğrudan ve güçlü bir spor çağrışımı kurar.\nmedium/Asist: Pas için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Yön: Pas için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Hız: Pas için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/İsabet: Pas için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Boş alan: Pas için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Koşu: Pas için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Rakip: Pas için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Savunma: Pas için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nmedium/Kısa mesafe: Pas için anlaşılır bir ekipman, kural veya deneyim bağlantısı kurar.\nhard/Ara top: Pas için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Tek dokunuş: Pas için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Çapraz yön: Pas için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Geriye oynama: Pas için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Duvar oyunu: Pas için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Havadan aktarım: Pas için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Koşu yoluna: Pas için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Oyun kurucu: Pas için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nhard/Baskı kırma: Pas için daha dolaylı fakat açıklanabilir bir spor bağlantısı kurar.\nHedefli revizyon hard/Zamanlama: Top aktarımının arkadaşın hareketine göre ayarlanması."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

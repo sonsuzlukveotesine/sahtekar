@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "7c8792b3f0ac0fc8586dc4a16c995c8dff4936d004e9dbc6ffd2db7924ecb5ba",
+    "batch_id": "c-f7922ec83b99-medium-b0003",
+    "runtime": {
+      "word": "Futsal",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Salon",
+          "Küçük kale",
+          "Beş oyuncu",
+          "Top",
+          "Ayakkabı",
+          "Gol",
+          "Hakem",
+          "Takım",
+          "Saha"
+        ],
+        "medium": [
+          "Parke",
+          "Taç",
+          "Kısa pas",
+          "Hızlı hücum",
+          "Yedek kulübesi",
+          "Kaleci",
+          "Devre",
+          "Faul",
+          "Şut"
+        ],
+        "hard": [
+          "Dört saniye",
+          "Biriken faul",
+          "İkinci penaltı",
+          "Saha çizgisi",
+          "Taban kontrolü",
+          "Dar açı",
+          "Ani pres",
+          "Oyun saati",
+          "Sınırsız değişiklik"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0003 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:17.434163+00:00",
+      "rationale": "Futsal: Spor kategorisinde orta zorluk; bilinir ancak özgül teknik veya yarışma bağlamı üzerine düşünme gerektirir. Hintability HIGH: ekipman, ortam, hareket, kural ve yarışma bağlamından 27 farklı ilişki kurulabilir.\neasy/Salon: Salon içindeki beşli futbol biçimi; Salon bu bağlamın ayrı bir çağrışımıdır.\neasy/Küçük kale: Salon içindeki beşli futbol biçimi; Küçük kale bu bağlamın ayrı bir çağrışımıdır.\neasy/Beş oyuncu: Salon içindeki beşli futbol biçimi; Beş oyuncu bu bağlamın ayrı bir çağrışımıdır.\neasy/Top: Salon içindeki beşli futbol biçimi; Top bu bağlamın ayrı bir çağrışımıdır.\neasy/Ayakkabı: Salon içindeki beşli futbol biçimi; Ayakkabı bu bağlamın ayrı bir çağrışımıdır.\neasy/Gol: Salon içindeki beşli futbol biçimi; Gol bu bağlamın ayrı bir çağrışımıdır.\neasy/Hakem: Salon içindeki beşli futbol biçimi; Hakem bu bağlamın ayrı bir çağrışımıdır.\neasy/Takım: Salon içindeki beşli futbol biçimi; Takım bu bağlamın ayrı bir çağrışımıdır.\neasy/Saha: Salon içindeki beşli futbol biçimi; Saha bu bağlamın ayrı bir çağrışımıdır.\nmedium/Parke: Dar alandaki hızlı oyun düzeni; Parke bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kenardan oyun: Dar alandaki hızlı oyun düzeni; Kenardan oyun bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kısa pas: Dar alandaki hızlı oyun düzeni; Kısa pas bu bağlamın ayrı bir çağrışımıdır.\nmedium/Hızlı hücum: Dar alandaki hızlı oyun düzeni; Hızlı hücum bu bağlamın ayrı bir çağrışımıdır.\nmedium/Yedek kulübesi: Dar alandaki hızlı oyun düzeni; Yedek kulübesi bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kaleci: Dar alandaki hızlı oyun düzeni; Kaleci bu bağlamın ayrı bir çağrışımıdır.\nmedium/Devre: Dar alandaki hızlı oyun düzeni; Devre bu bağlamın ayrı bir çağrışımıdır.\nmedium/Faul: Dar alandaki hızlı oyun düzeni; Faul bu bağlamın ayrı bir çağrışımıdır.\nmedium/Şut: Dar alandaki hızlı oyun düzeni; Şut bu bağlamın ayrı bir çağrışımıdır.\nhard/Dört saniye: Kural ve top kontrolü; Dört saniye bu bağlamın ayrı bir çağrışımıdır.\nhard/Biriken faul: Kural ve top kontrolü; Biriken faul bu bağlamın ayrı bir çağrışımıdır.\nhard/İkinci penaltı: Kural ve top kontrolü; İkinci penaltı bu bağlamın ayrı bir çağrışımıdır.\nhard/Saha çizgisi: Kural ve top kontrolü; Saha çizgisi bu bağlamın ayrı bir çağrışımıdır.\nhard/Taban kontrolü: Kural ve top kontrolü; Taban kontrolü bu bağlamın ayrı bir çağrışımıdır.\nhard/Dar açı: Kural ve top kontrolü; Dar açı bu bağlamın ayrı bir çağrışımıdır.\nhard/Ani pres: Kural ve top kontrolü; Ani pres bu bağlamın ayrı bir çağrışımıdır.\nhard/Oyun saati: Kural ve top kontrolü; Oyun saati bu bağlamın ayrı bir çağrışımıdır.\nhard/Dönüşümlü oyuncu: Kural ve top kontrolü; Dönüşümlü oyuncu bu bağlamın ayrı bir çağrışımıdır.\n\nHedefli bağımsız QA revizyonu (29 sorunlu ipucundan yalnız bu kelimeye ait olanlar):\nmedium/Kenardan oyun -> Taç: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Dönüşümlü oyuncu -> Sınırsız değişiklik: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e7eaba0ba9c7948c6d63e30be3c9d8f579a98e016687870d0cad65160b34b4fb",
+    "batch_id": "c-f7922ec83b99-medium-b0003",
+    "runtime": {
+      "word": "Snowboard",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kar",
+          "Tahta",
+          "Kış",
+          "Kayak merkezi",
+          "Kask",
+          "Yokuş",
+          "Bot",
+          "Dağ",
+          "Denge"
+        ],
+        "medium": [
+          "Bağlama",
+          "Yan duruş",
+          "Teleferik",
+          "Pist",
+          "Dönüş",
+          "Eğim",
+          "Toz kar",
+          "Düşüş",
+          "Hız"
+        ],
+        "hard": [
+          "Kenar tutuşu",
+          "Topuk dönüşü",
+          "Yarım boru",
+          "Ön ayak",
+          "Arka ayak",
+          "Kar parkı",
+          "Zıplama rampası",
+          "Ağırlık aktarımı",
+          "Kayma yönü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0003 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:17.434163+00:00",
+      "rationale": "Snowboard: Spor kategorisinde orta zorluk; bilinir ancak özgül teknik veya yarışma bağlamı üzerine düşünme gerektirir. Hintability HIGH: ekipman, ortam, hareket, kural ve yarışma bağlamından 27 farklı ilişki kurulabilir.\neasy/Kar: Kar üzerinde ayakları bağlı tahtayla kayma; Kar bu bağlamın ayrı bir çağrışımıdır.\neasy/Tahta: Kar üzerinde ayakları bağlı tahtayla kayma; Tahta bu bağlamın ayrı bir çağrışımıdır.\neasy/Kış: Kar üzerinde ayakları bağlı tahtayla kayma; Kış bu bağlamın ayrı bir çağrışımıdır.\neasy/Kayak merkezi: Kar üzerinde ayakları bağlı tahtayla kayma; Kayak merkezi bu bağlamın ayrı bir çağrışımıdır.\neasy/Kask: Kar üzerinde ayakları bağlı tahtayla kayma; Kask bu bağlamın ayrı bir çağrışımıdır.\neasy/Yokuş: Kar üzerinde ayakları bağlı tahtayla kayma; Yokuş bu bağlamın ayrı bir çağrışımıdır.\neasy/Bot: Kar üzerinde ayakları bağlı tahtayla kayma; Bot bu bağlamın ayrı bir çağrışımıdır.\neasy/Dağ: Kar üzerinde ayakları bağlı tahtayla kayma; Dağ bu bağlamın ayrı bir çağrışımıdır.\neasy/Denge: Kar üzerinde ayakları bağlı tahtayla kayma; Denge bu bağlamın ayrı bir çağrışımıdır.\nmedium/Bağlama: Pistte kenar kontrolü ve dönüş; Bağlama bu bağlamın ayrı bir çağrışımıdır.\nmedium/Tek kenar: Pistte kenar kontrolü ve dönüş; Tek kenar bu bağlamın ayrı bir çağrışımıdır.\nmedium/Teleferik: Pistte kenar kontrolü ve dönüş; Teleferik bu bağlamın ayrı bir çağrışımıdır.\nmedium/Pist: Pistte kenar kontrolü ve dönüş; Pist bu bağlamın ayrı bir çağrışımıdır.\nmedium/Dönüş: Pistte kenar kontrolü ve dönüş; Dönüş bu bağlamın ayrı bir çağrışımıdır.\nmedium/Eğim: Pistte kenar kontrolü ve dönüş; Eğim bu bağlamın ayrı bir çağrışımıdır.\nmedium/Toz kar: Pistte kenar kontrolü ve dönüş; Toz kar bu bağlamın ayrı bir çağrışımıdır.\nmedium/Düşüş: Pistte kenar kontrolü ve dönüş; Düşüş bu bağlamın ayrı bir çağrışımıdır.\nmedium/Hız: Pistte kenar kontrolü ve dönüş; Hız bu bağlamın ayrı bir çağrışımıdır.\nhard/Kenar tutuşu: Teknik ayak ve park hareketleri; Kenar tutuşu bu bağlamın ayrı bir çağrışımıdır.\nhard/Topuk dönüşü: Teknik ayak ve park hareketleri; Topuk dönüşü bu bağlamın ayrı bir çağrışımıdır.\nhard/Yarım boru: Teknik ayak ve park hareketleri; Yarım boru bu bağlamın ayrı bir çağrışımıdır.\nhard/Ön ayak: Teknik ayak ve park hareketleri; Ön ayak bu bağlamın ayrı bir çağrışımıdır.\nhard/Arka ayak: Teknik ayak ve park hareketleri; Arka ayak bu bağlamın ayrı bir çağrışımıdır.\nhard/Kar parkı: Teknik ayak ve park hareketleri; Kar parkı bu bağlamın ayrı bir çağrışımıdır.\nhard/Zıplama rampası: Teknik ayak ve park hareketleri; Zıplama rampası bu bağlamın ayrı bir çağrışımıdır.\nhard/Bilek bağı: Teknik ayak ve park hareketleri; Bilek bağı bu bağlamın ayrı bir çağrışımıdır.\nhard/Kayma yönü: Teknik ayak ve park hareketleri; Kayma yönü bu bağlamın ayrı bir çağrışımıdır.\n\nHedefli bağımsız QA revizyonu (29 sorunlu ipucundan yalnız bu kelimeye ait olanlar):\nmedium/Tek kenar -> Yan duruş: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Bilek bağı -> Ağırlık aktarımı: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b717f1e677a779eda83880d75e0ce76aaadbb73c15e4ac56b0d6ff511a2fc163",
+    "batch_id": "c-f7922ec83b99-medium-b0003",
+    "runtime": {
+      "word": "Su kayağı",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Göl",
+          "Tekne",
+          "Halat",
+          "Su",
+          "Yelek",
+          "Hız",
+          "Denge",
+          "Sporcu",
+          "Dalga"
+        ],
+        "medium": [
+          "Çekiş",
+          "Kıç dalgası",
+          "Dönüş",
+          "Sıçrama",
+          "İki ayak",
+          "Kısa ip",
+          "İskele",
+          "Kalkış",
+          "Tutacak"
+        ],
+        "hard": [
+          "Slalom şamandırası",
+          "Suyun direnci",
+          "Motor gücü",
+          "Köpük izi",
+          "Tek ayak",
+          "Kavisli rota",
+          "İp gerginliği",
+          "Diz kırma",
+          "Ağırlık merkezi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0003 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:17.434163+00:00",
+      "rationale": "Su kayağı: Spor kategorisinde orta zorluk; bilinir ancak özgül teknik veya yarışma bağlamı üzerine düşünme gerektirir. Hintability HIGH: ekipman, ortam, hareket, kural ve yarışma bağlamından 27 farklı ilişki kurulabilir.\neasy/Göl: Tekne arkasında su üzerinde kayma; Göl bu bağlamın ayrı bir çağrışımıdır.\neasy/Tekne: Tekne arkasında su üzerinde kayma; Tekne bu bağlamın ayrı bir çağrışımıdır.\neasy/Halat: Tekne arkasında su üzerinde kayma; Halat bu bağlamın ayrı bir çağrışımıdır.\neasy/Su: Tekne arkasında su üzerinde kayma; Su bu bağlamın ayrı bir çağrışımıdır.\neasy/Yelek: Tekne arkasında su üzerinde kayma; Yelek bu bağlamın ayrı bir çağrışımıdır.\neasy/Hız: Tekne arkasında su üzerinde kayma; Hız bu bağlamın ayrı bir çağrışımıdır.\neasy/Denge: Tekne arkasında su üzerinde kayma; Denge bu bağlamın ayrı bir çağrışımıdır.\neasy/Sporcu: Tekne arkasında su üzerinde kayma; Sporcu bu bağlamın ayrı bir çağrışımıdır.\neasy/Dalga: Tekne arkasında su üzerinde kayma; Dalga bu bağlamın ayrı bir çağrışımıdır.\nmedium/Çekiş: Çekiş ve dalga deneyimi; Çekiş bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kıç dalgası: Çekiş ve dalga deneyimi; Kıç dalgası bu bağlamın ayrı bir çağrışımıdır.\nmedium/Dönüş: Çekiş ve dalga deneyimi; Dönüş bu bağlamın ayrı bir çağrışımıdır.\nmedium/Sıçrama: Çekiş ve dalga deneyimi; Sıçrama bu bağlamın ayrı bir çağrışımıdır.\nmedium/İki ayak: Çekiş ve dalga deneyimi; İki ayak bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kısa ip: Çekiş ve dalga deneyimi; Kısa ip bu bağlamın ayrı bir çağrışımıdır.\nmedium/İskele: Çekiş ve dalga deneyimi; İskele bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kalkış: Çekiş ve dalga deneyimi; Kalkış bu bağlamın ayrı bir çağrışımıdır.\nmedium/Sap: Çekiş ve dalga deneyimi; Sap bu bağlamın ayrı bir çağrışımıdır.\nhard/Slalom şamandırası: Slalom ve su direnci ayrıntıları; Slalom şamandırası bu bağlamın ayrı bir çağrışımıdır.\nhard/Suyun direnci: Slalom ve su direnci ayrıntıları; Suyun direnci bu bağlamın ayrı bir çağrışımıdır.\nhard/Motor gücü: Slalom ve su direnci ayrıntıları; Motor gücü bu bağlamın ayrı bir çağrışımıdır.\nhard/Köpük izi: Slalom ve su direnci ayrıntıları; Köpük izi bu bağlamın ayrı bir çağrışımıdır.\nhard/Tek ayak: Slalom ve su direnci ayrıntıları; Tek ayak bu bağlamın ayrı bir çağrışımıdır.\nhard/Kavisli rota: Slalom ve su direnci ayrıntıları; Kavisli rota bu bağlamın ayrı bir çağrışımıdır.\nhard/Bırakış: Slalom ve su direnci ayrıntıları; Bırakış bu bağlamın ayrı bir çağrışımıdır.\nhard/Diz kırma: Slalom ve su direnci ayrıntıları; Diz kırma bu bağlamın ayrı bir çağrışımıdır.\nhard/Dümen izi: Slalom ve su direnci ayrıntıları; Dümen izi bu bağlamın ayrı bir çağrışımıdır.\n\nHedefli bağımsız QA revizyonu (29 sorunlu ipucundan yalnız bu kelimeye ait olanlar):\nmedium/Sap -> Tutacak: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Dümen izi -> Ağırlık merkezi: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nHedefli son revizyon hard/Bırakış → İp gerginliği: Teknenin çektiği ipin sporcuya uyguladığı kuvvet ve denge etkisi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ab1dbeb5b044c59948fabd1d4f6210de615c088ce7d92a0a1b3272d46f307b9f",
+    "batch_id": "c-f7922ec83b99-medium-b0003",
+    "runtime": {
+      "word": "Buz hokeyi",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Buz",
+          "Paten",
+          "Sopa",
+          "Disk",
+          "Kale",
+          "Takım",
+          "Kask",
+          "Gol",
+          "Kaleci"
+        ],
+        "medium": [
+          "Bant",
+          "Çarpışma",
+          "Eldiven",
+          "Değişim",
+          "Ters vuruş",
+          "Penaltı kutusu",
+          "Hakem",
+          "Kayma",
+          "Yüz siperi"
+        ],
+        "hard": [
+          "Şut engelleme",
+          "Ofsayt çizgisi",
+          "Başlama noktası",
+          "Dizlik",
+          "Ani duruş",
+          "Buz bakımı",
+          "Köşe mücadelesi",
+          "Güç oyunu",
+          "Kale önü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0003 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:17.434163+00:00",
+      "rationale": "Buz hokeyi: Spor kategorisinde orta zorluk; bilinir ancak özgül teknik veya yarışma bağlamı üzerine düşünme gerektirir. Hintability HIGH: ekipman, ortam, hareket, kural ve yarışma bağlamından 27 farklı ilişki kurulabilir.\neasy/Buz: Buz üzerinde diskli takım oyunu; Buz bu bağlamın ayrı bir çağrışımıdır.\neasy/Paten: Buz üzerinde diskli takım oyunu; Paten bu bağlamın ayrı bir çağrışımıdır.\neasy/Sopa: Buz üzerinde diskli takım oyunu; Sopa bu bağlamın ayrı bir çağrışımıdır.\neasy/Disk: Buz üzerinde diskli takım oyunu; Disk bu bağlamın ayrı bir çağrışımıdır.\neasy/Kale: Buz üzerinde diskli takım oyunu; Kale bu bağlamın ayrı bir çağrışımıdır.\neasy/Takım: Buz üzerinde diskli takım oyunu; Takım bu bağlamın ayrı bir çağrışımıdır.\neasy/Kask: Buz üzerinde diskli takım oyunu; Kask bu bağlamın ayrı bir çağrışımıdır.\neasy/Gol: Buz üzerinde diskli takım oyunu; Gol bu bağlamın ayrı bir çağrışımıdır.\neasy/Kaleci: Buz üzerinde diskli takım oyunu; Kaleci bu bağlamın ayrı bir çağrışımıdır.\nmedium/Bant: Temas ve ekipman bağlamı; Bant bu bağlamın ayrı bir çağrışımıdır.\nmedium/Çarpışma: Temas ve ekipman bağlamı; Çarpışma bu bağlamın ayrı bir çağrışımıdır.\nmedium/Eldiven: Temas ve ekipman bağlamı; Eldiven bu bağlamın ayrı bir çağrışımıdır.\nmedium/Değişim: Temas ve ekipman bağlamı; Değişim bu bağlamın ayrı bir çağrışımıdır.\nmedium/Ters vuruş: Temas ve ekipman bağlamı; Ters vuruş bu bağlamın ayrı bir çağrışımıdır.\nmedium/Penaltı kutusu: Temas ve ekipman bağlamı; Penaltı kutusu bu bağlamın ayrı bir çağrışımıdır.\nmedium/Hakem: Temas ve ekipman bağlamı; Hakem bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kayma: Temas ve ekipman bağlamı; Kayma bu bağlamın ayrı bir çağrışımıdır.\nmedium/Yüz siperi: Temas ve ekipman bağlamı; Yüz siperi bu bağlamın ayrı bir çağrışımıdır.\nhard/Paket bloklama: Özgül buz oyunu kuralları; Paket bloklama bu bağlamın ayrı bir çağrışımıdır.\nhard/Ofsayt çizgisi: Özgül buz oyunu kuralları; Ofsayt çizgisi bu bağlamın ayrı bir çağrışımıdır.\nhard/Başlama noktası: Özgül buz oyunu kuralları; Başlama noktası bu bağlamın ayrı bir çağrışımıdır.\nhard/Siperli dizlik: Özgül buz oyunu kuralları; Siperli dizlik bu bağlamın ayrı bir çağrışımıdır.\nhard/Ani duruş: Özgül buz oyunu kuralları; Ani duruş bu bağlamın ayrı bir çağrışımıdır.\nhard/Buz bakımı: Özgül buz oyunu kuralları; Buz bakımı bu bağlamın ayrı bir çağrışımıdır.\nhard/Köşe mücadelesi: Özgül buz oyunu kuralları; Köşe mücadelesi bu bağlamın ayrı bir çağrışımıdır.\nhard/Güç oyunu: Özgül buz oyunu kuralları; Güç oyunu bu bağlamın ayrı bir çağrışımıdır.\nhard/Serbest disk: Özgül buz oyunu kuralları; Serbest disk bu bağlamın ayrı bir çağrışımıdır.\n\nHedefli bağımsız QA revizyonu (29 sorunlu ipucundan yalnız bu kelimeye ait olanlar):\nhard/Paket bloklama -> Şut engelleme: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Siperli dizlik -> Dizlik: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Serbest disk -> Kale önü: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "804602897c01341265072090faf47ce628b7f3ab9a3b62efe62671516ec8dd54",
+    "batch_id": "c-f7922ec83b99-medium-b0003",
+    "runtime": {
+      "word": "Dart",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tahta",
+          "Ok",
+          "Hedef",
+          "Puan",
+          "Atış",
+          "Duvar",
+          "El",
+          "Nişan",
+          "İsabet"
+        ],
+        "medium": [
+          "Üç atış",
+          "Halka",
+          "Çift sayı",
+          "Numaralı dilim",
+          "Kol hizası",
+          "Atış sırası",
+          "Sabit duruş",
+          "Mesafe",
+          "Skor tahtası"
+        ],
+        "hard": [
+          "Boğa gözü",
+          "Üçlü halka",
+          "Bitiş sayısı",
+          "Atış çizgisi",
+          "501",
+          "Uç değiştirme",
+          "Sektör",
+          "Kol salınımı",
+          "Son ok"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0003 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:17.434163+00:00",
+      "rationale": "Dart: Spor kategorisinde orta zorluk; bilinir ancak özgül teknik veya yarışma bağlamı üzerine düşünme gerektirir. Hintability HIGH: ekipman, ortam, hareket, kural ve yarışma bağlamından 27 farklı ilişki kurulabilir.\neasy/Tahta: Duvara asılı hedefe küçük ok atma; Tahta bu bağlamın ayrı bir çağrışımıdır.\neasy/Ok: Duvara asılı hedefe küçük ok atma; Ok bu bağlamın ayrı bir çağrışımıdır.\neasy/Hedef: Duvara asılı hedefe küçük ok atma; Hedef bu bağlamın ayrı bir çağrışımıdır.\neasy/Puan: Duvara asılı hedefe küçük ok atma; Puan bu bağlamın ayrı bir çağrışımıdır.\neasy/Atış: Duvara asılı hedefe küçük ok atma; Atış bu bağlamın ayrı bir çağrışımıdır.\neasy/Duvar: Duvara asılı hedefe küçük ok atma; Duvar bu bağlamın ayrı bir çağrışımıdır.\neasy/El: Duvara asılı hedefe küçük ok atma; El bu bağlamın ayrı bir çağrışımıdır.\neasy/Nişan: Duvara asılı hedefe küçük ok atma; Nişan bu bağlamın ayrı bir çağrışımıdır.\neasy/Küçük uç: Duvara asılı hedefe küçük ok atma; Küçük uç bu bağlamın ayrı bir çağrışımıdır.\nmedium/Üç atış: Puan halkaları ve atış düzeni; Üç atış bu bağlamın ayrı bir çağrışımıdır.\nmedium/Halka: Puan halkaları ve atış düzeni; Halka bu bağlamın ayrı bir çağrışımıdır.\nmedium/Çift sayı: Puan halkaları ve atış düzeni; Çift sayı bu bağlamın ayrı bir çağrışımıdır.\nmedium/Nokta: Puan halkaları ve atış düzeni; Nokta bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kol hizası: Puan halkaları ve atış düzeni; Kol hizası bu bağlamın ayrı bir çağrışımıdır.\nmedium/Sıra: Puan halkaları ve atış düzeni; Sıra bu bağlamın ayrı bir çağrışımıdır.\nmedium/Sabit duruş: Puan halkaları ve atış düzeni; Sabit duruş bu bağlamın ayrı bir çağrışımıdır.\nmedium/Mesafe: Puan halkaları ve atış düzeni; Mesafe bu bağlamın ayrı bir çağrışımıdır.\nmedium/Toplam puan: Puan halkaları ve atış düzeni; Toplam puan bu bağlamın ayrı bir çağrışımıdır.\nhard/Boğa gözü: Özgül sayı bitirme ve sektör kuralları; Boğa gözü bu bağlamın ayrı bir çağrışımıdır.\nhard/Üçlü halka: Özgül sayı bitirme ve sektör kuralları; Üçlü halka bu bağlamın ayrı bir çağrışımıdır.\nhard/Bitiş sayısı: Özgül sayı bitirme ve sektör kuralları; Bitiş sayısı bu bağlamın ayrı bir çağrışımıdır.\nhard/Atış çizgisi: Özgül sayı bitirme ve sektör kuralları; Atış çizgisi bu bağlamın ayrı bir çağrışımıdır.\nhard/Sıfır kuralı: Özgül sayı bitirme ve sektör kuralları; Sıfır kuralı bu bağlamın ayrı bir çağrışımıdır.\nhard/Uç değiştirme: Özgül sayı bitirme ve sektör kuralları; Uç değiştirme bu bağlamın ayrı bir çağrışımıdır.\nhard/Sektör: Özgül sayı bitirme ve sektör kuralları; Sektör bu bağlamın ayrı bir çağrışımıdır.\nhard/Kol salınımı: Özgül sayı bitirme ve sektör kuralları; Kol salınımı bu bağlamın ayrı bir çağrışımıdır.\nhard/Son ok: Özgül sayı bitirme ve sektör kuralları; Son ok bu bağlamın ayrı bir çağrışımıdır.\n\nHedefli bağımsız QA revizyonu (29 sorunlu ipucundan yalnız bu kelimeye ait olanlar):\nmedium/Nokta -> Numaralı dilim: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nmedium/Sıra -> Atış sırası: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nmedium/Toplam puan -> Skor tahtası: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nHedefli son revizyon easy/Küçük uç → İsabet: Atılan okun hedef tahtasında istenen bölgeye gelmesi.\nHedefli son revizyon hard/Sıfır kuralı → 501: Dartta yaygın oynanan, puanı tam sıfıra düşürmeye dayalı oyun biçimi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b284f02bc8a5e79641447286bd2d571a7a33b0341bcd7e79f361c82a9726f59b",
+    "batch_id": "c-f7922ec83b99-medium-b0003",
+    "runtime": {
+      "word": "Kriket",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Top",
+          "Sopa",
+          "Saha",
+          "Takım",
+          "Atıcı",
+          "Vuruş",
+          "Koşu",
+          "Hakem",
+          "Açık hava"
+        ],
+        "medium": [
+          "Kaptan",
+          "Eldiven",
+          "Saha kenarı",
+          "İki uç",
+          "Yakalama",
+          "Atış sırası",
+          "Koruyucu",
+          "Vuruşçu",
+          "Puan"
+        ],
+        "hard": [
+          "Over",
+          "Wicket",
+          "Bowling",
+          "Sınır çizgisi",
+          "Altılı vuruş",
+          "Hakem parmağı",
+          "Çim saha",
+          "Dikişli top",
+          "Saha yerleşimi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0003 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:17.434163+00:00",
+      "rationale": "Kriket: Spor kategorisinde orta zorluk; bilinir ancak özgül teknik veya yarışma bağlamı üzerine düşünme gerektirir. Hintability HIGH: ekipman, ortam, hareket, kural ve yarışma bağlamından 27 farklı ilişki kurulabilir.\neasy/Top: Sopayla vurulan takım top oyunu; Top bu bağlamın ayrı bir çağrışımıdır.\neasy/Sopa: Sopayla vurulan takım top oyunu; Sopa bu bağlamın ayrı bir çağrışımıdır.\neasy/Saha: Sopayla vurulan takım top oyunu; Saha bu bağlamın ayrı bir çağrışımıdır.\neasy/Takım: Sopayla vurulan takım top oyunu; Takım bu bağlamın ayrı bir çağrışımıdır.\neasy/Atıcı: Sopayla vurulan takım top oyunu; Atıcı bu bağlamın ayrı bir çağrışımıdır.\neasy/Vuruş: Sopayla vurulan takım top oyunu; Vuruş bu bağlamın ayrı bir çağrışımıdır.\neasy/Koşu: Sopayla vurulan takım top oyunu; Koşu bu bağlamın ayrı bir çağrışımıdır.\neasy/Hakem: Sopayla vurulan takım top oyunu; Hakem bu bağlamın ayrı bir çağrışımıdır.\neasy/Açık hava: Sopayla vurulan takım top oyunu; Açık hava bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kale direği: İki uçlu saha ve yakalama düzeni; Kale direği bu bağlamın ayrı bir çağrışımıdır.\nmedium/Eldiven: İki uçlu saha ve yakalama düzeni; Eldiven bu bağlamın ayrı bir çağrışımıdır.\nmedium/Saha kenarı: İki uçlu saha ve yakalama düzeni; Saha kenarı bu bağlamın ayrı bir çağrışımıdır.\nmedium/İki uç: İki uçlu saha ve yakalama düzeni; İki uç bu bağlamın ayrı bir çağrışımıdır.\nmedium/Yakalama: İki uçlu saha ve yakalama düzeni; Yakalama bu bağlamın ayrı bir çağrışımıdır.\nmedium/Atış sırası: İki uçlu saha ve yakalama düzeni; Atış sırası bu bağlamın ayrı bir çağrışımıdır.\nmedium/Koruyucu: İki uçlu saha ve yakalama düzeni; Koruyucu bu bağlamın ayrı bir çağrışımıdır.\nmedium/Vuruşçu: İki uçlu saha ve yakalama düzeni; Vuruşçu bu bağlamın ayrı bir çağrışımıdır.\nmedium/Puan: İki uçlu saha ve yakalama düzeni; Puan bu bağlamın ayrı bir çağrışımıdır.\nhard/Over: Oyuna özgü İngilizce kural terimleri; Over bu bağlamın ayrı bir çağrışımıdır.\nhard/Wicket: Oyuna özgü İngilizce kural terimleri; Wicket bu bağlamın ayrı bir çağrışımıdır.\nhard/Bowling: Oyuna özgü İngilizce kural terimleri; Bowling bu bağlamın ayrı bir çağrışımıdır.\nhard/Sınır çizgisi: Oyuna özgü İngilizce kural terimleri; Sınır çizgisi bu bağlamın ayrı bir çağrışımıdır.\nhard/Altılı vuruş: Oyuna özgü İngilizce kural terimleri; Altılı vuruş bu bağlamın ayrı bir çağrışımıdır.\nhard/Hakem parmağı: Oyuna özgü İngilizce kural terimleri; Hakem parmağı bu bağlamın ayrı bir çağrışımıdır.\nhard/Çim saha: Oyuna özgü İngilizce kural terimleri; Çim saha bu bağlamın ayrı bir çağrışımıdır.\nhard/Dikişli top: Oyuna özgü İngilizce kural terimleri; Dikişli top bu bağlamın ayrı bir çağrışımıdır.\nhard/İkinci koşu: Oyuna özgü İngilizce kural terimleri; İkinci koşu bu bağlamın ayrı bir çağrışımıdır.\n\nHedefli bağımsız QA revizyonu (29 sorunlu ipucundan yalnız bu kelimeye ait olanlar):\nhard/İkinci koşu -> Saha yerleşimi: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nHedefli son revizyon medium/Kale direği → Kaptan: Krikette saha düzenini ve oyuncu yerleşimini yöneten takım lideri."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "404571ab4d698123ae452453cfc6d558c09d5afe94169a4b70ed097608687663",
+    "batch_id": "c-f7922ec83b99-medium-b0003",
+    "runtime": {
+      "word": "Kros koşusu",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kır yolu",
+          "Toprak",
+          "Parkur",
+          "Çamur",
+          "Ayakkabı",
+          "Yarış",
+          "Sporcu",
+          "Açık hava",
+          "Bitiş"
+        ],
+        "medium": [
+          "Eğim",
+          "Nefes",
+          "Patika",
+          "Tempo",
+          "Arazi",
+          "Çıkış",
+          "İniş",
+          "Dayanıklılık",
+          "Çim"
+        ],
+        "hard": [
+          "Kök engeli",
+          "Zemin tutuşu",
+          "Değişken zemin",
+          "Tepe geçişi",
+          "Ayak basışı",
+          "Kaygan taş",
+          "Orman rotası",
+          "Yarış kalabalığı",
+          "Kısa adım"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0003 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:17.434163+00:00",
+      "rationale": "Kros koşusu: Spor kategorisinde orta zorluk; bilinir ancak özgül teknik veya yarışma bağlamı üzerine düşünme gerektirir. Hintability HIGH: ekipman, ortam, hareket, kural ve yarışma bağlamından 27 farklı ilişki kurulabilir.\neasy/Koşu: Arazide yapılan koşu yarışı; Koşu bu bağlamın ayrı bir çağrışımıdır.\neasy/Toprak: Arazide yapılan koşu yarışı; Toprak bu bağlamın ayrı bir çağrışımıdır.\neasy/Parkur: Arazide yapılan koşu yarışı; Parkur bu bağlamın ayrı bir çağrışımıdır.\neasy/Çamur: Arazide yapılan koşu yarışı; Çamur bu bağlamın ayrı bir çağrışımıdır.\neasy/Ayakkabı: Arazide yapılan koşu yarışı; Ayakkabı bu bağlamın ayrı bir çağrışımıdır.\neasy/Yarış: Arazide yapılan koşu yarışı; Yarış bu bağlamın ayrı bir çağrışımıdır.\neasy/Sporcu: Arazide yapılan koşu yarışı; Sporcu bu bağlamın ayrı bir çağrışımıdır.\neasy/Açık hava: Arazide yapılan koşu yarışı; Açık hava bu bağlamın ayrı bir çağrışımıdır.\neasy/Bitiş: Arazide yapılan koşu yarışı; Bitiş bu bağlamın ayrı bir çağrışımıdır.\nmedium/Eğim: Eğimli parkur ve dayanıklılık; Eğim bu bağlamın ayrı bir çağrışımıdır.\nmedium/Nefes: Eğimli parkur ve dayanıklılık; Nefes bu bağlamın ayrı bir çağrışımıdır.\nmedium/Patika: Eğimli parkur ve dayanıklılık; Patika bu bağlamın ayrı bir çağrışımıdır.\nmedium/Tempo: Eğimli parkur ve dayanıklılık; Tempo bu bağlamın ayrı bir çağrışımıdır.\nmedium/Arazi: Eğimli parkur ve dayanıklılık; Arazi bu bağlamın ayrı bir çağrışımıdır.\nmedium/Çıkış: Eğimli parkur ve dayanıklılık; Çıkış bu bağlamın ayrı bir çağrışımıdır.\nmedium/İniş: Eğimli parkur ve dayanıklılık; İniş bu bağlamın ayrı bir çağrışımıdır.\nmedium/Dayanıklılık: Eğimli parkur ve dayanıklılık; Dayanıklılık bu bağlamın ayrı bir çağrışımıdır.\nmedium/Çim: Eğimli parkur ve dayanıklılık; Çim bu bağlamın ayrı bir çağrışımıdır.\nhard/Kök engeli: Değişken zemin ve adım tekniği; Kök engeli bu bağlamın ayrı bir çağrışımıdır.\nhard/Baldır yükü: Değişken zemin ve adım tekniği; Baldır yükü bu bağlamın ayrı bir çağrışımıdır.\nhard/Değişken zemin: Değişken zemin ve adım tekniği; Değişken zemin bu bağlamın ayrı bir çağrışımıdır.\nhard/Tepe geçişi: Değişken zemin ve adım tekniği; Tepe geçişi bu bağlamın ayrı bir çağrışımıdır.\nhard/Ayak basışı: Değişken zemin ve adım tekniği; Ayak basışı bu bağlamın ayrı bir çağrışımıdır.\nhard/Yağmur izi: Değişken zemin ve adım tekniği; Yağmur izi bu bağlamın ayrı bir çağrışımıdır.\nhard/Orman rotası: Değişken zemin ve adım tekniği; Orman rotası bu bağlamın ayrı bir çağrışımıdır.\nhard/Toplu start: Değişken zemin ve adım tekniği; Toplu start bu bağlamın ayrı bir çağrışımıdır.\nhard/Kısa adım: Değişken zemin ve adım tekniği; Kısa adım bu bağlamın ayrı bir çağrışımıdır.\n\nHedefli bağımsız QA revizyonu (29 sorunlu ipucundan yalnız bu kelimeye ait olanlar):\neasy/Koşu -> Kır yolu: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Baldır yükü -> Zemin tutuşu: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Yağmur izi -> Kaygan taş: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Toplu start -> Yarış kalabalığı: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "be9a565d9aa77111d46b54f9e32e36d598c4d6810a671044d39221ed1c16ace5",
+    "batch_id": "c-f7922ec83b99-medium-b0003",
+    "runtime": {
+      "word": "Trambolin",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Zıplama",
+          "Esnek yüzey",
+          "Havalanma",
+          "Denge",
+          "Sporcu",
+          "Kolları açmak",
+          "Salon",
+          "Yay",
+          "Güvenlik ağı"
+        ],
+        "medium": [
+          "Havada dönüş",
+          "İniş",
+          "Akrobasi",
+          "Diz çekme",
+          "Sırt üstü",
+          "Yükseklik",
+          "Minder",
+          "Kenar koruması",
+          "Ritim"
+        ],
+        "hard": [
+          "Yatak gerilimi",
+          "Vücut ekseni",
+          "Tam tur",
+          "Düşüş noktası",
+          "Zamanlama",
+          "Sıçrayış serisi",
+          "Merkez işareti",
+          "Bacak açma",
+          "Vücut kontrolü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0003 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:17.434163+00:00",
+      "rationale": "Trambolin: Spor kategorisinde orta zorluk; bilinir ancak özgül teknik veya yarışma bağlamı üzerine düşünme gerektirir. Hintability HIGH: ekipman, ortam, hareket, kural ve yarışma bağlamından 27 farklı ilişki kurulabilir.\neasy/Zıplama: Esnek yatakta tekrar zıplama; Zıplama bu bağlamın ayrı bir çağrışımıdır.\neasy/Esnek yüzey: Esnek yatakta tekrar zıplama; Esnek yüzey bu bağlamın ayrı bir çağrışımıdır.\neasy/Havalanma: Esnek yatakta tekrar zıplama; Havalanma bu bağlamın ayrı bir çağrışımıdır.\neasy/Denge: Esnek yatakta tekrar zıplama; Denge bu bağlamın ayrı bir çağrışımıdır.\neasy/Sporcu: Esnek yatakta tekrar zıplama; Sporcu bu bağlamın ayrı bir çağrışımıdır.\neasy/Sıçrama: Esnek yatakta tekrar zıplama; Sıçrama bu bağlamın ayrı bir çağrışımıdır.\neasy/Salon: Esnek yatakta tekrar zıplama; Salon bu bağlamın ayrı bir çağrışımıdır.\neasy/Yay: Esnek yatakta tekrar zıplama; Yay bu bağlamın ayrı bir çağrışımıdır.\neasy/Güvenlik ağı: Esnek yatakta tekrar zıplama; Güvenlik ağı bu bağlamın ayrı bir çağrışımıdır.\nmedium/Havada dönüş: Havadaki akrobasi ve güvenlik; Havada dönüş bu bağlamın ayrı bir çağrışımıdır.\nmedium/İniş: Havadaki akrobasi ve güvenlik; İniş bu bağlamın ayrı bir çağrışımıdır.\nmedium/Akrobasi: Havadaki akrobasi ve güvenlik; Akrobasi bu bağlamın ayrı bir çağrışımıdır.\nmedium/Diz çekme: Havadaki akrobasi ve güvenlik; Diz çekme bu bağlamın ayrı bir çağrışımıdır.\nmedium/Sırt üstü: Havadaki akrobasi ve güvenlik; Sırt üstü bu bağlamın ayrı bir çağrışımıdır.\nmedium/Yükseklik: Havadaki akrobasi ve güvenlik; Yükseklik bu bağlamın ayrı bir çağrışımıdır.\nmedium/Minder: Havadaki akrobasi ve güvenlik; Minder bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kenar koruması: Havadaki akrobasi ve güvenlik; Kenar koruması bu bağlamın ayrı bir çağrışımıdır.\nmedium/Ritim: Havadaki akrobasi ve güvenlik; Ritim bu bağlamın ayrı bir çağrışımıdır.\nhard/Yatak gerilimi: Dikey eksen ve sıçrayış serisi; Yatak gerilimi bu bağlamın ayrı bir çağrışımıdır.\nhard/Vücut ekseni: Dikey eksen ve sıçrayış serisi; Vücut ekseni bu bağlamın ayrı bir çağrışımıdır.\nhard/Tam tur: Dikey eksen ve sıçrayış serisi; Tam tur bu bağlamın ayrı bir çağrışımıdır.\nhard/Düşüş noktası: Dikey eksen ve sıçrayış serisi; Düşüş noktası bu bağlamın ayrı bir çağrışımıdır.\nhard/Zamanlama: Dikey eksen ve sıçrayış serisi; Zamanlama bu bağlamın ayrı bir çağrışımıdır.\nhard/Sıçrayış serisi: Dikey eksen ve sıçrayış serisi; Sıçrayış serisi bu bağlamın ayrı bir çağrışımıdır.\nhard/Dikey çizgi: Dikey eksen ve sıçrayış serisi; Dikey çizgi bu bağlamın ayrı bir çağrışımıdır.\nhard/Ayak ucu: Dikey eksen ve sıçrayış serisi; Ayak ucu bu bağlamın ayrı bir çağrışımıdır.\nhard/Hava hakimiyeti: Dikey eksen ve sıçrayış serisi; Hava hakimiyeti bu bağlamın ayrı bir çağrışımıdır.\n\nHedefli bağımsız QA revizyonu (29 sorunlu ipucundan yalnız bu kelimeye ait olanlar):\neasy/Sıçrama -> Kolları açmak: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Dikey çizgi -> Merkez işareti: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Ayak ucu -> Bacak açma: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Hava hakimiyeti -> Vücut kontrolü: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5f1b6aa9a33a51b5334fdb084284d90a95e74df2c67340580b0a4924f3a814b8",
+    "batch_id": "c-f7922ec83b99-medium-b0003",
+    "runtime": {
+      "word": "Binicilik",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "At",
+          "Eyer",
+          "Yarış",
+          "Eldiven",
+          "Dizgin",
+          "Ahır",
+          "Kask",
+          "Dörtnal",
+          "Engel"
+        ],
+        "medium": [
+          "Üzengi",
+          "Tımar",
+          "Manej",
+          "Terbiye",
+          "Gem",
+          "Tırıs",
+          "Nal",
+          "Mahmuz",
+          "Çizme"
+        ],
+        "hard": [
+          "El yardımı",
+          "Bacak yardımı",
+          "Denge noktası",
+          "Engel aralığı",
+          "Kısa dizgin",
+          "Yürüyüş değişimi",
+          "Kalça dengesi",
+          "Engel yaklaşımı",
+          "Parkur cezası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0003 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:17.434163+00:00",
+      "rationale": "Binicilik: Spor kategorisinde orta zorluk; bilinir ancak özgül teknik veya yarışma bağlamı üzerine düşünme gerektirir. Hintability HIGH: ekipman, ortam, hareket, kural ve yarışma bağlamından 27 farklı ilişki kurulabilir.\neasy/At: Atla yapılan spor etkinliği; At bu bağlamın ayrı bir çağrışımıdır.\neasy/Eyer: Atla yapılan spor etkinliği; Eyer bu bağlamın ayrı bir çağrışımıdır.\neasy/Yarış: Atla yapılan spor etkinliği; Yarış bu bağlamın ayrı bir çağrışımıdır.\neasy/Binici: Atla yapılan spor etkinliği; Binici bu bağlamın ayrı bir çağrışımıdır.\neasy/Dizgin: Atla yapılan spor etkinliği; Dizgin bu bağlamın ayrı bir çağrışımıdır.\neasy/Ahır: Atla yapılan spor etkinliği; Ahır bu bağlamın ayrı bir çağrışımıdır.\neasy/Kask: Atla yapılan spor etkinliği; Kask bu bağlamın ayrı bir çağrışımıdır.\neasy/Dörtnal: Atla yapılan spor etkinliği; Dörtnal bu bağlamın ayrı bir çağrışımıdır.\neasy/Engel: Atla yapılan spor etkinliği; Engel bu bağlamın ayrı bir çağrışımıdır.\nmedium/Üzengi: Eyer ve at yönlendirme; Üzengi bu bağlamın ayrı bir çağrışımıdır.\nmedium/Tımar: Eyer ve at yönlendirme; Tımar bu bağlamın ayrı bir çağrışımıdır.\nmedium/Manej: Eyer ve at yönlendirme; Manej bu bağlamın ayrı bir çağrışımıdır.\nmedium/Terbiye: Eyer ve at yönlendirme; Terbiye bu bağlamın ayrı bir çağrışımıdır.\nmedium/Gemi ağzı: Eyer ve at yönlendirme; Gemi ağzı bu bağlamın ayrı bir çağrışımıdır.\nmedium/Tırıs: Eyer ve at yönlendirme; Tırıs bu bağlamın ayrı bir çağrışımıdır.\nmedium/Nal: Eyer ve at yönlendirme; Nal bu bağlamın ayrı bir çağrışımıdır.\nmedium/Ekipman: Eyer ve at yönlendirme; Ekipman bu bağlamın ayrı bir çağrışımıdır.\nmedium/At terbiyesi: Eyer ve at yönlendirme; At terbiyesi bu bağlamın ayrı bir çağrışımıdır.\nhard/El yardımı: Beden yardım ve parkur tekniği; El yardımı bu bağlamın ayrı bir çağrışımıdır.\nhard/Bacak yardımı: Beden yardım ve parkur tekniği; Bacak yardımı bu bağlamın ayrı bir çağrışımıdır.\nhard/Denge noktası: Beden yardım ve parkur tekniği; Denge noktası bu bağlamın ayrı bir çağrışımıdır.\nhard/Engel aralığı: Beden yardım ve parkur tekniği; Engel aralığı bu bağlamın ayrı bir çağrışımıdır.\nhard/Kısa dizgin: Beden yardım ve parkur tekniği; Kısa dizgin bu bağlamın ayrı bir çağrışımıdır.\nhard/Yürüyüş değişimi: Beden yardım ve parkur tekniği; Yürüyüş değişimi bu bağlamın ayrı bir çağrışımıdır.\nhard/Sırt hareketi: Beden yardım ve parkur tekniği; Sırt hareketi bu bağlamın ayrı bir çağrışımıdır.\nhard/Manevrada dönüş: Beden yardım ve parkur tekniği; Manevrada dönüş bu bağlamın ayrı bir çağrışımıdır.\nhard/Parkur cezası: Beden yardım ve parkur tekniği; Parkur cezası bu bağlamın ayrı bir çağrışımıdır.\n\nHedefli bağımsız QA revizyonu (29 sorunlu ipucundan yalnız bu kelimeye ait olanlar):\neasy/Binici -> Eldiven: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nmedium/Gemi ağzı -> Gem: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nmedium/Ekipman -> Mahmuz: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nmedium/At terbiyesi -> Çizme: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Sırt hareketi -> Kalça dengesi: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Manevrada dönüş -> Engel yaklaşımı: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "bfba004a3666386359eef1731697680579dc7f7c2bfde537184c09dc08d118e3",
+    "batch_id": "c-f7922ec83b99-medium-b0003",
+    "runtime": {
+      "word": "Yüzme yarışı",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Havuz",
+          "Su",
+          "Kulvar",
+          "Kronometre",
+          "Sporcu",
+          "Gözlük",
+          "Mayo",
+          "Bitiş",
+          "Start"
+        ],
+        "medium": [
+          "Çıkış bloğu",
+          "Kulaç",
+          "Dönüş duvarı",
+          "Nefes",
+          "Tempo",
+          "Sıralama",
+          "Hakem",
+          "Mesafe",
+          "Seri"
+        ],
+        "hard": [
+          "Dokunmatik panel",
+          "Kulvar ipi",
+          "Sualtı çıkışı",
+          "Takla dönüşü",
+          "Bone",
+          "Elektronik sinyal",
+          "Süre farkı",
+          "Köpük izi",
+          "Çift el teması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0003 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:17.434163+00:00",
+      "rationale": "Yüzme yarışı: Spor kategorisinde orta zorluk; bilinir ancak özgül teknik veya yarışma bağlamı üzerine düşünme gerektirir. Hintability HIGH: ekipman, ortam, hareket, kural ve yarışma bağlamından 27 farklı ilişki kurulabilir.\neasy/Havuz: Havuzda süreli yüzme müsabakası; Havuz bu bağlamın ayrı bir çağrışımıdır.\neasy/Su: Havuzda süreli yüzme müsabakası; Su bu bağlamın ayrı bir çağrışımıdır.\neasy/Kulvar: Havuzda süreli yüzme müsabakası; Kulvar bu bağlamın ayrı bir çağrışımıdır.\neasy/Kronometre: Havuzda süreli yüzme müsabakası; Kronometre bu bağlamın ayrı bir çağrışımıdır.\neasy/Sporcu: Havuzda süreli yüzme müsabakası; Sporcu bu bağlamın ayrı bir çağrışımıdır.\neasy/Gözlük: Havuzda süreli yüzme müsabakası; Gözlük bu bağlamın ayrı bir çağrışımıdır.\neasy/Mayo: Havuzda süreli yüzme müsabakası; Mayo bu bağlamın ayrı bir çağrışımıdır.\neasy/Bitiş: Havuzda süreli yüzme müsabakası; Bitiş bu bağlamın ayrı bir çağrışımıdır.\neasy/Start: Havuzda süreli yüzme müsabakası; Start bu bağlamın ayrı bir çağrışımıdır.\nmedium/Çıkış bloğu: Kulvar, dönüş ve tempo; Çıkış bloğu bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kulaç: Kulvar, dönüş ve tempo; Kulaç bu bağlamın ayrı bir çağrışımıdır.\nmedium/Dönüş duvarı: Kulvar, dönüş ve tempo; Dönüş duvarı bu bağlamın ayrı bir çağrışımıdır.\nmedium/Nefes: Kulvar, dönüş ve tempo; Nefes bu bağlamın ayrı bir çağrışımıdır.\nmedium/Tempo: Kulvar, dönüş ve tempo; Tempo bu bağlamın ayrı bir çağrışımıdır.\nmedium/Sıralama: Kulvar, dönüş ve tempo; Sıralama bu bağlamın ayrı bir çağrışımıdır.\nmedium/Hakem: Kulvar, dönüş ve tempo; Hakem bu bağlamın ayrı bir çağrışımıdır.\nmedium/Mesafe: Kulvar, dönüş ve tempo; Mesafe bu bağlamın ayrı bir çağrışımıdır.\nmedium/Seri: Kulvar, dönüş ve tempo; Seri bu bağlamın ayrı bir çağrışımıdır.\nhard/Dokunmatik panel: Yarış ekipmanı ve teknik bitiriş; Dokunmatik panel bu bağlamın ayrı bir çağrışımıdır.\nhard/Kulvar ipi: Yarış ekipmanı ve teknik bitiriş; Kulvar ipi bu bağlamın ayrı bir çağrışımıdır.\nhard/Sualtı çıkışı: Yarış ekipmanı ve teknik bitiriş; Sualtı çıkışı bu bağlamın ayrı bir çağrışımıdır.\nhard/Takla dönüşü: Yarış ekipmanı ve teknik bitiriş; Takla dönüşü bu bağlamın ayrı bir çağrışımıdır.\nhard/Yarış önlüğü: Yarış ekipmanı ve teknik bitiriş; Yarış önlüğü bu bağlamın ayrı bir çağrışımıdır.\nhard/Başlangıç düdüğü: Yarış ekipmanı ve teknik bitiriş; Başlangıç düdüğü bu bağlamın ayrı bir çağrışımıdır.\nhard/Süre farkı: Yarış ekipmanı ve teknik bitiriş; Süre farkı bu bağlamın ayrı bir çağrışımıdır.\nhard/Köpük izi: Yarış ekipmanı ve teknik bitiriş; Köpük izi bu bağlamın ayrı bir çağrışımıdır.\nhard/Çift el teması: Yarış ekipmanı ve teknik bitiriş; Çift el teması bu bağlamın ayrı bir çağrışımıdır.\n\nHedefli bağımsız QA revizyonu (29 sorunlu ipucundan yalnız bu kelimeye ait olanlar):\nhard/Yarış önlüğü -> Bone: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi.\nhard/Başlangıç düdüğü -> Elektronik sinyal: İlk review gerekçesine göre doğal ve ayrı ilişkiyle değiştirildi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

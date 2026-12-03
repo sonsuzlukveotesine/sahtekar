@@ -1,0 +1,1766 @@
+{
+  "batch_id": "c-f7922ec83b99-easy-b0004",
+  "checkpoint_sha256": "dcd5817b5783fc4872ee2b81ca4b5eb9de1422b521ebd2d55fc73206597d22bc",
+  "reviewer": "native-independent-quality-sport-easy-b0004-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpointte 10 easy kelime ve 270 ipucunun bağımsız tam yeniden incelemesi; Top/Ribaund ayrıca değerlendirildi. Birleşik deterministik validator 0 hata."
+  },
+  "hesitations": [
+    "Top/Ribaund yalnız basketbol bağlamında kullanılır; topun maç içi hareketine doğal, dolaylı hard ilişki verdiği için kabul edildi."
+  ],
+  "records": [
+    {
+      "record_id": "c466ef9b9a155f93007686fbde989f1c5e06a7621af0f03c8ce242e5b46c4824",
+      "record_sha256": "cfa8b049e4b522784528fb86bf6131f42a034063d918433bfdb49cbd2386255c",
+      "decision": "PASS",
+      "word": "Top",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Top, Spor kategorisinde kolay ve yaygın bilinen kavram; güncel 27 ipucu ayrı bağlar kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yuvarlak",
+          "decision": "PASS",
+          "reason": "Yuvarlak, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayak",
+          "decision": "PASS",
+          "reason": "Ayak, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "El",
+          "decision": "PASS",
+          "reason": "El, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Vuruş",
+          "decision": "PASS",
+          "reason": "Vuruş, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sekmek",
+          "decision": "PASS",
+          "reason": "Sekmek, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyun",
+          "decision": "PASS",
+          "reason": "Oyun, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "File",
+          "decision": "PASS",
+          "reason": "File, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pota",
+          "decision": "PASS",
+          "reason": "Pota, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kale",
+          "decision": "PASS",
+          "reason": "Kale, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dikiş",
+          "decision": "PASS",
+          "reason": "Dikiş, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deri",
+          "decision": "PASS",
+          "reason": "Deri, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hava",
+          "decision": "PASS",
+          "reason": "Hava, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Basınç",
+          "decision": "PASS",
+          "reason": "Basınç, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pompa",
+          "decision": "PASS",
+          "reason": "Pompa, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çizgi",
+          "decision": "PASS",
+          "reason": "Çizgi, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şut",
+          "decision": "PASS",
+          "reason": "Şut, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pas",
+          "decision": "PASS",
+          "reason": "Pas, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yüzey dokusu",
+          "decision": "PASS",
+          "reason": "Yüzey dokusu, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Falso",
+          "decision": "PASS",
+          "reason": "Falso, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ribaund",
+          "decision": "PASS",
+          "reason": "Basketbolda kaçan şuttan sonra topun tekrar elde edilmesi; topun hareketiyle güçlü, ancak oyunu doğrudan söylemeyen ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Paneller",
+          "decision": "PASS",
+          "reason": "Paneller, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çevre ölçüsü",
+          "decision": "PASS",
+          "reason": "Çevre ölçüsü, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ağırlık",
+          "decision": "PASS",
+          "reason": "Ağırlık, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kauçuk",
+          "decision": "PASS",
+          "reason": "Kauçuk, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Temas noktası",
+          "decision": "PASS",
+          "reason": "Temas noktası, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İlk dokunuş",
+          "decision": "PASS",
+          "reason": "İlk dokunuş, Top için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "676c37607875402cc83eb23d7a23a8852e48a114a7386f1184ac0238fbe5c096",
+      "record_sha256": "01d8452aa19ed6ba13b3ed8d1aace4959071fff2b9676bee466a390bc21005dd",
+      "decision": "PASS",
+      "word": "Antrenör",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Antrenör, Spor kategorisinde kolay ve yaygın bilinen kavram; güncel 27 ipucu ayrı bağlar kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taktik",
+          "decision": "PASS",
+          "reason": "Taktik, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Talimat",
+          "decision": "PASS",
+          "reason": "Talimat, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kenar",
+          "decision": "PASS",
+          "reason": "Kenar, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eğitim",
+          "decision": "PASS",
+          "reason": "Eğitim, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Spor",
+          "decision": "PASS",
+          "reason": "Spor, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çalışma",
+          "decision": "PASS",
+          "reason": "Çalışma, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tahta",
+          "decision": "PASS",
+          "reason": "Tahta, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mola",
+          "decision": "PASS",
+          "reason": "Mola, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kadro",
+          "decision": "PASS",
+          "reason": "Kadro, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Değişiklik",
+          "decision": "PASS",
+          "reason": "Değişiklik, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Isınma",
+          "decision": "PASS",
+          "reason": "Isınma, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Program",
+          "decision": "PASS",
+          "reason": "Program, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kondisyon",
+          "decision": "PASS",
+          "reason": "Kondisyon, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Diziliş",
+          "decision": "PASS",
+          "reason": "Diziliş, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yardımcı",
+          "decision": "PASS",
+          "reason": "Yardımcı, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Video analiz",
+          "decision": "PASS",
+          "reason": "Video analiz, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rakip okuma",
+          "decision": "PASS",
+          "reason": "Rakip okuma, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sezon planı",
+          "decision": "PASS",
+          "reason": "Sezon planı, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Maç önü konuşması",
+          "decision": "PASS",
+          "reason": "Maç önü konuşması, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sakatlık yönetimi",
+          "decision": "PASS",
+          "reason": "Sakatlık yönetimi, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gözlem notu",
+          "decision": "PASS",
+          "reason": "Gözlem notu, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çizim kalemi",
+          "decision": "PASS",
+          "reason": "Çizim kalemi, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Teknik alan",
+          "decision": "PASS",
+          "reason": "Teknik alan, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Baskı",
+          "decision": "PASS",
+          "reason": "Baskı, Antrenör için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "8f18d1c6b8c0a8f579390e8ca2b92f6027fdbf0540372438f0247db0b7512ce2",
+      "record_sha256": "31ab9f0d2930335799feba54b8f695e3e9ef048eb1c500b5d9513074b29c7dab",
+      "decision": "PASS",
+      "word": "Maç",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Maç, Spor kategorisinde kolay ve yaygın bilinen kavram; güncel 27 ipucu ayrı bağlar kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Skor",
+          "decision": "PASS",
+          "reason": "Skor, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Süre",
+          "decision": "PASS",
+          "reason": "Süre, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Başlangıç",
+          "decision": "PASS",
+          "reason": "Başlangıç, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bitiş",
+          "decision": "PASS",
+          "reason": "Bitiş, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Devre",
+          "decision": "PASS",
+          "reason": "Devre, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fikstür",
+          "decision": "PASS",
+          "reason": "Fikstür, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uzatma",
+          "decision": "PASS",
+          "reason": "Uzatma, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mola",
+          "decision": "PASS",
+          "reason": "Mola, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilet",
+          "decision": "PASS",
+          "reason": "Bilet, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yedek",
+          "decision": "PASS",
+          "reason": "Yedek, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Anons",
+          "decision": "PASS",
+          "reason": "Anons, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Puan",
+          "decision": "PASS",
+          "reason": "Puan, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İstatistik",
+          "decision": "PASS",
+          "reason": "İstatistik, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Basın toplantısı",
+          "decision": "PASS",
+          "reason": "Basın toplantısı, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İlk düdük",
+          "decision": "PASS",
+          "reason": "İlk düdük, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son düdük",
+          "decision": "PASS",
+          "reason": "Son düdük, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yayın hakkı",
+          "decision": "PASS",
+          "reason": "Yayın hakkı, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sakatlık süresi",
+          "decision": "PASS",
+          "reason": "Sakatlık süresi, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Soyunma odası",
+          "decision": "PASS",
+          "reason": "Soyunma odası, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kronometre",
+          "decision": "PASS",
+          "reason": "Kronometre, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hakem raporu",
+          "decision": "PASS",
+          "reason": "Hakem raporu, Maç için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "b49678dbb1be6d0bf4fb6f6addac7f49324ead57fd642f9a348ae170f498726a",
+      "record_sha256": "d2b0127544a674a4e35a5bf7588c3b9458a8d3f1e1f20c560e2bb212fee76a55",
+      "decision": "PASS",
+      "word": "Saha",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Saha, Spor kategorisinde kolay ve yaygın bilinen kavram; güncel 27 ipucu ayrı bağlar kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Çim",
+          "decision": "PASS",
+          "reason": "Çim, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çizgi",
+          "decision": "PASS",
+          "reason": "Çizgi, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kale",
+          "decision": "PASS",
+          "reason": "Kale, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşmak",
+          "decision": "PASS",
+          "reason": "Koşmak, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "Tribün, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Orta yuvarlak",
+          "decision": "PASS",
+          "reason": "Orta yuvarlak, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kenar çizgisi",
+          "decision": "PASS",
+          "reason": "Kenar çizgisi, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Zemin",
+          "decision": "PASS",
+          "reason": "Zemin, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Islaklık",
+          "decision": "PASS",
+          "reason": "Islaklık, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Aydınlatma",
+          "decision": "PASS",
+          "reason": "Aydınlatma, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ölçü şeridi",
+          "decision": "PASS",
+          "reason": "Ölçü şeridi, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "File",
+          "decision": "PASS",
+          "reason": "File, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yağmur",
+          "decision": "PASS",
+          "reason": "Yağmur, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Drenaj",
+          "decision": "PASS",
+          "reason": "Drenaj, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sulama",
+          "decision": "PASS",
+          "reason": "Sulama, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rulo çim",
+          "decision": "PASS",
+          "reason": "Rulo çim, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Beyaz boya",
+          "decision": "PASS",
+          "reason": "Beyaz boya, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ayak izi",
+          "decision": "PASS",
+          "reason": "Ayak izi, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ev sahibi avantajı",
+          "decision": "PASS",
+          "reason": "Ev sahibi avantajı, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zemin sertliği",
+          "decision": "PASS",
+          "reason": "Zemin sertliği, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Köşe bayrağı",
+          "decision": "PASS",
+          "reason": "Köşe bayrağı, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bakım ekibi",
+          "decision": "PASS",
+          "reason": "Bakım ekibi, Saha için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "2f198287c16ca91ab22deeefb1b1d18ad19b66ca4b75373cb159fe677cd92cbe",
+      "record_sha256": "1a5bdd0f6905e656219b7dff1379fb124f49b5aa6e72bb4429c877a3901869a5",
+      "decision": "PASS",
+      "word": "Yarış",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yarış, Spor kategorisinde kolay ve yaygın bilinen kavram; güncel 27 ipucu ayrı bağlar kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Start",
+          "decision": "PASS",
+          "reason": "Start, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bitiş",
+          "decision": "PASS",
+          "reason": "Bitiş, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kronometre",
+          "decision": "PASS",
+          "reason": "Kronometre, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Parkur",
+          "decision": "PASS",
+          "reason": "Parkur, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ödül",
+          "decision": "PASS",
+          "reason": "Ödül, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kazanan",
+          "decision": "PASS",
+          "reason": "Kazanan, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulvar",
+          "decision": "PASS",
+          "reason": "Kulvar, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıralama",
+          "decision": "PASS",
+          "reason": "Sıralama, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bayrak",
+          "decision": "PASS",
+          "reason": "Bayrak, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mesafe",
+          "decision": "PASS",
+          "reason": "Mesafe, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nefes",
+          "decision": "PASS",
+          "reason": "Nefes, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Engel",
+          "decision": "PASS",
+          "reason": "Engel, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tur",
+          "decision": "PASS",
+          "reason": "Tur, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Seyirci",
+          "decision": "PASS",
+          "reason": "Seyirci, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Foto finiş",
+          "decision": "PASS",
+          "reason": "Foto finiş, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İkinci sıra",
+          "decision": "PASS",
+          "reason": "İkinci sıra, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zamanlama",
+          "decision": "PASS",
+          "reason": "Zamanlama, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İvme",
+          "decision": "PASS",
+          "reason": "İvme, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Göğüs numarası",
+          "decision": "PASS",
+          "reason": "Göğüs numarası, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son viraj",
+          "decision": "PASS",
+          "reason": "Son viraj, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kural ihlali",
+          "decision": "PASS",
+          "reason": "Kural ihlali, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Start tabancası",
+          "decision": "PASS",
+          "reason": "Start tabancası, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Arayı kapatmak",
+          "decision": "PASS",
+          "reason": "Arayı kapatmak, Yarış için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "e77c1b855df7ae55e095cf9983ca09f9a6c6a9f2c67d407035938f0444931bc9",
+      "record_sha256": "3af6a2d089d5f24188324e025a5db951ffb3adf36dbce7c1fed114cb7f2ca56a",
+      "decision": "PASS",
+      "word": "Şampiyon",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Şampiyon, Spor kategorisinde kolay ve yaygın bilinen kavram; güncel 27 ipucu ayrı bağlar kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Tebrik",
+          "decision": "PASS",
+          "reason": "Tebrik, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kupa",
+          "decision": "PASS",
+          "reason": "Kupa, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Başarı",
+          "decision": "PASS",
+          "reason": "Başarı, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Madalya",
+          "decision": "PASS",
+          "reason": "Madalya, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sevinç",
+          "decision": "PASS",
+          "reason": "Sevinç, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Final",
+          "decision": "PASS",
+          "reason": "Final, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Zafer",
+          "decision": "PASS",
+          "reason": "Zafer, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tören",
+          "decision": "PASS",
+          "reason": "Tören, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Unvan",
+          "decision": "PASS",
+          "reason": "Unvan, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sezon",
+          "decision": "PASS",
+          "reason": "Sezon, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Puan",
+          "decision": "PASS",
+          "reason": "Puan, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rekor",
+          "decision": "PASS",
+          "reason": "Rekor, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kürsü",
+          "decision": "PASS",
+          "reason": "Kürsü, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Basın",
+          "decision": "PASS",
+          "reason": "Basın, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kutlama",
+          "decision": "PASS",
+          "reason": "Kutlama, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kupaya isim kazıma",
+          "decision": "PASS",
+          "reason": "Kupaya isim kazıma, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şeref turu",
+          "decision": "PASS",
+          "reason": "Şeref turu, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çocukluk hayali",
+          "decision": "PASS",
+          "reason": "Çocukluk hayali, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bayrak sallama",
+          "decision": "PASS",
+          "reason": "Bayrak sallama, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gazete manşeti",
+          "decision": "PASS",
+          "reason": "Gazete manşeti, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yeni sezon baskısı",
+          "decision": "PASS",
+          "reason": "Yeni sezon baskısı, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Örnek alınmak",
+          "decision": "PASS",
+          "reason": "Örnek alınmak, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulüp müzesi",
+          "decision": "PASS",
+          "reason": "Kulüp müzesi, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Final düdüğü",
+          "decision": "PASS",
+          "reason": "Final düdüğü, Şampiyon için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "552557c88caf01a3635ee3319a61f7eafcff133f5e5755bda3c676edecf7f556",
+      "record_sha256": "50ae822a6706744a56ebfee79a7d059f2945f540a0e0980365931bda8e55e9c0",
+      "decision": "PASS",
+      "word": "Kaptan",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kaptan, Spor kategorisinde kolay ve yaygın bilinen kavram; güncel 27 ipucu ayrı bağlar kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kol bandı",
+          "decision": "PASS",
+          "reason": "Kol bandı, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Lider",
+          "decision": "PASS",
+          "reason": "Lider, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Seçim",
+          "decision": "PASS",
+          "reason": "Seçim, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Talimat",
+          "decision": "PASS",
+          "reason": "Talimat, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Örnek",
+          "decision": "PASS",
+          "reason": "Örnek, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Soyunma odası",
+          "decision": "PASS",
+          "reason": "Soyunma odası, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Para atışı",
+          "decision": "PASS",
+          "reason": "Para atışı, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taktik",
+          "decision": "PASS",
+          "reason": "Taktik, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kupa kaldırmak",
+          "decision": "PASS",
+          "reason": "Kupa kaldırmak, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sorumluluk",
+          "decision": "PASS",
+          "reason": "Sorumluluk, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Üniforma",
+          "decision": "PASS",
+          "reason": "Üniforma, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deneyim",
+          "decision": "PASS",
+          "reason": "Deneyim, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Konuşma",
+          "decision": "PASS",
+          "reason": "Konuşma, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yedek",
+          "decision": "PASS",
+          "reason": "Yedek, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Düdük öncesi toplantı",
+          "decision": "PASS",
+          "reason": "Düdük öncesi toplantı, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saha içi itiraz",
+          "decision": "PASS",
+          "reason": "Saha içi itiraz, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kutlama konuşması",
+          "decision": "PASS",
+          "reason": "Kutlama konuşması, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kupa teslimi",
+          "decision": "PASS",
+          "reason": "Kupa teslimi, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Antrenör bağlantısı",
+          "decision": "PASS",
+          "reason": "Antrenör bağlantısı, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Basın açıklaması",
+          "decision": "PASS",
+          "reason": "Basın açıklaması, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tartışmayı yatıştırma",
+          "decision": "PASS",
+          "reason": "Tartışmayı yatıştırma, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kriz anı",
+          "decision": "PASS",
+          "reason": "Kriz anı, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Diziliş değişimi",
+          "decision": "PASS",
+          "reason": "Diziliş değişimi, Kaptan için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "e503963f2629546c32a637e067c29842d9fa7221dbe691b22f9b424c039d1d30",
+      "record_sha256": "30c645ff9db3a316c89ac6534d367d8e130cb535984ec0e81cfc5f6ab145d7fb",
+      "decision": "PASS",
+      "word": "Takım",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Takım, Spor kategorisinde kolay ve yaygın bilinen kavram; güncel 27 ipucu ayrı bağlar kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kazanmak",
+          "decision": "PASS",
+          "reason": "Kazanmak, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Birlik",
+          "decision": "PASS",
+          "reason": "Birlik, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kaptan",
+          "decision": "PASS",
+          "reason": "Kaptan, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kadro",
+          "decision": "PASS",
+          "reason": "Kadro, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yedek",
+          "decision": "PASS",
+          "reason": "Yedek, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Teknik direktör",
+          "decision": "PASS",
+          "reason": "Teknik direktör, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Renk",
+          "decision": "PASS",
+          "reason": "Renk, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Puan",
+          "decision": "PASS",
+          "reason": "Puan, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "Deplasman, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıralama",
+          "decision": "PASS",
+          "reason": "Sıralama, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Transfer",
+          "decision": "PASS",
+          "reason": "Transfer, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Soyunma odası",
+          "decision": "PASS",
+          "reason": "Soyunma odası, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Otobüs yolculuğu",
+          "decision": "PASS",
+          "reason": "Otobüs yolculuğu, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ortak hedef",
+          "decision": "PASS",
+          "reason": "Ortak hedef, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sezon planı",
+          "decision": "PASS",
+          "reason": "Sezon planı, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulüp bütçesi",
+          "decision": "PASS",
+          "reason": "Kulüp bütçesi, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Taktik tahtası",
+          "decision": "PASS",
+          "reason": "Taktik tahtası, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Lig lisansı",
+          "decision": "PASS",
+          "reason": "Lig lisansı, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Genç altyapı",
+          "decision": "PASS",
+          "reason": "Genç altyapı, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Grup fotoğrafı",
+          "decision": "PASS",
+          "reason": "Grup fotoğrafı, Takım için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "7fc21988699c14f91b64163af3734f2d0a4b259a661a53210055fcf0aec61bff",
+      "record_sha256": "aab4e9a1c26df30420e7c3b7c8471e4add40b3f45b55abd3e688af0260999634",
+      "decision": "PASS",
+      "word": "Sporcu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Sporcu, Spor kategorisinde kolay ve yaygın bilinen kavram; güncel 27 ipucu ayrı bağlar kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ter",
+          "decision": "PASS",
+          "reason": "Ter, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Güç",
+          "decision": "PASS",
+          "reason": "Güç, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Disiplin",
+          "decision": "PASS",
+          "reason": "Disiplin, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Madalya",
+          "decision": "PASS",
+          "reason": "Madalya, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Beslenme",
+          "decision": "PASS",
+          "reason": "Beslenme, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kondisyon",
+          "decision": "PASS",
+          "reason": "Kondisyon, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Isınma",
+          "decision": "PASS",
+          "reason": "Isınma, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kayıt",
+          "decision": "PASS",
+          "reason": "Kayıt, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lisans",
+          "decision": "PASS",
+          "reason": "Lisans, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulüp",
+          "decision": "PASS",
+          "reason": "Kulüp, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rekor",
+          "decision": "PASS",
+          "reason": "Rekor, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sakatlık",
+          "decision": "PASS",
+          "reason": "Sakatlık, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dinlenme",
+          "decision": "PASS",
+          "reason": "Dinlenme, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nabız",
+          "decision": "PASS",
+          "reason": "Nabız, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Performans grafiği",
+          "decision": "PASS",
+          "reason": "Performans grafiği, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Toparlanma",
+          "decision": "PASS",
+          "reason": "Toparlanma, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uyku düzeni",
+          "decision": "PASS",
+          "reason": "Uyku düzeni, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Psikolojik hazırlık",
+          "decision": "PASS",
+          "reason": "Psikolojik hazırlık, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sezon hedefi",
+          "decision": "PASS",
+          "reason": "Sezon hedefi, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Doping testi",
+          "decision": "PASS",
+          "reason": "Doping testi, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Milli forma",
+          "decision": "PASS",
+          "reason": "Milli forma, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İyileşme süreci",
+          "decision": "PASS",
+          "reason": "İyileşme süreci, Sporcu için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "7d96e61a06a2148bc6716d10aafc6502f31c2a1f0ab7ae3f10a2f551feffdfbd",
+      "record_sha256": "4c5a5012d1863349f2080e7e01fb0ea8093729e74410fe44881a5c052e8d584d",
+      "decision": "PASS",
+      "word": "Isınma",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Isınma, Spor kategorisinde kolay ve yaygın bilinen kavram; güncel 27 ipucu ayrı bağlar kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "Koşu, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kas",
+          "decision": "PASS",
+          "reason": "Kas, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hareket",
+          "decision": "PASS",
+          "reason": "Hareket, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Esneme",
+          "decision": "PASS",
+          "reason": "Esneme, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ter",
+          "decision": "PASS",
+          "reason": "Ter, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hazırlık",
+          "decision": "PASS",
+          "reason": "Hazırlık, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Nefes",
+          "decision": "PASS",
+          "reason": "Nefes, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Başlangıç",
+          "decision": "PASS",
+          "reason": "Başlangıç, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eklem",
+          "decision": "PASS",
+          "reason": "Eklem, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tempo",
+          "decision": "PASS",
+          "reason": "Tempo, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Vücut ısısı",
+          "decision": "PASS",
+          "reason": "Vücut ısısı, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dolaşım",
+          "decision": "PASS",
+          "reason": "Dolaşım, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sakatlık önleme",
+          "decision": "PASS",
+          "reason": "Sakatlık önleme, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hafif ağırlık",
+          "decision": "PASS",
+          "reason": "Hafif ağırlık, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nabız",
+          "decision": "PASS",
+          "reason": "Nabız, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Set öncesi",
+          "decision": "PASS",
+          "reason": "Set öncesi, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dinamik germe",
+          "decision": "PASS",
+          "reason": "Dinamik germe, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kas aktivasyonu",
+          "decision": "PASS",
+          "reason": "Kas aktivasyonu, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sinir sistemi",
+          "decision": "PASS",
+          "reason": "Sinir sistemi, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bilek çevirme",
+          "decision": "PASS",
+          "reason": "Bilek çevirme, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rutin",
+          "decision": "PASS",
+          "reason": "Rutin, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hareket açıklığı",
+          "decision": "PASS",
+          "reason": "Hareket açıklığı, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Lastik bant",
+          "decision": "PASS",
+          "reason": "Lastik bant, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kısa depar",
+          "decision": "PASS",
+          "reason": "Kısa depar, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Soğuk hava",
+          "decision": "PASS",
+          "reason": "Soğuk hava, Isınma için spor nesnesi, ortam, hareket, rol, müsabaka veya sonuç yönünden açıklanabilir ve başka ipucunun salt yeniden ifadesi değildir."
+        }
+      ]
+    }
+  ]
+}

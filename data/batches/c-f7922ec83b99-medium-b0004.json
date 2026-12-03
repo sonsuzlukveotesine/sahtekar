@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "03c2246b2e7fb93d885a2065eab16f1f41b023bf32eb6c5359cdc84d004909f8",
+    "batch_id": "c-f7922ec83b99-medium-b0004",
+    "runtime": {
+      "word": "Yamaç paraşütü",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Gökyüzü",
+          "Rüzgâr",
+          "Kalkış",
+          "Kanat",
+          "Kask",
+          "Uçuş",
+          "Tepe",
+          "Havalanma",
+          "İniş"
+        ],
+        "medium": [
+          "Termik",
+          "Hava akımı",
+          "Pilot",
+          "Telsiz",
+          "Sele",
+          "İrtifa",
+          "Süzülme",
+          "Kalkış noktası",
+          "Vadi"
+        ],
+        "hard": [
+          "Hava sahası",
+          "Acil açılış",
+          "Rüzgâr tulumu",
+          "Kanat ipleri",
+          "Bulut tabanı",
+          "Spiral dönüş",
+          "Hava tahmini",
+          "Uçuş okulu",
+          "Sırt çantası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0004 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:26.617957+00:00",
+      "rationale": "Yamaç paraşütü: Spor kategorisinde medium; genel oyuncu kitlesince bilinir, ancak etkinliğin teknik ve yarışma yönleri konuşmayı gerektirir. Hintability HIGH: ekipman, beden hareketi, ortam, kural, deneyim ve sonuç çağrışımları çeşitlidir.\neasy/Gökyüzü: Yüksek tepeden hava akımıyla havalanma bağlamı; Gökyüzü bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Rüzgâr: Yüksek tepeden hava akımıyla havalanma bağlamı; Rüzgâr bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Kalkış: Yüksek tepeden hava akımıyla havalanma bağlamı; Kalkış bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Kanat: Yüksek tepeden hava akımıyla havalanma bağlamı; Kanat bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Kask: Yüksek tepeden hava akımıyla havalanma bağlamı; Kask bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Uçuş: Yüksek tepeden hava akımıyla havalanma bağlamı; Uçuş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Tepe: Yüksek tepeden hava akımıyla havalanma bağlamı; Tepe bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Havalanma: Yüksek tepeden hava akımıyla havalanma bağlamı; Havalanma bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/İniş: Yüksek tepeden hava akımıyla havalanma bağlamı; İniş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Termik: Uçuş donanımı ve havadaki yönlenme bağlamı; Termik bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Hava akımı: Uçuş donanımı ve havadaki yönlenme bağlamı; Hava akımı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Pilot: Uçuş donanımı ve havadaki yönlenme bağlamı; Pilot bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Telsiz: Uçuş donanımı ve havadaki yönlenme bağlamı; Telsiz bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Sele: Uçuş donanımı ve havadaki yönlenme bağlamı; Sele bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/İrtifa: Uçuş donanımı ve havadaki yönlenme bağlamı; İrtifa bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Süzülme: Uçuş donanımı ve havadaki yönlenme bağlamı; Süzülme bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Kalkış noktası: Uçuş donanımı ve havadaki yönlenme bağlamı; Kalkış noktası bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Vadi: Uçuş donanımı ve havadaki yönlenme bağlamı; Vadi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Yükselen hava: Hava koşulu ve güvenlik tekniği bağlamı; Yükselen hava bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Acil açılış: Hava koşulu ve güvenlik tekniği bağlamı; Acil açılış bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Rüzgâr tulumu: Hava koşulu ve güvenlik tekniği bağlamı; Rüzgâr tulumu bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Kanat ipleri: Hava koşulu ve güvenlik tekniği bağlamı; Kanat ipleri bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Bulut tabanı: Hava koşulu ve güvenlik tekniği bağlamı; Bulut tabanı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Spiral dönüş: Hava koşulu ve güvenlik tekniği bağlamı; Spiral dönüş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Hava tahmini: Hava koşulu ve güvenlik tekniği bağlamı; Hava tahmini bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Uçuş okulu: Hava koşulu ve güvenlik tekniği bağlamı; Uçuş okulu bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Sırt çantası: Hava koşulu ve güvenlik tekniği bağlamı; Sırt çantası bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\n\nHedefli revizyon hard/Hava sahası: Uçuşun sınırlandırıldığı veya izin gerektirdiği üst bölge."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d9e3375f89dec7e8215eba2cb0f17308b99bfdc422408fd9b4c9fd3a43ed9106",
+    "batch_id": "c-f7922ec83b99-medium-b0004",
+    "runtime": {
+      "word": "Kaykay",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tekerlek",
+          "Tahta",
+          "Park",
+          "Rampa",
+          "Kask",
+          "Denge",
+          "Düşmek",
+          "Sokak",
+          "Gençlik"
+        ],
+        "medium": [
+          "Zıplama",
+          "Beton",
+          "Korkuluk",
+          "Hareket",
+          "Ayak pozisyonu",
+          "Basamak",
+          "Diz koruması",
+          "Sürüş",
+          "Yokuş"
+        ],
+        "hard": [
+          "Ollie",
+          "Grip bandı",
+          "Aks",
+          "Rulman",
+          "Kuyruk",
+          "Burun",
+          "Fakie",
+          "Merdiven seti",
+          "Rampadan iniş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0004 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:26.617957+00:00",
+      "rationale": "Kaykay: Spor kategorisinde medium; genel oyuncu kitlesince bilinir, ancak etkinliğin teknik ve yarışma yönleri konuşmayı gerektirir. Hintability HIGH: ekipman, beden hareketi, ortam, kural, deneyim ve sonuç çağrışımları çeşitlidir.\neasy/Tekerlek: Tekerlekli tahta üzerinde park ve sokak sürüşü; Tekerlek bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Tahta: Tekerlekli tahta üzerinde park ve sokak sürüşü; Tahta bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Park: Tekerlekli tahta üzerinde park ve sokak sürüşü; Park bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Rampa: Tekerlekli tahta üzerinde park ve sokak sürüşü; Rampa bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Kask: Tekerlekli tahta üzerinde park ve sokak sürüşü; Kask bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Denge: Tekerlekli tahta üzerinde park ve sokak sürüşü; Denge bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Düşmek: Tekerlekli tahta üzerinde park ve sokak sürüşü; Düşmek bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Sokak: Tekerlekli tahta üzerinde park ve sokak sürüşü; Sokak bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Gençlik: Tekerlekli tahta üzerinde park ve sokak sürüşü; Gençlik bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Zıplama: Kayma yüzeyi, beden koruması ve manevra; Zıplama bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Beton: Kayma yüzeyi, beden koruması ve manevra; Beton bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Korkuluk: Kayma yüzeyi, beden koruması ve manevra; Korkuluk bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Hareket: Kayma yüzeyi, beden koruması ve manevra; Hareket bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Ayak pozisyonu: Kayma yüzeyi, beden koruması ve manevra; Ayak pozisyonu bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Basamak: Kayma yüzeyi, beden koruması ve manevra; Basamak bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Diz koruması: Kayma yüzeyi, beden koruması ve manevra; Diz koruması bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Sürüş: Kayma yüzeyi, beden koruması ve manevra; Sürüş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Yokuş: Kayma yüzeyi, beden koruması ve manevra; Yokuş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Ollie: Tahta parçaları ve bilinen manevra adları; Ollie bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Grip bandı: Tahta parçaları ve bilinen manevra adları; Grip bandı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Aks: Tahta parçaları ve bilinen manevra adları; Aks bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Rulman: Tahta parçaları ve bilinen manevra adları; Rulman bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Kuyruk: Tahta parçaları ve bilinen manevra adları; Kuyruk bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Burun: Tahta parçaları ve bilinen manevra adları; Burun bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Fakie: Tahta parçaları ve bilinen manevra adları; Fakie bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Merdiven seti: Tahta parçaları ve bilinen manevra adları; Merdiven seti bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Rampadan iniş: Tahta parçaları ve bilinen manevra adları; Rampadan iniş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\n"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "32dda9556812a9827acd8a0d3adae62134477cb731aeab47cdfff68ebca093a3",
+    "batch_id": "c-f7922ec83b99-medium-b0004",
+    "runtime": {
+      "word": "Squash",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Raket",
+          "Top",
+          "Duvar",
+          "Salon",
+          "İki oyuncu",
+          "Hız",
+          "Ter",
+          "Kort",
+          "Vuruş"
+        ],
+        "medium": [
+          "Arka duvar",
+          "Cam kapı",
+          "Servis çizgisi",
+          "T bölgesi",
+          "Köşe darbesi",
+          "Dar alan",
+          "Puan",
+          "Zemin",
+          "Lastik taban"
+        ],
+        "hard": [
+          "Let",
+          "Stroke",
+          "Boast",
+          "Drop shot",
+          "Teneke şerit",
+          "Yan duvar",
+          "Top sekmesi",
+          "Servis kutusu",
+          "Rakibe yol verme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0004 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:26.617957+00:00",
+      "rationale": "Squash: Spor kategorisinde medium; genel oyuncu kitlesince bilinir, ancak etkinliğin teknik ve yarışma yönleri konuşmayı gerektirir. Hintability HIGH: ekipman, beden hareketi, ortam, kural, deneyim ve sonuç çağrışımları çeşitlidir.\neasy/Raket: Kapalı kortta duvara vurulan raket oyunu; Raket bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Top: Kapalı kortta duvara vurulan raket oyunu; Top bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Duvar: Kapalı kortta duvara vurulan raket oyunu; Duvar bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Salon: Kapalı kortta duvara vurulan raket oyunu; Salon bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/İki oyuncu: Kapalı kortta duvara vurulan raket oyunu; İki oyuncu bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Hız: Kapalı kortta duvara vurulan raket oyunu; Hız bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Ter: Kapalı kortta duvara vurulan raket oyunu; Ter bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Kort: Kapalı kortta duvara vurulan raket oyunu; Kort bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Vuruş: Kapalı kortta duvara vurulan raket oyunu; Vuruş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Arka duvar: Servis ve kort yüzeyinin oyun düzeni; Arka duvar bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Cam kapı: Servis ve kort yüzeyinin oyun düzeni; Cam kapı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Servis çizgisi: Servis ve kort yüzeyinin oyun düzeni; Servis çizgisi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/T bölgesi: Servis ve kort yüzeyinin oyun düzeni; T bölgesi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Köşe darbesi: Servis ve kort yüzeyinin oyun düzeni; Köşe darbesi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Dar alan: Servis ve kort yüzeyinin oyun düzeni; Dar alan bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Puan: Servis ve kort yüzeyinin oyun düzeni; Puan bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Zemin: Servis ve kort yüzeyinin oyun düzeni; Zemin bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Lastik taban: Servis ve kort yüzeyinin oyun düzeni; Lastik taban bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Let: Özgül kural ve vuruş terimleri; Let bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Stroke: Özgül kural ve vuruş terimleri; Stroke bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Boast: Özgül kural ve vuruş terimleri; Boast bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Drop shot: Özgül kural ve vuruş terimleri; Drop shot bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Teneke şerit: Özgül kural ve vuruş terimleri; Teneke şerit bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Yan duvar: Özgül kural ve vuruş terimleri; Yan duvar bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Top sekmesi: Özgül kural ve vuruş terimleri; Top sekmesi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Servis kutusu: Özgül kural ve vuruş terimleri; Servis kutusu bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Rakibe yol verme: Özgül kural ve vuruş terimleri; Rakibe yol verme bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\n"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "67c660e2ade8e0d9f99566399937a759bf8ee6638ccebf83219b4ffb3902b527",
+    "batch_id": "c-f7922ec83b99-medium-b0004",
+    "runtime": {
+      "word": "Sırıkla atlama",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Pist",
+          "Minder",
+          "Çıta",
+          "Atlet",
+          "Yükseklik",
+          "Koşu",
+          "Kol",
+          "El",
+          "Hız"
+        ],
+        "medium": [
+          "Beden salınımı",
+          "Tutma noktası",
+          "Üç deneme",
+          "Sektör",
+          "Başlangıç çizgisi",
+          "Ayak basma",
+          "Havada dönüş",
+          "Sırt üstü",
+          "İniş"
+        ],
+        "hard": [
+          "Fiberglas",
+          "Kavrama",
+          "Kutuya yerleştirme",
+          "Kalçayı yükseltme",
+          "Çıtayı düşürme",
+          "Omuz geçişi",
+          "Karbon lif",
+          "Sıçrama açısı",
+          "Koşu ritmi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0004 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:26.617957+00:00",
+      "rationale": "Sırıkla atlama: Spor kategorisinde medium; genel oyuncu kitlesince bilinir, ancak etkinliğin teknik ve yarışma yönleri konuşmayı gerektirir. Hintability HIGH: ekipman, beden hareketi, ortam, kural, deneyim ve sonuç çağrışımları çeşitlidir.\neasy/Pist: Atletin yüksek çıtayı aşma etkinliği; Pist bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Minder: Atletin yüksek çıtayı aşma etkinliği; Minder bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Çıta: Atletin yüksek çıtayı aşma etkinliği; Çıta bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Atlet: Atletin yüksek çıtayı aşma etkinliği; Atlet bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Yükseklik: Atletin yüksek çıtayı aşma etkinliği; Yükseklik bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Koşu: Atletin yüksek çıtayı aşma etkinliği; Koşu bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Kol: Atletin yüksek çıtayı aşma etkinliği; Kol bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/El: Atletin yüksek çıtayı aşma etkinliği; El bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Hız: Atletin yüksek çıtayı aşma etkinliği; Hız bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Esnek çubuk: Koşu, kavrama ve iniş aşamaları; Esnek çubuk bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Tutma noktası: Koşu, kavrama ve iniş aşamaları; Tutma noktası bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Üç deneme: Koşu, kavrama ve iniş aşamaları; Üç deneme bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Sektör: Koşu, kavrama ve iniş aşamaları; Sektör bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Başlangıç çizgisi: Koşu, kavrama ve iniş aşamaları; Başlangıç çizgisi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Ayak basma: Koşu, kavrama ve iniş aşamaları; Ayak basma bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Havada dönüş: Koşu, kavrama ve iniş aşamaları; Havada dönüş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Sırt üstü: Koşu, kavrama ve iniş aşamaları; Sırt üstü bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/İniş: Koşu, kavrama ve iniş aşamaları; İniş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Fiberglas: Esnek malzeme ve sıçrama tekniği; Fiberglas bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Kavrama: Esnek malzeme ve sıçrama tekniği; Kavrama bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Kutuya yerleştirme: Esnek malzeme ve sıçrama tekniği; Kutuya yerleştirme bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Kalçayı yükseltme: Esnek malzeme ve sıçrama tekniği; Kalçayı yükseltme bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Çıtayı düşürme: Esnek malzeme ve sıçrama tekniği; Çıtayı düşürme bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Minderin önü: Esnek malzeme ve sıçrama tekniği; Minderin önü bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Uç nokta: Esnek malzeme ve sıçrama tekniği; Uç nokta bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Sıçrama açısı: Esnek malzeme ve sıçrama tekniği; Sıçrama açısı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Koşu ritmi: Esnek malzeme ve sıçrama tekniği; Koşu ritmi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\n\nHedefli revizyon medium/Beden salınımı: Atletin yükselirken gövdesini döndürüp yukarı taşıması.\nHedefli revizyon hard/Omuz geçişi: Atletin çıta üzerinde omuzlarını yukarı çevirme aşaması.\nHedefli revizyon hard/Karbon lif: Modern ekipman üretiminde kullanılan hafif ve esnek malzeme."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e639e057aa80f2b5bfc8b7adea2eda2f98cc4c2305eda04f2d2647192740465c",
+    "batch_id": "c-f7922ec83b99-medium-b0004",
+    "runtime": {
+      "word": "Uzun atlama",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kum",
+          "Pist",
+          "Atlet",
+          "Koşu",
+          "Ölçüm",
+          "Mesafe",
+          "Sıçrama",
+          "Çukur",
+          "Ayak"
+        ],
+        "medium": [
+          "Tahta",
+          "Basış",
+          "Çizgi",
+          "Hız",
+          "İniş",
+          "Rüzgâr",
+          "Hakem",
+          "Üç deneme",
+          "Yarış"
+        ],
+        "hard": [
+          "Faul çizgisi",
+          "Topuk izi",
+          "Çıkış hızı",
+          "Havada salınım",
+          "Çift ayak inişi",
+          "Kum düzeltme",
+          "Rüzgâr sınırı",
+          "Şerit metre",
+          "Atlayış açısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0004 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:26.617957+00:00",
+      "rationale": "Uzun atlama: Spor kategorisinde medium; genel oyuncu kitlesince bilinir, ancak etkinliğin teknik ve yarışma yönleri konuşmayı gerektirir. Hintability HIGH: ekipman, beden hareketi, ortam, kural, deneyim ve sonuç çağrışımları çeşitlidir.\neasy/Kum: Koşu sonrası kum havuzuna sıçrama; Kum bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Pist: Koşu sonrası kum havuzuna sıçrama; Pist bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Atlet: Koşu sonrası kum havuzuna sıçrama; Atlet bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Koşu: Koşu sonrası kum havuzuna sıçrama; Koşu bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Ölçüm: Koşu sonrası kum havuzuna sıçrama; Ölçüm bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Mesafe: Koşu sonrası kum havuzuna sıçrama; Mesafe bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Sıçrama: Koşu sonrası kum havuzuna sıçrama; Sıçrama bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Çukur: Koşu sonrası kum havuzuna sıçrama; Çukur bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Ayak: Koşu sonrası kum havuzuna sıçrama; Ayak bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Tahta: Hakemin ölçtüğü basış ve iniş; Tahta bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Basış: Hakemin ölçtüğü basış ve iniş; Basış bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Çizgi: Hakemin ölçtüğü basış ve iniş; Çizgi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Hız: Hakemin ölçtüğü basış ve iniş; Hız bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/İniş: Hakemin ölçtüğü basış ve iniş; İniş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Rüzgâr: Hakemin ölçtüğü basış ve iniş; Rüzgâr bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Hakem: Hakemin ölçtüğü basış ve iniş; Hakem bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Üç deneme: Hakemin ölçtüğü basış ve iniş; Üç deneme bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Yarış: Hakemin ölçtüğü basış ve iniş; Yarış bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Faul çizgisi: Faul ve ölçüm tekniği ayrıntıları; Faul çizgisi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Topuk izi: Faul ve ölçüm tekniği ayrıntıları; Topuk izi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Çıkış hızı: Faul ve ölçüm tekniği ayrıntıları; Çıkış hızı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Havada salınım: Faul ve ölçüm tekniği ayrıntıları; Havada salınım bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Çift ayak inişi: Faul ve ölçüm tekniği ayrıntıları; Çift ayak inişi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Kum düzeltme: Faul ve ölçüm tekniği ayrıntıları; Kum düzeltme bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Rüzgâr sınırı: Faul ve ölçüm tekniği ayrıntıları; Rüzgâr sınırı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Son geçerli nokta: Faul ve ölçüm tekniği ayrıntıları; Son geçerli nokta bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Atlayış açısı: Faul ve ölçüm tekniği ayrıntıları; Atlayış açısı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\n\nHedefli revizyon hard/Şerit metre: Kalkış çizgisi ile kumdaki iz arasını ölçen araç."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "babd81ad64a77fec5762244f5e9489274e74e0681f2b41e85bdfd511772083fe",
+    "batch_id": "c-f7922ec83b99-medium-b0004",
+    "runtime": {
+      "word": "Gülle atma",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Atlet",
+          "Saha",
+          "Atletizm",
+          "Kol",
+          "Omuz",
+          "Çember",
+          "Ölçüm",
+          "Rekor",
+          "Mesafe"
+        ],
+        "medium": [
+          "İtiş",
+          "Dönüş",
+          "Sektör",
+          "El",
+          "Güç",
+          "Boyun",
+          "Denge",
+          "Faul",
+          "Ayak"
+        ],
+        "hard": [
+          "Bilek hareketi",
+          "Kayma tekniği",
+          "Parmak dipleri",
+          "Çıkış açısı",
+          "Çıkış hızı",
+          "Çember kenarı",
+          "Atış takozu",
+          "Diz kırma",
+          "Alan çizgisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0004 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:26.617957+00:00",
+      "rationale": "Gülle atma: Spor kategorisinde medium; genel oyuncu kitlesince bilinir, ancak etkinliğin teknik ve yarışma yönleri konuşmayı gerektirir. Hintability HIGH: ekipman, beden hareketi, ortam, kural, deneyim ve sonuç çağrışımları çeşitlidir.\neasy/Atlet: Ağır metal kürenin atlet tarafından itilmesi; Atlet bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Saha: Ağır metal kürenin atlet tarafından itilmesi; Saha bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Ağır küre: Ağır metal kürenin atlet tarafından itilmesi; Ağır küre bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Kol: Ağır metal kürenin atlet tarafından itilmesi; Kol bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Omuz: Ağır metal kürenin atlet tarafından itilmesi; Omuz bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Çember: Ağır metal kürenin atlet tarafından itilmesi; Çember bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Ölçüm: Ağır metal kürenin atlet tarafından itilmesi; Ölçüm bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Rekor: Ağır metal kürenin atlet tarafından itilmesi; Rekor bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Mesafe: Ağır metal kürenin atlet tarafından itilmesi; Mesafe bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/İtiş: Çember içi itiş ve beden hareketi; İtiş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Dönüş: Çember içi itiş ve beden hareketi; Dönüş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Sektör: Çember içi itiş ve beden hareketi; Sektör bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/El: Çember içi itiş ve beden hareketi; El bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Güç: Çember içi itiş ve beden hareketi; Güç bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Boyun: Çember içi itiş ve beden hareketi; Boyun bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Denge: Çember içi itiş ve beden hareketi; Denge bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Faul: Çember içi itiş ve beden hareketi; Faul bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Ayak: Çember içi itiş ve beden hareketi; Ayak bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Bilek hareketi: Çıkış mekaniği ile sınır kuralı; Bilek hareketi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Dönüş tekniği: Çıkış mekaniği ile sınır kuralı; Dönüş tekniği bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Demir top: Çıkış mekaniği ile sınır kuralı; Demir top bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Çıkış açısı: Çıkış mekaniği ile sınır kuralı; Çıkış açısı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Çıkış hızı: Çıkış mekaniği ile sınır kuralı; Çıkış hızı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Çember kenarı: Çıkış mekaniği ile sınır kuralı; Çember kenarı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Basış noktası: Çıkış mekaniği ile sınır kuralı; Basış noktası bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Elin içi: Çıkış mekaniği ile sınır kuralı; Elin içi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Alan çizgisi: Çıkış mekaniği ile sınır kuralı; Alan çizgisi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\n\nHedefli revizyon easy/Atletizm: Bu branşın ait olduğu üst spor dalı.\nHedefli revizyon hard/Kayma tekniği: Dönüşten farklı bir itiş hazırlığı tekniği.\nHedefli revizyon hard/Parmak uçları: Kürenin avuç yerine parmak diplerine yakın taşınmasındaki tutuş noktası.\nHedefli revizyon hard/Atış takozu: Çemberin önündeki ayağı durduran sınır parçası.\nHedefli teknik revizyon hard/Parmak dipleri: Gülle avuç içine oturtulmadan parmakların tabanına yerleştirilir.\nHedefli teknik revizyon hard/Diz kırma: Atlet itiş öncesi bacak kuvveti oluşturmak için dizini büker."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "83f09cf2773b407ddbe05ed9a0d457cadbd1aaefb68c85cb17c16c605203a47d",
+    "batch_id": "c-f7922ec83b99-medium-b0004",
+    "runtime": {
+      "word": "Bilek güreşi",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Masa",
+          "El",
+          "Kol",
+          "Rakip",
+          "Güç",
+          "Tutmak",
+          "Yarış",
+          "Dirsek",
+          "Kavrama"
+        ],
+        "medium": [
+          "Hakem",
+          "Başlama",
+          "Denge",
+          "Nefes",
+          "Parmak",
+          "Baskı",
+          "Omuz",
+          "Kazanan",
+          "Kol kası"
+        ],
+        "hard": [
+          "Avuç içi",
+          "İç rotasyon",
+          "Üstten çekiş",
+          "Yan baskı",
+          "Hakem tutuşu",
+          "Dirsek pedi",
+          "Kayış",
+          "Başparmak",
+          "Masadan ayrılma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0004 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:26.617957+00:00",
+      "rationale": "Bilek güreşi: Spor kategorisinde medium; genel oyuncu kitlesince bilinir, ancak etkinliğin teknik ve yarışma yönleri konuşmayı gerektirir. Hintability HIGH: ekipman, beden hareketi, ortam, kural, deneyim ve sonuç çağrışımları çeşitlidir.\neasy/Masa: İki kişinin masada el ve kol gücü karşılaşması; Masa bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/El: İki kişinin masada el ve kol gücü karşılaşması; El bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Kol: İki kişinin masada el ve kol gücü karşılaşması; Kol bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Rakip: İki kişinin masada el ve kol gücü karşılaşması; Rakip bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Güç: İki kişinin masada el ve kol gücü karşılaşması; Güç bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Tutmak: İki kişinin masada el ve kol gücü karşılaşması; Tutmak bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Yarış: İki kişinin masada el ve kol gücü karşılaşması; Yarış bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Dirsek: İki kişinin masada el ve kol gücü karşılaşması; Dirsek bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Kavrama: İki kişinin masada el ve kol gücü karşılaşması; Kavrama bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Hakem: Tutuş, hakem ve beden baskısı; Hakem bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Başlama: Tutuş, hakem ve beden baskısı; Başlama bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Denge: Tutuş, hakem ve beden baskısı; Denge bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Nefes: Tutuş, hakem ve beden baskısı; Nefes bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Parmak: Tutuş, hakem ve beden baskısı; Parmak bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Baskı: Tutuş, hakem ve beden baskısı; Baskı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Omuz: Tutuş, hakem ve beden baskısı; Omuz bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Kazanan: Tutuş, hakem ve beden baskısı; Kazanan bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Kol kası: Tutuş, hakem ve beden baskısı; Kol kası bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Avuç içi: Müsabakaya özgü kol ve el teknikleri; Avuç içi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/İç rotasyon: Müsabakaya özgü kol ve el teknikleri; İç rotasyon bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Üstten çekiş: Müsabakaya özgü kol ve el teknikleri; Üstten çekiş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Yan baskı: Müsabakaya özgü kol ve el teknikleri; Yan baskı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Hakem tutuşu: Müsabakaya özgü kol ve el teknikleri; Hakem tutuşu bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Dirsek pedi: Müsabakaya özgü kol ve el teknikleri; Dirsek pedi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Kayış: Müsabakaya özgü kol ve el teknikleri; Kayış bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Başparmak: Müsabakaya özgü kol ve el teknikleri; Başparmak bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Masadan ayrılma: Müsabakaya özgü kol ve el teknikleri; Masadan ayrılma bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\n"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4e7f2bdc38d9c4194c9a3f8984e6cf05df93a1b96be0061031a5ab66e4d30604",
+    "batch_id": "c-f7922ec83b99-medium-b0004",
+    "runtime": {
+      "word": "Rafting",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Nehir",
+          "Bot",
+          "Kürek",
+          "Su",
+          "Kask",
+          "Yelek",
+          "Akıntı",
+          "Takım",
+          "Dalgalar"
+        ],
+        "medium": [
+          "Şişme gövde",
+          "Çarpışma",
+          "Rehber",
+          "Kanyon",
+          "Islanmak",
+          "Denge",
+          "Köpük",
+          "Kaya",
+          "Dönüş"
+        ],
+        "hard": [
+          "Devrilme",
+          "Karşı akıntı",
+          "Komut",
+          "Halat",
+          "Tekne kurtarma",
+          "Can simidi",
+          "Su seviyesi",
+          "Ani düşüş",
+          "Parkur sınıfı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0004 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:26.617957+00:00",
+      "rationale": "Rafting: Spor kategorisinde medium; genel oyuncu kitlesince bilinir, ancak etkinliğin teknik ve yarışma yönleri konuşmayı gerektirir. Hintability HIGH: ekipman, beden hareketi, ortam, kural, deneyim ve sonuç çağrışımları çeşitlidir.\neasy/Nehir: Akıntılı nehirde takım halinde botla ilerleme; Nehir bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Bot: Akıntılı nehirde takım halinde botla ilerleme; Bot bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Kürek: Akıntılı nehirde takım halinde botla ilerleme; Kürek bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Su: Akıntılı nehirde takım halinde botla ilerleme; Su bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Kask: Akıntılı nehirde takım halinde botla ilerleme; Kask bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Yelek: Akıntılı nehirde takım halinde botla ilerleme; Yelek bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Akıntı: Akıntılı nehirde takım halinde botla ilerleme; Akıntı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Takım: Akıntılı nehirde takım halinde botla ilerleme; Takım bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Dalgalar: Akıntılı nehirde takım halinde botla ilerleme; Dalgalar bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Şişme gövde: Rehberli sürüş ve çevresel engeller; Şişme gövde bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Hızlı su: Rehberli sürüş ve çevresel engeller; Hızlı su bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Rehber: Rehberli sürüş ve çevresel engeller; Rehber bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Kanyon: Rehberli sürüş ve çevresel engeller; Kanyon bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Islanmak: Rehberli sürüş ve çevresel engeller; Islanmak bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Denge: Rehberli sürüş ve çevresel engeller; Denge bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Köpük: Rehberli sürüş ve çevresel engeller; Köpük bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Kaya: Rehberli sürüş ve çevresel engeller; Kaya bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Dönüş: Rehberli sürüş ve çevresel engeller; Dönüş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Devrilme: Su akışı ve güvenlik olayları; Devrilme bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Karşı akıntı: Su akışı ve güvenlik olayları; Karşı akıntı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Komut: Su akışı ve güvenlik olayları; Komut bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Halat: Su akışı ve güvenlik olayları; Halat bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Kıyı geçişi: Su akışı ve güvenlik olayları; Kıyı geçişi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Can simidi: Su akışı ve güvenlik olayları; Can simidi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Su seviyesi: Su akışı ve güvenlik olayları; Su seviyesi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Ani düşüş: Su akışı ve güvenlik olayları; Ani düşüş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Parkur sınıfı: Su akışı ve güvenlik olayları; Parkur sınıfı bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\n\nHedefli revizyon medium/Çarpışma: Botun kayalara değmesiyle yaşanan ayrı olay.\nHedefli revizyon hard/Tekne kurtarma: Devrilen veya sürüklenen botu toparlama işlemi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fdf78337d9983fbaaba7c568ae18600c9700cff3512e84d3b868ff3b1a29d855",
+    "batch_id": "c-f7922ec83b99-medium-b0004",
+    "runtime": {
+      "word": "Amerikan futbolu",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kask",
+          "Oval top",
+          "Takım",
+          "Koşu",
+          "Pas",
+          "Skor",
+          "Saha",
+          "Forma",
+          "Temas"
+        ],
+        "medium": [
+          "Omuzluk",
+          "Hakem",
+          "Savunma",
+          "Hücum",
+          "Touchdown",
+          "Koç",
+          "Koruma",
+          "Takım dizilişi",
+          "Oyuncu değişimi"
+        ],
+        "hard": [
+          "Yard çizgisi",
+          "İlk hak",
+          "Dördüncü hak",
+          "Oyun kurucu",
+          "Saha golü",
+          "Snap",
+          "Huddle",
+          "Punt",
+          "Running back"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0004 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:26.617957+00:00",
+      "rationale": "Amerikan futbolu: Spor kategorisinde medium; genel oyuncu kitlesince bilinir, ancak etkinliğin teknik ve yarışma yönleri konuşmayı gerektirir. Hintability HIGH: ekipman, beden hareketi, ortam, kural, deneyim ve sonuç çağrışımları çeşitlidir.\neasy/Kask: Korumalı takım oyunu ve oval top; Kask bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Oval top: Korumalı takım oyunu ve oval top; Oval top bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Takım: Korumalı takım oyunu ve oval top; Takım bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Koşu: Korumalı takım oyunu ve oval top; Koşu bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Pas: Korumalı takım oyunu ve oval top; Pas bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Skor: Korumalı takım oyunu ve oval top; Skor bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Saha: Korumalı takım oyunu ve oval top; Saha bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Forma: Korumalı takım oyunu ve oval top; Forma bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Temas: Korumalı takım oyunu ve oval top; Temas bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Omuzluk: Hücum-savunma yapısı ve sayı kazanma; Omuzluk bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Hakem: Hücum-savunma yapısı ve sayı kazanma; Hakem bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Savunma: Hücum-savunma yapısı ve sayı kazanma; Savunma bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Hücum: Hücum-savunma yapısı ve sayı kazanma; Hücum bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Touchdown: Hücum-savunma yapısı ve sayı kazanma; Touchdown bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Koç: Hücum-savunma yapısı ve sayı kazanma; Koç bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Koruma: Hücum-savunma yapısı ve sayı kazanma; Koruma bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Çizgi: Hücum-savunma yapısı ve sayı kazanma; Çizgi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Takviye oyuncu: Hücum-savunma yapısı ve sayı kazanma; Takviye oyuncu bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Yard çizgisi: Oyuna özgü hak ve vuruş kuralları; Yard çizgisi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/İlk hak: Oyuna özgü hak ve vuruş kuralları; İlk hak bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Dördüncü hak: Oyuna özgü hak ve vuruş kuralları; Dördüncü hak bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Oyun kurucu: Oyuna özgü hak ve vuruş kuralları; Oyun kurucu bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Saha golü: Oyuna özgü hak ve vuruş kuralları; Saha golü bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Snap: Oyuna özgü hak ve vuruş kuralları; Snap bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Huddle: Oyuna özgü hak ve vuruş kuralları; Huddle bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Punt: Oyuna özgü hak ve vuruş kuralları; Punt bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Kısa koşu: Oyuna özgü hak ve vuruş kuralları; Kısa koşu bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\n\nHedefli revizyon medium/Takım dizilişi: Hücum ve savunmada oyuncuların snap öncesi yerleşimi.\nHedefli revizyon medium/Oyuncu değişimi: Hücum-savunma takımlarının sahaya girip çıkması.\nHedefli revizyon hard/Running back: Topu elde taşıyan hücum rolü için yaygın terim."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "beccbe47d82a760ebd470af3ae6a4c92ec4378fc2994f4c3086e98923556314c",
+    "batch_id": "c-f7922ec83b99-medium-b0004",
+    "runtime": {
+      "word": "Buz dansı",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Paten",
+          "Pist",
+          "Çift",
+          "Müzik",
+          "Koreografi",
+          "Yarış",
+          "Kostüm",
+          "Hakem",
+          "Dönüş"
+        ],
+        "medium": [
+          "Ritim",
+          "Partner",
+          "Uyum",
+          "Kollar",
+          "Kayış",
+          "Adım",
+          "Estetik",
+          "Müsabaka",
+          "Puan"
+        ],
+        "hard": [
+          "Twizzle",
+          "Kaldırış",
+          "Zamanlama",
+          "Keskin kenar",
+          "Sabit tutuş",
+          "Olimpiyat",
+          "Hakem paneli",
+          "Serbest program",
+          "Zorunlu desen"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0004 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:39:26.617957+00:00",
+      "rationale": "Buz dansı: Spor kategorisinde medium; genel oyuncu kitlesince bilinir, ancak etkinliğin teknik ve yarışma yönleri konuşmayı gerektirir. Hintability HIGH: ekipman, beden hareketi, ortam, kural, deneyim ve sonuç çağrışımları çeşitlidir.\neasy/Paten: Patenle çift olarak müzikli performans; Paten bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Pist: Patenle çift olarak müzikli performans; Pist bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Çift: Patenle çift olarak müzikli performans; Çift bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Müzik: Patenle çift olarak müzikli performans; Müzik bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Koreografi: Patenle çift olarak müzikli performans; Koreografi bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Yarış: Patenle çift olarak müzikli performans; Yarış bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Kostüm: Patenle çift olarak müzikli performans; Kostüm bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Hakem: Patenle çift olarak müzikli performans; Hakem bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\neasy/Dönüş: Patenle çift olarak müzikli performans; Dönüş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Ritim: Eş uyumu ve koreografik puanlama; Ritim bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Partner: Eş uyumu ve koreografik puanlama; Partner bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Uyum: Eş uyumu ve koreografik puanlama; Uyum bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Kollar: Eş uyumu ve koreografik puanlama; Kollar bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Kayış: Eş uyumu ve koreografik puanlama; Kayış bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Adım: Eş uyumu ve koreografik puanlama; Adım bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Estetik: Eş uyumu ve koreografik puanlama; Estetik bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Müsabaka: Eş uyumu ve koreografik puanlama; Müsabaka bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nmedium/Puan: Eş uyumu ve koreografik puanlama; Puan bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Twizzle: Teknik figür ve program öğeleri; Twizzle bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Kaldırış: Teknik figür ve program öğeleri; Kaldırış bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Zamanlama: Teknik figür ve program öğeleri; Zamanlama bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Keskin kenar: Teknik figür ve program öğeleri; Keskin kenar bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Sabit tutuş: Teknik figür ve program öğeleri; Sabit tutuş bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Olimpiyat: Teknik figür ve program öğeleri; Olimpiyat bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Hakem paneli: Teknik figür ve program öğeleri; Hakem paneli bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Serbest program: Teknik figür ve program öğeleri; Serbest program bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\nhard/Zorunlu desen: Teknik figür ve program öğeleri; Zorunlu desen bu bağlamda ayrı bir kavram veya nesneyle ilişkilidir.\n"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

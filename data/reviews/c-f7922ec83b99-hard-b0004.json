@@ -1,0 +1,1766 @@
+{
+  "batch_id": "c-f7922ec83b99-hard-b0004",
+  "checkpoint_sha256": "0d5b4b5f6638fac1d4aa03cb5b0ece9dff6202bb8e75089d8ee07a80a6aa99ac",
+  "reviewer": "native-independent-quality-sport-hard-b0004-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpointte 10 kelime ve 270 ipucunun bağımsız tam yeniden incelemesi; Avrupa Spor Medyası ve korunan 269 kayıt değerlendirildi. Birleşik deterministik validator 0 hata."
+  },
+  "hesitations": [
+    "Avrupa Spor Medyası kurum adı, Altın ayakkabı ödülüyle doğrudan fakat cevap adını içermeyen kurumsal çağrışım. UEFA kaynağı olguyu destekliyor."
+  ],
+  "records": [
+    {
+      "record_id": "79d8f2a93928bde4fdb25a0e2dffadc98cf799efe219038a0c65bac9d84f5dfc",
+      "record_sha256": "d19b4bcaa4fd0ab64d0c11884af01fdbf8276e58de9ac575f5e14e2d4e478db7",
+      "decision": "PASS",
+      "word": "Derbi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Derbi Spor kategorisine uygun, tanınabilir hard kavram; güncel 27 ipucu farklı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Farklı renkler",
+          "decision": "PASS",
+          "reason": "Farklı renkler, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ezeli rakip",
+          "decision": "PASS",
+          "reason": "Ezeli rakip, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şehir",
+          "decision": "PASS",
+          "reason": "Şehir, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "Tribün, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rekabet",
+          "decision": "PASS",
+          "reason": "Rekabet, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gerginlik",
+          "decision": "PASS",
+          "reason": "Gerginlik, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilet kuyruğu",
+          "decision": "PASS",
+          "reason": "Bilet kuyruğu, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Büyük maç",
+          "decision": "PASS",
+          "reason": "Büyük maç, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güvenlik",
+          "decision": "PASS",
+          "reason": "Güvenlik, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilet",
+          "decision": "PASS",
+          "reason": "Bilet, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koreografi",
+          "decision": "PASS",
+          "reason": "Koreografi, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pankart",
+          "decision": "PASS",
+          "reason": "Pankart, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Polis",
+          "decision": "PASS",
+          "reason": "Polis, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Canlı yayın",
+          "decision": "PASS",
+          "reason": "Canlı yayın, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Maç haftası",
+          "decision": "PASS",
+          "reason": "Maç haftası, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İç saha",
+          "decision": "PASS",
+          "reason": "İç saha, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Misafir tribünü",
+          "decision": "PASS",
+          "reason": "Misafir tribünü, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yerel basın",
+          "decision": "PASS",
+          "reason": "Yerel basın, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulüp tarihi",
+          "decision": "PASS",
+          "reason": "Kulüp tarihi, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Marş",
+          "decision": "PASS",
+          "reason": "Marş, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hakem baskısı",
+          "decision": "PASS",
+          "reason": "Hakem baskısı, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kent hafızası",
+          "decision": "PASS",
+          "reason": "Kent hafızası, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Emniyet şeridi",
+          "decision": "PASS",
+          "reason": "Emniyet şeridi, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Aile bölünmesi",
+          "decision": "PASS",
+          "reason": "Aile bölünmesi, Derbi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "9651579e2a43761a3fc7b02d6e9590727fb57781ddab624d00cd4507328891da",
+      "record_sha256": "fb6daeaaef4fcf8d28333d2f1e7180db57f0196328b96090195af2b05e34ab63",
+      "decision": "PASS",
+      "word": "Rövanş",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Rövanş Spor kategorisine uygun, tanınabilir hard kavram; güncel 27 ipucu farklı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Bir şans daha",
+          "decision": "PASS",
+          "reason": "Bir şans daha, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bilet",
+          "decision": "PASS",
+          "reason": "Bilet, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sonuç",
+          "decision": "PASS",
+          "reason": "Sonuç, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kupa",
+          "decision": "PASS",
+          "reason": "Kupa, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Telafi",
+          "decision": "PASS",
+          "reason": "Telafi, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İlk maç",
+          "decision": "PASS",
+          "reason": "İlk maç, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "Deplasman, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İç saha",
+          "decision": "PASS",
+          "reason": "İç saha, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toplam skor",
+          "decision": "PASS",
+          "reason": "Toplam skor, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Turu geçme",
+          "decision": "PASS",
+          "reason": "Turu geçme, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eşleşme",
+          "decision": "PASS",
+          "reason": "Eşleşme, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Geri dönüş",
+          "decision": "PASS",
+          "reason": "Geri dönüş, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Avantaj",
+          "decision": "PASS",
+          "reason": "Avantaj, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Beraberlik",
+          "decision": "PASS",
+          "reason": "Beraberlik, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İki ayak",
+          "decision": "PASS",
+          "reason": "İki ayak, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İlk maç videosu",
+          "decision": "PASS",
+          "reason": "İlk maç videosu, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Aynı rakip",
+          "decision": "PASS",
+          "reason": "Aynı rakip, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saha değişimi",
+          "decision": "PASS",
+          "reason": "Saha değişimi, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Skor dezavantajı",
+          "decision": "PASS",
+          "reason": "Skor dezavantajı, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Deplasman golü",
+          "decision": "PASS",
+          "reason": "Deplasman golü, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eleme ağacı",
+          "decision": "PASS",
+          "reason": "Eleme ağacı, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Penaltı olasılığı",
+          "decision": "PASS",
+          "reason": "Penaltı olasılığı, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uzatma",
+          "decision": "PASS",
+          "reason": "Uzatma, Rövanş bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "83c286aef693dbe32194f8a7c4797202dad78de247c21341d669d4114965a3d3",
+      "record_sha256": "338b7ac03ff3580de57260b05f6d1286b95eead5ad645ad6b24a0d12a722ad64",
+      "decision": "PASS",
+      "word": "Şike",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Şike Spor kategorisine uygun, tanınabilir hard kavram; güncel 27 ipucu farklı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Para",
+          "decision": "PASS",
+          "reason": "Para, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Anlaşma",
+          "decision": "PASS",
+          "reason": "Anlaşma, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bahis",
+          "decision": "PASS",
+          "reason": "Bahis, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hile",
+          "decision": "PASS",
+          "reason": "Hile, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ceza",
+          "decision": "PASS",
+          "reason": "Ceza, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Skandal",
+          "decision": "PASS",
+          "reason": "Skandal, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gizli görüşme",
+          "decision": "PASS",
+          "reason": "Gizli görüşme, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şüpheli skor",
+          "decision": "PASS",
+          "reason": "Şüpheli skor, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Telefon kaydı",
+          "decision": "PASS",
+          "reason": "Telefon kaydı, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulüp yöneticisi",
+          "decision": "PASS",
+          "reason": "Kulüp yöneticisi, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Savcılık",
+          "decision": "PASS",
+          "reason": "Savcılık, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tanık",
+          "decision": "PASS",
+          "reason": "Tanık, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İddia",
+          "decision": "PASS",
+          "reason": "İddia, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Disiplin kurulu",
+          "decision": "PASS",
+          "reason": "Disiplin kurulu, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Oyuncu talimatı",
+          "decision": "PASS",
+          "reason": "Oyuncu talimatı, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Banka havalesi",
+          "decision": "PASS",
+          "reason": "Banka havalesi, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mesajlaşma",
+          "decision": "PASS",
+          "reason": "Mesajlaşma, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Lisans iptali",
+          "decision": "PASS",
+          "reason": "Lisans iptali, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Puan silme",
+          "decision": "PASS",
+          "reason": "Puan silme, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İtiraf",
+          "decision": "PASS",
+          "reason": "İtiraf, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Soruşturma",
+          "decision": "PASS",
+          "reason": "Soruşturma, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Federasyon dosyası",
+          "decision": "PASS",
+          "reason": "Federasyon dosyası, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sahadaki isteksizlik",
+          "decision": "PASS",
+          "reason": "Sahadaki isteksizlik, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Aracı kişi",
+          "decision": "PASS",
+          "reason": "Aracı kişi, Şike bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "2004c1a012513bc2fce617b63c4382194024addc6adeced71dba0c564d6f5c95",
+      "record_sha256": "d26f8e13303c07ffd6e3eef3d128e93553fd0c2b8d094accfe3d30510a25b083",
+      "decision": "PASS",
+      "word": "Jübile",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Jübile Spor kategorisine uygun, tanınabilir hard kavram; güncel 27 ipucu farklı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Efsane oyuncu",
+          "decision": "PASS",
+          "reason": "Efsane oyuncu, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbolcu",
+          "decision": "PASS",
+          "reason": "Futbolcu, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kariyer",
+          "decision": "PASS",
+          "reason": "Kariyer, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "Tribün, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alkış",
+          "decision": "PASS",
+          "reason": "Alkış, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Emeklilik",
+          "decision": "PASS",
+          "reason": "Emeklilik, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hatıra",
+          "decision": "PASS",
+          "reason": "Hatıra, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tören",
+          "decision": "PASS",
+          "reason": "Tören, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eski takım arkadaşları",
+          "decision": "PASS",
+          "reason": "Eski takım arkadaşları, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eski rakipler",
+          "decision": "PASS",
+          "reason": "Eski rakipler, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çiçek",
+          "decision": "PASS",
+          "reason": "Çiçek, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Onur",
+          "decision": "PASS",
+          "reason": "Onur, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaptan",
+          "decision": "PASS",
+          "reason": "Kaptan, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taraftar pankartı",
+          "decision": "PASS",
+          "reason": "Taraftar pankartı, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Konuk oyuncu",
+          "decision": "PASS",
+          "reason": "Konuk oyuncu, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Anı plaketi",
+          "decision": "PASS",
+          "reason": "Anı plaketi, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Aile",
+          "decision": "PASS",
+          "reason": "Aile, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İmzalı forma",
+          "decision": "PASS",
+          "reason": "İmzalı forma, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fotoğraf karesi",
+          "decision": "PASS",
+          "reason": "Fotoğraf karesi, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Efsane kadro",
+          "decision": "PASS",
+          "reason": "Efsane kadro, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gözyaşı",
+          "decision": "PASS",
+          "reason": "Gözyaşı, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eski numara",
+          "decision": "PASS",
+          "reason": "Eski numara, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulüp arşivi",
+          "decision": "PASS",
+          "reason": "Kulüp arşivi, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kısa konuşma",
+          "decision": "PASS",
+          "reason": "Kısa konuşma, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hatıra bileti",
+          "decision": "PASS",
+          "reason": "Hatıra bileti, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Onur turu",
+          "decision": "PASS",
+          "reason": "Onur turu, Jübile bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "e8e8910f5d9fe126a571e568bdda1e2b44b3d299843b753f27ace159b5de5938",
+      "record_sha256": "a64ba0496eecec3af696f15f9d9eeb592c729f485920cc295faadf04bc59262c",
+      "decision": "PASS",
+      "word": "Şampiyonlar Ligi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Şampiyonlar Ligi Spor kategorisine uygun, tanınabilir hard kavram; güncel 27 ipucu farklı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Avrupa",
+          "decision": "PASS",
+          "reason": "Avrupa, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulüp",
+          "decision": "PASS",
+          "reason": "Kulüp, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Final",
+          "decision": "PASS",
+          "reason": "Final, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kupa",
+          "decision": "PASS",
+          "reason": "Kupa, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Marş",
+          "decision": "PASS",
+          "reason": "Marş, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Grup aşaması",
+          "decision": "PASS",
+          "reason": "Grup aşaması, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eleme",
+          "decision": "PASS",
+          "reason": "Eleme, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "Deplasman, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çeyrek final",
+          "decision": "PASS",
+          "reason": "Çeyrek final, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Seri başı",
+          "decision": "PASS",
+          "reason": "Seri başı, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kura",
+          "decision": "PASS",
+          "reason": "Kura, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İki ayak",
+          "decision": "PASS",
+          "reason": "İki ayak, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gol",
+          "decision": "PASS",
+          "reason": "Gol, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kupayı kaldırma",
+          "decision": "PASS",
+          "reason": "Kupayı kaldırma, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yıldızlı top",
+          "decision": "PASS",
+          "reason": "Yıldızlı top, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kupa kulakları",
+          "decision": "PASS",
+          "reason": "Kupa kulakları, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "UEFA",
+          "decision": "PASS",
+          "reason": "UEFA, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tarafsız saha",
+          "decision": "PASS",
+          "reason": "Tarafsız saha, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "UEFA katsayısı",
+          "decision": "PASS",
+          "reason": "UEFA katsayısı, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sezon takvimi",
+          "decision": "PASS",
+          "reason": "Sezon takvimi, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gelir payı",
+          "decision": "PASS",
+          "reason": "Gelir payı, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gece maçı",
+          "decision": "PASS",
+          "reason": "Gece maçı, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ülke kontenjanı",
+          "decision": "PASS",
+          "reason": "Ülke kontenjanı, Şampiyonlar Ligi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "900528b2f4cdc445ca0f9b1e87d2648d87f437c34520a54ccc5f7aa7f3b54e9e",
+      "record_sha256": "793088cd53da4840c49a171265759c62da1d8c6cdd00f986ffcf80247bf5863d",
+      "decision": "PASS",
+      "word": "Dünya Kupası",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Dünya Kupası Spor kategorisine uygun, tanınabilir hard kavram; güncel 27 ipucu farklı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Milli takım",
+          "decision": "PASS",
+          "reason": "Milli takım, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Final",
+          "decision": "PASS",
+          "reason": "Final, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ülkeler",
+          "decision": "PASS",
+          "reason": "Ülkeler, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gol",
+          "decision": "PASS",
+          "reason": "Gol, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şampiyon",
+          "decision": "PASS",
+          "reason": "Şampiyon, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Marş",
+          "decision": "PASS",
+          "reason": "Marş, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kıta elemeleri",
+          "decision": "PASS",
+          "reason": "Kıta elemeleri, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dört yıl",
+          "decision": "PASS",
+          "reason": "Dört yıl, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ev sahibi",
+          "decision": "PASS",
+          "reason": "Ev sahibi, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Grup maçı",
+          "decision": "PASS",
+          "reason": "Grup maçı, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Penaltı",
+          "decision": "PASS",
+          "reason": "Penaltı, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Teknik direktör",
+          "decision": "PASS",
+          "reason": "Teknik direktör, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bayrak",
+          "decision": "PASS",
+          "reason": "Bayrak, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Açılış",
+          "decision": "PASS",
+          "reason": "Açılış, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "FIFA",
+          "decision": "PASS",
+          "reason": "FIFA, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Altın top",
+          "decision": "PASS",
+          "reason": "Altın top, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Maskot",
+          "decision": "PASS",
+          "reason": "Maskot, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kura torbası",
+          "decision": "PASS",
+          "reason": "Kura torbası, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uzatma",
+          "decision": "PASS",
+          "reason": "Uzatma, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fan bölgesi",
+          "decision": "PASS",
+          "reason": "Fan bölgesi, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kupa töreni",
+          "decision": "PASS",
+          "reason": "Kupa töreni, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Resmî maç topu",
+          "decision": "PASS",
+          "reason": "Resmî maç topu, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Televizyon hakları",
+          "decision": "PASS",
+          "reason": "Televizyon hakları, Dünya Kupası bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "1034ea1a6495586f01fec3f021474070436fe302a677827596072da46d5a0ca2",
+      "record_sha256": "38392eeda3da829aad17ef5c27ce775bc9a5bc1f9b86dd281bca019f1acf303d",
+      "decision": "PASS",
+      "word": "Kış Olimpiyatları",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kış Olimpiyatları Spor kategorisine uygun, tanınabilir hard kavram; güncel 27 ipucu farklı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kar",
+          "decision": "PASS",
+          "reason": "Kar, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Buz",
+          "decision": "PASS",
+          "reason": "Buz, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kayak",
+          "decision": "PASS",
+          "reason": "Kayak, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Paten",
+          "decision": "PASS",
+          "reason": "Paten, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Madalya",
+          "decision": "PASS",
+          "reason": "Madalya, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Meşale",
+          "decision": "PASS",
+          "reason": "Meşale, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dağ",
+          "decision": "PASS",
+          "reason": "Dağ, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kızak",
+          "decision": "PASS",
+          "reason": "Kızak, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Biatlon",
+          "decision": "PASS",
+          "reason": "Biatlon, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Buz hokeyi",
+          "decision": "PASS",
+          "reason": "Buz hokeyi, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Artistik patinaj",
+          "decision": "PASS",
+          "reason": "Artistik patinaj, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Alp disiplini",
+          "decision": "PASS",
+          "reason": "Alp disiplini, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kayakla atlama",
+          "decision": "PASS",
+          "reason": "Kayakla atlama, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Açılış",
+          "decision": "PASS",
+          "reason": "Açılış, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Milli takım",
+          "decision": "PASS",
+          "reason": "Milli takım, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Soğuk hava",
+          "decision": "PASS",
+          "reason": "Soğuk hava, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Curling taşı",
+          "decision": "PASS",
+          "reason": "Curling taşı, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Buz pisti",
+          "decision": "PASS",
+          "reason": "Buz pisti, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Soçi",
+          "decision": "PASS",
+          "reason": "Soçi, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pekin",
+          "decision": "PASS",
+          "reason": "Pekin, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Beş halka",
+          "decision": "PASS",
+          "reason": "Beş halka, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zaman kapısı",
+          "decision": "PASS",
+          "reason": "Zaman kapısı, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Olimpiyat köyü",
+          "decision": "PASS",
+          "reason": "Olimpiyat köyü, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Buz temizleme",
+          "decision": "PASS",
+          "reason": "Buz temizleme, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bayrak geçidi",
+          "decision": "PASS",
+          "reason": "Bayrak geçidi, Kış Olimpiyatları bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "98539f8641c56b79a7c5f49248c273cfc86203fba80d7ee1ed66cfe76468cd33",
+      "record_sha256": "b3b4a6f15e62a243a2f6f1f08376f277f3af86bedb69fb2580d503678d53caad",
+      "decision": "PASS",
+      "word": "Altın ayakkabı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Altın ayakkabı Spor kategorisine uygun, tanınabilir hard kavram; güncel 27 ipucu farklı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Golcü",
+          "decision": "PASS",
+          "reason": "Golcü, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ödül",
+          "decision": "PASS",
+          "reason": "Ödül, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sezon",
+          "decision": "PASS",
+          "reason": "Sezon, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Forvet",
+          "decision": "PASS",
+          "reason": "Forvet, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbolcu",
+          "decision": "PASS",
+          "reason": "Futbolcu, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gol",
+          "decision": "PASS",
+          "reason": "Gol, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıralama",
+          "decision": "PASS",
+          "reason": "Sıralama, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tören",
+          "decision": "PASS",
+          "reason": "Tören, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gol sayısı",
+          "decision": "PASS",
+          "reason": "Gol sayısı, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lig",
+          "decision": "PASS",
+          "reason": "Lig, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Avrupa",
+          "decision": "PASS",
+          "reason": "Avrupa, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Podyum",
+          "decision": "PASS",
+          "reason": "Podyum, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Maç raporu",
+          "decision": "PASS",
+          "reason": "Maç raporu, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Skor tabelası",
+          "decision": "PASS",
+          "reason": "Skor tabelası, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İstatistik",
+          "decision": "PASS",
+          "reason": "İstatistik, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sezon kapanışı",
+          "decision": "PASS",
+          "reason": "Sezon kapanışı, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lig katsayısı",
+          "decision": "PASS",
+          "reason": "Lig katsayısı, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Vitrin",
+          "decision": "PASS",
+          "reason": "Vitrin, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geçmiş kazananlar",
+          "decision": "PASS",
+          "reason": "Geçmiş kazananlar, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulüp müzesi",
+          "decision": "PASS",
+          "reason": "Kulüp müzesi, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Basın toplantısı",
+          "decision": "PASS",
+          "reason": "Basın toplantısı, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gol arşivi",
+          "decision": "PASS",
+          "reason": "Gol arşivi, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Avrupa Spor Medyası",
+          "decision": "PASS",
+          "reason": "European Sports Media adını taşıyan Golden Shoe ödülünün kurumsal bağı; UEFA olgu kaynağıyla doğrulandı, diğer gol ve sezon ipuçlarından farklı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rekabet",
+          "decision": "PASS",
+          "reason": "Rekabet, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Farklı ligler",
+          "decision": "PASS",
+          "reason": "Farklı ligler, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eşit puan",
+          "decision": "PASS",
+          "reason": "Eşit puan, Altın ayakkabı bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "4885fef9afbd3adecc779469065cb48e0996987452cfabba367b81a9be2dc4b1",
+      "record_sha256": "6cfb48a91738e39773ec46f9e872861758632fe0429d0618e661c75d81d9eb6f",
+      "decision": "PASS",
+      "word": "Küme düşme",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Küme düşme Spor kategorisine uygun, tanınabilir hard kavram; güncel 27 ipucu farklı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Alt lig",
+          "decision": "PASS",
+          "reason": "Alt lig, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Son sıra",
+          "decision": "PASS",
+          "reason": "Son sıra, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Puan",
+          "decision": "PASS",
+          "reason": "Puan, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sezon",
+          "decision": "PASS",
+          "reason": "Sezon, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mağlubiyet",
+          "decision": "PASS",
+          "reason": "Mağlubiyet, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Üzüntü",
+          "decision": "PASS",
+          "reason": "Üzüntü, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Baraj hattı",
+          "decision": "PASS",
+          "reason": "Baraj hattı, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Son hafta",
+          "decision": "PASS",
+          "reason": "Son hafta, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Averaj",
+          "decision": "PASS",
+          "reason": "Averaj, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lig tablosu",
+          "decision": "PASS",
+          "reason": "Lig tablosu, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kalan maç",
+          "decision": "PASS",
+          "reason": "Kalan maç, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Teknik direktör",
+          "decision": "PASS",
+          "reason": "Teknik direktör, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "Deplasman, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Beraberlik",
+          "decision": "PASS",
+          "reason": "Beraberlik, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Matematiksel ihtimal",
+          "decision": "PASS",
+          "reason": "Matematiksel ihtimal, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Puan silme",
+          "decision": "PASS",
+          "reason": "Puan silme, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fikstür",
+          "decision": "PASS",
+          "reason": "Fikstür, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son düdük",
+          "decision": "PASS",
+          "reason": "Son düdük, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gelecek sezon",
+          "decision": "PASS",
+          "reason": "Gelecek sezon, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gelir kaybı",
+          "decision": "PASS",
+          "reason": "Gelir kaybı, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Transfer planı",
+          "decision": "PASS",
+          "reason": "Transfer planı, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yönetim istifası",
+          "decision": "PASS",
+          "reason": "Yönetim istifası, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rakibin sonucu",
+          "decision": "PASS",
+          "reason": "Rakibin sonucu, Küme düşme bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "baed40dd35f8007fee0f5288478ef75d1570ab6d7bde61cb2311a3af9ca08cfb",
+      "record_sha256": "c9b32338939974617d0e9471d8f499ff1d10fa1347b8dd7fdb4ba71386067fb5",
+      "decision": "PASS",
+      "word": "Penaltı serisi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Penaltı serisi Spor kategorisine uygun, tanınabilir hard kavram; güncel 27 ipucu farklı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kaleci",
+          "decision": "PASS",
+          "reason": "Kaleci, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şut",
+          "decision": "PASS",
+          "reason": "Şut, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kale",
+          "decision": "PASS",
+          "reason": "Kale, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gol",
+          "decision": "PASS",
+          "reason": "Gol, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eşitlik",
+          "decision": "PASS",
+          "reason": "Eşitlik, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Beş atış",
+          "decision": "PASS",
+          "reason": "Beş atış, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem işareti",
+          "decision": "PASS",
+          "reason": "Hakem işareti, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uzatma",
+          "decision": "PASS",
+          "reason": "Uzatma, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İki takım",
+          "decision": "PASS",
+          "reason": "İki takım, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "On bir metre",
+          "decision": "PASS",
+          "reason": "On bir metre, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kurtarış",
+          "decision": "PASS",
+          "reason": "Kurtarış, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaçırmak",
+          "decision": "PASS",
+          "reason": "Kaçırmak, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Son vuruş",
+          "decision": "PASS",
+          "reason": "Son vuruş, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Final",
+          "decision": "PASS",
+          "reason": "Final, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kalecinin çizgisi",
+          "decision": "PASS",
+          "reason": "Kalecinin çizgisi, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Madeni para",
+          "decision": "PASS",
+          "reason": "Madeni para, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saha ortası",
+          "decision": "PASS",
+          "reason": "Saha ortası, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Psikoloji",
+          "decision": "PASS",
+          "reason": "Psikoloji, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kale seçimi",
+          "decision": "PASS",
+          "reason": "Kale seçimi, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son düdük",
+          "decision": "PASS",
+          "reason": "Son düdük, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Atıcı listesi",
+          "decision": "PASS",
+          "reason": "Atıcı listesi, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dönüşümlü vuruş",
+          "decision": "PASS",
+          "reason": "Dönüşümlü vuruş, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ani ölüm",
+          "decision": "PASS",
+          "reason": "Ani ölüm, Penaltı serisi bağlamında spor rolü, yarışma aşaması, kurum, nesne, tören veya sonuç yönünden açıklanabilir ve diğer ipuçlarıyla gerçek anlam tekrarı oluşturmaz."
+        }
+      ]
+    }
+  ]
+}

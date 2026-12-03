@@ -1,0 +1,1766 @@
+{
+  "batch_id": "c-f7922ec83b99-easy-b0003",
+  "checkpoint_sha256": "25493248345cca00584729a3c53b2a8173dd85671b7a743eeb0d347eec504f6b",
+  "reviewer": "native-independent-quality-sport-easy-b0003-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpointte 10 kelime/270 ipucunun bağımsız tam semantik incelemesi; iki hedefli revizyon ayrıca değerlendirildi. Önceki deterministik birleşik validator 0 hata."
+  },
+  "hesitations": [
+    "Madalya/Darphane, madalyanın metal olarak basılmasıyla dolaylı ilişkili; her madalya aynı üretim yerinden gelmeyebilir, hard ipucu olarak kabul edildi."
+  ],
+  "records": [
+    {
+      "record_id": "b9347d43d8a846381de52ba5d73a0f00f57557478f05c7bf083edd96d49ed342",
+      "record_sha256": "c8637764b414777f2200a12abc1252296e5e2edd32814962a777af8a26962485",
+      "decision": "PASS",
+      "word": "Turnuva",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Turnuva Spor kategorisine uygun, yaygın tanınan easy kavram; güncel 27 ipucu ayrı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kupa",
+          "decision": "PASS",
+          "reason": "Kupa, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kazanan",
+          "decision": "PASS",
+          "reason": "Kazanan, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Final",
+          "decision": "PASS",
+          "reason": "Final, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ödül",
+          "decision": "PASS",
+          "reason": "Ödül, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fikstür",
+          "decision": "PASS",
+          "reason": "Fikstür, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eleme",
+          "decision": "PASS",
+          "reason": "Eleme, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gruplar",
+          "decision": "PASS",
+          "reason": "Gruplar, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Puan",
+          "decision": "PASS",
+          "reason": "Puan, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Seri başı",
+          "decision": "PASS",
+          "reason": "Seri başı, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kura",
+          "decision": "PASS",
+          "reason": "Kura, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sezon",
+          "decision": "PASS",
+          "reason": "Sezon, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yarı final",
+          "decision": "PASS",
+          "reason": "Yarı final, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şampiyon",
+          "decision": "PASS",
+          "reason": "Şampiyon, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ön eleme",
+          "decision": "PASS",
+          "reason": "Ön eleme, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Üçüncülük maçı",
+          "decision": "PASS",
+          "reason": "Turnuva bitiminde üçüncü sırayı belirleyen ayrı karşılaşma; Çeyrek final ve Yarı finalden farklı aşama."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çapraz eşleşme",
+          "decision": "PASS",
+          "reason": "Çapraz eşleşme, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Averaj",
+          "decision": "PASS",
+          "reason": "Averaj, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çeyrek final",
+          "decision": "PASS",
+          "reason": "Çeyrek final, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bay geçme",
+          "decision": "PASS",
+          "reason": "Bay geçme, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ev sahibi",
+          "decision": "PASS",
+          "reason": "Ev sahibi, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kupaya uzanmak",
+          "decision": "PASS",
+          "reason": "Kupaya uzanmak, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Madalya töreni",
+          "decision": "PASS",
+          "reason": "Madalya töreni, Turnuva bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "0126de4a9ae8ebd1b10d25cd4d982e3d526dc78f2dc1c3fcbe52a7ae9f3d8d80",
+      "record_sha256": "309a442e85cf1c174b5760cbdf6f069050745d112fef7163a71c56d56542e4ea",
+      "decision": "PASS",
+      "word": "Gol",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Gol Spor kategorisine uygun, yaygın tanınan easy kavram; güncel 27 ipucu ayrı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kale",
+          "decision": "PASS",
+          "reason": "Kale, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şut",
+          "decision": "PASS",
+          "reason": "Şut, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ağ",
+          "decision": "PASS",
+          "reason": "Ağ, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sevinç",
+          "decision": "PASS",
+          "reason": "Sevinç, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Skor",
+          "decision": "PASS",
+          "reason": "Skor, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Asist",
+          "decision": "PASS",
+          "reason": "Asist, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Direk",
+          "decision": "PASS",
+          "reason": "Direk, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Penaltı",
+          "decision": "PASS",
+          "reason": "Penaltı, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Korner",
+          "decision": "PASS",
+          "reason": "Korner, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ofsayt",
+          "decision": "PASS",
+          "reason": "Ofsayt, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Vuruş",
+          "decision": "PASS",
+          "reason": "Vuruş, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaleci",
+          "decision": "PASS",
+          "reason": "Kaleci, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem işareti",
+          "decision": "PASS",
+          "reason": "Hakem işareti, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uzatma",
+          "decision": "PASS",
+          "reason": "Uzatma, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Altıpas",
+          "decision": "PASS",
+          "reason": "Altıpas, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çizgi teknolojisi",
+          "decision": "PASS",
+          "reason": "Çizgi teknolojisi, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İkinci direk",
+          "decision": "PASS",
+          "reason": "İkinci direk, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ceza yayı",
+          "decision": "PASS",
+          "reason": "Ceza yayı, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Vuruş açısı",
+          "decision": "PASS",
+          "reason": "Vuruş açısı, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Boş kale",
+          "decision": "PASS",
+          "reason": "Boş kale, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kafa vuruşu",
+          "decision": "PASS",
+          "reason": "Kafa vuruşu, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son dakika",
+          "decision": "PASS",
+          "reason": "Son dakika, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Skor tabelası",
+          "decision": "PASS",
+          "reason": "Skor tabelası, Gol bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "db4e51dcac0bb3c52a070d909d5b6f8dddc684f90eb097991edcd4ce713d9a0e",
+      "record_sha256": "94d218e4259f8458b79e5be8ddae73be011aefb663ba9038120123975d9ba55a",
+      "decision": "PASS",
+      "word": "Forma",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Forma Spor kategorisine uygun, yaygın tanınan easy kavram; güncel 27 ipucu ayrı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Renk",
+          "decision": "PASS",
+          "reason": "Renk, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Numara",
+          "decision": "PASS",
+          "reason": "Numara, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kumaş",
+          "decision": "PASS",
+          "reason": "Kumaş, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ter",
+          "decision": "PASS",
+          "reason": "Ter, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sırt",
+          "decision": "PASS",
+          "reason": "Sırt, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Arma",
+          "decision": "PASS",
+          "reason": "Arma, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sponsor",
+          "decision": "PASS",
+          "reason": "Sponsor, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yaka",
+          "decision": "PASS",
+          "reason": "Yaka, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "Deplasman, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaptan",
+          "decision": "PASS",
+          "reason": "Kaptan, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İmza",
+          "decision": "PASS",
+          "reason": "İmza, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koleksiyon",
+          "decision": "PASS",
+          "reason": "Koleksiyon, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yıkama",
+          "decision": "PASS",
+          "reason": "Yıkama, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tasarım",
+          "decision": "PASS",
+          "reason": "Tasarım, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İsim baskısı",
+          "decision": "PASS",
+          "reason": "İsim baskısı, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şerit deseni",
+          "decision": "PASS",
+          "reason": "Şerit deseni, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yedek takım",
+          "decision": "PASS",
+          "reason": "Yedek takım, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İkinci renk",
+          "decision": "PASS",
+          "reason": "İkinci renk, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kumaş etiketi",
+          "decision": "PASS",
+          "reason": "Kumaş etiketi, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sırt baskısı",
+          "decision": "PASS",
+          "reason": "Sırt baskısı, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sezon lansmanı",
+          "decision": "PASS",
+          "reason": "Sezon lansmanı, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulüp mağazası",
+          "decision": "PASS",
+          "reason": "Kulüp mağazası, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Numara emekliliği",
+          "decision": "PASS",
+          "reason": "Numara emekliliği, Forma bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "6985937cfe80ab8d3bf9a3a96d1f68efee62ef1fdf9aca91524ae5216628c7f1",
+      "record_sha256": "2a53b4633b422e9a98402b1d11fdc975c5b94a26304c81ec22824bcb44bd0a51",
+      "decision": "PASS",
+      "word": "Tribün",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Tribün Spor kategorisine uygun, yaygın tanınan easy kavram; güncel 27 ipucu ayrı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Seyirci",
+          "decision": "PASS",
+          "reason": "Seyirci, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alkış",
+          "decision": "PASS",
+          "reason": "Alkış, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bağırmak",
+          "decision": "PASS",
+          "reason": "Bağırmak, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koltuk",
+          "decision": "PASS",
+          "reason": "Koltuk, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kalabalık",
+          "decision": "PASS",
+          "reason": "Kalabalık, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bilet",
+          "decision": "PASS",
+          "reason": "Bilet, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tezahürat",
+          "decision": "PASS",
+          "reason": "Tezahürat, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Marş",
+          "decision": "PASS",
+          "reason": "Marş, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dalga",
+          "decision": "PASS",
+          "reason": "Dalga, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pankart",
+          "decision": "PASS",
+          "reason": "Pankart, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Merdiven",
+          "decision": "PASS",
+          "reason": "Merdiven, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Giriş kapısı",
+          "decision": "PASS",
+          "reason": "Giriş kapısı, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kamera",
+          "decision": "PASS",
+          "reason": "Kamera, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güvenlik",
+          "decision": "PASS",
+          "reason": "Güvenlik, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Üst kat",
+          "decision": "PASS",
+          "reason": "Üst kat, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kale arkası",
+          "decision": "PASS",
+          "reason": "Kale arkası, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Deplasman bölümü",
+          "decision": "PASS",
+          "reason": "Deplasman bölümü, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Koltuk sırası",
+          "decision": "PASS",
+          "reason": "Koltuk sırası, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Akustik",
+          "decision": "PASS",
+          "reason": "Akustik, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kapalı alan",
+          "decision": "PASS",
+          "reason": "Kapalı alan, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Açık alan",
+          "decision": "PASS",
+          "reason": "Açık alan, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bilet kontrolü",
+          "decision": "PASS",
+          "reason": "Bilet kontrolü, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çatı örtüsü",
+          "decision": "PASS",
+          "reason": "Çatı örtüsü, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Toplu sevinç",
+          "decision": "PASS",
+          "reason": "Toplu sevinç, Tribün bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "e7e5b88fd363dc4add8e1fc42d8977b1907253c378c8e89e8e10bcfafdb0a6bc",
+      "record_sha256": "812341cbf0080c67e224e78d1e521cf3b4d4a2fd19845a86fd94d545c361c83a",
+      "decision": "PASS",
+      "word": "Hakem",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Hakem Spor kategorisine uygun, yaygın tanınan easy kavram; güncel 27 ipucu ayrı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Düdük",
+          "decision": "PASS",
+          "reason": "Düdük, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kural",
+          "decision": "PASS",
+          "reason": "Kural, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kart",
+          "decision": "PASS",
+          "reason": "Kart, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Faul",
+          "decision": "PASS",
+          "reason": "Faul, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Karar",
+          "decision": "PASS",
+          "reason": "Karar, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ceza",
+          "decision": "PASS",
+          "reason": "Ceza, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yardımcı",
+          "decision": "PASS",
+          "reason": "Yardımcı, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sarı kart",
+          "decision": "PASS",
+          "reason": "Sarı kart, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kırmızı kart",
+          "decision": "PASS",
+          "reason": "Kırmızı kart, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Avantaj",
+          "decision": "PASS",
+          "reason": "Avantaj, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İtiraz",
+          "decision": "PASS",
+          "reason": "İtiraz, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ofsayt",
+          "decision": "PASS",
+          "reason": "Ofsayt, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kronometre",
+          "decision": "PASS",
+          "reason": "Kronometre, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İşaret",
+          "decision": "PASS",
+          "reason": "İşaret, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Orta çizgi",
+          "decision": "PASS",
+          "reason": "Orta çizgi, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dördüncü görevli",
+          "decision": "PASS",
+          "reason": "Dördüncü görevli, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Video incelemesi",
+          "decision": "PASS",
+          "reason": "Video incelemesi, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Disiplin raporu",
+          "decision": "PASS",
+          "reason": "Disiplin raporu, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Taç yönü",
+          "decision": "PASS",
+          "reason": "Taç yönü, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Temas yorumu",
+          "decision": "PASS",
+          "reason": "Temas yorumu, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uyarı",
+          "decision": "PASS",
+          "reason": "Uyarı, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pozisyon açısı",
+          "decision": "PASS",
+          "reason": "Pozisyon açısı, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulaklık",
+          "decision": "PASS",
+          "reason": "Kulaklık, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Penaltı noktası",
+          "decision": "PASS",
+          "reason": "Penaltı noktası, Hakem bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "c6cc1df6b4ebcc0ca7a82316ccf5df6addeb817ada6c58581cf75f8c62b952b7",
+      "record_sha256": "918d0850ed22226eae74098660a5d0746bbff849eeb6004d945add956a523210",
+      "decision": "PASS",
+      "word": "Madalya",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Madalya Spor kategorisine uygun, yaygın tanınan easy kavram; güncel 27 ipucu ayrı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Altın",
+          "decision": "PASS",
+          "reason": "Altın, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gümüş",
+          "decision": "PASS",
+          "reason": "Gümüş, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bronz",
+          "decision": "PASS",
+          "reason": "Bronz, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ödül",
+          "decision": "PASS",
+          "reason": "Ödül, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Birincilik",
+          "decision": "PASS",
+          "reason": "Birincilik, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Boyun",
+          "decision": "PASS",
+          "reason": "Boyun, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tören",
+          "decision": "PASS",
+          "reason": "Tören, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Podyum",
+          "decision": "PASS",
+          "reason": "Podyum, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kurdele",
+          "decision": "PASS",
+          "reason": "Kurdele, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Derece",
+          "decision": "PASS",
+          "reason": "Derece, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Final",
+          "decision": "PASS",
+          "reason": "Final, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bayrak",
+          "decision": "PASS",
+          "reason": "Bayrak, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şampiyon",
+          "decision": "PASS",
+          "reason": "Şampiyon, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hatıra",
+          "decision": "PASS",
+          "reason": "Hatıra, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tasarım",
+          "decision": "PASS",
+          "reason": "Tasarım, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kazanan",
+          "decision": "PASS",
+          "reason": "Kazanan, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Marş",
+          "decision": "PASS",
+          "reason": "Marş, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ülke tablosu",
+          "decision": "PASS",
+          "reason": "Ülke tablosu, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Metal döküm",
+          "decision": "PASS",
+          "reason": "Metal döküm, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ağırlık",
+          "decision": "PASS",
+          "reason": "Ağırlık, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gravür",
+          "decision": "PASS",
+          "reason": "Gravür, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sergilemek",
+          "decision": "PASS",
+          "reason": "Sergilemek, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kadife kutu",
+          "decision": "PASS",
+          "reason": "Kadife kutu, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Darphane",
+          "decision": "PASS",
+          "reason": "Madalya metalinin basılabildiği üretim yeri; Metal döküm işlemi ve Kadife kutu sunumu birbirinden farklı çağrışımlar."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hatıra fotoğrafı",
+          "decision": "PASS",
+          "reason": "Hatıra fotoğrafı, Madalya bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "a253a8aaa6dacbf4045fb9d8b978bd7f84d37009b580028bb9f09a30f2ecbe3f",
+      "record_sha256": "c02e3f67bdc6235a257da4a1d9b547ddb47fc9d9969276318b32d02f41b9a252",
+      "decision": "PASS",
+      "word": "Stadyum",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Stadyum Spor kategorisine uygun, yaygın tanınan easy kavram; güncel 27 ipucu ayrı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "Tribün, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Seyirci",
+          "decision": "PASS",
+          "reason": "Seyirci, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çim",
+          "decision": "PASS",
+          "reason": "Çim, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Işık",
+          "decision": "PASS",
+          "reason": "Işık, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bilet",
+          "decision": "PASS",
+          "reason": "Bilet, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kapı",
+          "decision": "PASS",
+          "reason": "Kapı, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Soyunma odası",
+          "decision": "PASS",
+          "reason": "Soyunma odası, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Skor tabelası",
+          "decision": "PASS",
+          "reason": "Skor tabelası, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tünel",
+          "decision": "PASS",
+          "reason": "Tünel, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kale",
+          "decision": "PASS",
+          "reason": "Kale, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güvenlik",
+          "decision": "PASS",
+          "reason": "Güvenlik, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Loca",
+          "decision": "PASS",
+          "reason": "Loca, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Basın",
+          "decision": "PASS",
+          "reason": "Basın, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Anons",
+          "decision": "PASS",
+          "reason": "Anons, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çatı",
+          "decision": "PASS",
+          "reason": "Çatı, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Turnike",
+          "decision": "PASS",
+          "reason": "Turnike, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zemin bakımı",
+          "decision": "PASS",
+          "reason": "Zemin bakımı, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çıkış koridoru",
+          "decision": "PASS",
+          "reason": "Çıkış koridoru, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Basın tribünü",
+          "decision": "PASS",
+          "reason": "Basın tribünü, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Projektör",
+          "decision": "PASS",
+          "reason": "Projektör, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Akustik",
+          "decision": "PASS",
+          "reason": "Akustik, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kapasite",
+          "decision": "PASS",
+          "reason": "Kapasite, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Devre arası",
+          "decision": "PASS",
+          "reason": "Devre arası, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Koltuk planı",
+          "decision": "PASS",
+          "reason": "Koltuk planı, Stadyum bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "fe9ed444cdccf335d06a582c9b759b5aac421129fc78311ddaf410aef87499ca",
+      "record_sha256": "0efe0f7c1696d0d457b32e9ed6df8f115a2330ffe31a2da631c1047e50f50493",
+      "decision": "PASS",
+      "word": "Taraftar",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Taraftar Spor kategorisine uygun, yaygın tanınan easy kavram; güncel 27 ipucu ayrı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alkış",
+          "decision": "PASS",
+          "reason": "Alkış, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sevinç",
+          "decision": "PASS",
+          "reason": "Sevinç, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "Tribün, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bağırmak",
+          "decision": "PASS",
+          "reason": "Bağırmak, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Atkı",
+          "decision": "PASS",
+          "reason": "Atkı, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Destek",
+          "decision": "PASS",
+          "reason": "Destek, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Marş",
+          "decision": "PASS",
+          "reason": "Marş, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pankart",
+          "decision": "PASS",
+          "reason": "Pankart, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "Deplasman, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilet",
+          "decision": "PASS",
+          "reason": "Bilet, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Renk",
+          "decision": "PASS",
+          "reason": "Renk, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulüp",
+          "decision": "PASS",
+          "reason": "Kulüp, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tezahürat",
+          "decision": "PASS",
+          "reason": "Tezahürat, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sadakat",
+          "decision": "PASS",
+          "reason": "Sadakat, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kalabalık",
+          "decision": "PASS",
+          "reason": "Kalabalık, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sezon bileti",
+          "decision": "PASS",
+          "reason": "Sezon bileti, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kale arkası",
+          "decision": "PASS",
+          "reason": "Kale arkası, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dış saha yolculuğu",
+          "decision": "PASS",
+          "reason": "Dış saha yolculuğu, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Maç günü ritüeli",
+          "decision": "PASS",
+          "reason": "Maç günü ritüeli, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tribün koreografisi",
+          "decision": "PASS",
+          "reason": "Tribün koreografisi, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kuyruk",
+          "decision": "PASS",
+          "reason": "Kuyruk, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Başlama düdüğü",
+          "decision": "PASS",
+          "reason": "Başlama düdüğü, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son dakika heyecanı",
+          "decision": "PASS",
+          "reason": "Son dakika heyecanı, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çocukluk takımı",
+          "decision": "PASS",
+          "reason": "Çocukluk takımı, Taraftar bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "0577c91d99401da3d6986c219ade126d24cae3ed85d27fcdcfdfecae812657bd",
+      "record_sha256": "ddd07d475c333c81df61249b836d1a8142076a0a30a1ce1bcdeabd235a11ccc4",
+      "decision": "PASS",
+      "word": "Kupa",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kupa Spor kategorisine uygun, yaygın tanınan easy kavram; güncel 27 ipucu ayrı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Ödül",
+          "decision": "PASS",
+          "reason": "Ödül, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şampiyon",
+          "decision": "PASS",
+          "reason": "Şampiyon, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Final",
+          "decision": "PASS",
+          "reason": "Final, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kazanan",
+          "decision": "PASS",
+          "reason": "Kazanan, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kaldırmak",
+          "decision": "PASS",
+          "reason": "Kaldırmak, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Altın",
+          "decision": "PASS",
+          "reason": "Altın, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tören",
+          "decision": "PASS",
+          "reason": "Tören, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sevinç",
+          "decision": "PASS",
+          "reason": "Sevinç, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Vitrin",
+          "decision": "PASS",
+          "reason": "Vitrin, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaptan",
+          "decision": "PASS",
+          "reason": "Kaptan, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulüp",
+          "decision": "PASS",
+          "reason": "Kulüp, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Turnuva",
+          "decision": "PASS",
+          "reason": "Turnuva, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Podyum",
+          "decision": "PASS",
+          "reason": "Podyum, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kurdele",
+          "decision": "PASS",
+          "reason": "Kurdele, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koleksiyon",
+          "decision": "PASS",
+          "reason": "Koleksiyon, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hatıra",
+          "decision": "PASS",
+          "reason": "Hatıra, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Müze",
+          "decision": "PASS",
+          "reason": "Müze, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulplar",
+          "decision": "PASS",
+          "reason": "Kulplar, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İsim kazıma",
+          "decision": "PASS",
+          "reason": "İsim kazıma, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Final gecesi",
+          "decision": "PASS",
+          "reason": "Final gecesi, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Replika",
+          "decision": "PASS",
+          "reason": "Replika, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kasa",
+          "decision": "PASS",
+          "reason": "Kasa, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Takım fotoğrafı",
+          "decision": "PASS",
+          "reason": "Takım fotoğrafı, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yıllık yarış",
+          "decision": "PASS",
+          "reason": "Yıllık yarış, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şampiyonluk turu",
+          "decision": "PASS",
+          "reason": "Şampiyonluk turu, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gümüş kaplama",
+          "decision": "PASS",
+          "reason": "Gümüş kaplama, Kupa bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "05a598f93bc9ba09872f8370180960f22b44da038ef475117a9271a5bc233856",
+      "record_sha256": "77336e9c011089ba28f355d8050b6a6ba03e73bd349c6079310c26fa0e25bf99",
+      "decision": "PASS",
+      "word": "Pas",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Pas Spor kategorisine uygun, yaygın tanınan easy kavram; güncel 27 ipucu ayrı ilişkiler kuruyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım arkadaşı",
+          "decision": "PASS",
+          "reason": "Takım arkadaşı, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Basketbol",
+          "decision": "PASS",
+          "reason": "Basketbol, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Vermek",
+          "decision": "PASS",
+          "reason": "Vermek, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Almak",
+          "decision": "PASS",
+          "reason": "Almak, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyun",
+          "decision": "PASS",
+          "reason": "Oyun, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayak",
+          "decision": "PASS",
+          "reason": "Ayak, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "El",
+          "decision": "PASS",
+          "reason": "El, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Asist",
+          "decision": "PASS",
+          "reason": "Asist, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yön",
+          "decision": "PASS",
+          "reason": "Yön, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İsabet",
+          "decision": "PASS",
+          "reason": "İsabet, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Boş alan",
+          "decision": "PASS",
+          "reason": "Boş alan, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "Koşu, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Savunma",
+          "decision": "PASS",
+          "reason": "Savunma, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kısa mesafe",
+          "decision": "PASS",
+          "reason": "Kısa mesafe, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ara top",
+          "decision": "PASS",
+          "reason": "Ara top, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tek dokunuş",
+          "decision": "PASS",
+          "reason": "Tek dokunuş, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çapraz yön",
+          "decision": "PASS",
+          "reason": "Çapraz yön, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geriye oynama",
+          "decision": "PASS",
+          "reason": "Geriye oynama, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Duvar oyunu",
+          "decision": "PASS",
+          "reason": "Duvar oyunu, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Havadan aktarım",
+          "decision": "PASS",
+          "reason": "Havadan aktarım, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zamanlama",
+          "decision": "PASS",
+          "reason": "Zamanlama, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Oyun kurucu",
+          "decision": "PASS",
+          "reason": "Oyun kurucu, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Baskı kırma",
+          "decision": "PASS",
+          "reason": "Baskı kırma, Pas bağlamında spor nesnesi, ortam, hareket, yarışma aşaması, kural veya deneyim yönünden açıklanabilir; aynı kavramın yeniden ifadesi ya da cevap sızıntısı değil."
+        }
+      ]
+    }
+  ]
+}

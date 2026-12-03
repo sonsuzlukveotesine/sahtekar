@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "5992fca5e4aeadeaa9b6a97d4e0854e16ac0e7b7a0b8ed1ddfd397bad6c09367",
+    "batch_id": "c-f7922ec83b99-hard-b0003",
+    "runtime": {
+      "word": "Hat-trick",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Futbol",
+          "Gol krallığı",
+          "Golcü",
+          "Maç topu",
+          "Forvet",
+          "Tribün",
+          "Skor",
+          "Ağlar",
+          "Kutlama"
+        ],
+        "medium": [
+          "Şut",
+          "Penaltı",
+          "Maç özeti",
+          "Anons",
+          "Rekor",
+          "İmza",
+          "Hücum",
+          "Forma",
+          "Kaleci"
+        ],
+        "hard": [
+          "Topu saklama",
+          "Aynı oyuncu",
+          "Tabela",
+          "Gol dakikaları",
+          "Alkış",
+          "Manşet",
+          "İstatistik kâğıdı",
+          "Maç raporu",
+          "Kariyer gecesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0003 native agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:29.525555+00:00",
+      "rationale": "Hard: Hat-trick, tanınabilir ancak oyunda dolaylı çağrışım gerektiren spor kavramıdır. Hintability HIGH: kural, ekipman, mekân, sporcu deneyimi ve kültürel bağlamlar mevcut.\neasy/Futbol: Futbol, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Üç gol: Üç gol, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Golcü: Golcü, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Maç topu: Maç topu, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Forvet: Forvet, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Tribün: Tribün, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Skor: Skor, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Ağlar: Ağlar, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Kutlama: Kutlama, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Şut: Şut, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Penaltı: Penaltı, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Maç özeti: Maç özeti, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Anons: Anons, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Rekor: Rekor, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/İmza: İmza, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Hücum: Hücum, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Forma: Forma, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Kaleci: Kaleci, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Topu saklama: Topu saklama, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Aynı oyuncu: Aynı oyuncu, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Tabela: Tabela, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Soyunma odası: Soyunma odası, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Alkış: Alkış, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Manşet: Manşet, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Gece performansı: Gece performansı, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Yedek kulübesi: Yedek kulübesi, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Kariyer gecesi: Kariyer gecesi, bir oyuncunun aynı karşılaşmadaki üç skor başarısı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\n\nHedefli revizyon easy/Gol krallığı: Maçta çok kez skor üreten oyuncunun sezonluk gol başarısıyla ilişkisi.\nHedefli revizyon hard/Gol dakikaları: Aynı oyuncunun farklı skor anlarını maç istatistiğinde gösterir.\nHedefli revizyon hard/İstatistik kâğıdı: Bir maçta oyuncu bazlı skorların kaydedildiği belge.\nHedefli revizyon hard/Maç raporu: Oyuncunun tüm skorlarını resmî karşılaşma kaydında toplar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ccdb4b5df907247b926b5e16f6b30539d3ed8353791ae0df6cdf3b891b38ca81",
+    "batch_id": "c-f7922ec83b99-hard-b0003",
+    "runtime": {
+      "word": "Grand Slam",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Tenis",
+          "Raket",
+          "Kupa",
+          "Final",
+          "Şampiyon",
+          "Kort",
+          "Dünya sıralaması",
+          "Sezon",
+          "Rakip"
+        ],
+        "medium": [
+          "Wimbledon",
+          "Roland Garros",
+          "Avustralya Açık",
+          "Amerika Açık",
+          "Çim",
+          "Toprak",
+          "Sert zemin",
+          "Set",
+          "Seri başı"
+        ],
+        "hard": [
+          "Melbourne",
+          "Paris",
+          "Londra",
+          "New York",
+          "Beş set",
+          "Ana tablo",
+          "Eleme",
+          "Merkez kort",
+          "Açık dönem"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0003 native agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:29.525555+00:00",
+      "rationale": "Hard: Grand Slam, tanınabilir ancak oyunda dolaylı çağrışım gerektiren spor kavramıdır. Hintability HIGH: kural, ekipman, mekân, sporcu deneyimi ve kültürel bağlamlar mevcut.\neasy/Tenis: Tenis, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Dört büyük turnuva: Dört büyük turnuva, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Kupa: Kupa, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Final: Final, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Şampiyon: Şampiyon, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Kort: Kort, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Dünya sıralaması: Dünya sıralaması, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Sezon: Sezon, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Rakip: Rakip, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Wimbledon: Wimbledon, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Roland Garros: Roland Garros, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Avustralya Açık: Avustralya Açık, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Amerika Açık: Amerika Açık, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Çim: Çim, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Toprak: Toprak, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Sert zemin: Sert zemin, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Set: Set, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Seri başı: Seri başı, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Melbourne: Melbourne, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Paris: Paris, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Londra: Londra, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/New York: New York, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Beş set: Beş set, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Ana tablo: Ana tablo, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Eleme: Eleme, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Merkez kort: Merkez kort, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Açık dönem: Açık dönem, tenisteki dört büyük turnuva ve bu turnuvaların koşulları ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\n\nHedefli revizyon easy/Raket: Teniste kullanılan temel ekipman; bu turnuvaların sahadaki nesnesi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "40249ef933846959913125c4677b4a86077623def891bcd7e432e06ca73f8398",
+    "batch_id": "c-f7922ec83b99-hard-b0003",
+    "runtime": {
+      "word": "Play-off",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Eleme",
+          "Final",
+          "Şampiyonluk",
+          "Lig",
+          "Takım",
+          "Seri",
+          "Rakip",
+          "Sezon sonu",
+          "Tribün"
+        ],
+        "medium": [
+          "Üst sıra",
+          "Üç galibiyet",
+          "Eşleşme",
+          "Yarı final",
+          "Son bilet",
+          "Deplasman",
+          "İç saha",
+          "Rövanş",
+          "Puan tablosu"
+        ],
+        "hard": [
+          "Seri eşitliği",
+          "Saha avantajı",
+          "Yedinci karşılaşma",
+          "Kura",
+          "Uzatma",
+          "Karar maçı",
+          "Son düdük",
+          "Kupaya giden yol",
+          "Eleme ağacı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0003 native agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:29.525555+00:00",
+      "rationale": "Hard: Play-off, tanınabilir ancak oyunda dolaylı çağrışım gerektiren spor kavramıdır. Hintability HIGH: kural, ekipman, mekân, sporcu deneyimi ve kültürel bağlamlar mevcut.\neasy/Eleme: Eleme, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Final: Final, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Şampiyonluk: Şampiyonluk, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Lig: Lig, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Takım: Takım, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Seri: Seri, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Rakip: Rakip, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Sezon sonu: Sezon sonu, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Tribün: Tribün, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Üst sıra: Üst sıra, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Sıralama: Sıralama, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Eşleşme: Eşleşme, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Yarı final: Yarı final, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Son bilet: Son bilet, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Deplasman: Deplasman, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/İç saha: İç saha, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Rövanş: Rövanş, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Puan tablosu: Puan tablosu, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Seri eşitliği: Seri eşitliği, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Saha avantajı: Saha avantajı, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Yedinci karşılaşma: Yedinci karşılaşma, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Kura: Kura, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Uzatma: Uzatma, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Karar maçı: Karar maçı, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Son düdük: Son düdük, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Kupaya giden yol: Kupaya giden yol, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Eleme ağacı: Eleme ağacı, lig sonrasında şampiyonluk için eleme serisi ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\n\nHedefli revizyon medium/Üç galibiyet: Beş maçlık eleme serisinde turu bitiren yaygın galibiyet eşiği."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "28f0a6008a63df827b6486e8ef890ad0bf08a3956e37b3538dc8762408d4bccd",
+    "batch_id": "c-f7922ec83b99-hard-b0003",
+    "runtime": {
+      "word": "Deplasman",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Konuk takım",
+          "Rakip saha",
+          "Yolculuk",
+          "Otobüs",
+          "Tribün",
+          "Stadyum",
+          "Maç",
+          "Ev sahibi",
+          "Forma"
+        ],
+        "medium": [
+          "Uzak şehir",
+          "Taraftar",
+          "Otel",
+          "Soyunma odası",
+          "Saha avantajı",
+          "Uçuş",
+          "Bilet",
+          "Puan",
+          "Yol yorgunluğu"
+        ],
+        "hard": [
+          "Misafir tribünü",
+          "Fikstür",
+          "Seyahat çantası",
+          "Islık",
+          "Kafile",
+          "Güvenlik koridoru",
+          "Rakip marşı",
+          "Rakip pankartı",
+          "Şehir terminali"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0003 native agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:29.525555+00:00",
+      "rationale": "Hard: Deplasman, tanınabilir ancak oyunda dolaylı çağrışım gerektiren spor kavramıdır. Hintability HIGH: kural, ekipman, mekân, sporcu deneyimi ve kültürel bağlamlar mevcut.\neasy/Konuk takım: Konuk takım, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Rakip saha: Rakip saha, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Yolculuk: Yolculuk, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Otobüs: Otobüs, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Tribün: Tribün, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Stadyum: Stadyum, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Maç: Maç, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Ev sahibi: Ev sahibi, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Forma: Forma, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Uzak şehir: Uzak şehir, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Taraftar: Taraftar, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Otel: Otel, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Soyunma odası: Soyunma odası, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Saha avantajı: Saha avantajı, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Uçuş: Uçuş, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Bilet: Bilet, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Puan: Puan, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Yol yorgunluğu: Yol yorgunluğu, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Misafir tribünü: Misafir tribünü, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Fikstür: Fikstür, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Yabancı zemin: Yabancı zemin, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Islık: Islık, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Kafile: Kafile, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Güvenlik koridoru: Güvenlik koridoru, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Rakip marşı: Rakip marşı, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Yerel saat: Yerel saat, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Alışılmadık çim: Alışılmadık çim, takımın rakip sahadaki müsabakası ve yolculuğu ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\n\nHedefli revizyon hard/Seyahat çantası: Rakip şehre giden takım kafilesinin taşıdığı kişisel eşya.\nHedefli revizyon hard/Rakip pankartı: Konuk takımın karşısındaki ev sahibi tribününün görseli.\nHedefli revizyon hard/Şehir terminali: Takımın dış saha yolculuğunda geçebileceği ulaşım noktası."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "beb0169ac57427f30ea0a5ee416f27ae753e22ee330b846d0d7510922e00d882",
+    "batch_id": "c-f7922ec83b99-hard-b0003",
+    "runtime": {
+      "word": "Averaj",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Puan",
+          "Küme düşme",
+          "Lig",
+          "Sıralama",
+          "Takım",
+          "Beraberlik",
+          "Tabela",
+          "Sezon",
+          "Şampiyonluk"
+        ],
+        "medium": [
+          "Atılan gol",
+          "Yenilen gol",
+          "Puan eşitliği",
+          "İkili rekabet",
+          "Üst sıra",
+          "Alt sıra",
+          "Son hafta",
+          "Hesap",
+          "Tablo"
+        ],
+        "hard": [
+          "Toplam skor",
+          "Gollü galibiyet",
+          "Farklı mağlubiyet",
+          "Savunma hatası",
+          "Son maç",
+          "Farkı kapatmak",
+          "Değişen sıra",
+          "Hesap makinesi",
+          "İkili sonuç"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0003 native agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:29.525555+00:00",
+      "rationale": "Hard: Averaj, tanınabilir ancak oyunda dolaylı çağrışım gerektiren spor kavramıdır. Hintability HIGH: kural, ekipman, mekân, sporcu deneyimi ve kültürel bağlamlar mevcut.\neasy/Puan: Puan, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Gol farkı: Gol farkı, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Lig: Lig, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Sıralama: Sıralama, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Takım: Takım, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Beraberlik: Beraberlik, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Tabela: Tabela, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Sezon: Sezon, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Şampiyonluk: Şampiyonluk, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Atılan gol: Atılan gol, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Yenilen gol: Yenilen gol, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Puan eşitliği: Puan eşitliği, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/İkili rekabet: İkili rekabet, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Üst sıra: Üst sıra, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Alt sıra: Alt sıra, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Son hafta: Son hafta, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Hesap: Hesap, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Tablo: Tablo, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Artı eksi: Artı eksi, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Gollü galibiyet: Gollü galibiyet, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Farklı mağlubiyet: Farklı mağlubiyet, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Lig cetveli: Lig cetveli, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Son maç: Son maç, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Kriter: Kriter, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Değişen sıra: Değişen sıra, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Hesap makinesi: Hesap makinesi, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/İkili sonuç: İkili sonuç, eşit puanda sıralamayı etkileyen skor hesabı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\n\nHedefli revizyon easy/Küme düşme: Eşit puanlı takımların ligde kalması bu hesapla belirlenebilir.\nHedefli revizyon hard/Toplam skor: Bir takımın attığı ve yediği sayıların sezon sonunda birlikte ele alınması.\nHedefli revizyon hard/Savunma hatası: Yenilen bir golün farkı bozabildiği ayrı oyun olayı.\nHedefli revizyon hard/Farkı kapatmak: Bir takımın gol farkını iyileştirerek sıralamada yükselme hedefi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "764e9604786594d9a64b3d026866502de17f186c4784a7cd20bd74ac38e545da",
+    "batch_id": "c-f7922ec83b99-hard-b0003",
+    "runtime": {
+      "word": "Pole pozisyonu",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Yarış",
+          "Cumartesi seansı",
+          "Start",
+          "Pilot",
+          "Formula 1",
+          "Pist",
+          "Direksiyon",
+          "Sıralama turu",
+          "Hız"
+        ],
+        "medium": [
+          "Tur zamanı",
+          "Garaj",
+          "Pit",
+          "Lastik",
+          "Viraj",
+          "Pit duvarı",
+          "Kronometre",
+          "Rakip pilot",
+          "Kask"
+        ],
+        "hard": [
+          "Tek tur",
+          "Lastik ısıtma",
+          "Sarı bayrak",
+          "Sektör süresi",
+          "DRS",
+          "Islak asfalt",
+          "Son deneme",
+          "Kalkış ışıkları",
+          "Temiz hava"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0003 native agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:29.525555+00:00",
+      "rationale": "Hard: Pole pozisyonu, tanınabilir ancak oyunda dolaylı çağrışım gerektiren spor kavramıdır. Hintability HIGH: kural, ekipman, mekân, sporcu deneyimi ve kültürel bağlamlar mevcut.\neasy/Yarış: Yarış, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/İlk sıra: İlk sıra, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Start: Start, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Pilot: Pilot, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Formula 1: Formula 1, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Pist: Pist, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Direksiyon: Direksiyon, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Sıralama turu: Sıralama turu, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Hız: Hız, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Tur zamanı: Tur zamanı, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Garaj: Garaj, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Pit: Pit, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Lastik: Lastik, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Viraj: Viraj, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Ön çizgi: Ön çizgi, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Kronometre: Kronometre, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Rakip pilot: Rakip pilot, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Kask: Kask, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Tek tur: Tek tur, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Hafif yakıt: Hafif yakıt, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Sarı bayrak: Sarı bayrak, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Sektör süresi: Sektör süresi, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/DRS: DRS, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Islak asfalt: Islak asfalt, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Son deneme: Son deneme, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Kalkış ışıkları: Kalkış ışıkları, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Temiz hava: Temiz hava, motor sporlarında sıralama sonucunda kazanılan ilk start yeri ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\n\nHedefli revizyon easy/Cumartesi seansı: Formula 1 sıralama turları çoğu hafta sonu cumartesi düzenlenir.\nHedefli revizyon medium/Pit duvarı: Takım stratejistleri sıralama turunda pilotun derecesini buradan izler.\nHedefli revizyon hard/Lastik ısıtma: Sıralama turundan önce lastiği çalışma sıcaklığına getirme işlemi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "64bd4b5d0958daa47c56da7d91adba9f8b2636c95697c45e7c49da90708bd79e",
+    "batch_id": "c-f7922ec83b99-hard-b0003",
+    "runtime": {
+      "word": "Altın gol",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Futbol",
+          "Uzatma",
+          "Ani bitiş",
+          "Maç",
+          "Ağlar",
+          "Eşitlik",
+          "Hakem",
+          "Sevinç",
+          "Kupa"
+        ],
+        "medium": [
+          "İlk isabet",
+          "Son düdük",
+          "Eleme",
+          "Final",
+          "Tribün",
+          "Rakip",
+          "Kural",
+          "Vuruş",
+          "Skor"
+        ],
+        "hard": [
+          "Eski uygulama",
+          "Oliver Bierhoff",
+          "David Trezeguet",
+          "İlhan Mansız",
+          "Senegal maçı",
+          "Penaltı atışları",
+          "Euro 1996",
+          "Euro 2000",
+          "2004 kural değişikliği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0003 native agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:29.525555+00:00",
+      "rationale": "Hard: Altın gol, tanınabilir ancak oyunda dolaylı çağrışım gerektiren spor kavramıdır. Hintability HIGH: kural, ekipman, mekân, sporcu deneyimi ve kültürel bağlamlar mevcut.\neasy/Futbol: Futbol, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Uzatma: Uzatma, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Ani bitiş: Ani bitiş, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Maç: Maç, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Ağlar: Ağlar, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Eşitlik: Eşitlik, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Hakem: Hakem, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Sevinç: Sevinç, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Kupa: Kupa, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/İlk isabet: İlk isabet, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Son düdük: Son düdük, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Eleme: Eleme, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Final: Final, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Tribün: Tribün, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Rakip: Rakip, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Kural: Kural, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Vuruş: Vuruş, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Skor: Skor, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Eski uygulama: Eski uygulama, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Dakika hesabı: Dakika hesabı, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Beklenmedik bitiş: Beklenmedik bitiş, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Tek fırsat: Tek fırsat, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Çeyrek final: Çeyrek final, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Hakem saati: Hakem saati, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Geri dönüşsüz an: Geri dönüşsüz an, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Soyunma odası: Soyunma odası, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Maçın kaderi: Maçın kaderi, uzatmada ilk skorla maçı bitiren eski futbol kuralı ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\n\nHedefli revizyon hard/Oliver Bierhoff: 1996 Avrupa finalinde bu kuralla maç kazandıran oyuncu.\nHedefli revizyon hard/David Trezeguet: 2000 Avrupa finalinde bu kuralla belirleyici skoru atan oyuncu.\nHedefli revizyon hard/İlhan Mansız: 2002 Dünya Kupası Türkiye-Senegal maçının bu kuralla gelen skorunu atan oyuncu.\nHedefli revizyon hard/Senegal maçı: Türkiye’nin 2002 Dünya Kupası çeyrek finalinde bu kuralla biten karşılaşması.\nHedefli revizyon hard/Euro 1996: Bierhoff’un finalde bu kuralla kazandığı turnuva.\nHedefli revizyon hard/Euro 2000: Trezeguet’nin finalde bu kuralla kazandığı turnuva.\nHedefli revizyon hard/2004 kural değişikliği: Bu uzatma kuralı 2004 yılında uygulamadan kaldırıldı.\nHedefli revizyon hard/2002 çeyrek finali: Türkiye-Senegal Dünya Kupası maçındaki altın golün turnuva aşaması ve yılı.\nHedefli revizyon hard/Penaltı atışları: Uzatma boyunca eşitlik bozulmazsa bu ayrı karar aşamasına geçilir; altın gol geldiğinde gerek kalmaz. Bu olası alternatif, Senegal maçından farklı bir çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "43cad96263114ed7ef7b9f4f70654c999d8f5cd4db21c7f7ab1014f246b686da",
+    "batch_id": "c-f7922ec83b99-hard-b0003",
+    "runtime": {
+      "word": "Olimpiyat halkaları",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Oyunlar",
+          "Beş renk",
+          "Birlik",
+          "Tören",
+          "Bayrak",
+          "Sporcu",
+          "Dünya",
+          "Madalya",
+          "Meşale"
+        ],
+        "medium": [
+          "Kıtalar",
+          "Açılış",
+          "Stadyum",
+          "Ev sahibi",
+          "Uluslararası",
+          "Sembol",
+          "Delegasyon",
+          "Flama",
+          "Tribün"
+        ],
+        "hard": [
+          "İç içe şekiller",
+          "Pierre de Coubertin",
+          "Beyaz zemin",
+          "Renk dizilimi",
+          "Tasarım",
+          "Geçit töreni",
+          "Küresel buluşma",
+          "Olimpik ant",
+          "Resmî amblem"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0003 native agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:29.525555+00:00",
+      "rationale": "Hard: Olimpiyat halkaları, tanınabilir ancak oyunda dolaylı çağrışım gerektiren spor kavramıdır. Hintability HIGH: kural, ekipman, mekân, sporcu deneyimi ve kültürel bağlamlar mevcut.\neasy/Oyunlar: Oyunlar, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Beş renk: Beş renk, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Birlik: Birlik, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Tören: Tören, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Bayrak: Bayrak, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Sporcu: Sporcu, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Dünya: Dünya, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Madalya: Madalya, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Meşale: Meşale, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Kıtalar: Kıtalar, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Açılış: Açılış, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Stadyum: Stadyum, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Ev sahibi: Ev sahibi, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Uluslararası: Uluslararası, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Sembol: Sembol, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Delegasyon: Delegasyon, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Flama: Flama, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Tribün: Tribün, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/İç içe şekiller: İç içe şekiller, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Pierre de Coubertin: Pierre de Coubertin, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Beyaz zemin: Beyaz zemin, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Renk dizilimi: Renk dizilimi, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Tasarım: Tasarım, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Geçit töreni: Geçit töreni, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Küresel buluşma: Küresel buluşma, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Olimpik ant: Olimpik ant, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Resmî amblem: Resmî amblem, olimpik amblem ve oyunların küresel töreni ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\n"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4788186cab87bcd73306e404c526fa69f489634bb07b170369f794cf5772d421",
+    "batch_id": "c-f7922ec83b99-hard-b0003",
+    "runtime": {
+      "word": "Dünya rekoru",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Gazete manşeti",
+          "Sporcu",
+          "Yarış",
+          "Zaman",
+          "Mesafe",
+          "Ölçüm",
+          "Başarı",
+          "Kutlama",
+          "Madalya"
+        ],
+        "medium": [
+          "Kronometre",
+          "Hakem",
+          "Pist",
+          "Havuz",
+          "Atletizm",
+          "Liste",
+          "Tescil",
+          "Önceki derece",
+          "Video kaydı"
+        ],
+        "hard": [
+          "Foto finiş",
+          "Rüzgâr ölçümü",
+          "Resmî onay",
+          "Guinness",
+          "Saniyenin yüzde biri",
+          "Başlangıç çizgisi",
+          "Basın toplantısı",
+          "Tarihe geçmek",
+          "Doping testi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0003 native agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:29.525555+00:00",
+      "rationale": "Hard: Dünya rekoru, tanınabilir ancak oyunda dolaylı çağrışım gerektiren spor kavramıdır. Hintability HIGH: kural, ekipman, mekân, sporcu deneyimi ve kültürel bağlamlar mevcut.\neasy/En iyi derece: En iyi derece, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Sporcu: Sporcu, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Yarış: Yarış, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Zaman: Zaman, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Mesafe: Mesafe, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Ölçüm: Ölçüm, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Başarı: Başarı, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Kutlama: Kutlama, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Madalya: Madalya, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Kronometre: Kronometre, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Hakem: Hakem, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Pist: Pist, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Havuz: Havuz, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Atletizm: Atletizm, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Liste: Liste, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Tescil: Tescil, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Önceki derece: Önceki derece, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Yeni zirve: Yeni zirve, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Foto finiş: Foto finiş, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Rüzgâr ölçümü: Rüzgâr ölçümü, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Resmî onay: Resmî onay, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Guinness: Guinness, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Saniyenin yüzde biri: Saniyenin yüzde biri, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Başlangıç çizgisi: Başlangıç çizgisi, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Basın toplantısı: Basın toplantısı, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Tarihe geçmek: Tarihe geçmek, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Geçerlilik koşulu: Geçerlilik koşulu, uluslararası olarak tescillenen en üstün sportif derece ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\n\nHedefli revizyon easy/Gazete manşeti: Eşi görülmemiş sportif sonuç geniş haber değeri taşır.\nHedefli revizyon medium/Video kaydı: Üstün derecenin resmî incelemesinde görüntü kanıtı kullanılabilir.\nHedefli revizyon hard/Doping testi: Bazı rekorların resmen kabulü için sporcunun geçtiği denetim."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "19b5df77ed6106072f6a2c493bddd69a5687fe87d74be91edc27c197ca85726a",
+    "batch_id": "c-f7922ec83b99-hard-b0003",
+    "runtime": {
+      "word": "Kırmızı bayrak",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Yarış durması",
+          "Formula 1",
+          "Pist",
+          "Güvenlik",
+          "Pilot",
+          "Kaza",
+          "Hakem",
+          "Tribün",
+          "Araç"
+        ],
+        "medium": [
+          "Seans",
+          "Telsiz",
+          "Görevliler",
+          "Bariyer",
+          "Yağmur",
+          "Start",
+          "Garaj",
+          "Bekleme",
+          "Temizlik"
+        ],
+        "hard": [
+          "Yarış kontrolü",
+          "Pistte yağ birikintisi",
+          "Pit yolunda durma",
+          "Kaldırılan enkaz",
+          "Ambulans girişi",
+          "Pist marşali",
+          "Görüş mesafesi",
+          "Sıralama turu",
+          "Yeniden başlatma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0003 native agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:26:29.525555+00:00",
+      "rationale": "Hard: Kırmızı bayrak, tanınabilir ancak oyunda dolaylı çağrışım gerektiren spor kavramıdır. Hintability HIGH: kural, ekipman, mekân, sporcu deneyimi ve kültürel bağlamlar mevcut.\neasy/Yarış durması: Yarış durması, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Formula 1: Formula 1, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Pist: Pist, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Güvenlik: Güvenlik, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Pilot: Pilot, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Kaza: Kaza, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Hakem: Hakem, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Tribün: Tribün, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\neasy/Araç: Araç, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Seans: Seans, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Telsiz: Telsiz, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Görevliler: Görevliler, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Bariyer: Bariyer, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Yağmur: Yağmur, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Start: Start, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Garaj: Garaj, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Bekleme: Bekleme, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nmedium/Temizlik: Temizlik, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Yarış kontrolü: Yarış kontrolü, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Parçalı asfalt: Parçalı asfalt, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Seans askısı: Seans askısı, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Kaldırılan enkaz: Kaldırılan enkaz, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Güvenlik aracı: Güvenlik aracı, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Pist marşali: Pist marşali, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Görüş mesafesi: Görüş mesafesi, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Sıralama turu: Sıralama turu, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\nhard/Yeniden başlatma: Yeniden başlatma, motor sporlarında güvenlik nedeniyle seansın durdurulması ile ilişkili bir nesne, olay, yer, kural veya deneyimdir.\n\nHedefli revizyon hard/Pistte yağ birikintisi: Yağ sızıntısı sürüş güvenliğini bozup yarışı durdurabilir.\nHedefli revizyon hard/Pit yolunda durma: Yarışın askıya alınmasıyla araçlar pit yoluna yönlendirilir.\nHedefli revizyon hard/Ambulans girişi: Ağır kazada sağlık ekibinin piste erişmesi için seans durdurulabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

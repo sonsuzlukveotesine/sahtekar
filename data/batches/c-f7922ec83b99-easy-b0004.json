@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "c466ef9b9a155f93007686fbde989f1c5e06a7621af0f03c8ce242e5b46c4824",
+    "batch_id": "c-f7922ec83b99-easy-b0004",
+    "runtime": {
+      "word": "Top",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yuvarlak",
+          "Ayak",
+          "El",
+          "Vuruş",
+          "Sekmek",
+          "Oyun",
+          "File",
+          "Pota",
+          "Kale"
+        ],
+        "medium": [
+          "Dikiş",
+          "Deri",
+          "Hava",
+          "Basınç",
+          "Pompa",
+          "Hakem",
+          "Çizgi",
+          "Şut",
+          "Pas"
+        ],
+        "hard": [
+          "Yüzey dokusu",
+          "Falso",
+          "Ribaund",
+          "Paneller",
+          "Çevre ölçüsü",
+          "Ağırlık",
+          "Kauçuk",
+          "Temas noktası",
+          "İlk dokunuş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0004 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:38:52.356096+00:00",
+      "rationale": "Kelime zorluğu easy: Hemen her oyuncunun tanıdığı temel spor nesnesi. Hintability HIGH: kişi, yer, ekipman, eylem, sonuç ve deneyim alanlarıyla 27 kısa ilişki kurulabilir. İpucu ilişkileri:\neasy/Yuvarlak: Top bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Ayak: Top bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/El: Top bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Vuruş: Top bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Sekmek: Top bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Oyun: Top bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/File: Top bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Pota: Top bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Kale: Top bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\nmedium/Dikiş: Top bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Deri: Top bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Hava: Top bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Basınç: Top bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Pompa: Top bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Hakem: Top bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Çizgi: Top bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Şut: Top bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Pas: Top bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nhard/Yüzey dokusu: Top bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Falso: Top bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Yedek malzeme: Top bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Paneller: Top bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Çevre ölçüsü: Top bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Ağırlık: Top bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Kauçuk: Top bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Temas noktası: Top bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Kontrol: Top bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nHedefli revizyon hard/Top toplayıcı: Oyun dışına çıkan topları geri getirmekle görevli kişi.\nHedefli revizyon hard/İlk dokunuş: Sporcunun gelen topa ilk temasında yön ve hız kazandırması.\nHedefli revizyon hard/Ribaund: Basketbolda kaçan şut sonrası nesnenin yeniden kazanıldığı oyun anı; cevabı doğrudan içermez."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "676c37607875402cc83eb23d7a23a8852e48a114a7386f1184ac0238fbe5c096",
+    "batch_id": "c-f7922ec83b99-easy-b0004",
+    "runtime": {
+      "word": "Antrenör",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Takım",
+          "Oyuncu",
+          "Taktik",
+          "Talimat",
+          "Maç",
+          "Kenar",
+          "Eğitim",
+          "Spor",
+          "Çalışma"
+        ],
+        "medium": [
+          "Tahta",
+          "Mola",
+          "Kadro",
+          "Değişiklik",
+          "Isınma",
+          "Program",
+          "Kondisyon",
+          "Diziliş",
+          "Yardımcı"
+        ],
+        "hard": [
+          "Video analiz",
+          "Rakip okuma",
+          "Sezon planı",
+          "Maç önü konuşması",
+          "Sakatlık yönetimi",
+          "Gözlem notu",
+          "Çizim kalemi",
+          "Teknik alan",
+          "Baskı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0004 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:38:52.356364+00:00",
+      "rationale": "Kelime zorluğu easy: Oyuncuları çalıştıran ve yönlendiren yaygın spor rolü. Hintability HIGH: kişi, yer, ekipman, eylem, sonuç ve deneyim alanlarıyla 27 kısa ilişki kurulabilir. İpucu ilişkileri:\neasy/Takım: Antrenör bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Oyuncu: Antrenör bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Taktik: Antrenör bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Talimat: Antrenör bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Maç: Antrenör bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Kenar: Antrenör bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Eğitim: Antrenör bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Spor: Antrenör bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Çalışma: Antrenör bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\nmedium/Tahta: Antrenör bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Mola: Antrenör bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Kadro: Antrenör bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Değişiklik: Antrenör bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Isınma: Antrenör bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Program: Antrenör bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Kondisyon: Antrenör bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Diziliş: Antrenör bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Yardımcı: Antrenör bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nhard/Video analiz: Antrenör bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Rakip okuma: Antrenör bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Sezon planı: Antrenör bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Maç önü konuşması: Antrenör bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Sakatlık yönetimi: Antrenör bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Gözlem notu: Antrenör bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Çizim kalemi: Antrenör bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Tribün tepkisi: Antrenör bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Baskı: Antrenör bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nHedefli revizyon hard/Teknik alan: Maç sırasında antrenörün talimat verdiği ayrılmış kenar bölge."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8f18d1c6b8c0a8f579390e8ca2b92f6027fdbf0540372438f0247db0b7512ce2",
+    "batch_id": "c-f7922ec83b99-easy-b0004",
+    "runtime": {
+      "word": "Maç",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Takım",
+          "Rakip",
+          "Skor",
+          "Hakem",
+          "Saha",
+          "Taraftar",
+          "Süre",
+          "Başlangıç",
+          "Bitiş"
+        ],
+        "medium": [
+          "Devre",
+          "Fikstür",
+          "Uzatma",
+          "Mola",
+          "Bilet",
+          "Forma",
+          "Yedek",
+          "Anons",
+          "Puan"
+        ],
+        "hard": [
+          "İstatistik",
+          "Basın toplantısı",
+          "İlk düdük",
+          "Son düdük",
+          "Yayın hakkı",
+          "Sakatlık süresi",
+          "Soyunma odası",
+          "Kronometre",
+          "Hakem raporu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0004 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:38:52.356424+00:00",
+      "rationale": "Kelime zorluğu easy: İki tarafın spor karşılaşması, gündelik dilde çok yaygın. Hintability HIGH: kişi, yer, ekipman, eylem, sonuç ve deneyim alanlarıyla 27 kısa ilişki kurulabilir. İpucu ilişkileri:\neasy/Takım: Maç bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Rakip: Maç bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Skor: Maç bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Hakem: Maç bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Saha: Maç bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Taraftar: Maç bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Süre: Maç bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Başlangıç: Maç bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Bitiş: Maç bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\nmedium/Devre: Maç bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Fikstür: Maç bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Uzatma: Maç bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Mola: Maç bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Bilet: Maç bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Forma: Maç bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Yedek: Maç bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Anons: Maç bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Puan: Maç bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nhard/İstatistik: Maç bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Basın toplantısı: Maç bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/İlk düdük: Maç bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Son düdük: Maç bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Yayın hakkı: Maç bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Sakatlık süresi: Maç bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Soyunma odası: Maç bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Kronometre: Maç bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Hakem raporu: Maç bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b49678dbb1be6d0bf4fb6f6addac7f49324ead57fd642f9a348ae170f498726a",
+    "batch_id": "c-f7922ec83b99-easy-b0004",
+    "runtime": {
+      "word": "Saha",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Çim",
+          "Çizgi",
+          "Oyuncu",
+          "Kale",
+          "Hakem",
+          "Top",
+          "Koşmak",
+          "Maç",
+          "Tribün"
+        ],
+        "medium": [
+          "Orta yuvarlak",
+          "Kenar çizgisi",
+          "Zemin",
+          "Islaklık",
+          "Antrenman",
+          "Aydınlatma",
+          "Ölçü şeridi",
+          "File",
+          "Yağmur"
+        ],
+        "hard": [
+          "Drenaj",
+          "Sulama",
+          "Rulo çim",
+          "Beyaz boya",
+          "Ayak izi",
+          "Ev sahibi avantajı",
+          "Zemin sertliği",
+          "Köşe bayrağı",
+          "Bakım ekibi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0004 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:38:52.356481+00:00",
+      "rationale": "Kelime zorluğu easy: Sporun oynandığı, herkesin tanıdığı fiziksel alan. Hintability HIGH: kişi, yer, ekipman, eylem, sonuç ve deneyim alanlarıyla 27 kısa ilişki kurulabilir. İpucu ilişkileri:\neasy/Çim: Saha bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Çizgi: Saha bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Oyuncu: Saha bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Kale: Saha bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Hakem: Saha bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Top: Saha bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Koşmak: Saha bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Maç: Saha bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Tribün: Saha bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\nmedium/Orta yuvarlak: Saha bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Kenar çizgisi: Saha bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Zemin: Saha bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Islaklık: Saha bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Antrenman: Saha bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Aydınlatma: Saha bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Sınır: Saha bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/File: Saha bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Yağmur: Saha bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nhard/Drenaj: Saha bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Sulama: Saha bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Rulo çim: Saha bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Beyaz boya: Saha bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Ayak izi: Saha bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Ev sahibi avantajı: Saha bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Zemin sertliği: Saha bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Köşe bayrağı: Saha bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Bakım ekibi: Saha bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nHedefli revizyon medium/Ölçü şeridi: Sahanın boyut ve işaretlerini hazırlarken kullanılan ölçüm aracı."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2f198287c16ca91ab22deeefb1b1d18ad19b66ca4b75373cb159fe677cd92cbe",
+    "batch_id": "c-f7922ec83b99-easy-b0004",
+    "runtime": {
+      "word": "Yarış",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Start",
+          "Bitiş",
+          "Sporcu",
+          "Hız",
+          "Kronometre",
+          "Rakip",
+          "Parkur",
+          "Ödül",
+          "Kazanan"
+        ],
+        "medium": [
+          "Kulvar",
+          "Sıralama",
+          "Bayrak",
+          "Mesafe",
+          "Nefes",
+          "Engel",
+          "Tur",
+          "Seyirci",
+          "Hakem"
+        ],
+        "hard": [
+          "Foto finiş",
+          "İkinci sıra",
+          "Zamanlama",
+          "İvme",
+          "Göğüs numarası",
+          "Son viraj",
+          "Kural ihlali",
+          "Start tabancası",
+          "Arayı kapatmak"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0004 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:38:52.356539+00:00",
+      "rationale": "Kelime zorluğu easy: Hedefe veya dereceye ulaşmak için yapılan yaygın spor rekabeti. Hintability HIGH: kişi, yer, ekipman, eylem, sonuç ve deneyim alanlarıyla 27 kısa ilişki kurulabilir. İpucu ilişkileri:\neasy/Start: Yarış bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Bitiş: Yarış bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Sporcu: Yarış bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Hız: Yarış bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Kronometre: Yarış bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Rakip: Yarış bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Parkur: Yarış bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Ödül: Yarış bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Kazanan: Yarış bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\nmedium/Kulvar: Yarış bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Sıralama: Yarış bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Bayrak: Yarış bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Mesafe: Yarış bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Nefes: Yarış bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Engel: Yarış bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Tur: Yarış bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Seyirci: Yarış bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Hakem: Yarış bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nhard/Foto finiş: Yarış bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/İkinci sıra: Yarış bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Zamanlama: Yarış bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/İvme: Yarış bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Göğüs numarası: Yarış bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Son viraj: Yarış bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Kural ihlali: Yarış bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Start tabancası: Yarış bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Arayı kapatmak: Yarış bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e77c1b855df7ae55e095cf9983ca09f9a6c6a9f2c67d407035938f0444931bc9",
+    "batch_id": "c-f7922ec83b99-easy-b0004",
+    "runtime": {
+      "word": "Şampiyon",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Tebrik",
+          "Kupa",
+          "Başarı",
+          "Madalya",
+          "Sevinç",
+          "Takım",
+          "Final",
+          "Zafer",
+          "Tören"
+        ],
+        "medium": [
+          "Unvan",
+          "Sezon",
+          "Puan",
+          "Rakip",
+          "Taraftar",
+          "Rekor",
+          "Kürsü",
+          "Basın",
+          "Kutlama"
+        ],
+        "hard": [
+          "Kupaya isim kazıma",
+          "Şeref turu",
+          "Çocukluk hayali",
+          "Bayrak sallama",
+          "Gazete manşeti",
+          "Yeni sezon baskısı",
+          "Örnek alınmak",
+          "Kulüp müzesi",
+          "Final düdüğü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0004 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:38:52.356599+00:00",
+      "rationale": "Kelime zorluğu easy: Bir turnuvayı veya ligi kazanan, çok tanınır spor kavramı. Hintability HIGH: kişi, yer, ekipman, eylem, sonuç ve deneyim alanlarıyla 27 kısa ilişki kurulabilir. İpucu ilişkileri:\neasy/Birinci: Şampiyon bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Kupa: Şampiyon bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Başarı: Şampiyon bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Madalya: Şampiyon bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Sevinç: Şampiyon bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Takım: Şampiyon bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Final: Şampiyon bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Zafer: Şampiyon bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Tören: Şampiyon bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\nmedium/Unvan: Şampiyon bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Sezon: Şampiyon bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Puan: Şampiyon bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Rakip: Şampiyon bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Taraftar: Şampiyon bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Rekor: Şampiyon bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Kürsü: Şampiyon bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Basın: Şampiyon bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Kutlama: Şampiyon bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nhard/Kupaya isim kazıma: Şampiyon bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Şeref turu: Şampiyon bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Çocukluk hayali: Şampiyon bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Bayrak sallama: Şampiyon bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Gazete manşeti: Şampiyon bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Yeni sezon baskısı: Şampiyon bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Örnek alınmak: Şampiyon bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Kulüp müzesi: Şampiyon bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Final düdüğü: Şampiyon bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nHedefli revizyon easy/Tebrik: Şampiyonluğu kazanan kişiye ya da takıma yöneltilen kutlama sözü."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "552557c88caf01a3635ee3319a61f7eafcff133f5e5755bda3c676edecf7f556",
+    "batch_id": "c-f7922ec83b99-easy-b0004",
+    "runtime": {
+      "word": "Kaptan",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kol bandı",
+          "Takım",
+          "Lider",
+          "Oyuncu",
+          "Saha",
+          "Hakem",
+          "Seçim",
+          "Talimat",
+          "Örnek"
+        ],
+        "medium": [
+          "Soyunma odası",
+          "Para atışı",
+          "Taktik",
+          "Kupa kaldırmak",
+          "Sorumluluk",
+          "Üniforma",
+          "Deneyim",
+          "Konuşma",
+          "Yedek"
+        ],
+        "hard": [
+          "Düdük öncesi toplantı",
+          "Saha içi itiraz",
+          "Kutlama konuşması",
+          "Kupa teslimi",
+          "Antrenör bağlantısı",
+          "Basın açıklaması",
+          "Tartışmayı yatıştırma",
+          "Kriz anı",
+          "Diziliş değişimi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0004 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:38:52.356659+00:00",
+      "rationale": "Kelime zorluğu easy: Takımın sahadaki temsilcisi, kolay tanınan spor rolü. Hintability HIGH: kişi, yer, ekipman, eylem, sonuç ve deneyim alanlarıyla 27 kısa ilişki kurulabilir. İpucu ilişkileri:\neasy/Kol bandı: Kaptan bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Takım: Kaptan bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Lider: Kaptan bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Oyuncu: Kaptan bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Saha: Kaptan bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Hakem: Kaptan bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Seçim: Kaptan bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Talimat: Kaptan bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Örnek: Kaptan bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\nmedium/Soyunma odası: Kaptan bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Para atışı: Kaptan bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Taktik: Kaptan bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Kupa kaldırmak: Kaptan bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Sorumluluk: Kaptan bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Üniforma: Kaptan bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Deneyim: Kaptan bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Konuşma: Kaptan bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Yedek: Kaptan bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nhard/Düdük öncesi toplantı: Kaptan bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Saha içi itiraz: Kaptan bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Kutlama konuşması: Kaptan bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Kupa teslimi: Kaptan bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Antrenör bağlantısı: Kaptan bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Basın açıklaması: Kaptan bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Forma numarası: Kaptan bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Kriz anı: Kaptan bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Diziliş değişimi: Kaptan bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nHedefli revizyon hard/Tartışmayı yatıştırma: Saha içindeki gerilimde kaptanın takım adına arabuluculuk yapması."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e503963f2629546c32a637e067c29842d9fa7221dbe691b22f9b424c039d1d30",
+    "batch_id": "c-f7922ec83b99-easy-b0004",
+    "runtime": {
+      "word": "Takım",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Oyuncu",
+          "Forma",
+          "Maç",
+          "Kazanmak",
+          "Birlik",
+          "Rakip",
+          "Antrenman",
+          "Saha",
+          "Kaptan"
+        ],
+        "medium": [
+          "Kadro",
+          "Yedek",
+          "Teknik direktör",
+          "Renk",
+          "Puan",
+          "Taraftar",
+          "Deplasman",
+          "Sıralama",
+          "Transfer"
+        ],
+        "hard": [
+          "Soyunma odası",
+          "Otobüs yolculuğu",
+          "Ortak hedef",
+          "Sezon planı",
+          "Kulüp bütçesi",
+          "Taktik tahtası",
+          "Lig lisansı",
+          "Genç altyapı",
+          "Grup fotoğrafı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0004 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:38:52.356714+00:00",
+      "rationale": "Kelime zorluğu easy: Birlikte yarışan oyuncular topluluğu, günlük spor kelimesi. Hintability HIGH: kişi, yer, ekipman, eylem, sonuç ve deneyim alanlarıyla 27 kısa ilişki kurulabilir. İpucu ilişkileri:\neasy/Oyuncu: Takım bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Forma: Takım bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Maç: Takım bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Kazanmak: Takım bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Birlik: Takım bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Rakip: Takım bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Antrenman: Takım bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Saha: Takım bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Kaptan: Takım bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\nmedium/Kadro: Takım bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Yedek: Takım bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Teknik direktör: Takım bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Renk: Takım bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Puan: Takım bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Taraftar: Takım bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Deplasman: Takım bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Sıralama: Takım bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Transfer: Takım bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nhard/Soyunma odası: Takım bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Uyum: Takım bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Ortak hedef: Takım bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Sezon planı: Takım bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Kulüp bütçesi: Takım bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Taktik tahtası: Takım bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Lig lisansı: Takım bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Genç altyapı: Takım bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Grup fotoğrafı: Takım bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nHedefli revizyon hard/Otobüs yolculuğu: Takımın birlikte maç yerine ulaşma deneyimi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7fc21988699c14f91b64163af3734f2d0a4b259a661a53210055fcf0aec61bff",
+    "batch_id": "c-f7922ec83b99-easy-b0004",
+    "runtime": {
+      "word": "Sporcu",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Antrenman",
+          "Ter",
+          "Forma",
+          "Yarış",
+          "Güç",
+          "Hız",
+          "Disiplin",
+          "Madalya",
+          "Beslenme"
+        ],
+        "medium": [
+          "Kondisyon",
+          "Isınma",
+          "Kayıt",
+          "Lisans",
+          "Hakem",
+          "Kulüp",
+          "Rekor",
+          "Sakatlık",
+          "Dinlenme"
+        ],
+        "hard": [
+          "Nabız",
+          "Performans grafiği",
+          "Toparlanma",
+          "Uyku düzeni",
+          "Psikolojik hazırlık",
+          "Sezon hedefi",
+          "Doping testi",
+          "Milli forma",
+          "İyileşme süreci"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0004 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:38:52.356769+00:00",
+      "rationale": "Kelime zorluğu easy: Spor yapan veya müsabakaya katılan herkesçe bilinen kişi. Hintability HIGH: kişi, yer, ekipman, eylem, sonuç ve deneyim alanlarıyla 27 kısa ilişki kurulabilir. İpucu ilişkileri:\neasy/Antrenman: Sporcu bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Ter: Sporcu bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Forma: Sporcu bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Yarış: Sporcu bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Güç: Sporcu bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Hız: Sporcu bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Disiplin: Sporcu bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Madalya: Sporcu bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Beslenme: Sporcu bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\nmedium/Kondisyon: Sporcu bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Isınma: Sporcu bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Kayıt: Sporcu bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Lisans: Sporcu bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Hakem: Sporcu bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Kulüp: Sporcu bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Rekor: Sporcu bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Sakatlık: Sporcu bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Dinlenme: Sporcu bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nhard/Nabız: Sporcu bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Performans grafiği: Sporcu bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Toparlanma: Sporcu bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Uyku düzeni: Sporcu bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Psikolojik hazırlık: Sporcu bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Sezon hedefi: Sporcu bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Özgeçmiş: Sporcu bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Milli forma: Sporcu bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/İyileşme süreci: Sporcu bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nHedefli revizyon hard/Doping testi: Yarışmacı sporcunun tabi olabildiği özel denetim."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7d96e61a06a2148bc6716d10aafc6502f31c2a1f0ab7ae3f10a2f551feffdfbd",
+    "batch_id": "c-f7922ec83b99-easy-b0004",
+    "runtime": {
+      "word": "Isınma",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Koşu",
+          "Kas",
+          "Hareket",
+          "Sporcu",
+          "Esneme",
+          "Ter",
+          "Hazırlık",
+          "Nefes",
+          "Başlangıç"
+        ],
+        "medium": [
+          "Eklem",
+          "Tempo",
+          "Antrenman",
+          "Vücut ısısı",
+          "Dolaşım",
+          "Sakatlık önleme",
+          "Hafif ağırlık",
+          "Nabız",
+          "Set öncesi"
+        ],
+        "hard": [
+          "Dinamik germe",
+          "Kas aktivasyonu",
+          "Sinir sistemi",
+          "Bilek çevirme",
+          "Rutin",
+          "Hareket açıklığı",
+          "Lastik bant",
+          "Kısa depar",
+          "Soğuk hava"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0004 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T07:38:52.356830+00:00",
+      "rationale": "Kelime zorluğu easy: Fiziksel çalışmadan önce yapılan, herkesçe tanınan hazırlık. Hintability HIGH: kişi, yer, ekipman, eylem, sonuç ve deneyim alanlarıyla 27 kısa ilişki kurulabilir. İpucu ilişkileri:\neasy/Koşu: Isınma bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Kas: Isınma bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Hareket: Isınma bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Sporcu: Isınma bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Esneme: Isınma bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Ter: Isınma bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Hazırlık: Isınma bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Nefes: Isınma bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\neasy/Başlangıç: Isınma bağlamında doğrudan spor ortamı, eylemi veya sonucu ilişkisi kurar.\nmedium/Eklem: Isınma bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Tempo: Isınma bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Antrenman: Isınma bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Vücut ısısı: Isınma bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Dolaşım: Isınma bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Sakatlık önleme: Isınma bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Hafif ağırlık: Isınma bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Nabız: Isınma bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nmedium/Set öncesi: Isınma bağlamında anlaşılır ekipman, kural veya süreç ilişkisi kurar.\nhard/Dinamik germe: Isınma bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Kas aktivasyonu: Isınma bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Sinir sistemi: Isınma bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Performans başlangıcı: Isınma bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Rutin: Isınma bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Hareket açıklığı: Isınma bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Lastik bant: Isınma bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Kısa depar: Isınma bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nhard/Soğuk hava: Isınma bağlamında dolaylı fakat açıklanabilir deneyim veya teknik ayrıntı ilişkisi kurar.\nHedefli revizyon hard/Bilek çevirme: Egzersiz öncesinde eklemi harekete geçiren somut hazırlık hareketi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]
