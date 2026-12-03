@@ -1,0 +1,1767 @@
+{
+  "batch_id": "c-f7922ec83b99-easy-b0002",
+  "checkpoint_sha256": "1db0ca79a80fcac291a25f8ad6fb2a26cf9743b95a37f5774e84feb971098e31",
+  "reviewer": "native-independent-quality-agent-sport-easy-b0002-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel batch checkpointindeki 10 kelime ve 270 ipucunun bağımsız tam semantik yeniden incelemesi; 13 yenisi ayrı değerlendirildi."
+  },
+  "hesitations": [
+    "Bowling/İki atış hakkı normal karelerde geçerli, son karede ek atış istisnası vardır; ipucu yeterince anlamlıdır.",
+    "Aerobik/Yere basış koreografideki adım tekniğiyle ilişkilidir; dolaylı hard ipucu olarak kabul edildi."
+  ],
+  "records": [
+    {
+      "record_id": "a93982a0b2d9de61b73b2fd611798cbdf44658e7188db13fb37a128b5bd7f8d9",
+      "record_sha256": "0b9198c18a502abf542dc04e55223f0d14aabcd059aa380c3e607d276c5f9afe",
+      "decision": "PASS",
+      "word": "Buz pateni",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Güncel checkpoint üzerinde yeniden incelendi: Buz pateni Spor kategorisine uygundur, günlük kullanımda tanınır ve easy kelime zorluğu makuldür; farklı ilişki türleriyle 27 ipucu üretilebilir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Donmuş göl",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Donmuş göl, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kaymak",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Kaymak, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pist",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Pist, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kış",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Kış, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Denge, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Soğuk",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Soğuk, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayak",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Ayak, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eldiven",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Eldiven, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dönmek",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Dönmek, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Metal bıçak",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Metal bıçak, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ayak bileği",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Ayak bileği, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kiralama",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Kiralama, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Müzik",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Müzik, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Düşmek",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Düşmek, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilet",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Bilet, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kenar",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Kenar, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Parlak yüzey",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Parlak yüzey, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Halka açık seans",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Halka açık seans, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bıçak bileme",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Bıçak bileme, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çapraz adım",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Çapraz adım, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geriye kayış",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Geriye kayış, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zemin bakımı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Zemin bakımı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kenar değişimi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Kenar değişimi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dönüş açısı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Dönüş açısı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yüzey çizgisi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Yüzey çizgisi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sıçrama inişi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Sıçrama inişi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Başlangıç çizgisi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Buz pateni bağlamında Başlangıç çizgisi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        }
+      ]
+    },
+    {
+      "record_id": "6be32ca3e00b2fc95f2cdf6259ef0dcf438a070a1450e649aa7f0a93f85f90cc",
+      "record_sha256": "6605f8816075e677f6a67a4783887cdec279281d3ff909aac8564f10f22989e4",
+      "decision": "PASS",
+      "word": "Karate",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Güncel checkpoint üzerinde yeniden incelendi: Karate Spor kategorisine uygundur, günlük kullanımda tanınır ve easy kelime zorluğu makuldür; farklı ilişki türleriyle 27 ipucu üretilebilir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Tekme",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Tekme, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yumruk",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Yumruk, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kuşak",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Kuşak, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dövüş",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Dövüş, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Rakip, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Salon",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Salon, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Sporcu, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Beyaz giysi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Beyaz giysi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Minder",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Minder, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Duruş",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Duruş, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Blok",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Blok, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Selam",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Selam, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Hakem, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kata",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Kata, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Temas",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Temas, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dojo",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate antrenmanının yapıldığı Japonca kökenli eğitim mekânıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Hız, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kontrol",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Kontrol, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kumite",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Kumite, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Puan bölgesi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Puan bölgesi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zamanlama",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Zamanlama, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mesafe ayarı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Mesafe ayarı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rakip okuma",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Rakip okuma, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kalça dönüşü",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Kalça dönüşü, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Koruyucu eldiven",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Koruyucu eldiven, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uyarı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Uyarı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Teknik tekrar",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Karate bağlamında Teknik tekrar, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        }
+      ]
+    },
+    {
+      "record_id": "626e2ac730676edf64dd2137811733507147d252c36d5dd19da2de5c7b9ff29f",
+      "record_sha256": "1018175bdd6ba6009634c38ebd8cb9feea085583baa471217d5da0c14df908b7",
+      "decision": "PASS",
+      "word": "Dalış",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Güncel checkpoint üzerinde yeniden incelendi: Dalış Spor kategorisine uygundur, günlük kullanımda tanınır ve easy kelime zorluğu makuldür; farklı ilişki türleriyle 27 ipucu üretilebilir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Deniz",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Deniz, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Su, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maske",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Maske, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Palet",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Palet, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tüp",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Tüp, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yüzmek",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Yüzmek, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Derinlik",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Derinlik, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Balık",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Balık, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Nefes",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Nefes, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Basınç",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Basınç, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Regülatör",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Regülatör, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Neopren",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış giysisinde kullanılan ısı yalıtımlı malzemedir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mercan",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Mercan, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tekne",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Tekne, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eşlikçi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Eşlikçi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Su altı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Su altı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulak eşitleme",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Kulak eşitleme, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "El işareti",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında El işareti, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dekompresyon",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Dekompresyon, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ağırlık kemeri",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Ağırlık kemeri, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rezerv hava",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Rezerv hava, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dip zamanı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Dip zamanı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Görüş mesafesi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Görüş mesafesi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Akıntı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Akıntı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yüzeye çıkış",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Yüzeye çıkış, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Derinlikölçer",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış boyunca su altı derinliğini gösteren araçtır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Emniyet durağı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Dalış bağlamında Emniyet durağı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        }
+      ]
+    },
+    {
+      "record_id": "63e3f740ab7188e144d44efc4593faf16b05cb8381b4c885b83de1d93a7e5555",
+      "record_sha256": "e05412d8b3b22396930d9e14eca659729c6532efd80d0a7d00e1dd61f7b7855d",
+      "decision": "PASS",
+      "word": "Bowling",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Güncel checkpoint üzerinde yeniden incelendi: Bowling Spor kategorisine uygundur, günlük kullanımda tanınır ve easy kelime zorluğu makuldür; farklı ilişki türleriyle 27 ipucu üretilebilir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Top, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Lobut",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Lobut, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Atış",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Atış, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Salon",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Salon, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Devrilmek",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Devrilmek, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıra",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Sıra, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Puan",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Puan, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayakkabı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Ayakkabı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İsabet",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Atılan topun lobutları vurmasıyla kurulan doğrudan sonuçtur."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulvar",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Kulvar, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Top ağırlığı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Top ağırlığı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çocuk bariyeri",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Çocuk bariyeri, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çizgi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Çizgi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İki atış hakkı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Çoğu karede lobutları düşürmek için iki atış yapılabilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "El deliği",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında El deliği, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Skor ekranı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Skor ekranı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Falso",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Falso, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hedef üçgeni",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Hedef üçgeni, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Strike",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Strike, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Spare",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Spare, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gutter",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Gutter, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yaklaşma adımı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Yaklaşma adımı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bilek açısı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Bilek açısı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pin dizici",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Pin dizici, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Top iadesi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Top iadesi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulvar yağı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Kulvar yağı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son kare",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Bowling bağlamında Son kare, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        }
+      ]
+    },
+    {
+      "record_id": "6cf86c98fc0f7f1d50ae43c44ec6d009d616d850e0ff6de92d086aae84343b2f",
+      "record_sha256": "1363e08a75987aa76b2146f5681e94bc7f78983b434077e7492fd49cd74d7bfd",
+      "decision": "PASS",
+      "word": "Satranç",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Güncel checkpoint üzerinde yeniden incelendi: Satranç Spor kategorisine uygundur, günlük kullanımda tanınır ve easy kelime zorluğu makuldür; farklı ilişki türleriyle 27 ipucu üretilebilir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Tahta",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Tahta, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taş",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Taş, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şah",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Şah, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Vezir",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Vezir, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hamle",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Hamle, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Rakip, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Siyah",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Siyah, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Beyaz",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Beyaz, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kare",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Kare, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Piyon",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Piyon, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kale",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Kale, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "At",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında At, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fil",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Fil, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Süre",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Süre, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Açılış",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Açılış, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Savunma",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Savunma, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rok",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Rok, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Turnuva",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Turnuva, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mat tehdidi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Mat tehdidi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çatal",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Çatal, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Açmaz",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Açmaz, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geçer piyon",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Geçer piyon, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Merkez kontrolü",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Merkez kontrolü, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zugzwang",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Zugzwang, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Feda",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Feda, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Berabere",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Berabere, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Notasyon",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Satranç bağlamında Notasyon, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        }
+      ]
+    },
+    {
+      "record_id": "cc43688771e797021371203f4d99a62338d69c545b0bedaebeb1aa129b9d9a55",
+      "record_sha256": "d237d536c4a1c35dd1252d7b0f79ff310e470c8de66f79bf14817d36058403ea",
+      "decision": "PASS",
+      "word": "Hokey",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Güncel checkpoint üzerinde yeniden incelendi: Hokey Spor kategorisine uygundur, günlük kullanımda tanınır ve easy kelime zorluğu makuldür; farklı ilişki türleriyle 27 ipucu üretilebilir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Sopa",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Sopa, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Disk",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Disk, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gol",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Gol, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kaleci",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Kaleci, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Takım, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Rakip, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kale",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Kale, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pist",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Pist, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kask",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Kask, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Buz",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Buz, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yedek kulübesi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Yedek kulübesi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Omuzluk",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Omuzluk, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pas",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Pas, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Hakem, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mola",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Mola, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Faul",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Faul, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaymak",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Kaymak, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Savunma",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Savunma, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Power play",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Power play, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ofsayt çizgisi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Ofsayt çizgisi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Penaltı kutusu",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Ceza alan oyuncunun maç sırasında beklediği bölüm."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yüzleşme noktası",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Yüzleşme noktası, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kaleci maskesi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Kaleci maskesi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tahta kenarı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Tahta kenarı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şut açısı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Şut açısı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Puck sekmesi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Puck sekmesi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Üç devre",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hokey bağlamında Üç devre, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        }
+      ]
+    },
+    {
+      "record_id": "550bb4202a633cca2886e28503e2b80a65143b839d9656de2f8e6ce3fa20f97e",
+      "record_sha256": "1d67a0f0e2d80cfea0e3bad628a982570eccaaab6d116b3787508734578ea316",
+      "decision": "PASS",
+      "word": "Kaleci",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Güncel checkpoint üzerinde yeniden incelendi: Kaleci Spor kategorisine uygundur, günlük kullanımda tanınır ve easy kelime zorluğu makuldür; farklı ilişki türleriyle 27 ipucu üretilebilir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Direk",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Direk, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gol",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Gol, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eldiven",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Eldiven, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Top, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Takım, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şut",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Şut, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kurtarmak",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Kurtarmak, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "File",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında File, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Saha, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Refleks",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Refleks, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Penaltı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Penaltı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Top tutuşu",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Top tutuşu, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Köşe",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Köşe, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hava topu",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Yükselen topu yakalama veya uzaklaştırma görevidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kale vuruşu",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Oyunu yeniden başlatırken topu sahaya gönderme hareketidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Savunma",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Savunma, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıçrama",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Sıçrama, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eller",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Eller, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Baraj kurmak",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Baraj kurmak, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Açı kapatmak",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Açı kapatmak, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çizgi üstü",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Çizgi üstü, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Top sektirmek",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Top sektirmek, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ceza alanı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Ceza alanı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çıkış kararı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Çıkış kararı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rakip baskısı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Rakip baskısı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bire bir",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Hücumcuyla karşı karşıya kalınan savunma durumudur."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uzanış",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kaleci bağlamında Uzanış, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7a92d4585d02824e3ebd0221b9e53a6ea5cc23865901c8a1d343ce36052f9f4c",
+      "record_sha256": "1f15b63fff965aefc2e8f3cdace825e60c255b4ed58b50009c364e4bce9e356e",
+      "decision": "PASS",
+      "word": "Pilates",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Güncel checkpoint üzerinde yeniden incelendi: Pilates Spor kategorisine uygundur, günlük kullanımda tanınır ve easy kelime zorluğu makuldür; farklı ilişki türleriyle 27 ipucu üretilebilir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Mat",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Mat, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Esneme",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Esneme, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hareket",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Hareket, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Salon",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Salon, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Denge, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kas",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Kas, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Nefes",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Nefes, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eğitmen",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Eğitmen, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sağlık",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Sağlık, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Omurga",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Omurga, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Karın",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Karın, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kontrol",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Kontrol, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Duruş",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Duruş, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tekrar",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Tekrar, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lastik",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Lastik, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Top, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Esneklik",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Esneklik, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sırt",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Sırt, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Merkez bölge",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Merkez bölge, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pelvis",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Pelvis, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hizalama",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Hizalama, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yavaş tempo",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Yavaş tempo, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eklem açıklığı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Kontrollü esneme ve hareket aralığıyla ilişkili bedensel kavramdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Omuz sabitleme",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Omuz sabitleme, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Beden farkındalığı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Beden farkındalığı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Direnç yayı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Direnç yayı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Reformer",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Pilates bağlamında Reformer, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        }
+      ]
+    },
+    {
+      "record_id": "0b03137e3fee3445036ee9f30e562f8d094d236739029f0c57137b5abec9c8b2",
+      "record_sha256": "1f209a020184a1773ffc1bc8004d04d1dca020783dfb99d011c55d90a5323743",
+      "decision": "PASS",
+      "word": "Aerobik",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Güncel checkpoint üzerinde yeniden incelendi: Aerobik Spor kategorisine uygundur, günlük kullanımda tanınır ve easy kelime zorluğu makuldür; farklı ilişki türleriyle 27 ipucu üretilebilir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Müzik",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Müzik, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dans",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Dans, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hareket",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Hareket, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Spor",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Spor, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ter",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Ter, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Salon",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Salon, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Grup",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Grup, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ritim",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Ritim, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eğitmen",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Eğitmen, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Adım",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Adım, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nabız",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Nabız, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Isınma",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Isınma, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koordinasyon",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Koordinasyon, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tempo",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Tempo, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kalori",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Kalori, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Spor ayakkabısı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Ayakta ritmik egzersiz için kullanılan ekipmandır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Esneme",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Esneme, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dayanıklılık",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Dayanıklılık, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Step tahtası",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Step tahtası, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sekizli sayım",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Sekizli sayım, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yön değişimi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Koreografide adımların farklı doğrultulara dönmesidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nefes düzeni",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Nefes düzeni, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Koreografi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Koreografi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yere basış",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Adım tekniğinin zeminle temas yönüdür."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sıçrama",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Sıçrama, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kol serisi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Kol serisi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Düşük darbe",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Aerobik bağlamında Düşük darbe, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fb417eeff0e2e34cd217eee74711883360230578b802091a336371010f784ebc",
+      "record_sha256": "25397e68052cabaeeedd90667793ec8c772feda058e6c89029a4297f3ca9f94a",
+      "decision": "PASS",
+      "word": "Vücut geliştirme",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Güncel checkpoint üzerinde yeniden incelendi: Vücut geliştirme Spor kategorisine uygundur, günlük kullanımda tanınır ve easy kelime zorluğu makuldür; farklı ilişki türleriyle 27 ipucu üretilebilir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kas",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Kas, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ağırlık",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Ağırlık, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Salon",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Salon, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Sporcu, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Güç",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Güç, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dambıl",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Dambıl, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Egzersiz",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Egzersiz, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Protein",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Protein, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayna",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Ayna, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Set",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Set, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tekrar",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Tekrar, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bar",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Bar, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bench",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Bench, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Beslenme",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Beslenme, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dinlenme",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Dinlenme, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antrenör",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Antrenör, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hacim",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Hacim, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Poz",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Poz, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hipertrofi",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Hipertrofi, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yağ oranı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Yağ oranı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sahne pozu",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Sahne pozu, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Simetri",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Simetri, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Serbest ağırlık",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Serbest ağırlık, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yük artışı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Yük artışı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kas ayrımı",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Kas ayrımı, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Definasyon",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Definasyon, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Program döngüsü",
+          "decision": "PASS",
+          "reason": "Yeniden incelendi: Vücut geliştirme bağlamında Program döngüsü, bir ekipman, hareket, ortam, kural veya deneyim yönünden açıklanabilir ve diğer ipuçlarından farklı çağrışım kuruyor."
+        }
+      ]
+    }
+  ]
+}

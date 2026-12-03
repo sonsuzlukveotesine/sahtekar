@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "3bd75e2743f08de534a20e665f56a721934a8b50a87a64de559350b47d134929",
+    "batch_id": "c-659a9fdfcebf-hard-b0007",
+    "runtime": {
+      "word": "Asit yağmuru",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Bulut",
+          "Fabrika",
+          "Duman",
+          "Şemsiye",
+          "Kirli hava",
+          "Göl",
+          "Ağaç",
+          "Çatı",
+          "Çevre"
+        ],
+        "medium": [
+          "Kükürt",
+          "Egzoz",
+          "Taş aşınması",
+          "Yaprak zararı",
+          "Toprak",
+          "Sanayi",
+          "Nehir",
+          "Kireçtaşı",
+          "Rüzgâr"
+        ],
+        "hard": [
+          "Baca gazı",
+          "Göl balığı",
+          "Heykel yüzeyi",
+          "Düşük pH",
+          "Rüzgârla taşınma",
+          "Islak metal",
+          "Orman toprağı",
+          "Ölçüm şeridi",
+          "Tarihi yapı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:36:27.524986+00:00",
+      "rationale": "Kelime zorluğu: Genel kültürde bilinen çevre olayıdır; kirletici gaz, yağış ve sonuç zinciri hard konuşma ister. Hintability: HIGH: bulut, fabrika, göl, bitki, yapı ve hava. İpucu ilişkileri:\neasy/Bulut: kirletici havayla gelen yağış ve çevre\neasy/Fabrika: kirletici havayla gelen yağış ve çevre\neasy/Duman: kirletici havayla gelen yağış ve çevre\neasy/Şemsiye: Kirletici bileşikler içeren yağış sırasında kullanılan koruyucu eşya\neasy/Kirli hava: kirletici havayla gelen yağış ve çevre\neasy/Göl: kirletici havayla gelen yağış ve çevre\neasy/Ağaç: kirletici havayla gelen yağış ve çevre\neasy/Çatı: kirletici havayla gelen yağış ve çevre\neasy/Çevre: kirletici havayla gelen yağış ve çevre\nmedium/Kükürt: kaynak ve doğal yüzey etkisi\nmedium/Egzoz: kaynak ve doğal yüzey etkisi\nmedium/Taş aşınması: kaynak ve doğal yüzey etkisi\nmedium/Yaprak zararı: kaynak ve doğal yüzey etkisi\nmedium/Toprak: kaynak ve doğal yüzey etkisi\nmedium/Sanayi: kaynak ve doğal yüzey etkisi\nmedium/Nehir: kaynak ve doğal yüzey etkisi\nmedium/Kireçtaşı: kaynak ve doğal yüzey etkisi\nmedium/Rüzgâr: kaynak ve doğal yüzey etkisi\nhard/Baca gazı: kimyasal ölçüm ve uzak taşınma\nhard/Göl balığı: kimyasal ölçüm ve uzak taşınma\nhard/Heykel yüzeyi: kimyasal ölçüm ve uzak taşınma\nhard/Düşük pH: kimyasal ölçüm ve uzak taşınma\nhard/Rüzgârla taşınma: kimyasal ölçüm ve uzak taşınma\nhard/Islak metal: kimyasal ölçüm ve uzak taşınma\nhard/Orman toprağı: kimyasal ölçüm ve uzak taşınma\nhard/Ölçüm şeridi: kimyasal ölçüm ve uzak taşınma\nhard/Tarihi yapı: kimyasal ölçüm ve uzak taşınma"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "341a49c2db01eb362b3241901501d50a4c82ee26af09acc4e7cf2c04a82ac514",
+    "batch_id": "c-659a9fdfcebf-hard-b0007",
+    "runtime": {
+      "word": "Ozon tabakası",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Güneş",
+          "Gökyüzü",
+          "Koruma",
+          "Morötesi",
+          "Atmosfer",
+          "Cilt",
+          "Dünya",
+          "Gözlük",
+          "Kutup"
+        ],
+        "medium": [
+          "Güneş yanığı",
+          "Güneş kremi",
+          "Yükseklik",
+          "Gaz",
+          "Delik",
+          "Göz sağlığı",
+          "Bulutsuz gün",
+          "UV indeksi",
+          "Kimyasal madde"
+        ],
+        "hard": [
+          "Stratosfer",
+          "Antarktika baharı",
+          "CFC",
+          "Ölçüm uydusu",
+          "Üç oksijen atomu",
+          "Uzun vadeli iyileşme",
+          "Montreal Protokolü",
+          "Işınım filtresi",
+          "Kutup girdabı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:36:27.524986+00:00",
+      "rationale": "Kelime zorluğu: Yeryüzünü zararlı ışınımdan koruyan atmosfer bölgesi tanınır; kimyasal bağlar hard. Hintability: HIGH: güneş, UV, gökyüzü, koruma, kutup ve sağlık. İpucu ilişkileri:\neasy/Güneş: atmosferde güneşten koruma\neasy/Gökyüzü: atmosferde güneşten koruma\neasy/Koruma: atmosferde güneşten koruma\neasy/Morötesi: atmosferde güneşten koruma\neasy/Atmosfer: atmosferde güneşten koruma\neasy/Cilt: atmosferde güneşten koruma\neasy/Dünya: atmosferde güneşten koruma\neasy/Gözlük: atmosferde güneşten koruma\neasy/Kutup: atmosferde güneşten koruma\nmedium/Güneş yanığı: zararlı ışınım ve kimyasal risk\nmedium/Güneş kremi: zararlı ışınım ve kimyasal risk\nmedium/Yükseklik: zararlı ışınım ve kimyasal risk\nmedium/Gaz: zararlı ışınım ve kimyasal risk\nmedium/Delik: zararlı ışınım ve kimyasal risk\nmedium/Göz sağlığı: zararlı ışınım ve kimyasal risk\nmedium/Bulutsuz gün: zararlı ışınım ve kimyasal risk\nmedium/UV indeksi: Güneşin zararlı ışınımının yeryüzündeki düzeyini gösteren ölçü\nmedium/Kimyasal madde: zararlı ışınım ve kimyasal risk\nhard/Stratosfer: yüksek atmosfer ve gözlem\nhard/Antarktika baharı: yüksek atmosfer ve gözlem\nhard/CFC: yüksek atmosfer ve gözlem\nhard/Ölçüm uydusu: yüksek atmosfer ve gözlem\nhard/Üç oksijen atomu: Ozon molekülünün kimyasal bileşimi\nhard/Uzun vadeli iyileşme: yüksek atmosfer ve gözlem\nhard/Montreal Protokolü: Ozonu incelten kimyasalları sınırlayan uluslararası anlaşma\nhard/Işınım filtresi: yüksek atmosfer ve gözlem\nhard/Kutup girdabı: yüksek atmosfer ve gözlem"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "438d00fd1a26248a65ca597c3f2b720523f0e242569d6e70848164c337d58320",
+    "batch_id": "c-659a9fdfcebf-hard-b0007",
+    "runtime": {
+      "word": "Ekolojik denge",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Hayvan",
+          "Bitki",
+          "Orman",
+          "Su",
+          "Toprak",
+          "Av",
+          "Besin zinciri",
+          "İnsan",
+          "Rekabet"
+        ],
+        "medium": [
+          "Yırtıcı",
+          "Otobur",
+          "Tozlaşma",
+          "Göç",
+          "Kuraklık",
+          "Böcek",
+          "Mantar",
+          "Habitat",
+          "Yenilenme"
+        ],
+        "hard": [
+          "İstilacı tür",
+          "Kurt sayısı",
+          "Balık popülasyonu",
+          "Arı kaybı",
+          "Sulak alan",
+          "Gıda ağı",
+          "Yangın sonrası",
+          "Tür çeşitliliği",
+          "Mevsim döngüsü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:36:27.524986+00:00",
+      "rationale": "Kelime zorluğu: Canlılar ile çevre arasındaki ilişki genel kültürde bilinir; çoklu bağları hard. Hintability: HIGH: besin zinciri, tür, su, orman ve insan etkisi. İpucu ilişkileri:\neasy/Hayvan: canlı ve çevre karşılıklı ilişkisi\neasy/Bitki: canlı ve çevre karşılıklı ilişkisi\neasy/Orman: canlı ve çevre karşılıklı ilişkisi\neasy/Su: canlı ve çevre karşılıklı ilişkisi\neasy/Toprak: canlı ve çevre karşılıklı ilişkisi\neasy/Av: Yırtıcı ile av türü arasındaki beslenme ilişkisi\neasy/Besin zinciri: canlı ve çevre karşılıklı ilişkisi\neasy/İnsan: canlı ve çevre karşılıklı ilişkisi\neasy/Rekabet: Canlıların sınırlı kaynaklar için birbirini etkilemesi\nmedium/Yırtıcı: beslenme, tür ve yaşam alanı\nmedium/Otobur: beslenme, tür ve yaşam alanı\nmedium/Tozlaşma: beslenme, tür ve yaşam alanı\nmedium/Göç: beslenme, tür ve yaşam alanı\nmedium/Kuraklık: beslenme, tür ve yaşam alanı\nmedium/Böcek: beslenme, tür ve yaşam alanı\nmedium/Mantar: beslenme, tür ve yaşam alanı\nmedium/Habitat: beslenme, tür ve yaşam alanı\nmedium/Yenilenme: beslenme, tür ve yaşam alanı\nhard/İstilacı tür: tür kaybı veya artışının zincir etkisi\nhard/Kurt sayısı: tür kaybı veya artışının zincir etkisi\nhard/Balık popülasyonu: tür kaybı veya artışının zincir etkisi\nhard/Arı kaybı: tür kaybı veya artışının zincir etkisi\nhard/Sulak alan: tür kaybı veya artışının zincir etkisi\nhard/Gıda ağı: tür kaybı veya artışının zincir etkisi\nhard/Yangın sonrası: tür kaybı veya artışının zincir etkisi\nhard/Tür çeşitliliği: tür kaybı veya artışının zincir etkisi\nhard/Mevsim döngüsü: tür kaybı veya artışının zincir etkisi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "dec69169d27f21254aaad03a283e5d05127b96d13756655dc0e2fc06523aaf92",
+    "batch_id": "c-659a9fdfcebf-hard-b0007",
+    "runtime": {
+      "word": "Nesli tükenme tehlikesi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Hayvan",
+          "Azalmak",
+          "Yok olmak",
+          "Koruma",
+          "Avcılık",
+          "Orman",
+          "Nadir",
+          "Gelecek",
+          "Yavru"
+        ],
+        "medium": [
+          "Yaşam alanı",
+          "Habitat parçalanması",
+          "Üreme",
+          "Kirlilik",
+          "İklim",
+          "Hayvanat bahçesi",
+          "Sayım",
+          "Milli park",
+          "Göç yolu"
+        ],
+        "hard": [
+          "Kırmızı liste",
+          "Akrabalı çiftleşme",
+          "Yuva kaybı",
+          "Üreme merkezi",
+          "Son birey",
+          "Genetik çeşitlilik",
+          "Kamera tuzağı",
+          "Yaban geçidi",
+          "İnsan baskısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:36:27.524986+00:00",
+      "rationale": "Kelime zorluğu: Bir türün yok olma riski tanınır; nüfus, yaşam alanı ve koruma bağlantıları hard. Hintability: HIGH: hayvan, habitat, avcılık, koruma, üreme ve sayı. İpucu ilişkileri:\neasy/Hayvan: tür sayısının düşmesi ve korunma\neasy/Azalmak: tür sayısının düşmesi ve korunma\neasy/Yok olmak: tür sayısının düşmesi ve korunma\neasy/Koruma: tür sayısının düşmesi ve korunma\neasy/Avcılık: tür sayısının düşmesi ve korunma\neasy/Orman: tür sayısının düşmesi ve korunma\neasy/Nadir: tür sayısının düşmesi ve korunma\neasy/Gelecek: tür sayısının düşmesi ve korunma\neasy/Yavru: tür sayısının düşmesi ve korunma\nmedium/Yaşam alanı: yaşam alanı ve izleme\nmedium/Habitat parçalanması: yaşam alanı ve izleme\nmedium/Üreme: yaşam alanı ve izleme\nmedium/Kirlilik: yaşam alanı ve izleme\nmedium/İklim: yaşam alanı ve izleme\nmedium/Hayvanat bahçesi: yaşam alanı ve izleme\nmedium/Sayım: yaşam alanı ve izleme\nmedium/Milli park: yaşam alanı ve izleme\nmedium/Göç yolu: yaşam alanı ve izleme\nhard/Kırmızı liste: popülasyon ve genetik risk\nhard/Akrabalı çiftleşme: popülasyon ve genetik risk\nhard/Yuva kaybı: popülasyon ve genetik risk\nhard/Üreme merkezi: popülasyon ve genetik risk\nhard/Son birey: popülasyon ve genetik risk\nhard/Genetik çeşitlilik: popülasyon ve genetik risk\nhard/Kamera tuzağı: popülasyon ve genetik risk\nhard/Yaban geçidi: popülasyon ve genetik risk\nhard/İnsan baskısı: popülasyon ve genetik risk"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "83448958f4497d3f520c535ac128d6350bdc2e26e7542fe8aaa982d1fe2eb566",
+    "batch_id": "c-659a9fdfcebf-hard-b0007",
+    "runtime": {
+      "word": "Kasırga",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Rüzgâr",
+          "Fırtına",
+          "Deniz",
+          "Yağmur",
+          "Kıyı",
+          "Yıkım",
+          "Tahliye",
+          "Bulut",
+          "Dönen hava"
+        ],
+        "medium": [
+          "Uydu görüntüsü",
+          "Kıyı taşkını",
+          "Elektrik kesintisi",
+          "Sığınak",
+          "Açık deniz",
+          "Basınç düşüşü",
+          "Fırtına gözü",
+          "Kopmuş çatı",
+          "Uyarı haritası"
+        ],
+        "hard": [
+          "Sıcak okyanus",
+          "Göz duvarı",
+          "Dalga kabarması",
+          "Ağaç devrilmesi",
+          "Uçuş iptali",
+          "Kıyıya varış",
+          "Fırtına rotası",
+          "Acil erzak",
+          "Uzun yağış"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:36:27.524986+00:00",
+      "rationale": "Kelime zorluğu: Tanınan büyük fırtına sistemi; deniz, rüzgâr ve tahliye ağını konuşmak hard. Hintability: HIGH: rüzgâr, okyanus, kıyı, yağış, uyarı ve hasar. İpucu ilişkileri:\neasy/Rüzgâr: büyük dönen fırtına ve etkisi\neasy/Fırtına: büyük dönen fırtına ve etkisi\neasy/Deniz: büyük dönen fırtına ve etkisi\neasy/Yağmur: büyük dönen fırtına ve etkisi\neasy/Kıyı: büyük dönen fırtına ve etkisi\neasy/Yıkım: büyük dönen fırtına ve etkisi\neasy/Tahliye: büyük dönen fırtına ve etkisi\neasy/Bulut: büyük dönen fırtına ve etkisi\neasy/Dönen hava: büyük dönen fırtına ve etkisi\nmedium/Uydu görüntüsü: uyarı, göz ve kıyı tehlikesi\nmedium/Kıyı taşkını: uyarı, göz ve kıyı tehlikesi\nmedium/Elektrik kesintisi: uyarı, göz ve kıyı tehlikesi\nmedium/Sığınak: uyarı, göz ve kıyı tehlikesi\nmedium/Açık deniz: uyarı, göz ve kıyı tehlikesi\nmedium/Basınç düşüşü: uyarı, göz ve kıyı tehlikesi\nmedium/Fırtına gözü: uyarı, göz ve kıyı tehlikesi\nmedium/Kopmuş çatı: uyarı, göz ve kıyı tehlikesi\nmedium/Uyarı haritası: uyarı, göz ve kıyı tehlikesi\nhard/Sıcak okyanus: sistem gelişimi ve toplumsal etki\nhard/Göz duvarı: sistem gelişimi ve toplumsal etki\nhard/Dalga kabarması: sistem gelişimi ve toplumsal etki\nhard/Ağaç devrilmesi: sistem gelişimi ve toplumsal etki\nhard/Uçuş iptali: sistem gelişimi ve toplumsal etki\nhard/Kıyıya varış: sistem gelişimi ve toplumsal etki\nhard/Fırtına rotası: sistem gelişimi ve toplumsal etki\nhard/Acil erzak: sistem gelişimi ve toplumsal etki\nhard/Uzun yağış: sistem gelişimi ve toplumsal etki"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3537f49316d9782c69ba70dfd52573210020aa0f86bd83c875e397b507fdffb7",
+    "batch_id": "c-659a9fdfcebf-hard-b0007",
+    "runtime": {
+      "word": "Çöl yolculuğu",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kum",
+          "Deve",
+          "Güneş",
+          "Susuzluk",
+          "Vaha",
+          "Sırt çantası",
+          "Sıcak",
+          "Harita",
+          "Kervan"
+        ],
+        "medium": [
+          "Gece serinliği",
+          "Su matarası",
+          "Yön bulma",
+          "Kum tepesi",
+          "Gölge",
+          "Rüzgâr",
+          "Dinlenme",
+          "Ayak izi",
+          "Çadır"
+        ],
+        "hard": [
+          "Serap",
+          "Kuru dere",
+          "Kumaş başlık",
+          "Yük hesabı",
+          "Ufuk çizgisi",
+          "Yıldızlarla yön",
+          "Kum fırtınası",
+          "Tuzlu düzlük",
+          "Teker izi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:36:27.524986+00:00",
+      "rationale": "Kelime zorluğu: Kurak bölgede seyahat tanınır; rota, su ve sıcaklık yönetimi hard konuşma ister. Hintability: HIGH: kum, su, gölge, gece, yön ve konaklama. İpucu ilişkileri:\neasy/Kum: kurak arazide seyahat ve temel gereksinim\neasy/Deve: kurak arazide seyahat ve temel gereksinim\neasy/Güneş: kurak arazide seyahat ve temel gereksinim\neasy/Susuzluk: kurak arazide seyahat ve temel gereksinim\neasy/Vaha: kurak arazide seyahat ve temel gereksinim\neasy/Sırt çantası: Kurak arazide temel malzemeleri taşımaya yarayan eşya\neasy/Sıcak: kurak arazide seyahat ve temel gereksinim\neasy/Harita: kurak arazide seyahat ve temel gereksinim\neasy/Kervan: kurak arazide seyahat ve temel gereksinim\nmedium/Gece serinliği: rota, zaman ve barınma\nmedium/Su matarası: rota, zaman ve barınma\nmedium/Yön bulma: rota, zaman ve barınma\nmedium/Kum tepesi: rota, zaman ve barınma\nmedium/Gölge: rota, zaman ve barınma\nmedium/Rüzgâr: rota, zaman ve barınma\nmedium/Dinlenme: rota, zaman ve barınma\nmedium/Ayak izi: rota, zaman ve barınma\nmedium/Çadır: rota, zaman ve barınma\nhard/Serap: yön, yük ve değişen arazi\nhard/Kuru dere: yön, yük ve değişen arazi\nhard/Kumaş başlık: yön, yük ve değişen arazi\nhard/Yük hesabı: yön, yük ve değişen arazi\nhard/Ufuk çizgisi: yön, yük ve değişen arazi\nhard/Yıldızlarla yön: yön, yük ve değişen arazi\nhard/Kum fırtınası: yön, yük ve değişen arazi\nhard/Tuzlu düzlük: yön, yük ve değişen arazi\nhard/Teker izi: yön, yük ve değişen arazi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "421c3831fafe7aa747d957abf1796c7fdad2df8cea8dfc98e242574c42983d55",
+    "batch_id": "c-659a9fdfcebf-hard-b0007",
+    "runtime": {
+      "word": "İrtifa hastalığı",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Dağ",
+          "Yükseklik",
+          "Nefes",
+          "Baş ağrısı",
+          "Tırmanış",
+          "Oksijen",
+          "Yorgunluk",
+          "Zirve",
+          "Dinlenme"
+        ],
+        "medium": [
+          "Hızlı yükseliş",
+          "Baş dönmesi",
+          "İştahsızlık",
+          "Uyku",
+          "Yavaş tempo",
+          "Dağ evi",
+          "Nabız",
+          "Akciğer",
+          "Yüksek kamp"
+        ],
+        "hard": [
+          "Alışma süresi",
+          "Dudak morarması",
+          "Denge kaybı",
+          "Bulantı",
+          "Aşağı inme",
+          "Düşük basınç",
+          "Dağ rehberi",
+          "Düşük satürasyon",
+          "Acil yardım"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:36:27.524986+00:00",
+      "rationale": "Kelime zorluğu: Yüksekte oksijen azlığına bağlı rahatsızlık bilinir; belirtiler ve uyum hard. Hintability: HIGH: dağ, nefes, baş ağrısı, tırmanış, mola ve oksijen. İpucu ilişkileri:\neasy/Dağ: yüksek dağda görülen bedensel zorluk\neasy/Yükseklik: yüksek dağda görülen bedensel zorluk\neasy/Nefes: yüksek dağda görülen bedensel zorluk\neasy/Baş ağrısı: yüksek dağda görülen bedensel zorluk\neasy/Tırmanış: yüksek dağda görülen bedensel zorluk\neasy/Oksijen: yüksek dağda görülen bedensel zorluk\neasy/Yorgunluk: yüksek dağda görülen bedensel zorluk\neasy/Zirve: yüksek dağda görülen bedensel zorluk\neasy/Dinlenme: yüksek dağda görülen bedensel zorluk\nmedium/Hızlı yükseliş: yükseliş hızı ve belirti\nmedium/Baş dönmesi: yükseliş hızı ve belirti\nmedium/İştahsızlık: yükseliş hızı ve belirti\nmedium/Uyku: yükseliş hızı ve belirti\nmedium/Yavaş tempo: yükseliş hızı ve belirti\nmedium/Dağ evi: yükseliş hızı ve belirti\nmedium/Nabız: yükseliş hızı ve belirti\nmedium/Akciğer: yükseliş hızı ve belirti\nmedium/Yüksek kamp: yükseliş hızı ve belirti\nhard/Alışma süresi: uyum ve güvenli dönüş\nhard/Dudak morarması: uyum ve güvenli dönüş\nhard/Denge kaybı: Ağır irtifa hastalığında beyin etkilenirse yürümede koordinasyon ve denge kaybı görülebilir.\nhard/Bulantı: uyum ve güvenli dönüş\nhard/Aşağı inme: uyum ve güvenli dönüş\nhard/Düşük basınç: Yüksekte oksijenin kısmi basıncının azalması\nhard/Dağ rehberi: uyum ve güvenli dönüş\nhard/Düşük satürasyon: Kandaki oksijen doygunluğunun düşmesi\nhard/Acil yardım: uyum ve güvenli dönüş"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "40a21fb622c1a85e1b6600cb86a9198e230ec8a71c1fb0622f4e37ac8cce4347",
+    "batch_id": "c-659a9fdfcebf-hard-b0007",
+    "runtime": {
+      "word": "Ekolojik ayak izi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Doğa",
+          "Tüketim",
+          "Su",
+          "Enerji",
+          "Çöp",
+          "Ulaşım",
+          "Yemek",
+          "Orman",
+          "Benzin"
+        ],
+        "medium": [
+          "Elektrik",
+          "Araba",
+          "Et tüketimi",
+          "Geri dönüşüm",
+          "Uçak",
+          "Yerel gıda",
+          "Kâğıt",
+          "Günlük alışkanlık",
+          "Karbon"
+        ],
+        "hard": [
+          "Kaynak hesabı",
+          "Yeniden kullanım",
+          "Toplu taşıma",
+          "Kısa duş",
+          "Mevsim ürünü",
+          "Giyim alışkanlığı",
+          "Üretim zinciri",
+          "Tek kullanımlık ürün",
+          "Kişi başına pay"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:36:27.524986+00:00",
+      "rationale": "Kelime zorluğu: İnsanın doğa üzerindeki kaynak kullanımı fikri tanınır; ölçüm ve tüketim bağlantıları hard. Hintability: HIGH: enerji, su, ulaşım, gıda, atık ve koruma. İpucu ilişkileri:\neasy/Doğa: kaynak kullanımının doğal etkisi\neasy/Tüketim: kaynak kullanımının doğal etkisi\neasy/Su: kaynak kullanımının doğal etkisi\neasy/Enerji: kaynak kullanımının doğal etkisi\neasy/Çöp: kaynak kullanımının doğal etkisi\neasy/Ulaşım: kaynak kullanımının doğal etkisi\neasy/Yemek: kaynak kullanımının doğal etkisi\neasy/Orman: kaynak kullanımının doğal etkisi\neasy/Benzin: Ulaşımda yakılan yakıtın kaynak ve emisyon etkisi\nmedium/Elektrik: günlük tercih ve tüketim\nmedium/Araba: günlük tercih ve tüketim\nmedium/Et tüketimi: günlük tercih ve tüketim\nmedium/Geri dönüşüm: günlük tercih ve tüketim\nmedium/Uçak: günlük tercih ve tüketim\nmedium/Yerel gıda: günlük tercih ve tüketim\nmedium/Kâğıt: günlük tercih ve tüketim\nmedium/Günlük alışkanlık: günlük tercih ve tüketim\nmedium/Karbon: günlük tercih ve tüketim\nhard/Kaynak hesabı: hesaplama ve azaltma yolu\nhard/Yeniden kullanım: hesaplama ve azaltma yolu\nhard/Toplu taşıma: hesaplama ve azaltma yolu\nhard/Kısa duş: hesaplama ve azaltma yolu\nhard/Mevsim ürünü: hesaplama ve azaltma yolu\nhard/Giyim alışkanlığı: Giysi satın alma ve kullanma sıklığının kaynak talebine etkisi\nhard/Üretim zinciri: hesaplama ve azaltma yolu\nhard/Tek kullanımlık ürün: hesaplama ve azaltma yolu\nhard/Kişi başına pay: hesaplama ve azaltma yolu"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5a29c1d4761fdcf5936b85cc3be25c75a5813f5335b7721b8e09b2abfb538068",
+    "batch_id": "c-659a9fdfcebf-hard-b0007",
+    "runtime": {
+      "word": "Doğal miras",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Şelale",
+          "Dağ",
+          "Orman",
+          "Kanyon",
+          "Mağara",
+          "Koruma",
+          "Ziyaretçi",
+          "Manzara",
+          "Göl"
+        ],
+        "medium": [
+          "Milli park",
+          "Jeoloji",
+          "Nadir canlı",
+          "Yürüyüş rotası",
+          "Rehber",
+          "Fotoğraf",
+          "Sit alanı",
+          "Bölge kimliği",
+          "Seyir noktası"
+        ],
+        "hard": [
+          "UNESCO",
+          "Dünya listesi",
+          "Jeolojik zaman",
+          "Eşsiz habitat",
+          "Ziyaretçi sınırı",
+          "Bilimsel değer",
+          "Yerel halk",
+          "Erozyon izi",
+          "Gelecek kuşak"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:36:27.524986+00:00",
+      "rationale": "Kelime zorluğu: Korunmaya değer doğa alanları ve oluşumları bilinir; kültür, tarih ve ekoloji bağları hard. Hintability: HIGH: park, kanyon, şelale, ziyaret, koruma ve eşsizlik. İpucu ilişkileri:\neasy/Şelale: korunan doğal yer ve görünüm\neasy/Dağ: korunan doğal yer ve görünüm\neasy/Orman: korunan doğal yer ve görünüm\neasy/Kanyon: korunan doğal yer ve görünüm\neasy/Mağara: korunan doğal yer ve görünüm\neasy/Koruma: korunan doğal yer ve görünüm\neasy/Ziyaretçi: korunan doğal yer ve görünüm\neasy/Manzara: korunan doğal yer ve görünüm\neasy/Göl: korunan doğal yer ve görünüm\nmedium/Milli park: ziyaret, bilim ve yerel kimlik\nmedium/Jeoloji: ziyaret, bilim ve yerel kimlik\nmedium/Nadir canlı: ziyaret, bilim ve yerel kimlik\nmedium/Yürüyüş rotası: ziyaret, bilim ve yerel kimlik\nmedium/Rehber: ziyaret, bilim ve yerel kimlik\nmedium/Fotoğraf: ziyaret, bilim ve yerel kimlik\nmedium/Sit alanı: Koruma kararıyla belirlenmiş değerli doğal bölge\nmedium/Bölge kimliği: ziyaret, bilim ve yerel kimlik\nmedium/Seyir noktası: ziyaret, bilim ve yerel kimlik\nhard/UNESCO: uluslararası koruma ve süreklilik\nhard/Dünya listesi: uluslararası koruma ve süreklilik\nhard/Jeolojik zaman: uluslararası koruma ve süreklilik\nhard/Eşsiz habitat: uluslararası koruma ve süreklilik\nhard/Ziyaretçi sınırı: uluslararası koruma ve süreklilik\nhard/Bilimsel değer: uluslararası koruma ve süreklilik\nhard/Yerel halk: uluslararası koruma ve süreklilik\nhard/Erozyon izi: uluslararası koruma ve süreklilik\nhard/Gelecek kuşak: uluslararası koruma ve süreklilik"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ee2f681d4f6cf5ed201ef8bc7b8c27351e8c27cc4303d73a9e6aea8c7a3e1d62",
+    "batch_id": "c-659a9fdfcebf-hard-b0007",
+    "runtime": {
+      "word": "Buzul gölü",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Dağ",
+          "Soğuk su",
+          "Mavi",
+          "Zirve",
+          "Erime",
+          "Kaya",
+          "Yükseklik",
+          "Kıyı",
+          "Yürüyüş"
+        ],
+        "medium": [
+          "Kaynak akarsu",
+          "Çanak",
+          "Moren",
+          "Küçük balık",
+          "Kamp alanı",
+          "Sis",
+          "Yaz",
+          "Derinlik",
+          "Çakıl"
+        ],
+        "hard": [
+          "Alabalık",
+          "Eriyen kar",
+          "Geri çekilme",
+          "Sarp patika",
+          "Kıyı bitkisi",
+          "Kuş konaklaması",
+          "Bulanık su",
+          "Yansıyan zirve",
+          "Mevsimsel dolum"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:36:27.524986+00:00",
+      "rationale": "Kelime zorluğu: Buzulun şekillendirdiği yüksek dağ gölü tanınır; oluşum ve soğuk su ilişkileri hard. Hintability: HIGH: dağ, buz, su, çanak, yürüyüş ve mevsim. İpucu ilişkileri:\neasy/Dağ: yüksek dağdaki soğuk su kütlesi\neasy/Soğuk su: yüksek dağdaki soğuk su kütlesi\neasy/Mavi: yüksek dağdaki soğuk su kütlesi\neasy/Zirve: yüksek dağdaki soğuk su kütlesi\neasy/Erime: yüksek dağdaki soğuk su kütlesi\neasy/Kaya: yüksek dağdaki soğuk su kütlesi\neasy/Yükseklik: yüksek dağdaki soğuk su kütlesi\neasy/Kıyı: yüksek dağdaki soğuk su kütlesi\neasy/Yürüyüş: yüksek dağdaki soğuk su kütlesi\nmedium/Kaynak akarsu: buzul şekli ve yürüyüş\nmedium/Çanak: buzul şekli ve yürüyüş\nmedium/Moren: buzul şekli ve yürüyüş\nmedium/Küçük balık: buzul şekli ve yürüyüş\nmedium/Kamp alanı: buzul şekli ve yürüyüş\nmedium/Sis: buzul şekli ve yürüyüş\nmedium/Yaz: buzul şekli ve yürüyüş\nmedium/Derinlik: buzul şekli ve yürüyüş\nmedium/Çakıl: buzul şekli ve yürüyüş\nhard/Alabalık: Soğuk dağ göllerinde yaşayabilen balık türü\nhard/Eriyen kar: erime, set ve zaman içindeki değişim\nhard/Geri çekilme: erime, set ve zaman içindeki değişim\nhard/Sarp patika: erime, set ve zaman içindeki değişim\nhard/Kıyı bitkisi: erime, set ve zaman içindeki değişim\nhard/Kuş konaklaması: erime, set ve zaman içindeki değişim\nhard/Bulanık su: Buzuldan gelen ince tortunun göl suyuna verdiği görünüm\nhard/Yansıyan zirve: Yüksek dağ gölünün yüzeyinde görülebilen tepe görüntüsü\nhard/Mevsimsel dolum: erime, set ve zaman içindeki değişim"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

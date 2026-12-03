@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "d73f54abf77d81e4079e169a05ee103851866a830ec2de33b7eb3c33fee23be2",
+    "batch_id": "c-f7922ec83b99-hard-b0002",
+    "runtime": {
+      "word": "Oryantiring",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Harita",
+          "Pusula",
+          "Orman",
+          "Koşu",
+          "Yön",
+          "Kontrol noktası",
+          "Yarış",
+          "Arazi",
+          "Sporcu"
+        ],
+        "medium": [
+          "Parkur",
+          "Rota",
+          "Patika",
+          "Bayrak",
+          "Dallanma",
+          "Başlangıç",
+          "Çamur",
+          "Tepe",
+          "Zaman"
+        ],
+        "hard": [
+          "Azimut",
+          "İşaretleme kartı",
+          "Ara zaman",
+          "Yükseklik çizgisi",
+          "Yanlış sapma",
+          "Dik yamaç",
+          "Kuzey oku",
+          "En kısa yol",
+          "Orman açıklığı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0002 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:34:16.596697+00:00",
+      "rationale": "Hard: Harita okuma, orman içi yön bulma ve koşuyu birleştiren, bilinirliği orta düzeyde bir spor. Hintability HIGH: ekipman, arazi, rota kararı ve yarış kuralları.\nİpucu ilişkileri: easy/Harita: Harita, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Pusula: Pusula, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Orman: Orman, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Koşu: Koşu, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Yön: Yön, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Kontrol noktası: Kontrol noktası, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Yarış: Yarış, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Arazi: Arazi, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Sporcu: Sporcu, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Parkur: Parkur, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Rota: Rota, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Patika: Patika, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Bayrak: Bayrak, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Dallanma: Dallanma, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Başlangıç: Başlangıç, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Çamur: Çamur, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Tepe: Tepe, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Zaman: Zaman, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Azimut: Azimut, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/İşaretleme kartı: İşaretleme kartı, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Ara zaman: Ara zaman, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Yükseklik çizgisi: Yükseklik çizgisi, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Yanlış sapma: Yanlış sapma, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Dik yamaç: Dik yamaç, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Kuzey oku: Kuzey oku, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/En kısa yol: En kısa yol, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Orman açıklığı: Orman açıklığı, Oryantiring için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4a34c73c2b7ef7be5af2be2a112632c3f1c1e388794d390b6d6420819fad7af6",
+    "batch_id": "c-f7922ec83b99-hard-b0002",
+    "runtime": {
+      "word": "Ralli",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Araba",
+          "Yarış",
+          "Yol",
+          "Sürücü",
+          "Hız",
+          "Direksiyon",
+          "Viraj",
+          "Motor",
+          "Kupa"
+        ],
+        "medium": [
+          "Yardımcı pilot",
+          "Navigasyon",
+          "Toprak",
+          "Etap",
+          "Lastik",
+          "Çakıl",
+          "Tamir",
+          "Kronometre",
+          "Seyirci"
+        ],
+        "hard": [
+          "Yol notu",
+          "Toz bulutu",
+          "Yol kapanışı",
+          "Şasi",
+          "Sis",
+          "Servis alanı",
+          "Zaman cezası",
+          "Gece sürüşü",
+          "Çamurluk"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0002 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:34:16.596697+00:00",
+      "rationale": "Hard: Araç yarışında etap, yardımcı pilot ve rota notu gibi özgün taktik ayrıntılar bulunur. Hintability HIGH: araç, yol, ekip, çevre ve zaman ilişkileri.\nİpucu ilişkileri: easy/Araba: Araba, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Yarış: Yarış, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Yol: Yol, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Sürücü: Sürücü, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Hız: Hız, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Direksiyon: Direksiyon, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Viraj: Viraj, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Motor: Motor, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\neasy/Kupa: Kupa, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Yardımcı pilot: Yardımcı pilot, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Navigasyon: Navigasyon, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Toprak: Toprak, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Etap: Etap, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Lastik: Lastik, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Çakıl: Çakıl, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Tamir: Tamir, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Kronometre: Kronometre, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nmedium/Seyirci: Seyirci, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Yol notu: Yol notu, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Keskin dönüş: Keskin dönüş, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Özel etap: Özel etap, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Şasi: Şasi, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Sis: Sis, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Servis alanı: Servis alanı, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Zaman cezası: Zaman cezası, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Gece sürüşü: Gece sürüşü, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nhard/Çamurluk: Çamurluk, Ralli için nesne, eylem, ortam, kural veya sonuç ilişkisi kurar.\nHedefli revizyon: hard/Keskin dönüş → Toz bulutu: önceki tekrar veya zayıf bağ yerine ayrı somut çağrışım.; hard/Özel etap → Yol kapanışı: önceki tekrar veya zayıf bağ yerine ayrı somut çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b906bfe7417c67bf3060f1cb60210846708b139a20cdd2f0f97bd69b311ab2a7",
+    "batch_id": "c-f7922ec83b99-hard-b0002",
+    "runtime": {
+      "word": "Engelli koşu",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Pist",
+          "Koşucu",
+          "Atlama",
+          "Yarış",
+          "Çıta",
+          "Hız",
+          "Ayak",
+          "Bitiş",
+          "Atletizm"
+        ],
+        "medium": [
+          "Aralık",
+          "Adım sayısı",
+          "Denge",
+          "Takılan ayak",
+          "Kulvar",
+          "Başlangıç tabancası",
+          "Sprint",
+          "Diz kaldırma",
+          "Zaman"
+        ],
+        "hard": [
+          "Üç adım ritmi",
+          "Ön bacak",
+          "Arka bacak",
+          "Temas",
+          "İniş",
+          "Ritim bozulması",
+          "Son düzlüğe çıkış",
+          "Yükseklik ayarı",
+          "Vücut eğimi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0002 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:34:16.596697+00:00",
+      "rationale": "Word difficulty and hintability: Track race with hurdles; familiar discipline but precise rhythm and technique make word harder to describe; hintability HIGH.\nHint relations: easy/Pist: Pist, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Koşucu: Koşucu, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Atlama: Atlama, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Yarış: Yarış, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Çıta: Çıta, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Hız: Hız, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Ayak: Ayak, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Bitiş: Bitiş, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Atletizm: Atletizm, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Aralık: Aralık, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Adım sayısı: Adım sayısı, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Denge: Denge, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Düşen engel: Düşen engel, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Kulvar: Kulvar, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Başlangıç tabancası: Başlangıç tabancası, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Sprint: Sprint, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Diz kaldırma: Diz kaldırma, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Zaman: Zaman, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Üç adım ritmi: Üç adım ritmi, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Ön bacak: Ön bacak, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Arka bacak: Arka bacak, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Temas: Temas, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/İniş: İniş, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Ritim bozulması: Ritim bozulması, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Son düzlüğe çıkış: Son düzlüğe çıkış, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Yükseklik ayarı: Yükseklik ayarı, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Yarış çizgisi: Yarış çizgisi, Engelli koşu için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nHedefli revizyon: medium/Düşen engel → Takılan ayak: somut ve farklı ilişki.; hard/Yarış çizgisi → Vücut eğimi: somut ve farklı ilişki."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "34679ec3a5101b013a80327df1ac4b20a4ca04d2408252f721461c9daec18df8",
+    "batch_id": "c-f7922ec83b99-hard-b0002",
+    "runtime": {
+      "word": "Formula 1",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Araba",
+          "Hız",
+          "Pilot",
+          "Pist",
+          "Yarış",
+          "Kask",
+          "Lastik",
+          "Motor",
+          "Kupa"
+        ],
+        "medium": [
+          "Pit stop",
+          "Direksiyon",
+          "Takım telsizi",
+          "Sıralama turu",
+          "Start ışıkları",
+          "Güvenlik aracı",
+          "Viraj",
+          "Yakıt",
+          "Ön kanat"
+        ],
+        "hard": [
+          "Yere basma kuvveti",
+          "Lastik hamuru",
+          "Erken pit",
+          "Hava koridoru",
+          "Tur verisi",
+          "Damalı bayrak",
+          "Grid cezası",
+          "Fren noktası",
+          "Sıcak asfalt"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0002 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:34:16.596697+00:00",
+      "rationale": "Word difficulty and hintability: Globally recognized motor sport series; hard because rules, strategy and technical context provide layered associations; hintability HIGH.\nHint relations: easy/Araba: Araba, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Hız: Hız, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Pilot: Pilot, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Pist: Pist, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Yarış: Yarış, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Kask: Kask, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Lastik: Lastik, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Motor: Motor, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Kupa: Kupa, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Pit stop: Pit stop, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Direksiyon: Direksiyon, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Takım telsizi: Takım telsizi, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Sıralama turu: Sıralama turu, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Start ışıkları: Start ışıkları, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Güvenlik aracı: Güvenlik aracı, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Viraj: Viraj, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Yakıt: Yakıt, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Ön kanat: Ön kanat, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Yere basma kuvveti: Yere basma kuvveti, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Lastik hamuru: Lastik hamuru, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Erken pit: Erken pit, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Hava koridoru: Hava koridoru, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Tur verisi: Tur verisi, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Damalı bayrak: Damalı bayrak, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Grid cezası: Grid cezası, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Fren noktası: Fren noktası, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Sıcak asfalt: Sıcak asfalt, Formula 1 için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "63355bd69faf8103b40595169b753dd0cde9ba0cc7f9d8952bd54bdf2e021d24",
+    "batch_id": "c-f7922ec83b99-hard-b0002",
+    "runtime": {
+      "word": "Yüksek atlama",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Atletizm",
+          "Zıplamak",
+          "Çıta",
+          "Minder",
+          "Pist",
+          "Sporcu",
+          "Yükseklik",
+          "Ayak",
+          "Yarışma"
+        ],
+        "medium": [
+          "Koşu yolu",
+          "Sırtüstü",
+          "Tek ayak",
+          "Deneme",
+          "Hakem",
+          "Ölçüm",
+          "Esneklik",
+          "Düşüş",
+          "Ritim"
+        ],
+        "hard": [
+          "Kavisli yaklaşma",
+          "Kalça yükselişi",
+          "Çıtaya temas",
+          "Başlangıç yüksekliği",
+          "Üç hak",
+          "Kişisel rekor",
+          "Omuz dönüşü",
+          "Havada yaylanma",
+          "Kalkış açısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0002 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:34:16.596697+00:00",
+      "rationale": "Word difficulty and hintability: Known athletics event; hard label reflects technique, trial rules and body movement beyond obvious jump; hintability HIGH.\nHint relations: easy/Atletizm: Atletizm, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Zıplamak: Zıplamak, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Çıta: Çıta, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Minder: Minder, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Pist: Pist, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Sporcu: Sporcu, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Yükseklik: Yükseklik, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Ayak: Ayak, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Yarışma: Yarışma, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Koşu yolu: Koşu yolu, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Sırtüstü: Sırtüstü, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Tek ayak: Tek ayak, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Deneme: Deneme, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Hakem: Hakem, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Ölçüm: Ölçüm, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Esneklik: Esneklik, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Düşüş: Düşüş, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Ritim: Ritim, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Kavisli yaklaşma: Kavisli yaklaşma, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Kalça yükselişi: Kalça yükselişi, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Çıtaya temas: Çıtaya temas, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Başlangıç yüksekliği: Başlangıç yüksekliği, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Üç hak: Üç hak, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Kişisel rekor: Kişisel rekor, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Omuz dönüşü: Omuz dönüşü, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Havada yaylanma: Havada yaylanma, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Başarı çizelgesi: Başarı çizelgesi, Yüksek atlama için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nHedefli revizyon: hard/Başarı çizelgesi → Kalkış açısı: somut ve farklı ilişki."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8b884776690da521c6430fcc0d13f2f7233bf5f5fb6d42f811ed9d06bad85271",
+    "batch_id": "c-f7922ec83b99-hard-b0002",
+    "runtime": {
+      "word": "Paralimpik oyunlar",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Sporcu",
+          "Madalya",
+          "Yarış",
+          "Tekerlekli sandalye",
+          "Kapsayıcılık",
+          "Bayrak",
+          "Stadyum",
+          "Takım",
+          "Olimpiyat"
+        ],
+        "medium": [
+          "Protez",
+          "Rehber koşucu",
+          "Golbol",
+          "Yüzme",
+          "Atletizm",
+          "Sınıflandırma",
+          "Açılış",
+          "Milli forma",
+          "Erişilebilirlik"
+        ],
+        "hard": [
+          "Tandem bisiklet",
+          "Göz bandı",
+          "Oturarak voleybol",
+          "Rehber ipi",
+          "Başlangıç çizgisi",
+          "Özel ekipman",
+          "Kota",
+          "Rekor",
+          "Kapanış töreni"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0002 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:34:16.596697+00:00",
+      "rationale": "Word difficulty and hintability: International disability sports event, culturally recognizable but varied classifications and disciplines make it hard; hintability HIGH.\nHint relations: easy/Sporcu: Sporcu, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Madalya: Madalya, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Yarış: Yarış, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Tekerlekli sandalye: Tekerlekli sandalye, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Engel: Engel, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Bayrak: Bayrak, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Stadyum: Stadyum, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Takım: Takım, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Olimpiyat: Olimpiyat, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Protez: Protez, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Rehber koşucu: Rehber koşucu, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Golbol: Golbol, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Yüzme: Yüzme, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Atletizm: Atletizm, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Sınıflandırma: Sınıflandırma, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Açılış: Açılış, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Milli forma: Milli forma, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Erişilebilirlik: Erişilebilirlik, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Tandem bisiklet: Tandem bisiklet, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Görme bandı: Görme bandı, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Sporcu sınıfı: Sporcu sınıfı, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Rehber ipi: Rehber ipi, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Başlangıç çizgisi: Başlangıç çizgisi, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Özel ekipman: Özel ekipman, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Kota: Kota, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Rekor: Rekor, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Kapanış töreni: Kapanış töreni, Paralimpik oyunlar için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nHedefli revizyon: easy/Engel → Kapsayıcılık: somut ve farklı ilişki.; hard/Görme bandı → Göz bandı: somut ve farklı ilişki.; hard/Sporcu sınıfı → Oturarak voleybol: somut ve farklı ilişki."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f1ef47557b403ba1866c79e4b446786fa92a65caa5cdf84d3c3aee9b98109c67",
+    "batch_id": "c-f7922ec83b99-hard-b0002",
+    "runtime": {
+      "word": "Olimpiyat köyü",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Sporcu",
+          "Oda",
+          "Yemek",
+          "Bayrak",
+          "Oyunlar",
+          "Ülke",
+          "Takım",
+          "Konaklama",
+          "Stadyum"
+        ],
+        "medium": [
+          "Yemekhane",
+          "Akreditasyon",
+          "Servis aracı",
+          "Antrenman alanı",
+          "Oda arkadaşı",
+          "Güvenlik kapısı",
+          "Dinlenme",
+          "Dil çeşitliliği",
+          "Günlük program"
+        ],
+        "hard": [
+          "Kayıt masası",
+          "Çok dilli tabelalar",
+          "Kafile",
+          "Çamaşırhane",
+          "Sağlık birimi",
+          "Giriş kartı",
+          "Rozet takası",
+          "Yarış öncesi uyku",
+          "Oda anahtarı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0002 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:34:16.596697+00:00",
+      "rationale": "Word difficulty and hintability: Athletes residential campus during games; hard as an indirect institutional place concept; hintability HIGH via accommodation, logistics, interaction.\nHint relations: easy/Sporcu: Sporcu, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Oda: Oda, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Yemek: Yemek, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Bayrak: Bayrak, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Oyunlar: Oyunlar, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Ülke: Ülke, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Takım: Takım, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Konaklama: Konaklama, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Stadyum: Stadyum, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Yemekhane: Yemekhane, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Akreditasyon: Akreditasyon, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Servis aracı: Servis aracı, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Antrenman alanı: Antrenman alanı, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Oda arkadaşı: Oda arkadaşı, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Güvenlik kapısı: Güvenlik kapısı, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Dinlenme: Dinlenme, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Dil çeşitliliği: Dil çeşitliliği, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Günlük program: Günlük program, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Geçici ev: Geçici ev, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Ortak avlu: Ortak avlu, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Kafile: Kafile, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Çamaşırhane: Çamaşırhane, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Sağlık birimi: Sağlık birimi, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Giriş kartı: Giriş kartı, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Kültür buluşması: Kültür buluşması, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Yarış öncesi uyku: Yarış öncesi uyku, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Dönüş hazırlığı: Dönüş hazırlığı, Olimpiyat köyü için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nHedefli revizyon: hard/Geçici ev → Kayıt masası: somut ve farklı ilişki.; hard/Ortak avlu → Çok dilli tabelalar: somut ve farklı ilişki.; hard/Kültür buluşması → Rozet takası: somut ve farklı ilişki.; hard/Dönüş hazırlığı → Yarış sonrası buluşma: somut ve farklı ilişki.\nHedefli revizyon: hard/Yarış sonrası buluşma → Oda anahtarı: önceki tekrar veya zayıf bağ yerine ayrı somut çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0fa821a38fa0a4e3b070599feb540bfb41005bef4b354856cb59e3c80b79244c",
+    "batch_id": "c-f7922ec83b99-hard-b0002",
+    "runtime": {
+      "word": "Diskalifiye",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kural",
+          "Ceza",
+          "Yarış",
+          "Hakem",
+          "Sporcu",
+          "İhlal",
+          "Sonuç",
+          "Çizgi",
+          "Karar"
+        ],
+        "medium": [
+          "Yanlış çıkış",
+          "Faul",
+          "Yasaklı madde",
+          "İtiraz",
+          "Kırmızı kart",
+          "Kural kitabı",
+          "Madalya kaybı",
+          "Tutanak",
+          "Uyarı"
+        ],
+        "hard": [
+          "Geçersiz derece",
+          "Resmi bildirim",
+          "Numune sonucu",
+          "Kulvar ihlali",
+          "Haksız avantaj",
+          "Kurul kararı",
+          "Siyah bayrak",
+          "Podyum değişikliği",
+          "İnceleme süreci"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0002 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:34:16.596697+00:00",
+      "rationale": "Word difficulty and hintability: Removal from competition for rule violations; widely known yet abstract consequence with multiple rule scenarios; hintability HIGH.\nHint relations: easy/Kural: Kural, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Ceza: Ceza, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Yarış: Yarış, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Hakem: Hakem, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Sporcu: Sporcu, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/İhlal: İhlal, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Sonuç: Sonuç, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Çizgi: Çizgi, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Karar: Karar, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Yanlış çıkış: Yanlış çıkış, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Faul: Faul, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Yasaklı madde: Yasaklı madde, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/İtiraz: İtiraz, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Kırmızı kart: Kırmızı kart, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Kural kitabı: Kural kitabı, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Madalya kaybı: Madalya kaybı, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Tutanak: Tutanak, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Uyarı: Uyarı, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Geçersiz derece: Geçersiz derece, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Resmi bildirim: Resmi bildirim, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Numune sonucu: Numune sonucu, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Kulvar ihlali: Kulvar ihlali, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Haksız avantaj: Haksız avantaj, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Kurul kararı: Kurul kararı, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Boşalan sıra: Boşalan sıra, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Geri alınan ödül: Geri alınan ödül, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/İnceleme süreci: İnceleme süreci, Diskalifiye için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nHedefli revizyon: hard/Boşalan sıra → Siyah bayrak: somut ve farklı ilişki.; hard/Geri alınan ödül → Podyum değişikliği: somut ve farklı ilişki."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "33a9c60e03116b43757fc473a365de2ea6b809da9489bc97c8f3f58a24df79c1",
+    "batch_id": "c-f7922ec83b99-hard-b0002",
+    "runtime": {
+      "word": "Seri başı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Turnuva",
+          "Sıralama",
+          "Oyuncu",
+          "Kura",
+          "Maç",
+          "Rakip",
+          "Liste",
+          "Tenis",
+          "Birinci tur"
+        ],
+        "medium": [
+          "Puan tablosu",
+          "Üst sıra",
+          "Eşleşme",
+          "Grup",
+          "Eleme",
+          "Güçlü aday",
+          "Fikstür",
+          "Güçlü rakiple geç eşleşme",
+          "Numara"
+        ],
+        "hard": [
+          "Kura torbası",
+          "Kura sırası",
+          "İlk tur rakibi",
+          "Sıralama puanı",
+          "Çapraz eşleşme",
+          "Turnuva ağacı",
+          "Rakip dağılımı",
+          "Şampiyonluk beklentisi",
+          "Sürpriz mağlubiyet"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0002 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:34:16.596697+00:00",
+      "rationale": "Word difficulty and hintability: Seeded competitor in a tournament draw; hard as a procedural concept; hintability MEDIUM but 27 distinct associations available in rankings, bracket and matchups.\nHint relations: easy/Turnuva: Turnuva, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Sıralama: Sıralama, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Oyuncu: Oyuncu, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Kura: Kura, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Maç: Maç, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Rakip: Rakip, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Liste: Liste, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Tenis: Tenis, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Final: Final, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Puan tablosu: Puan tablosu, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Üst sıra: Üst sıra, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Eşleşme: Eşleşme, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Grup: Grup, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Eleme: Eleme, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Güçlü aday: Güçlü aday, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Fikstür: Fikstür, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Başlangıç turu: Başlangıç turu, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Numara: Numara, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Kura torbası: Kura torbası, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Kura sırası: Kura sırası, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/İlk tur rakibi: İlk tur rakibi, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Sıralama puanı: Sıralama puanı, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Çapraz eşleşme: Çapraz eşleşme, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Turnuva ağacı: Turnuva ağacı, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Rakip dağılımı: Rakip dağılımı, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Şampiyonluk beklentisi: Şampiyonluk beklentisi, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Sürpriz mağlubiyet: Sürpriz mağlubiyet, Seri başı için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nHedefli revizyon: easy/Final → Favori: somut ve farklı ilişki.; medium/Başlangıç turu → Güçlü rakiple geç eşleşme: somut ve farklı ilişki.\nHedefli revizyon: easy/Favori → Birinci tur: önceki tekrar veya zayıf bağ yerine ayrı somut çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "bb9a0e3460e21f86e60d93235f331ddcb01924a59f8576992d18daf2f18ce073",
+    "batch_id": "c-f7922ec83b99-hard-b0002",
+    "runtime": {
+      "word": "Fair play",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Spor",
+          "Saygı",
+          "Rakip",
+          "Kural",
+          "Hakem",
+          "Takım",
+          "Dürüstlük",
+          "Oyun",
+          "Ödül"
+        ],
+        "medium": [
+          "Tokalaşma",
+          "Özür",
+          "Yardım",
+          "Temiz mücadele",
+          "Haksız avantaj",
+          "Taraftar",
+          "Hakeme itiraz",
+          "Sakatlanan rakip",
+          "Saha içi davranış"
+        ],
+        "hard": [
+          "Rakibi kaldırma",
+          "Faulü kabul etme",
+          "Topu dışarı atma",
+          "Hileden kaçınma",
+          "Mağlubiyeti kabullenme",
+          "Örnek davranış",
+          "Disiplin",
+          "Kazananı kutlama",
+          "Rakibe su uzatma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0002 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:34:16.596697+00:00",
+      "rationale": "Word difficulty and hintability: Sportsmanship and ethics principle; common phrase but abstract, multi-situation explanation makes hard plausible; hintability HIGH.\nHint relations: easy/Spor: Spor, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Saygı: Saygı, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Rakip: Rakip, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Kural: Kural, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Hakem: Hakem, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Takım: Takım, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Dürüstlük: Dürüstlük, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Oyun: Oyun, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\neasy/Ödül: Ödül, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Tokalaşma: Tokalaşma, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Özür: Özür, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Yardım: Yardım, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Temiz mücadele: Temiz mücadele, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Haksız avantaj: Haksız avantaj, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Taraftar: Taraftar, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Hakeme itiraz: Hakeme itiraz, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Sakatlanan rakip: Sakatlanan rakip, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nmedium/Saha içi davranış: Saha içi davranış, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Rakibi kaldırma: Rakibi kaldırma, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Faulü kabul etme: Faulü kabul etme, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Topu dışarı atma: Topu dışarı atma, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Hileden kaçınma: Hileden kaçınma, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Sonuçtan bağımsız tavır: Sonuçtan bağımsız tavır, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Örnek davranış: Örnek davranış, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Disiplin: Disiplin, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Spor etiği: Spor etiği, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nhard/Ortak değer: Ortak değer, Fair play için farklı bir olay, nesne, kural, ortam veya sonuç çağrışımı kurar.\nHedefli revizyon: hard/Sonuçtan bağımsız tavır → Mağlubiyeti kabullenme: somut ve farklı ilişki.; hard/Spor etiği → Kazananı kutlama: somut ve farklı ilişki.; hard/Ortak değer → Yarışta yol verme: somut ve farklı ilişki.\nHedefli revizyon: hard/Yarışta yol verme → Rakibe su uzatma: önceki tekrar veya zayıf bağ yerine ayrı somut çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

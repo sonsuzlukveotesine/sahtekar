@@ -1,0 +1,1767 @@
+{
+  "batch_id": "c-f7922ec83b99-hard-b0002",
+  "checkpoint_sha256": "758fa2f7be1c236df073f6ef7768b95f6edaf27e1fb4cc8a6283ca274e569717",
+  "reviewer": "independent-quality-agent-sports-hard-b0002-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpointte 10 hard kelime/270 ipucunun bağımsız tam son incelemesi; beş hedefli düzeltme ve 265 korunan ipucu PASS."
+  },
+  "hesitations": [
+    "Seri başı/Birinci tur ile İlk tur rakibi, tur aşaması ve belirli rakip olarak ayrı kavramlardır.",
+    "Seri başı ve Fair play hard sınıflaması nitel sınırda, ancak tek başına ret sebebi değildir."
+  ],
+  "records": [
+    {
+      "record_id": "d73f54abf77d81e4079e169a05ee103851866a830ec2de33b7eb3c33fee23be2",
+      "record_sha256": "173ab991da5c4dde32e6706c2ce440a28cb25ca2d5430354269508f6838e0286",
+      "word": "Oryantiring",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Oryantiring Spor kategorisine uygun ve genel kültür düzeyinde tanınabilir; hard düzeyi için yeterli ayrıntı gerektirir. Araç, hareket, kural, çevre ve yarışma bağlamlarında 27 farklı ipucu vardır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Harita, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pusula",
+          "decision": "PASS",
+          "reason": "Pusula, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Orman",
+          "decision": "PASS",
+          "reason": "Orman, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "Koşu, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yön",
+          "decision": "PASS",
+          "reason": "Yön, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kontrol noktası",
+          "decision": "PASS",
+          "reason": "Kontrol noktası, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Arazi",
+          "decision": "PASS",
+          "reason": "Arazi, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Parkur",
+          "decision": "PASS",
+          "reason": "Parkur, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rota",
+          "decision": "PASS",
+          "reason": "Rota, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Patika",
+          "decision": "PASS",
+          "reason": "Patika, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bayrak",
+          "decision": "PASS",
+          "reason": "Bayrak, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dallanma",
+          "decision": "PASS",
+          "reason": "Dallanma, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Başlangıç",
+          "decision": "PASS",
+          "reason": "Başlangıç, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çamur",
+          "decision": "PASS",
+          "reason": "Çamur, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tepe",
+          "decision": "PASS",
+          "reason": "Tepe, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Zaman",
+          "decision": "PASS",
+          "reason": "Zaman, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Azimut",
+          "decision": "PASS",
+          "reason": "Azimut, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İşaretleme kartı",
+          "decision": "PASS",
+          "reason": "İşaretleme kartı, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ara zaman",
+          "decision": "PASS",
+          "reason": "Ara zaman, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yükseklik çizgisi",
+          "decision": "PASS",
+          "reason": "Yükseklik çizgisi, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yanlış sapma",
+          "decision": "PASS",
+          "reason": "Yanlış sapma, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dik yamaç",
+          "decision": "PASS",
+          "reason": "Dik yamaç, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kuzey oku",
+          "decision": "PASS",
+          "reason": "Kuzey oku, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "En kısa yol",
+          "decision": "PASS",
+          "reason": "En kısa yol, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Orman açıklığı",
+          "decision": "PASS",
+          "reason": "Orman açıklığı, Oryantiring ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        }
+      ],
+      "decision": "PASS"
+    },
+    {
+      "record_id": "4a34c73c2b7ef7be5af2be2a112632c3f1c1e388794d390b6d6420819fad7af6",
+      "record_sha256": "a2ea1273f329ca6ed26cabbf928399a5f7c2cc0d2a7e78888283d82acca6b4eb",
+      "word": "Ralli",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Ralli Spor kategorisine uygun ve genel kültür düzeyinde tanınabilir; hard düzeyi için yeterli ayrıntı gerektirir. Araç, hareket, kural, çevre ve yarışma bağlamlarında 27 farklı ipucu vardır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Araba",
+          "decision": "PASS",
+          "reason": "Araba, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yol",
+          "decision": "PASS",
+          "reason": "Yol, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sürücü",
+          "decision": "PASS",
+          "reason": "Sürücü, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Direksiyon",
+          "decision": "PASS",
+          "reason": "Direksiyon, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Viraj",
+          "decision": "PASS",
+          "reason": "Viraj, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Motor",
+          "decision": "PASS",
+          "reason": "Motor, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kupa",
+          "decision": "PASS",
+          "reason": "Kupa, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yardımcı pilot",
+          "decision": "PASS",
+          "reason": "Yardımcı pilot, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Navigasyon",
+          "decision": "PASS",
+          "reason": "Navigasyon, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toprak",
+          "decision": "PASS",
+          "reason": "Toprak, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Etap",
+          "decision": "PASS",
+          "reason": "Etap, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lastik",
+          "decision": "PASS",
+          "reason": "Lastik, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çakıl",
+          "decision": "PASS",
+          "reason": "Çakıl, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tamir",
+          "decision": "PASS",
+          "reason": "Tamir, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kronometre",
+          "decision": "PASS",
+          "reason": "Kronometre, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Seyirci",
+          "decision": "PASS",
+          "reason": "Seyirci, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yol notu",
+          "decision": "PASS",
+          "reason": "Yol notu, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Toz bulutu",
+          "decision": "PASS",
+          "reason": "Toprak ya da çakıl yolda hızla geçen ralli aracının kaldırdığı görünür toz; viraj kavramından ayrı sonuç."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yol kapanışı",
+          "decision": "PASS",
+          "reason": "Ralli etabı sırasında sivil trafiğe kapatılan yol; etap terimini yinelemez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şasi",
+          "decision": "PASS",
+          "reason": "Şasi, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sis",
+          "decision": "PASS",
+          "reason": "Sis, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Servis alanı",
+          "decision": "PASS",
+          "reason": "Servis alanı, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zaman cezası",
+          "decision": "PASS",
+          "reason": "Zaman cezası, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gece sürüşü",
+          "decision": "PASS",
+          "reason": "Gece sürüşü, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çamurluk",
+          "decision": "PASS",
+          "reason": "Çamurluk, Ralli ile ayrı bir yarış aracı, ortamı, hareketi, kuralı veya sonucu üzerinden açıklanabilir bağ kurar; cevap kökü ve eş anlamlı tekrar içermez."
+        }
+      ],
+      "decision": "PASS"
+    },
+    {
+      "record_id": "b906bfe7417c67bf3060f1cb60210846708b139a20cdd2f0f97bd69b311ab2a7",
+      "record_sha256": "45fce690684bdd3495ee51c3fb7cf2a7e0f9e6ea78db1a88bd8eb63ffa417229",
+      "decision": "PASS",
+      "word": "Engelli koşu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Engelli koşu Spor kategorisine uygun, genel kültür düzeyinde tanınabilir hard kavram; zorluk nitel ve 27 ayrı çağrışıma elverişli."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Pist",
+          "decision": "PASS",
+          "reason": "Pist, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşucu",
+          "decision": "PASS",
+          "reason": "Koşucu, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Atlama",
+          "decision": "PASS",
+          "reason": "Atlama, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çıta",
+          "decision": "PASS",
+          "reason": "Çıta, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayak",
+          "decision": "PASS",
+          "reason": "Ayak, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bitiş",
+          "decision": "PASS",
+          "reason": "Bitiş, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Atletizm",
+          "decision": "PASS",
+          "reason": "Atletizm, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Aralık",
+          "decision": "PASS",
+          "reason": "Aralık, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Adım sayısı",
+          "decision": "PASS",
+          "reason": "Adım sayısı, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Denge, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Takılan ayak",
+          "decision": "PASS",
+          "reason": "Atletin engele ayağını takması yarış ritmini bozan somut olay."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulvar",
+          "decision": "PASS",
+          "reason": "Kulvar, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Başlangıç tabancası",
+          "decision": "PASS",
+          "reason": "Başlangıç tabancası, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sprint",
+          "decision": "PASS",
+          "reason": "Sprint, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Diz kaldırma",
+          "decision": "PASS",
+          "reason": "Diz kaldırma, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Zaman",
+          "decision": "PASS",
+          "reason": "Zaman, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Üç adım ritmi",
+          "decision": "PASS",
+          "reason": "Üç adım ritmi, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ön bacak",
+          "decision": "PASS",
+          "reason": "Ön bacak, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Arka bacak",
+          "decision": "PASS",
+          "reason": "Arka bacak, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Temas",
+          "decision": "PASS",
+          "reason": "Temas, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İniş",
+          "decision": "PASS",
+          "reason": "İniş, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ritim bozulması",
+          "decision": "PASS",
+          "reason": "Ritim bozulması, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son düzlüğe çıkış",
+          "decision": "PASS",
+          "reason": "Son düzlüğe çıkış, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yükseklik ayarı",
+          "decision": "PASS",
+          "reason": "Yükseklik ayarı, Engelli koşu ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Vücut eğimi",
+          "decision": "PASS",
+          "reason": "Engeli aşarken gövdeyi öne yatırma tekniğiyle ilgili ayrı hareket."
+        }
+      ]
+    },
+    {
+      "record_id": "34679ec3a5101b013a80327df1ac4b20a4ca04d2408252f721461c9daec18df8",
+      "record_sha256": "93345d2897ab9945c105e0e40660931880fdea2181a1e9c6da842c874380b949",
+      "decision": "PASS",
+      "word": "Formula 1",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Formula 1 Spor kategorisine uygun, genel kültür düzeyinde tanınabilir hard kavram; zorluk nitel ve 27 ayrı çağrışıma elverişli."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Araba",
+          "decision": "PASS",
+          "reason": "Araba, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pilot",
+          "decision": "PASS",
+          "reason": "Pilot, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pist",
+          "decision": "PASS",
+          "reason": "Pist, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kask",
+          "decision": "PASS",
+          "reason": "Kask, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Lastik",
+          "decision": "PASS",
+          "reason": "Lastik, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Motor",
+          "decision": "PASS",
+          "reason": "Motor, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kupa",
+          "decision": "PASS",
+          "reason": "Kupa, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pit stop",
+          "decision": "PASS",
+          "reason": "Pit stop, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Direksiyon",
+          "decision": "PASS",
+          "reason": "Direksiyon, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Takım telsizi",
+          "decision": "PASS",
+          "reason": "Takım telsizi, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıralama turu",
+          "decision": "PASS",
+          "reason": "Sıralama turu, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Start ışıkları",
+          "decision": "PASS",
+          "reason": "Start ışıkları, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güvenlik aracı",
+          "decision": "PASS",
+          "reason": "Güvenlik aracı, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Viraj",
+          "decision": "PASS",
+          "reason": "Viraj, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yakıt",
+          "decision": "PASS",
+          "reason": "Yakıt, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ön kanat",
+          "decision": "PASS",
+          "reason": "Ön kanat, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yere basma kuvveti",
+          "decision": "PASS",
+          "reason": "Yere basma kuvveti, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Lastik hamuru",
+          "decision": "PASS",
+          "reason": "Lastik hamuru, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Erken pit",
+          "decision": "PASS",
+          "reason": "Erken pit, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hava koridoru",
+          "decision": "PASS",
+          "reason": "Hava koridoru, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tur verisi",
+          "decision": "PASS",
+          "reason": "Tur verisi, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Damalı bayrak",
+          "decision": "PASS",
+          "reason": "Damalı bayrak, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Grid cezası",
+          "decision": "PASS",
+          "reason": "Grid cezası, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fren noktası",
+          "decision": "PASS",
+          "reason": "Fren noktası, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sıcak asfalt",
+          "decision": "PASS",
+          "reason": "Sıcak asfalt, Formula 1 ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        }
+      ]
+    },
+    {
+      "record_id": "63355bd69faf8103b40595169b753dd0cde9ba0cc7f9d8952bd54bdf2e021d24",
+      "record_sha256": "1cb1c8b8ae6dc391de355b9de9d2fbde38293701995031630f2280a5bea66a1b",
+      "decision": "PASS",
+      "word": "Yüksek atlama",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yüksek atlama Spor kategorisine uygun, genel kültür düzeyinde tanınabilir hard kavram; zorluk nitel ve 27 ayrı çağrışıma elverişli."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Atletizm",
+          "decision": "PASS",
+          "reason": "Atletizm, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Zıplamak",
+          "decision": "PASS",
+          "reason": "Zıplamak, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çıta",
+          "decision": "PASS",
+          "reason": "Çıta, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Minder",
+          "decision": "PASS",
+          "reason": "Minder, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pist",
+          "decision": "PASS",
+          "reason": "Pist, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yükseklik",
+          "decision": "PASS",
+          "reason": "Yükseklik, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayak",
+          "decision": "PASS",
+          "reason": "Ayak, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarışma",
+          "decision": "PASS",
+          "reason": "Yarışma, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koşu yolu",
+          "decision": "PASS",
+          "reason": "Koşu yolu, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sırtüstü",
+          "decision": "PASS",
+          "reason": "Sırtüstü, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tek ayak",
+          "decision": "PASS",
+          "reason": "Tek ayak, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deneme",
+          "decision": "PASS",
+          "reason": "Deneme, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ölçüm",
+          "decision": "PASS",
+          "reason": "Ölçüm, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Esneklik",
+          "decision": "PASS",
+          "reason": "Esneklik, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Düşüş",
+          "decision": "PASS",
+          "reason": "Düşüş, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ritim",
+          "decision": "PASS",
+          "reason": "Ritim, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kavisli yaklaşma",
+          "decision": "PASS",
+          "reason": "Kavisli yaklaşma, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kalça yükselişi",
+          "decision": "PASS",
+          "reason": "Kalça yükselişi, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çıtaya temas",
+          "decision": "PASS",
+          "reason": "Çıtaya temas, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Başlangıç yüksekliği",
+          "decision": "PASS",
+          "reason": "Başlangıç yüksekliği, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Üç hak",
+          "decision": "PASS",
+          "reason": "Üç hak, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kişisel rekor",
+          "decision": "PASS",
+          "reason": "Kişisel rekor, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Omuz dönüşü",
+          "decision": "PASS",
+          "reason": "Omuz dönüşü, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Havada yaylanma",
+          "decision": "PASS",
+          "reason": "Havada yaylanma, Yüksek atlama ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kalkış açısı",
+          "decision": "PASS",
+          "reason": "Sporcunun çıtaya yükselirken zeminden ayrılma açısı performansı etkiler."
+        }
+      ]
+    },
+    {
+      "record_id": "8b884776690da521c6430fcc0d13f2f7233bf5f5fb6d42f811ed9d06bad85271",
+      "record_sha256": "6174ad3a7d94a6f6c9fb37a1265888b2470589e1a565e56698f1af93ce5cd731",
+      "decision": "PASS",
+      "word": "Paralimpik oyunlar",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Paralimpik oyunlar Spor kategorisine uygun, genel kültür düzeyinde tanınabilir hard kavram; zorluk nitel ve 27 ayrı çağrışıma elverişli."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Madalya",
+          "decision": "PASS",
+          "reason": "Madalya, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tekerlekli sandalye",
+          "decision": "PASS",
+          "reason": "Tekerlekli sandalye, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kapsayıcılık",
+          "decision": "PASS",
+          "reason": "Engelli sporcuların uluslararası yarışmada görünürlüğü ve katılımıyla ilişkili kavram."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bayrak",
+          "decision": "PASS",
+          "reason": "Bayrak, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Olimpiyat",
+          "decision": "PASS",
+          "reason": "Olimpiyat, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Protez",
+          "decision": "PASS",
+          "reason": "Protez, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rehber koşucu",
+          "decision": "PASS",
+          "reason": "Rehber koşucu, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Golbol",
+          "decision": "PASS",
+          "reason": "Golbol, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yüzme",
+          "decision": "PASS",
+          "reason": "Yüzme, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Atletizm",
+          "decision": "PASS",
+          "reason": "Atletizm, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sınıflandırma",
+          "decision": "PASS",
+          "reason": "Sınıflandırma, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Açılış",
+          "decision": "PASS",
+          "reason": "Açılış, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Milli forma",
+          "decision": "PASS",
+          "reason": "Milli forma, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Erişilebilirlik",
+          "decision": "PASS",
+          "reason": "Erişilebilirlik, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tandem bisiklet",
+          "decision": "PASS",
+          "reason": "Tandem bisiklet, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Göz bandı",
+          "decision": "PASS",
+          "reason": "Golbol gibi paralimpik sporlarda kullanılan doğal adlı ekipman."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Oturarak voleybol",
+          "decision": "PASS",
+          "reason": "Paralimpik programda yer alan ayrı takım sporu."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rehber ipi",
+          "decision": "PASS",
+          "reason": "Rehber ipi, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Başlangıç çizgisi",
+          "decision": "PASS",
+          "reason": "Başlangıç çizgisi, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Özel ekipman",
+          "decision": "PASS",
+          "reason": "Özel ekipman, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kota",
+          "decision": "PASS",
+          "reason": "Kota, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rekor",
+          "decision": "PASS",
+          "reason": "Rekor, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kapanış töreni",
+          "decision": "PASS",
+          "reason": "Kapanış töreni, Paralimpik oyunlar ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        }
+      ]
+    },
+    {
+      "record_id": "f1ef47557b403ba1866c79e4b446786fa92a65caa5cdf84d3c3aee9b98109c67",
+      "record_sha256": "8c244879ccf13229256b75544ba1fc9a3cbd6b5ed4612e404e5ea0d511fc8216",
+      "decision": "PASS",
+      "word": "Olimpiyat köyü",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Olimpiyat köyü Spor kategorisine uygun, genel kültür düzeyinde tanınabilir hard kavram; zorluk nitel ve 27 ayrı çağrışıma elverişli."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oda",
+          "decision": "PASS",
+          "reason": "Oda, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yemek",
+          "decision": "PASS",
+          "reason": "Yemek, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bayrak",
+          "decision": "PASS",
+          "reason": "Bayrak, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyunlar",
+          "decision": "PASS",
+          "reason": "Oyunlar, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ülke",
+          "decision": "PASS",
+          "reason": "Ülke, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Konaklama",
+          "decision": "PASS",
+          "reason": "Konaklama, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yemekhane",
+          "decision": "PASS",
+          "reason": "Yemekhane, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Akreditasyon",
+          "decision": "PASS",
+          "reason": "Akreditasyon, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Servis aracı",
+          "decision": "PASS",
+          "reason": "Servis aracı, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antrenman alanı",
+          "decision": "PASS",
+          "reason": "Antrenman alanı, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Oda arkadaşı",
+          "decision": "PASS",
+          "reason": "Oda arkadaşı, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güvenlik kapısı",
+          "decision": "PASS",
+          "reason": "Güvenlik kapısı, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dinlenme",
+          "decision": "PASS",
+          "reason": "Dinlenme, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dil çeşitliliği",
+          "decision": "PASS",
+          "reason": "Dil çeşitliliği, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Günlük program",
+          "decision": "PASS",
+          "reason": "Günlük program, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kayıt masası",
+          "decision": "PASS",
+          "reason": "Sporcuların konaklamaya giriş işlemlerinin yapıldığı yer; akreditasyondan farklı nesne."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çok dilli tabelalar",
+          "decision": "PASS",
+          "reason": "Çok uluslu konaklama yerinde yön bulmayı sağlayan somut işaretler."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kafile",
+          "decision": "PASS",
+          "reason": "Kafile, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çamaşırhane",
+          "decision": "PASS",
+          "reason": "Çamaşırhane, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sağlık birimi",
+          "decision": "PASS",
+          "reason": "Sağlık birimi, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Giriş kartı",
+          "decision": "PASS",
+          "reason": "Giriş kartı, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rozet takası",
+          "decision": "PASS",
+          "reason": "Farklı ülkelerin sporcularının olimpiyat döneminde birbirleriyle rozet değiştirme geleneği."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yarış öncesi uyku",
+          "decision": "PASS",
+          "reason": "Yarış öncesi uyku, Olimpiyat köyü ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Oda anahtarı",
+          "decision": "PASS",
+          "reason": "Sporcu konaklama odasına giriş sağlayan somut nesne; odanın kendisinden ayrı."
+        }
+      ]
+    },
+    {
+      "record_id": "0fa821a38fa0a4e3b070599feb540bfb41005bef4b354856cb59e3c80b79244c",
+      "record_sha256": "757d8d4e1415bec57facc50f25b94a6aa19ab941f0c921f71d440fb8ea3d57f9",
+      "decision": "PASS",
+      "word": "Diskalifiye",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Diskalifiye Spor kategorisine uygun, genel kültür düzeyinde tanınabilir hard kavram; zorluk nitel ve 27 ayrı çağrışıma elverişli."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kural",
+          "decision": "PASS",
+          "reason": "Kural, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ceza",
+          "decision": "PASS",
+          "reason": "Ceza, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İhlal",
+          "decision": "PASS",
+          "reason": "İhlal, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sonuç",
+          "decision": "PASS",
+          "reason": "Sonuç, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çizgi",
+          "decision": "PASS",
+          "reason": "Çizgi, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Karar",
+          "decision": "PASS",
+          "reason": "Karar, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yanlış çıkış",
+          "decision": "PASS",
+          "reason": "Yanlış çıkış, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Faul",
+          "decision": "PASS",
+          "reason": "Faul, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yasaklı madde",
+          "decision": "PASS",
+          "reason": "Yasaklı madde, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İtiraz",
+          "decision": "PASS",
+          "reason": "İtiraz, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kırmızı kart",
+          "decision": "PASS",
+          "reason": "Kırmızı kart, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kural kitabı",
+          "decision": "PASS",
+          "reason": "Kural kitabı, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Madalya kaybı",
+          "decision": "PASS",
+          "reason": "Madalya kaybı, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tutanak",
+          "decision": "PASS",
+          "reason": "Tutanak, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uyarı",
+          "decision": "PASS",
+          "reason": "Uyarı, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geçersiz derece",
+          "decision": "PASS",
+          "reason": "Geçersiz derece, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Resmi bildirim",
+          "decision": "PASS",
+          "reason": "Resmi bildirim, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Numune sonucu",
+          "decision": "PASS",
+          "reason": "Numune sonucu, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulvar ihlali",
+          "decision": "PASS",
+          "reason": "Kulvar ihlali, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Haksız avantaj",
+          "decision": "PASS",
+          "reason": "Haksız avantaj, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kurul kararı",
+          "decision": "PASS",
+          "reason": "Kurul kararı, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Siyah bayrak",
+          "decision": "PASS",
+          "reason": "Motor sporlarında yarış dışı bırakma kararını bildiren işaret."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Podyum değişikliği",
+          "decision": "PASS",
+          "reason": "Bir sporcunun yarış dışı bırakılmasının derece sırasındaki diğer sporculara etkisi; tek kişinin madalya kaybından farklı sonuç."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İnceleme süreci",
+          "decision": "PASS",
+          "reason": "İnceleme süreci, Diskalifiye ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        }
+      ]
+    },
+    {
+      "record_id": "33a9c60e03116b43757fc473a365de2ea6b809da9489bc97c8f3f58a24df79c1",
+      "record_sha256": "2f6aaed1429095db30148d866cd113d36b5b48ccf5a346edfb0c760fb9724d86",
+      "decision": "PASS",
+      "word": "Seri başı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Seri başı Spor kategorisine uygun, genel kültür düzeyinde tanınabilir hard kavram; zorluk nitel ve 27 ayrı çağrışıma elverişli."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Turnuva",
+          "decision": "PASS",
+          "reason": "Turnuva, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıralama",
+          "decision": "PASS",
+          "reason": "Sıralama, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kura",
+          "decision": "PASS",
+          "reason": "Kura, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Liste",
+          "decision": "PASS",
+          "reason": "Liste, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tenis",
+          "decision": "PASS",
+          "reason": "Tenis, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Birinci tur",
+          "decision": "PASS",
+          "reason": "Seri başı düzeninin eşleşmeyi etkilediği ilk turnuva aşaması; ilk tur rakibi kişi olarak ayrı kavram."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Puan tablosu",
+          "decision": "PASS",
+          "reason": "Puan tablosu, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Üst sıra",
+          "decision": "PASS",
+          "reason": "Üst sıra, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eşleşme",
+          "decision": "PASS",
+          "reason": "Eşleşme, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Grup",
+          "decision": "PASS",
+          "reason": "Grup, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eleme",
+          "decision": "PASS",
+          "reason": "Eleme, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güçlü aday",
+          "decision": "PASS",
+          "reason": "Güçlü aday, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fikstür",
+          "decision": "PASS",
+          "reason": "Fikstür, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güçlü rakiple geç eşleşme",
+          "decision": "PASS",
+          "reason": "Seri başı düzeni güçlü oyuncuların erken turlarda karşılaşmamasını hedefler."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Numara",
+          "decision": "PASS",
+          "reason": "Numara, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kura torbası",
+          "decision": "PASS",
+          "reason": "Kura torbası, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kura sırası",
+          "decision": "PASS",
+          "reason": "Kura sırası, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İlk tur rakibi",
+          "decision": "PASS",
+          "reason": "İlk tur rakibi, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sıralama puanı",
+          "decision": "PASS",
+          "reason": "Sıralama puanı, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çapraz eşleşme",
+          "decision": "PASS",
+          "reason": "Çapraz eşleşme, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Turnuva ağacı",
+          "decision": "PASS",
+          "reason": "Turnuva ağacı, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rakip dağılımı",
+          "decision": "PASS",
+          "reason": "Rakip dağılımı, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şampiyonluk beklentisi",
+          "decision": "PASS",
+          "reason": "Şampiyonluk beklentisi, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sürpriz mağlubiyet",
+          "decision": "PASS",
+          "reason": "Sürpriz mağlubiyet, Seri başı ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        }
+      ]
+    },
+    {
+      "record_id": "bb9a0e3460e21f86e60d93235f331ddcb01924a59f8576992d18daf2f18ce073",
+      "record_sha256": "942fdb264999e38ef0fb864911c161b3eea326b7fbf2bede1c0ea60691cecb36",
+      "decision": "PASS",
+      "word": "Fair play",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Fair play Spor kategorisine uygun, genel kültür düzeyinde tanınabilir hard kavram; zorluk nitel ve 27 ayrı çağrışıma elverişli."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Spor",
+          "decision": "PASS",
+          "reason": "Spor, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saygı",
+          "decision": "PASS",
+          "reason": "Saygı, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kural",
+          "decision": "PASS",
+          "reason": "Kural, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dürüstlük",
+          "decision": "PASS",
+          "reason": "Dürüstlük, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyun",
+          "decision": "PASS",
+          "reason": "Oyun, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ödül",
+          "decision": "PASS",
+          "reason": "Ödül, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tokalaşma",
+          "decision": "PASS",
+          "reason": "Tokalaşma, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Özür",
+          "decision": "PASS",
+          "reason": "Özür, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yardım",
+          "decision": "PASS",
+          "reason": "Yardım, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Temiz mücadele",
+          "decision": "PASS",
+          "reason": "Temiz mücadele, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Haksız avantaj",
+          "decision": "PASS",
+          "reason": "Haksız avantaj, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakeme itiraz",
+          "decision": "PASS",
+          "reason": "Hakeme itiraz, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sakatlanan rakip",
+          "decision": "PASS",
+          "reason": "Sakatlanan rakip, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saha içi davranış",
+          "decision": "PASS",
+          "reason": "Saha içi davranış, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rakibi kaldırma",
+          "decision": "PASS",
+          "reason": "Rakibi kaldırma, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Faulü kabul etme",
+          "decision": "PASS",
+          "reason": "Faulü kabul etme, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Topu dışarı atma",
+          "decision": "PASS",
+          "reason": "Topu dışarı atma, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hileden kaçınma",
+          "decision": "PASS",
+          "reason": "Hileden kaçınma, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mağlubiyeti kabullenme",
+          "decision": "PASS",
+          "reason": "Yenilgiyi kurallara ve rakibe saygıyla karşılama davranışı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Örnek davranış",
+          "decision": "PASS",
+          "reason": "Örnek davranış, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Disiplin",
+          "decision": "PASS",
+          "reason": "Disiplin, Fair play ile ayrı bir spor ekipmanı, kuralı, ortamı, hareketi veya sonucu üzerinden açıklanabilir bağ kurar; gerçek eş anlamlı tekrar ve cevap kökü taşımaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kazananı kutlama",
+          "decision": "PASS",
+          "reason": "Rakibin başarısını tanıma ve tebrik etme davranışı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rakibe su uzatma",
+          "decision": "PASS",
+          "reason": "Rakibin ihtiyacına yardım etme, spor ahlakını gösteren somut davranış."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1766 @@
+{
+  "batch_id": "c-f7922ec83b99-medium-b0001",
+  "checkpoint_sha256": "5ffd16d10101ccab8dd200ba58f08a931018bae243943f4f20b2794797d15cbf",
+  "reviewer": "independent-quality-agent-sports-medium-b0001-rereview",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpointte Spor medium b0001 tüm 10 kelime ve 270 ipucunun bağımsız tam yeniden incelemesi; on hedefli düzeltme PASS."
+  },
+  "hesitations": [
+    "Aynı ilişki türündeki farklı spor nesneleri otomatik tekrar sayılmadı; zorluk nitel olarak değerlendirildi."
+  ],
+  "records": [
+    {
+      "record_id": "10d2b73d90e5daf0cb1ea0cd8c0bfeef4052e651d7496cd19a20ef1d0c101a8c",
+      "record_sha256": "3fb18b364f6d4587f2a0a9369cdff980a64046de16a9d4a1d84c09766cf255a4",
+      "decision": "PASS",
+      "word": "Badminton",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Badminton Spor kategorisinde tanınabilir, medium düzeyinde konuşma gerektirebilen ve farklı spor çağrışımları üretilebilen bir oyun kelimesidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Raket",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Oyuncular vuruş için raket kullanır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tüy",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Geleneksel mekikte tüy bulunabilir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "File",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Oyun alanı fileyle bölünür."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Salon",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Hava akımını sınırlayan kapalı alanda oynanır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Vuruş",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Oyuncu oyun aracına raketle vurur."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İki oyuncu",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Teklerde karşılıklı iki kişi vardır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hafif",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Oyun aracı çok hafiftir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Sınır çizgileri alanı belirler."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Servis",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Ralli bu hareketle başlar."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mekik",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Top yerine konik uçuşlu araç kullanılır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kort",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Oyun çizgili kortta sürer."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tekler",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Birer oyunculu eşleşme biçimidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çiftler",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İkişer oyunculu eşleşme biçimidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Arka çizgi",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Uzak vuruşun sınırını gösterir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yüksek vuruş",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Araç rakibin arka alanına kaldırılır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilek",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Hızlı raket hareketinde bilek kullanılır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Puan",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Ralli sonucu skora yansır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hızlı değişim",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Araç file üzerinde art arda yön değiştirir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Smash",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Sert ve aşağı yönlü bitirici vuruştur."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Drop",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: File yakınına yumuşak bırakma vuruşudur."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çapraz",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Vuruş karşı köşeye yönelir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tüy kırılması",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yıpranan tüy uçuşu etkiler."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hava akımı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Hafif araç hava hareketinden etkilenir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kısa servis",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Araç filenin hemen gerisine düşürülür."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Arka alan",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rakibi geriye iten hedef bölgedir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gergin tel",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Raket tellerinin gerilimi vuruşu değiştirir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ayak çalışması",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Kısa adımlarla kort köşelerine yetişilir."
+        }
+      ]
+    },
+    {
+      "record_id": "cfffc826d0ef9ef9c1e3968af03ffe00b56cde104ee4ac363220a7ddd88d217f",
+      "record_sha256": "9c7d4965fe855ddd4f09063ba4a129650bee915225d2471f13ba900036d3a796",
+      "decision": "PASS",
+      "word": "Tekvando",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Tekvando Spor kategorisinde tanınabilir, medium düzeyinde konuşma gerektirebilen ve farklı spor çağrışımları üretilebilen bir oyun kelimesidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Tekme",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Ayak vuruşları öne çıkar."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dövüş",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İki rakip kurallı mücadele eder."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kuşak",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Derece kuşakla gösterilir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Beyaz giysi",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Geleneksel antrenman kıyafeti beyazdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Salon",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Antrenman salonda yapılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Karşı sporcuya kurallı hamle yapılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Müsabakada iki yarışmacı bulunur."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayak",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Vuruşlarda ayak sık kullanılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Süreli karşılaşma yapılır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Puan",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Geçerli vuruşlar skora eklenir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koruyucu",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Vücut için koruyucu ekipman takılır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yüksek hareket sonrası ayakta kalınır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dönüş",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Vuruş öncesi gövde çevrilebilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Kurallar hakemce denetlenir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Minder",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yumuşak zeminde mücadele edilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hızlı hamle",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rakibin açığına çabuk tepki verilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yüksek vuruş",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Baş hizasına yönelen teknik vardır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eldiven",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Eller için hafif koruma giyilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Elektronik yelek",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Gövdeye gelen darbeyi algılayabilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Baş teması",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Kurallı baş vuruşu ayrı puan getirebilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ayak sensörü",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Vuruşu algılayan elektronik parça kullanılabilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kırmızı köşe",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rakiplerden biri renkle tanımlanır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ceza puanı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İhlal rakibin skoruna yansır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Esneklik",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yüksek bacak hareketi geniş açı ister."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kısa mesafe",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yakınlıkta vuruş alanı daralır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Olimpiyat",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Spor olimpiyat programındadır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saygı selamı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rakipler karşılaşma öncesi selamlaşır."
+        }
+      ]
+    },
+    {
+      "record_id": "eaed424bba400a9e665cdf9ce29c3cd1326344d22672473d1fac06f309db519e",
+      "record_sha256": "f2b7c8e10442bf7d65e3fd1a116a5ff5b3fb3b78ae3dbfb035f1d07083143dab",
+      "decision": "PASS",
+      "word": "Kano",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kano Spor kategorisinde tanınabilir, medium düzeyinde konuşma gerektirebilen ve farklı spor çağrışımları üretilebilen bir oyun kelimesidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Tekne",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Dar gövdeli su aracı kullanılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Etkinlik su üzerinde yapılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Nehir",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Akarsuda kullanılabilir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Göl",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Durgun suda sürülebilir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kürek",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Araç elle tutulan palayla ilerler."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bu araçla hız yarışması yapılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oturmak",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Sporcu tekne içinde oturabilir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Akıntı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Akarsu akıntısı rotayı etkiler."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İki kişi",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bazı teknelerde iki sporcu bulunur."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dar gövde",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İnce biçim suda ilerlemeyi kolaylaştırır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Can yeleği",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Güvenlik için giyilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Teknede devrilmemek gerekir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kıyı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Suya kıyıdan inilerek başlanır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Parkur",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yarış rotası işaretlenir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kol gücü",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Çekişi kollar sağlar."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dalga",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Çalkantı dar tekneyi sarsar."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kask",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Akarsu parkurunda başı korur."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kapı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Slalomda geçilen asılı hedeflerdir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sığ geçit",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Taşlı akarsu bölgesinden dikkatle geçilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Salınım",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Teknenin yana yatması dengeyi etkiler."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çekiş ritmi",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Uyumlu çekişler hızı artırır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su sıçraması",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Hızlı akıntıda damlalar tekneye girer."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Borda",
+          "decision": "PASS",
+          "reason": "Kanonun yan tarafı için kullanılan tekne terimi; slalom kapısından ayrı yapısal çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kıvrım",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Nehir virajı uygun çizgiyle dönülür."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Devrilme",
+          "decision": "PASS",
+          "reason": "Kanoda dengenin bozulmasıyla teknenin ters dönmesi; sporun somut riski."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sivri burun",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Ön biçim suyu yarar."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kurtarma ipi",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Devrilen sporcuya güvenlik ipi uzatılabilir."
+        }
+      ]
+    },
+    {
+      "record_id": "b33d708cba12f0349940498ccd92ad3267e6a0cb0ed408b6b3ee867d9677e92b",
+      "record_sha256": "333020672f09b72f31fbb110dac7e4dde6e6496f996badee6085b44b051bcbbe",
+      "decision": "PASS",
+      "word": "Eleme turu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Eleme turu Spor kategorisinde tanınabilir, medium düzeyinde konuşma gerektirebilen ve farklı spor çağrışımları üretilebilen bir oyun kelimesidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yarışma",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Katılımcılar üst aşama için yarışır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Eşleşme maçla sonuçlanabilir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Spor",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Spor turnuvalarında görülür."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Takımlar ilerleme hakkı arar."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Katılımcı karşısındakiyle eşleşir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kazanmak",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Başarılı olan ilerler."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kaybetmek",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Başarısız olan çıkabilir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Final",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bu aşama finale giden yoldadır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Üst tur",
+          "decision": "PASS",
+          "reason": "Elemeden geçen yarışmacının ilerlediği sonraki yarışma aşaması."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eşleşme",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Katılımcılar karşılıklı mücadeleye ayrılır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Grup",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bazı turnuvalarda gruptan çıkış gerekir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Puan",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Sıralama puana bağlı olabilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Seri başı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Güçlü katılımcılar kura öncesi ayrılır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kura",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rakip dağılımını belirleyebilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıralama",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İlerleyecekler derecelendirilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tek maç",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bazı eşleşmeler bir karşılaşmada biter."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rövanş",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bazıları ikinci maçla tamamlanır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çeyrek final",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Öncesinde katılımcı sayısı azaltılır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Baraj",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Belirli başarı eşiği aşılır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kontenjan",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Üst aşamaya sınırlı kişi alınır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Torbalar",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Kura için güç grupları oluşturulur."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Averaj",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Eşit puanda ek ölçüt olabilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İki maçlı eşleşmede dış saha vardır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İki ayak",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Eşleşme iki maçta karara bağlanır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Üst tablo",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Başarılı kişi turnuva şemasında ilerler."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eşit puan",
+          "decision": "PASS",
+          "reason": "Eleme aşamasında eşitlik halinde ek ölçüt veya mücadele gerektiren durum."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Playoff",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bazı liglerde ayrı yükselme serisidir."
+        }
+      ]
+    },
+    {
+      "record_id": "93181f44108d7752a570d0ae825d217b716c5c33a4c30b4186d59a88a779167f",
+      "record_sha256": "9942b8846913b76e69e605b95b1b97104d90235284dbb95a0378fb983e2701ff",
+      "decision": "PASS",
+      "word": "Servis atışı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Servis atışı Spor kategorisinde tanınabilir, medium düzeyinde konuşma gerektirebilen ve farklı spor çağrışımları üretilebilen bir oyun kelimesidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Top oyuna sokulur."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Başlangıç",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rallinin ilk hareketidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Top karşı tarafa yönelir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Belirli oyun alanında yapılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "File",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Top karşı bölgeye üzerinden geçer."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Raket",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Teniste topa bununla vurulur."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Vuruş",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Topa kontrollü darbe uygulanır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Sırası gelen kişi yapar."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Puan",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Başarılı başlangıç puana dönebilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çizgi",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Oyuncu sınırın gerisinde durur."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıra",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Başlatma hakkı oyuncular arasında değişir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İkinci deneme",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Teniste ilk hata sonrası yeni hak vardır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Hızlı topu karşılamak zordur."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hata",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Kurala aykırı başlangıç cezalandırılır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Karşılama",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rakip ilk tepkiyi verir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Köşe",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Top alanın köşesine gönderilebilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Top atışı",
+          "decision": "PASS",
+          "reason": "Teniste servisin vuruş öncesi topu havaya bırakma hareketi; tüm servisle eş anlamlı değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Açı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Topun yönü seçilebilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Top sektirme",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Tenisçi önce topu yere vurabilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çift hata",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İki başarısız deneme puan kaybettirir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ace",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Karşılanamayan başlangıç doğrudan puan verir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ayak hatası",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Çizgiye erken basmak ihlaldir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dışarı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Top hedef alan dışına düşebilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Spin",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Topa dönüş verilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bilek",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Raket açısı bilekle ayarlanır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ritim",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Oyuncu önce düzenli hareket kurar."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çapraz kutu",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Teniste top karşıdaki çapraz alana gönderilir."
+        }
+      ]
+    },
+    {
+      "record_id": "d67a3cdd5d4fb42c93c5e513c00513f1df1a27dd3f835e2a5f042c4305340419",
+      "record_sha256": "7541ccdb0ed96a02f5f4773010aaa989a094c40ee6ced2d32b93f08ef8fa0eea",
+      "decision": "PASS",
+      "word": "Kronometre",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kronometre Spor kategorisinde tanınabilir, medium düzeyinde konuşma gerektirebilen ve farklı spor çağrışımları üretilebilen bir oyun kelimesidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Zaman",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Geçen zamanı ölçer."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saniye",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Sonuç saniyeyle okunur."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saat",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Zaman gösteren araç sınıfındadır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Başlatmak",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Ölçüm düğmeyle başlatılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Durdurmak",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bitişte ölçüm kesilir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Süre",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Başlangıçla bitiş aralığını verir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ekran",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Dijital sayı burada görünür."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Spor sonucunu belirlemeye yardım eder."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşucu",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Koşucunun derecesi izlenir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tur zamanı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bir pist turunun süresi kaydedilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Düğme",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Ölçümü yöneten fiziksel kontrol vardır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Görevli başlangıç ve bitişi işaretler."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Koşu derecesi ölçülür."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hassasiyet",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Küçük zaman farkı okunabilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rekor",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Sonuç önceki en iyiyle karşılaştırılır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dijital",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Elektronik gösterge olabilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bitiş çizgisi",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Geçilince ölçüm durur."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antrenör",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Çalışma aralığını ölçer."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Salise",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Çok küçük zaman farkı ayırt edilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ara zaman",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yarış içindeki değer ayrıca kaydedilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fotofiniş",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yakın bitişte görüntüyle karşılaştırılır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "El ölçümü",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Görevli düğmeyle manuel ölçer."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Veri kaydı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Elektronik model dereceleri saklar."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Başlama sinyali",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İlk işaret ölçümü başlatır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pil ömrü",
+          "decision": "PASS",
+          "reason": "Elektronik kronometrenin kullanılabilirliğini belirleyen pratik cihaz özelliği."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kalibrasyon",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Doğruluk kontrol edilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tur belleği",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Birden çok tur ayrı saklanır."
+        }
+      ]
+    },
+    {
+      "record_id": "6757a7a97c5c685497fb9f3318dd22bafee403e25148043646c1cf6c41b95f11",
+      "record_sha256": "fdff248828691178267a3e4b3f721f53a9f3da3e69d52f14f38c853f9013f58d",
+      "decision": "PASS",
+      "word": "Judo",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Judo Spor kategorisinde tanınabilir, medium düzeyinde konuşma gerektirebilen ve farklı spor çağrışımları üretilebilen bir oyun kelimesidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Dövüş",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İki sporcu kurallı mücadele eder."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kuşak",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Giysinin üstünden bağlanır ve dereceyi gösterir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Minder",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Karşılaşma yumuşak zeminde olur."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Karşıdaki sporcuyla mücadele edilir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tutuş",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Giysiden kavrayarak teknik hazırlanır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Düşmek",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Sporcu yere düşürülebilir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İki yarışmacı bulunur."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Süreli karşılaşma yapılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Beyaz giysi",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Geleneksel kıyafet rengidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rakibin dengesi bozulur."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fırlatma",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rakip kontrollü teknikle yere gönderilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yer mücadelesi",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yere indikten sonra da devam eder."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Puan ve ihlali denetler."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Omuz",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bazı tekniklerde rakip omuz üzerinden çevrilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kavrama",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Giysiyi doğru yerden tutmak önemlidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Selam",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Başlangıçta rakibe saygı gösterilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Süre",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Müsabaka zamanla sınırlıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Köşe",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rakipler farklı taraflardan alana çıkar."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İppon",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Tam puan karşılaşmayı bitirebilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Waza-ari",
+          "decision": "PASS",
+          "reason": "Judoda tam puanın altındaki teknik puan kararı; yerleşik ve doğru yazımlı terim."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sırt üstü",
+          "decision": "PASS",
+          "reason": "Rakibi sırt üstü düşürme judoda puanlama için belirleyici pozisyondur."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yaka",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Giysinin bu bölümü tutulabilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kol kilidi",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yerde uygulanan teslim tekniğidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Boğma",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Kurallı teslim tekniklerinden biridir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ceza",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Pasiflik veya ihlal için verilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ağırlık sınıfı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rakipler beden ağırlığına göre ayrılır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Olimpiyat",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bu spor olimpiyat programındadır."
+        }
+      ]
+    },
+    {
+      "record_id": "57a8a8bd420848c74ab20bd514905ebed69169cfb3ea69c240d3a2a1f21159e1",
+      "record_sha256": "140503eba42e6114bfc058fd5385526778f227a507402761982faeea8ed440a1",
+      "decision": "PASS",
+      "word": "Yelken",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yelken Spor kategorisinde tanınabilir, medium düzeyinde konuşma gerektirebilen ve farklı spor çağrışımları üretilebilen bir oyun kelimesidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Tekne",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Suda kullanılan araçtır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İlerleme gücünü sağlar."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Deniz",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yaygın uygulama alanıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Direk",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Kumaşı taşır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Halat",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Donanımın ayarı için çekilir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Araç su üstünde ilerler."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kıyı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Tekne kıyıdan açılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Tekneler parkurda yarışabilir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Beyaz kumaş",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rüzgârı tutan yüzey sıkça bu renktedir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dümen",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yön kontrolüne yarar."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pupa",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rüzgârı arkadan alma yönüdür."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tramola",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rüzgâra karşı yön değişimidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Liman",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Tekne burada barınır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dalga",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Gövdenin hareketini etkiler."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mürettebat",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Tekneyi birlikte yönetir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Omurga",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Gövdenin altındaki denge yapısıyla ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Açı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rüzgâra göre yön seçilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Parkur",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yarış rotası şamandıralarla çizilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Iskota",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Kumaşın açısını ayarlayan halattır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Orsa",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rüzgâra yakın seyir yönüdür."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şamandıra",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yarışta dönülecek noktayı işaretler."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yatış",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rüzgâr basıncı tekneyi yana yatırır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ağırlık aktarımı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Sporcular devrilmeyi önlemek için konum değiştirir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kontra",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Rüzgârın teknenin hangi yanında olduğunu belirtir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kıç",
+          "decision": "PASS",
+          "reason": "Yelkenli teknenin arka kısmını belirten doğal denizcilik terimi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rüzgâr gölgesi",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Başka tekne arkada kalan havayı kesebilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fora",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bağlı kumaş açılıp rüzgâra sunulur."
+        }
+      ]
+    },
+    {
+      "record_id": "8c4c93604eb6e2e2ce9b1928437b2e7b3922df3108aa6942e3e556d83963f759",
+      "record_sha256": "ddf8f6de49eebb0fc5fcc6e61fa93ce8c00b13c9a70d3ffef5315ddfe1bae873",
+      "decision": "PASS",
+      "word": "Beyzbol",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Beyzbol Spor kategorisinde tanınabilir, medium düzeyinde konuşma gerektirebilen ve farklı spor çağrışımları üretilebilen bir oyun kelimesidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Sopa",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Topa vurmak için kullanılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Oyunun temel aracıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eldiven",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Saha oyuncusu topu yakalar."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşmak",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Vuruş sonrası oyuncu ilerler."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İki takım karşılaşır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Açık oyun alanı kullanılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Vuruş",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Topa sopayla darbe yapılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Kararları denetler."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şapka",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Oyuncuların yaygın kıyafetidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Atıcı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Topu vurucuya gönderen oyuncudur."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yakalayıcı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Atılan topu eldivenle karşılar."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kale",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Dört istasyon çevresinde koşulur."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tur",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İstasyonlar tamamlanınca sayı olur."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Vuruş sırası",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Takım oyuncuları belirli sırayla vurur."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saha dışı",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Top sınırların dışına çıkabilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Iska",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Topa vurulamayan denemedir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Seyirciler açık alanda izler."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dokuz devre",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Klasik maç dokuz bölümden oluşur."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Home run",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Top uzağa gidince oyuncu tüm istasyonları koşabilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Strike",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Kurallı bölgedeki kaçırılan atış sayılır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ball",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Hedef bölge dışındaki atış türüdür."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çalıntı kale",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Koşucu vuruş beklemeden istasyon değiştirir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Elmas",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Dört istasyonun saha üzerindeki şeklidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Faul çizgisi",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Geçerli vuruş alanını sınırlar."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Üç out",
+          "decision": "PASS",
+          "reason": "Üç oyuncu oyun dışı kaldığında takımın hücum sırası biter; belirli beyzbol kuralı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Antrenör işareti",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Koşucuya taktik verilebilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Top dikişi",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Atıcı dikişleri tutarak topa dönüş verebilir."
+        }
+      ]
+    },
+    {
+      "record_id": "2f81b28894533b9569c36c483da5acab4d3bc73f1caa68f45af952c75a2eb156",
+      "record_sha256": "9c2738c015e4b2bcfbbe978f589f54d13c60796bcfd1370101f9a51e9f54d014",
+      "decision": "PASS",
+      "word": "Atıcılık",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Atıcılık Spor kategorisinde tanınabilir, medium düzeyinde konuşma gerektirebilen ve farklı spor çağrışımları üretilebilen bir oyun kelimesidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Hedef",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Sporcu belirlenmiş noktayı vurur."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Nişan",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Göz ve araç hedefe hizalanır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tetik",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Kontrollü basılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Poligon",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Güvenli çalışma alanıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gözlük",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Göz koruması takılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulaklık",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Gürültüye karşı kulak korunur."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Duruş",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bedenin sabitliği önemlidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Puan",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İsabetin yeri skoru belirler."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Silah",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bazı disiplinlerde kontrollü araçtır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Havalı tüfek",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Bir yarışma disiplininde kullanılır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tabanca",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Başka bir yarışma aracıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nefes",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Tetik anında solunum denetlenir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Merkez halka",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Hedefin ortası yüksek puan getirir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Geri tepme",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Aracın tepki hareketi kontrol edilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güvenlik",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Namlu yönü ve boş kontrolü esastır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sabit kol",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Eli titretmeden tutmak gerekir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mesafe",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Hedef önceden belirlenmiş uzaklıktadır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Kurallı işlemi ve puanı gözetir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Arpacık",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Ön nişan parçasıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gez",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Arka nişan parçasıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tetik düşürme",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Ani sarsıntıyı önleyecek kontrollü harekettir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Namlu",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Aracın hedefe çevrilen bölümüdür."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saçma",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Havalı araçta kullanılan küçük mühimmattır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Elektronik hedef",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: İsabetin yerini sensörle ölçer."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Seri",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Belirli sayıda deneme peş peşe yapılır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Grupman",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Yakın isabetlerin bir arada toplanmasıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Boş kovan",
+          "decision": "PASS",
+          "reason": "Bağımsız incelemede doğrulandı: Ateşli disiplinlerde işlem sonrası çıkan parçadır."
+        }
+      ]
+    }
+  ]
+}

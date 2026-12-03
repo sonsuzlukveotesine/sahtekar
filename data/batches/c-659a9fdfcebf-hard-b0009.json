@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "4c74e20348e1a630c218818f6c490f6e98ccc2d77d549896af4b5affc5fc3c23",
+    "batch_id": "c-659a9fdfcebf-hard-b0009",
+    "runtime": {
+      "word": "Buzul erimesi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Soğuk",
+          "Dağ",
+          "Kutup",
+          "Sıcaklık",
+          "Su",
+          "İklim",
+          "Akıntı",
+          "Yaz",
+          "Deniz seviyesi"
+        ],
+        "medium": [
+          "Geri çekilme",
+          "Dağ gölü",
+          "Nehir kaynağı",
+          "Çatlak",
+          "Karla beslenme",
+          "Isınan hava",
+          "Ölçüm direği",
+          "Eski fotoğraf",
+          "İçme suyu"
+        ],
+        "hard": [
+          "Moren",
+          "Kayalık yüzey",
+          "Tortu yükü",
+          "Albedo",
+          "Yıllık kar sınırı",
+          "Uydu görüntüsü",
+          "Buz altı dere",
+          "Kıyı taşkını",
+          "Nehir debisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0009 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T08:49:56.845856+00:00",
+      "rationale": "Kelime zorluğu: Buzul erimesi genel kültürde bilinir, ancak neden ve sonuçları hakkında konuşmak yaratıcılık gerektirir; hard. Hintability: HIGH: süreç, ortam, insan etkisi ve ölçüm alanlarında farklı bağlar bulunur. İpucu ilişkileri:\neasy/Soğuk: Buzul oluşumunu sağlayan düşük sıcaklık çevresel koşuludur; cevap kökü içermez.\neasy/Dağ: Dağ, Buzul erimesi bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Kutup: Kutup, Buzul erimesi bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Sıcaklık: Sıcaklık, Buzul erimesi bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Su: Su, Buzul erimesi bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/İklim: İklim, Buzul erimesi bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Akıntı: Akıntı, Buzul erimesi bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Yaz: Yaz, Buzul erimesi bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Deniz seviyesi: Deniz seviyesi, Buzul erimesi bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\nmedium/Geri çekilme: Geri çekilme, Buzul erimesi bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Dağ gölü: Dağ gölü, Buzul erimesi bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Nehir kaynağı: Nehir kaynağı, Buzul erimesi bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Çatlak: Çatlak, Buzul erimesi bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Karla beslenme: Karla beslenme, Buzul erimesi bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Isınan hava: Isınan hava, Buzul erimesi bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Ölçüm direği: Ölçüm direği, Buzul erimesi bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Eski fotoğraf: Eski fotoğraf, Buzul erimesi bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/İçme suyu: İçme suyu, Buzul erimesi bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nhard/Moren: Moren, Buzul erimesi bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Kayalık yüzey: Kayalık yüzey, Buzul erimesi bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Tortu yükü: Tortu yükü, Buzul erimesi bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Albedo: Albedo, Buzul erimesi bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Yıllık kar sınırı: Bir yılın kar birikimi ile yüzey kaybı arasındaki çizgiyi daha açık anlatır.\nhard/Uydu görüntüsü: Uydu görüntüsü, Buzul erimesi bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Buz altı dere: Buz altı dere, Buzul erimesi bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Kıyı taşkını: Kıyı taşkını, Buzul erimesi bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Nehir debisi: Erime suyunun beslendiği nehirde akım miktarını değiştirmesi ayrı hidrolojik sonuçtur."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0b89e1bb073c212ef21488eb431c97cac274d411eb007009a8e430a1f4482e50",
+    "batch_id": "c-659a9fdfcebf-hard-b0009",
+    "runtime": {
+      "word": "Mercan beyazlaması",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Resif",
+          "Deniz",
+          "Sıcak su",
+          "Renk",
+          "Balık",
+          "Canlı",
+          "Okyanus",
+          "Tropik",
+          "Dalgıç"
+        ],
+        "medium": [
+          "Simbiyotik alg",
+          "Isı dalgası",
+          "Solgun görünüm",
+          "Habitat",
+          "Deniz parkı",
+          "Güneş ışığı",
+          "Besin azalması",
+          "Sığ su",
+          "Canlı kaybı"
+        ],
+        "hard": [
+          "Alg ayrılması",
+          "Uzayan sıcak dönem",
+          "Su altı fotoğrafı",
+          "Termometre",
+          "Boş iskelet",
+          "Balık yuvası",
+          "Üreme alanı",
+          "Dalgıç raporu",
+          "Koruma bölgesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0009 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T08:49:56.845856+00:00",
+      "rationale": "Kelime zorluğu: Mercan beyazlaması genel kültürde bilinir, ancak neden ve sonuçları hakkında konuşmak yaratıcılık gerektirir; hard. Hintability: HIGH: süreç, ortam, insan etkisi ve ölçüm alanlarında farklı bağlar bulunur. İpucu ilişkileri:\neasy/Resif: Resif, Mercan beyazlaması bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Deniz: Deniz, Mercan beyazlaması bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Sıcak su: Sıcak su, Mercan beyazlaması bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Renk: Renk, Mercan beyazlaması bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Balık: Balık, Mercan beyazlaması bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Canlı: Canlı, Mercan beyazlaması bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Okyanus: Okyanus, Mercan beyazlaması bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Tropik: Tropik, Mercan beyazlaması bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Dalgıç: Dalgıç, Mercan beyazlaması bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\nmedium/Simbiyotik alg: Mercan dokusuyla ortak yaşayan algin sıcaklık baskısında ayrılması sürecine bağlanır.\nmedium/Isı dalgası: Isı dalgası, Mercan beyazlaması bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Solgun görünüm: Solgun görünüm, Mercan beyazlaması bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Habitat: Habitat, Mercan beyazlaması bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Deniz parkı: Deniz parkı, Mercan beyazlaması bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Güneş ışığı: Güneş ışığı, Mercan beyazlaması bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Besin azalması: Besin azalması, Mercan beyazlaması bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Sığ su: Sığ su, Mercan beyazlaması bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Canlı kaybı: Canlı kaybı, Mercan beyazlaması bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nhard/Alg ayrılması: Alg ayrılması, Mercan beyazlaması bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Uzayan sıcak dönem: Uzayan sıcak dönem, Mercan beyazlaması bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Su altı fotoğrafı: Su altı fotoğrafı, Mercan beyazlaması bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Termometre: Termometre, Mercan beyazlaması bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Boş iskelet: Boş iskelet, Mercan beyazlaması bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Balık yuvası: Balık yuvası, Mercan beyazlaması bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Üreme alanı: Üreme alanı, Mercan beyazlaması bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Dalgıç raporu: Su altındaki renk kaybını belgeleyen gözlem raporudur; ayrı ekosistem çağrışımı değildir.\nhard/Koruma bölgesi: Koruma bölgesi, Mercan beyazlaması bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3d5a9b2fb48956a5c5c860175028b3264889369a85b8a99a3e5d4f8d7b29348e",
+    "batch_id": "c-659a9fdfcebf-hard-b0009",
+    "runtime": {
+      "word": "Mikroplastik",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Oyuncak",
+          "Küçük parça",
+          "Deniz",
+          "Çöp",
+          "Şişe",
+          "Poşet",
+          "Balık",
+          "Su",
+          "Kirlilik"
+        ],
+        "medium": [
+          "Sentetik lif",
+          "Çamaşır",
+          "Parçalanma",
+          "Plankton",
+          "Kum",
+          "Akıntı",
+          "Atık su",
+          "Filtre",
+          "Gıda zinciri"
+        ],
+        "hard": [
+          "Polyester",
+          "Çamaşır makinesi",
+          "Deniz tortusu",
+          "Laboratuvar eleği",
+          "Şişe kapağı",
+          "Kıyı örneği",
+          "Rüzgârla taşınma",
+          "Kuş midesi",
+          "Toz tanesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0009 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T08:49:56.845856+00:00",
+      "rationale": "Kelime zorluğu: Mikroplastik genel kültürde bilinir, ancak neden ve sonuçları hakkında konuşmak yaratıcılık gerektirir; hard. Hintability: HIGH: süreç, ortam, insan etkisi ve ölçüm alanlarında farklı bağlar bulunur. İpucu ilişkileri:\neasy/Oyuncak: Zamanla aşınan sentetik oyuncaklar küçük parçacık kaynaklarından biri olabilir; cevap bileşeni verilmez.\neasy/Küçük parça: Küçük parça, Mikroplastik bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Deniz: Deniz, Mikroplastik bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Çöp: Çöp, Mikroplastik bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Şişe: Şişe, Mikroplastik bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Poşet: Poşet, Mikroplastik bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Balık: Balık, Mikroplastik bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Su: Su, Mikroplastik bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Kirlilik: Kirlilik, Mikroplastik bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\nmedium/Sentetik lif: Sentetik lif, Mikroplastik bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Çamaşır: Çamaşır, Mikroplastik bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Parçalanma: Parçalanma, Mikroplastik bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Plankton: Plankton, Mikroplastik bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Kum: Kum, Mikroplastik bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Akıntı: Akıntı, Mikroplastik bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Atık su: Atık su, Mikroplastik bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Filtre: Filtre, Mikroplastik bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Gıda zinciri: Gıda zinciri, Mikroplastik bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nhard/Polyester: Polyester, Mikroplastik bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Çamaşır makinesi: Çamaşır makinesi, Mikroplastik bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Deniz tortusu: Deniz tortusu, Mikroplastik bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Laboratuvar eleği: Laboratuvar eleği, Mikroplastik bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Şişe kapağı: Şişe kapağı, Mikroplastik bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Kıyı örneği: Kıyı örneği, Mikroplastik bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Rüzgârla taşınma: Rüzgârla taşınma, Mikroplastik bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Kuş midesi: Kuş midesi, Mikroplastik bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Toz tanesi: Toz tanesi, Mikroplastik bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2bc6e1d0b5b805b9db874ff7f3bedabe3820ef088a632c74d8218879212f2405",
+    "batch_id": "c-659a9fdfcebf-hard-b0009",
+    "runtime": {
+      "word": "Orman tahribatı",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Kesim",
+          "Yangın",
+          "Toprak",
+          "Hayvan",
+          "Kaybolma",
+          "Dozer",
+          "Duman",
+          "Kütük"
+        ],
+        "medium": [
+          "Kaçak kesim",
+          "Yaşam alanı",
+          "Erozyon",
+          "Yol açma",
+          "Kuraklık",
+          "Çıplak yamaç",
+          "Kuş göçü",
+          "Odun yığını",
+          "Açılan alan"
+        ],
+        "hard": [
+          "Parçalanma",
+          "Tepe örtüsü",
+          "Uydu fotoğrafı",
+          "Akış artışı",
+          "Karbon salımı",
+          "Yuva kaybı",
+          "Toprak sıkışması",
+          "Yeniden dikim",
+          "Uzun iyileşme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0009 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T08:49:56.845856+00:00",
+      "rationale": "Kelime zorluğu: Orman tahribatı genel kültürde bilinir, ancak neden ve sonuçları hakkında konuşmak yaratıcılık gerektirir; hard. Hintability: HIGH: süreç, ortam, insan etkisi ve ölçüm alanlarında farklı bağlar bulunur. İpucu ilişkileri:\neasy/Ağaç: Ağaç, Orman tahribatı bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Kesim: Kesim, Orman tahribatı bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Yangın: Yangın, Orman tahribatı bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Toprak: Toprak, Orman tahribatı bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Hayvan: Hayvan, Orman tahribatı bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Kaybolma: Kaybolma, Orman tahribatı bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Dozer: Dozer, Orman tahribatı bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Duman: Duman, Orman tahribatı bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Kütük: Kütük, Orman tahribatı bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\nmedium/Kaçak kesim: Kaçak kesim, Orman tahribatı bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Yaşam alanı: Yaşam alanı, Orman tahribatı bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Erozyon: Erozyon, Orman tahribatı bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Yol açma: Yol açma, Orman tahribatı bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Kuraklık: Kuraklık, Orman tahribatı bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Çıplak yamaç: Çıplak yamaç, Orman tahribatı bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Kuş göçü: Kuş göçü, Orman tahribatı bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Odun yığını: Odun yığını, Orman tahribatı bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Açılan alan: Açılan alan, Orman tahribatı bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nhard/Parçalanma: Parçalanma, Orman tahribatı bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Tepe örtüsü: Tepe örtüsü, Orman tahribatı bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Uydu fotoğrafı: Uydu fotoğrafı, Orman tahribatı bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Akış artışı: Akış artışı, Orman tahribatı bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Karbon salımı: Karbon salımı, Orman tahribatı bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Yuva kaybı: Yuva kaybı, Orman tahribatı bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Toprak sıkışması: Toprak sıkışması, Orman tahribatı bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Yeniden dikim: Yeniden dikim, Orman tahribatı bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Uzun iyileşme: Uzun iyileşme, Orman tahribatı bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "04b8fc840c9b98b1b3182b7ac13397ceed88a74d43f868d7a8486294a8a4af88",
+    "batch_id": "c-659a9fdfcebf-hard-b0009",
+    "runtime": {
+      "word": "Deniz kirliliği",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Çöp",
+          "Pet şişe",
+          "Sahil",
+          "Balık",
+          "Su",
+          "Plastik",
+          "Yağ",
+          "Köpük",
+          "Koku"
+        ],
+        "medium": [
+          "Atık su",
+          "Mazot",
+          "Kanalizasyon",
+          "Liman",
+          "Yosun",
+          "Martı",
+          "Yüzme yasağı",
+          "Temizlik teknesi",
+          "Ölü balık"
+        ],
+        "hard": [
+          "Yağ tabakası",
+          "Oksijen azalması",
+          "Ağ parçası",
+          "Ağır metal",
+          "Arıtma tesisi",
+          "Kabuklu canlı",
+          "Kıyı numunesi",
+          "Akıntıyla taşınma",
+          "Dip çamuru"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0009 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T08:49:56.845856+00:00",
+      "rationale": "Kelime zorluğu: Deniz kirliliği genel kültürde bilinir, ancak neden ve sonuçları hakkında konuşmak yaratıcılık gerektirir; hard. Hintability: HIGH: süreç, ortam, insan etkisi ve ölçüm alanlarında farklı bağlar bulunur. İpucu ilişkileri:\neasy/Çöp: Çöp, Deniz kirliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Pet şişe: Pet şişe, Deniz kirliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Sahil: Sahil, Deniz kirliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Balık: Balık, Deniz kirliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Su: Su, Deniz kirliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Plastik: Plastik, Deniz kirliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Yağ: Yağ, Deniz kirliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Köpük: Köpük, Deniz kirliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Koku: Kirlenmiş kıyı suyunda duyulabilen ayrı duyusal belirtidir; Çöp eş anlamlısı değildir.\nmedium/Atık su: Atık su, Deniz kirliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Mazot: Mazot, Deniz kirliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Kanalizasyon: Kanalizasyon, Deniz kirliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Liman: Liman, Deniz kirliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Yosun: Yosun, Deniz kirliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Martı: Martı, Deniz kirliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Yüzme yasağı: Yüzme yasağı, Deniz kirliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Temizlik teknesi: Temizlik teknesi, Deniz kirliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Ölü balık: Su kalitesi bozulduğunda görülebilen canlı kaybı sonucu; cevap kökü içermez.\nhard/Yağ tabakası: Yağ tabakası, Deniz kirliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Oksijen azalması: Oksijen azalması, Deniz kirliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Ağ parçası: Ağ parçası, Deniz kirliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Ağır metal: Suya karışabilen ayrı kimyasal kirletici türüdür; köpük belirtisini yinelemez.\nhard/Arıtma tesisi: Arıtma tesisi, Deniz kirliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Kabuklu canlı: Kabuklu canlı, Deniz kirliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Kıyı numunesi: Kıyı numunesi, Deniz kirliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Akıntıyla taşınma: Akıntıyla taşınma, Deniz kirliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Dip çamuru: Dip çamuru, Deniz kirliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a08d7393cb6e01ae9371a183416ca8138c11cbe9d0020f364a0caa05a90a3c4d",
+    "batch_id": "c-659a9fdfcebf-hard-b0009",
+    "runtime": {
+      "word": "Toprak verimliliği",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Bitki",
+          "Ürün",
+          "Tarla",
+          "Gübre",
+          "Su",
+          "Tohum",
+          "Kök",
+          "Yağmur",
+          "Hasat"
+        ],
+        "medium": [
+          "Humus",
+          "Solucan",
+          "Besin",
+          "Kompost",
+          "Ürün rotasyonu",
+          "Sürme",
+          "Çiftçi",
+          "PH ölçümü",
+          "Çimlenme"
+        ],
+        "hard": [
+          "Nadas",
+          "Azot",
+          "Fosfor",
+          "Baklagil",
+          "Kök bakterisi",
+          "Yaprak çürüntüsü",
+          "Gözenekli yapı",
+          "Mikrobiyal yaşam",
+          "Ekin boyu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0009 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T08:49:56.845856+00:00",
+      "rationale": "Kelime zorluğu: Toprak verimliliği genel kültürde bilinir, ancak neden ve sonuçları hakkında konuşmak yaratıcılık gerektirir; hard. Hintability: HIGH: süreç, ortam, insan etkisi ve ölçüm alanlarında farklı bağlar bulunur. İpucu ilişkileri:\neasy/Bitki: Bitki, Toprak verimliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Ürün: Ürün, Toprak verimliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Tarla: Tarla, Toprak verimliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Gübre: Gübre, Toprak verimliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Su: Su, Toprak verimliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Tohum: Tohum, Toprak verimliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Kök: Kök, Toprak verimliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Yağmur: Yağmur, Toprak verimliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Hasat: Hasat, Toprak verimliliği bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\nmedium/Humus: Humus, Toprak verimliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Solucan: Solucan, Toprak verimliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Besin: Besin, Toprak verimliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Kompost: Kompost, Toprak verimliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Ürün rotasyonu: Ürün rotasyonu, Toprak verimliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Sürme: Sürme, Toprak verimliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Çiftçi: Çiftçi, Toprak verimliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/PH ölçümü: PH ölçümü, Toprak verimliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Çimlenme: Çimlenme, Toprak verimliliği bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nhard/Nadas: Nadas, Toprak verimliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Azot: Azot, Toprak verimliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Fosfor: Fosfor, Toprak verimliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Baklagil: Baklagil, Toprak verimliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Kök bakterisi: Kök bakterisi, Toprak verimliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Yaprak çürüntüsü: Yaprak çürüntüsü, Toprak verimliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Gözenekli yapı: Hava ve suyun köklere ulaşmasını etkileyen fiziksel toprak yapısıdır.\nhard/Mikrobiyal yaşam: Besin dönüşümüne katılan toprak canlılarının etkinliğini çağrıştırır; kokuya dayalı zayıf çıkarım değildir.\nhard/Ekin boyu: Ekin boyu, Toprak verimliliği bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "60a017648d4920fe9c09cda0132feb09f5302ff1c93e89b3663160d27ccc87e7",
+    "batch_id": "c-659a9fdfcebf-hard-b0009",
+    "runtime": {
+      "word": "Lagün",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Göl",
+          "Deniz",
+          "Kıyı",
+          "Tuzlu",
+          "Sığ",
+          "Kuş",
+          "Balık",
+          "Kum",
+          "Su"
+        ],
+        "medium": [
+          "Kum şeridi",
+          "Flamingo",
+          "Sazlık",
+          "Dar ağız",
+          "Tatlı su",
+          "Gelgit",
+          "Balık yavrusu",
+          "Çamur",
+          "Acı su"
+        ],
+        "hard": [
+          "Buharlaşma",
+          "Tuzluluk değişimi",
+          "Kuş göçü",
+          "Durgun yüzey",
+          "Koruma alanı",
+          "Su seviyesi",
+          "Bitki kuşağı",
+          "Kum adacığı",
+          "Balıkçılık"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "hard b0009 native Word+Hint category recovery",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T09:01:39.644574+00:00",
+      "rationale": "Hard: kıyıda kum setinin ardında oluşan sığ su alanı coğrafya genel kültüründe tanınabilir, ama deniz-göl geçişi ve tuzluluk ilişkisini anlamak kavramsal çaba ister. Hintability HIGH: kuş, balık, sazlık, kum şeridi, tatlı su ve gelgit ayrı çağrışım alanları açar. Doğa ve kamp kategorisindeki doğal su oluşumudur. İpucu ilişkileri:\neasy/Göl: Lagün ile görünüm ve kıyı ortamı arasında ayrı açıklanabilir bağ vardır.\neasy/Deniz: Lagün ile görünüm ve kıyı ortamı arasında ayrı açıklanabilir bağ vardır.\neasy/Kıyı: Lagün ile görünüm ve kıyı ortamı arasında ayrı açıklanabilir bağ vardır.\neasy/Tuzlu: Lagün ile görünüm ve kıyı ortamı arasında ayrı açıklanabilir bağ vardır.\neasy/Sığ: Lagün ile görünüm ve kıyı ortamı arasında ayrı açıklanabilir bağ vardır.\neasy/Kuş: Lagün ile görünüm ve kıyı ortamı arasında ayrı açıklanabilir bağ vardır.\neasy/Balık: Lagün ile görünüm ve kıyı ortamı arasında ayrı açıklanabilir bağ vardır.\neasy/Kum: Lagün ile görünüm ve kıyı ortamı arasında ayrı açıklanabilir bağ vardır.\neasy/Su: Lagün ile görünüm ve kıyı ortamı arasında ayrı açıklanabilir bağ vardır.\nmedium/Kum şeridi: Lagün ile canlı, fiziksel yapı veya su bağlantısı arasında ayrı açıklanabilir bağ vardır.\nmedium/Flamingo: Lagün ile canlı, fiziksel yapı veya su bağlantısı arasında ayrı açıklanabilir bağ vardır.\nmedium/Sazlık: Lagün ile canlı, fiziksel yapı veya su bağlantısı arasında ayrı açıklanabilir bağ vardır.\nmedium/Dar ağız: Lagün ile canlı, fiziksel yapı veya su bağlantısı arasında ayrı açıklanabilir bağ vardır.\nmedium/Tatlı su: Lagün ile canlı, fiziksel yapı veya su bağlantısı arasında ayrı açıklanabilir bağ vardır.\nmedium/Gelgit: Lagün ile canlı, fiziksel yapı veya su bağlantısı arasında ayrı açıklanabilir bağ vardır.\nmedium/Balık yavrusu: Lagün ile canlı, fiziksel yapı veya su bağlantısı arasında ayrı açıklanabilir bağ vardır.\nmedium/Çamur: Lagün ile canlı, fiziksel yapı veya su bağlantısı arasında ayrı açıklanabilir bağ vardır.\nmedium/Acı su: Lagün ile canlı, fiziksel yapı veya su bağlantısı arasında ayrı açıklanabilir bağ vardır.\nhard/Buharlaşma: Lagün ile değişen su koşulu, kullanım veya koruma arasında ayrı açıklanabilir bağ vardır.\nhard/Tuzluluk değişimi: Denizden gelen su, yağış ve buharlaşma nedeniyle sudaki tuz oranının değişmesi.\nhard/Kuş göçü: Lagün ile değişen su koşulu, kullanım veya koruma arasında ayrı açıklanabilir bağ vardır.\nhard/Durgun yüzey: Lagün ile değişen su koşulu, kullanım veya koruma arasında ayrı açıklanabilir bağ vardır.\nhard/Koruma alanı: Lagün ile değişen su koşulu, kullanım veya koruma arasında ayrı açıklanabilir bağ vardır.\nhard/Su seviyesi: Lagün ile değişen su koşulu, kullanım veya koruma arasında ayrı açıklanabilir bağ vardır.\nhard/Bitki kuşağı: Lagün ile değişen su koşulu, kullanım veya koruma arasında ayrı açıklanabilir bağ vardır.\nhard/Kum adacığı: Lagün ile değişen su koşulu, kullanım veya koruma arasında ayrı açıklanabilir bağ vardır.\nhard/Balıkçılık: Lagün ile değişen su koşulu, kullanım veya koruma arasında ayrı açıklanabilir bağ vardır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "39f8d5b2320951cd6a081ce272a59293302c83d8759e37cc19fb0b1b47b882a3",
+    "batch_id": "c-659a9fdfcebf-hard-b0009",
+    "runtime": {
+      "word": "Doğa restorasyonu",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Fidan",
+          "Dikmek",
+          "Dere",
+          "Canlı",
+          "Koruma",
+          "Onarım",
+          "Ağaç",
+          "Yeşil",
+          "Toprak"
+        ],
+        "medium": [
+          "Yerli bitki",
+          "Islah",
+          "Sulak alan",
+          "Eski maden",
+          "Kuş dönüşü",
+          "Çit kaldırma",
+          "Çöp temizliği",
+          "Tohum yayma",
+          "Nehir yatağı"
+        ],
+        "hard": [
+          "Erozyon kontrolü",
+          "Canlı sayımı",
+          "Yaban hayatı koridoru",
+          "Toprak iyileşmesi",
+          "Fidan tutma oranı",
+          "İstilacı temizliği",
+          "Eski fotoğraf",
+          "Balık geçidi",
+          "Gönüllü ekip"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0009 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T08:49:56.845856+00:00",
+      "rationale": "Kelime zorluğu: Doğa restorasyonu genel kültürde bilinir, ancak neden ve sonuçları hakkında konuşmak yaratıcılık gerektirir; hard. Hintability: HIGH: süreç, ortam, insan etkisi ve ölçüm alanlarında farklı bağlar bulunur. İpucu ilişkileri:\neasy/Fidan: Fidan, Doğa restorasyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Dikmek: Dikmek, Doğa restorasyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Dere: Dere, Doğa restorasyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Canlı: Canlı, Doğa restorasyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Koruma: Koruma, Doğa restorasyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Onarım: Onarım, Doğa restorasyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Ağaç: Ağaç, Doğa restorasyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Yeşil: Yeşil, Doğa restorasyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Toprak: Toprak, Doğa restorasyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\nmedium/Yerli bitki: Yerli bitki, Doğa restorasyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Islah: Islah, Doğa restorasyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Sulak alan: Sulak alan, Doğa restorasyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Eski maden: Eski maden, Doğa restorasyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Kuş dönüşü: Kuş dönüşü, Doğa restorasyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Çit kaldırma: Çit kaldırma, Doğa restorasyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Çöp temizliği: Çöp temizliği, Doğa restorasyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Tohum yayma: Tohum yayma, Doğa restorasyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Nehir yatağı: Nehir yatağı, Doğa restorasyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nhard/Erozyon kontrolü: Erozyon kontrolü, Doğa restorasyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Canlı sayımı: Canlı sayımı, Doğa restorasyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Yaban hayatı koridoru: Parçalanmış yaşam alanları arasında hayvan geçişini yeniden sağlayan bağlantı.\nhard/Toprak iyileşmesi: Toprak iyileşmesi, Doğa restorasyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Fidan tutma oranı: Dikilen fidanların ne kadarının yaşadığını ölçen somut iyileşme göstergesidir.\nhard/İstilacı temizliği: İstilacı temizliği, Doğa restorasyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Eski fotoğraf: Eski fotoğraf, Doğa restorasyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Balık geçidi: Su yapısında balıkların yeniden geçişini sağlayan somut onarım düzenidir.\nhard/Gönüllü ekip: Gönüllü ekip, Doğa restorasyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0de83ace8bd92f93f5a1b8ad5e5cc9bda952ae73b0d296b5cc6e2d2abd65cdf4",
+    "batch_id": "c-659a9fdfcebf-hard-b0009",
+    "runtime": {
+      "word": "Rüzgâr erozyonu",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Toz",
+          "Kum",
+          "Fırtına",
+          "Çöl",
+          "Toprak",
+          "Uçuş",
+          "Kuraklık",
+          "Tarla",
+          "Aşınma"
+        ],
+        "medium": [
+          "Çıplak zemin",
+          "Toz bulutu",
+          "Kumul",
+          "Bitki örtüsü",
+          "Kuru hava",
+          "Üst katman",
+          "Hava siperi",
+          "Çiftçi",
+          "Çölleşme"
+        ],
+        "hard": [
+          "Toz fırtınası",
+          "İnce taneler",
+          "Ekin kaybı",
+          "Kök ağı",
+          "Toprak kabuğu",
+          "Çit hattı",
+          "Uzaktaki tortu",
+          "Azalan nem",
+          "Ağaç şeridi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0009 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T08:49:56.845856+00:00",
+      "rationale": "Kelime zorluğu: Rüzgâr erozyonu genel kültürde bilinir, ancak neden ve sonuçları hakkında konuşmak yaratıcılık gerektirir; hard. Hintability: HIGH: süreç, ortam, insan etkisi ve ölçüm alanlarında farklı bağlar bulunur. İpucu ilişkileri:\neasy/Toz: Toz, Rüzgâr erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Kum: Kum, Rüzgâr erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Fırtına: Fırtına, Rüzgâr erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Çöl: Çöl, Rüzgâr erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Toprak: Toprak, Rüzgâr erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Uçuş: Uçuş, Rüzgâr erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Kuraklık: Kuraklık, Rüzgâr erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Tarla: Tarla, Rüzgâr erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Aşınma: Toprağın taşınmasıyla oluşan görünür yüzey kaybını anlatır; hafif rüzgârı neden diye sunmaz.\nmedium/Çıplak zemin: Çıplak zemin, Rüzgâr erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Toz bulutu: Toz bulutu, Rüzgâr erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Kumul: Kumul, Rüzgâr erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Bitki örtüsü: Bitki örtüsü, Rüzgâr erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Kuru hava: Kuru hava, Rüzgâr erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Üst katman: Üst katman, Rüzgâr erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Hava siperi: Hava siperi, Rüzgâr erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Çiftçi: Çiftçi, Rüzgâr erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Çölleşme: Çölleşme, Rüzgâr erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nhard/Toz fırtınası: Toz fırtınası, Rüzgâr erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/İnce taneler: İnce taneler, Rüzgâr erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Ekin kaybı: Ekin kaybı, Rüzgâr erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Kök ağı: Kök ağı, Rüzgâr erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Toprak kabuğu: Toprak kabuğu, Rüzgâr erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Çit hattı: Çit hattı, Rüzgâr erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Uzaktaki tortu: Uzaktaki tortu, Rüzgâr erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Azalan nem: Azalan nem, Rüzgâr erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Ağaç şeridi: Ağaç şeridi, Rüzgâr erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "db3454e45a7c4a6452634f0499fdd13982de26a08976c3f2ee56ae921f64e6d1",
+    "batch_id": "c-659a9fdfcebf-hard-b0009",
+    "runtime": {
+      "word": "Kıyı erozyonu",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Sahil",
+          "Dalga",
+          "Kum",
+          "Deniz",
+          "Rüzgâr",
+          "Kayalık",
+          "Plaj",
+          "Azalma",
+          "Gelgit"
+        ],
+        "medium": [
+          "Dalgakıran",
+          "Geri çekilen plaj",
+          "Fırtına",
+          "Tortu",
+          "Falez",
+          "Bitki kökü",
+          "Sahil yolu",
+          "Kum taşıma",
+          "Yükselen seviye"
+        ],
+        "hard": [
+          "Eski sahil çizgisi",
+          "Uydu haritası",
+          "Çöken patika",
+          "Deniz duvarı",
+          "Akıntı yönü",
+          "Kum takviyesi",
+          "Kayalık oyuk",
+          "Turizm tesisi",
+          "Yamaç göçmesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0009 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T08:49:56.845856+00:00",
+      "rationale": "Kelime zorluğu: Kıyı erozyonu genel kültürde bilinir, ancak neden ve sonuçları hakkında konuşmak yaratıcılık gerektirir; hard. Hintability: HIGH: süreç, ortam, insan etkisi ve ölçüm alanlarında farklı bağlar bulunur. İpucu ilişkileri:\neasy/Sahil: Sahil, Kıyı erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Dalga: Dalga, Kıyı erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Kum: Kum, Kıyı erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Deniz: Deniz, Kıyı erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Rüzgâr: Rüzgâr, Kıyı erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Kayalık: Kayalık, Kıyı erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Plaj: Plaj, Kıyı erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Azalma: Azalma, Kıyı erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\neasy/Gelgit: Gelgit, Kıyı erozyonu bağlamında doğrudan görünüş, ortam, neden veya sonuç çağrışımı kurar.\nmedium/Dalgakıran: Dalgakıran, Kıyı erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Geri çekilen plaj: Geri çekilen plaj, Kıyı erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Fırtına: Fırtına, Kıyı erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Tortu: Tortu, Kıyı erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Falez: Falez, Kıyı erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Bitki kökü: Bitki kökü, Kıyı erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Sahil yolu: Sahil yolu, Kıyı erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Kum taşıma: Kum taşıma, Kıyı erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nmedium/Yükselen seviye: Yükselen seviye, Kıyı erozyonu bağlamında gözlenebilir süreç, canlı etkileşimi veya kullanım çağrışımı kurar.\nhard/Eski sahil çizgisi: Eski sahil çizgisi, Kıyı erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Uydu haritası: Uydu haritası, Kıyı erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Çöken patika: Çöken patika, Kıyı erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Deniz duvarı: Deniz duvarı, Kıyı erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Akıntı yönü: Akıntı yönü, Kıyı erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Kum takviyesi: Kum takviyesi, Kıyı erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Kayalık oyuk: Kayalık oyuk, Kıyı erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Turizm tesisi: Turizm tesisi, Kıyı erozyonu bağlamında dolaylı ekolojik sonuç, ölçüm ya da onarım çağrışımı kurar.\nhard/Yamaç göçmesi: Dalga etkisiyle aşınan kıyı yamacının çökmesi ayrı ve somut sonuçtur."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "ef9f8d2d417f8d2881636dd5853262bc672d32adda3b8066e73d477c887642eb",
+    "batch_id": "c-f7922ec83b99-hard-b0001",
+    "runtime": {
+      "word": "Röveşata",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Futbol",
+          "Gol",
+          "Kale",
+          "Sırtüstü",
+          "Ayak",
+          "Top",
+          "Havada",
+          "Tribün",
+          "Akrobasi"
+        ],
+        "medium": [
+          "Ters vuruş",
+          "Denge",
+          "Zıplamak",
+          "Orta açmak",
+          "Çim",
+          "Savunmacı",
+          "Düşüş",
+          "Kaleci",
+          "Alkış"
+        ],
+        "hard": [
+          "Yerçekimi",
+          "Gövde dönüşü",
+          "Hava mücadelesi",
+          "Şut",
+          "Omuz inişi",
+          "Sakatlık riski",
+          "Yavaş çekim",
+          "Kamera açısı",
+          "Unutulmaz gol"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0001 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:10.036281+00:00",
+      "rationale": "Kelime zorluğu: Futbolda bilinen fakat uygulaması ve anlatımı yaratıcı fiziksel kavramdır. Hard, aşırı nadir değil. Hintability: HIGH: ekipman, kural, beden, sonuç ve kültürel bağlardan 27 farklı kısa çağrışım. İpucu ilişkileri:\neasy/Futbol: Futbol, havada geriye doğru yapılan futbol vuruşunun temel görünüşü veya ortamıdır.\neasy/Gol: Gol, havada geriye doğru yapılan futbol vuruşunun temel görünüşü veya ortamıdır.\neasy/Kale: Kale, havada geriye doğru yapılan futbol vuruşunun temel görünüşü veya ortamıdır.\neasy/Sırtüstü: Sırtüstü, havada geriye doğru yapılan futbol vuruşunun temel görünüşü veya ortamıdır.\neasy/Ayak: Ayak, havada geriye doğru yapılan futbol vuruşunun temel görünüşü veya ortamıdır.\neasy/Top: Top, havada geriye doğru yapılan futbol vuruşunun temel görünüşü veya ortamıdır.\neasy/Havada: Havada, havada geriye doğru yapılan futbol vuruşunun temel görünüşü veya ortamıdır.\neasy/Tribün: Tribün, havada geriye doğru yapılan futbol vuruşunun temel görünüşü veya ortamıdır.\neasy/Akrobasi: Akrobasi, havada geriye doğru yapılan futbol vuruşunun temel görünüşü veya ortamıdır.\nmedium/Ters vuruş: Ters vuruş, hareketin kurulması, vuruşu veya çevredeki oyuncu tepkisidir.\nmedium/Denge: Denge, hareketin kurulması, vuruşu veya çevredeki oyuncu tepkisidir.\nmedium/Zıplamak: Zıplamak, hareketin kurulması, vuruşu veya çevredeki oyuncu tepkisidir.\nmedium/Orta açmak: Orta açmak, hareketin kurulması, vuruşu veya çevredeki oyuncu tepkisidir.\nmedium/Çim: Çim, hareketin kurulması, vuruşu veya çevredeki oyuncu tepkisidir.\nmedium/Savunmacı: Savunmacı, hareketin kurulması, vuruşu veya çevredeki oyuncu tepkisidir.\nmedium/Düşüş: Düşüş, hareketin kurulması, vuruşu veya çevredeki oyuncu tepkisidir.\nmedium/Kaleci: Kaleci, hareketin kurulması, vuruşu veya çevredeki oyuncu tepkisidir.\nmedium/Alkış: Alkış, hareketin kurulması, vuruşu veya çevredeki oyuncu tepkisidir.\nhard/Yerçekimi: Yerçekimi, ters vuruşun fiziksel riski, görüntüsü veya unutulmaz sonucudur.\nhard/Gövde dönüşü: Oyuncu havada gövdesini döndürerek ayağını vuruşa uygun konuma getirir; ters sözcüğünün tekrarı değildir.\nhard/Hava mücadelesi: Hava mücadelesi, ters vuruşun fiziksel riski, görüntüsü veya unutulmaz sonucudur.\nhard/Şut: Şut, ters vuruşun fiziksel riski, görüntüsü veya unutulmaz sonucudur.\nhard/Omuz inişi: Omuz inişi, ters vuruşun fiziksel riski, görüntüsü veya unutulmaz sonucudur.\nhard/Sakatlık riski: Sakatlık riski, ters vuruşun fiziksel riski, görüntüsü veya unutulmaz sonucudur.\nhard/Yavaş çekim: Yavaş çekim, ters vuruşun fiziksel riski, görüntüsü veya unutulmaz sonucudur.\nhard/Kamera açısı: Kamera açısı, ters vuruşun fiziksel riski, görüntüsü veya unutulmaz sonucudur.\nhard/Unutulmaz gol: Unutulmaz gol, ters vuruşun fiziksel riski, görüntüsü veya unutulmaz sonucudur."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e4b34d40fbbb3f104599f6827518d4828917a3a50f326e38641033fb6c5401fd",
+    "batch_id": "c-f7922ec83b99-hard-b0001",
+    "runtime": {
+      "word": "Video hakem",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ekran",
+          "Futbol",
+          "Kamera",
+          "Karar",
+          "Maç",
+          "Çizgi",
+          "Görüntü",
+          "Gol",
+          "Düdük"
+        ],
+        "medium": [
+          "Ofsayt",
+          "Penaltı",
+          "Saha kenarı",
+          "Kulaklık",
+          "Oyun durması",
+          "Tribün bekleyişi",
+          "Tekrar izleme",
+          "Kol çizgisi",
+          "İtiraz"
+        ],
+        "hard": [
+          "Kare kare",
+          "Farklı açı",
+          "Sesli iletişim",
+          "Gol iptali",
+          "Karar gecikmesi",
+          "Dijital çizim",
+          "Kontrol odası",
+          "Temas incelemesi",
+          "Şüpheli pozisyon"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0001 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:10.036281+00:00",
+      "rationale": "Kelime zorluğu: Spor müsabakalarında bilinen teknoloji-kural birleşimidir; karar sürecini bilmek gerekir. Hard, aşırı nadir değil. Hintability: HIGH: ekipman, kural, beden, sonuç ve kültürel bağlardan 27 farklı kısa çağrışım. İpucu ilişkileri:\neasy/Ekran: Ekran, spor maçında kamera görüntüsüyle karar denetiminin görünür aracıdır.\neasy/Futbol: Futbol, spor maçında kamera görüntüsüyle karar denetiminin görünür aracıdır.\neasy/Kamera: Kamera, spor maçında kamera görüntüsüyle karar denetiminin görünür aracıdır.\neasy/Karar: Karar, spor maçında kamera görüntüsüyle karar denetiminin görünür aracıdır.\neasy/Maç: Maç, spor maçında kamera görüntüsüyle karar denetiminin görünür aracıdır.\neasy/Çizgi: Çizgi, spor maçında kamera görüntüsüyle karar denetiminin görünür aracıdır.\neasy/Görüntü: Görüntü, spor maçında kamera görüntüsüyle karar denetiminin görünür aracıdır.\neasy/Gol: Gol, spor maçında kamera görüntüsüyle karar denetiminin görünür aracıdır.\neasy/Düdük: Düdük, spor maçında kamera görüntüsüyle karar denetiminin görünür aracıdır.\nmedium/Ofsayt: Ofsayt, inceleme gerektiren kural, durma veya saha iletişimidir.\nmedium/Penaltı: Penaltı, inceleme gerektiren kural, durma veya saha iletişimidir.\nmedium/Saha kenarı: Saha kenarı, inceleme gerektiren kural, durma veya saha iletişimidir.\nmedium/Kulaklık: Kulaklık, inceleme gerektiren kural, durma veya saha iletişimidir.\nmedium/Oyun durması: Oyun durması, inceleme gerektiren kural, durma veya saha iletişimidir.\nmedium/Tribün bekleyişi: Tribün bekleyişi, inceleme gerektiren kural, durma veya saha iletişimidir.\nmedium/Tekrar izleme: Tekrar izleme, inceleme gerektiren kural, durma veya saha iletişimidir.\nmedium/Kol çizgisi: Kol çizgisi, inceleme gerektiren kural, durma veya saha iletişimidir.\nmedium/İtiraz: İtiraz, inceleme gerektiren kural, durma veya saha iletişimidir.\nhard/Kare kare: Kare kare, çok açılı görüntü incelemesinin teknik ya da izleyici sonucudur.\nhard/Farklı açı: Farklı açı, çok açılı görüntü incelemesinin teknik ya da izleyici sonucudur.\nhard/Sesli iletişim: Sesli iletişim, çok açılı görüntü incelemesinin teknik ya da izleyici sonucudur.\nhard/Gol iptali: Gol iptali, çok açılı görüntü incelemesinin teknik ya da izleyici sonucudur.\nhard/Karar gecikmesi: Karar gecikmesi, çok açılı görüntü incelemesinin teknik ya da izleyici sonucudur.\nhard/Dijital çizim: Dijital çizim, çok açılı görüntü incelemesinin teknik ya da izleyici sonucudur.\nhard/Kontrol odası: Görüntüleri inceleyen video görevli ekibi maç yayın odasından ayrı bir operasyon odasında çalışır.\nhard/Temas incelemesi: Temas incelemesi, çok açılı görüntü incelemesinin teknik ya da izleyici sonucudur.\nhard/Şüpheli pozisyon: Şüpheli pozisyon, çok açılı görüntü incelemesinin teknik ya da izleyici sonucudur."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "890de9274560934301907391fa65bfca106140211887b9b4925ae4b6b15379d5",
+    "batch_id": "c-f7922ec83b99-hard-b0001",
+    "runtime": {
+      "word": "Doping",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "İlaç",
+          "Sporcu",
+          "Yasak",
+          "Test",
+          "Performans",
+          "Ceza",
+          "Yarış",
+          "Madde",
+          "Laboratuvar"
+        ],
+        "medium": [
+          "Kan örneği",
+          "İdrar",
+          "Steroid",
+          "Rekor",
+          "Kas",
+          "Sağlık",
+          "Madalya",
+          "Diskalifiye",
+          "Mühür"
+        ],
+        "hard": [
+          "Biyolojik pasaport",
+          "Yasaklı liste",
+          "Numune kabı",
+          "Habersiz ziyaret",
+          "Etik ihlal",
+          "Geri alınan unvan",
+          "Anormal değer",
+          "Analiz sonucu",
+          "Yarış sonrası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0001 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:10.036281+00:00",
+      "rationale": "Kelime zorluğu: Spor etiği ve denetiminde bilinen ama çok boyutlu sonuçları düşünmeyi gerektiren kavramdır. Hard, aşırı nadir değil. Hintability: HIGH: ekipman, kural, beden, sonuç ve kültürel bağlardan 27 farklı kısa çağrışım. İpucu ilişkileri:\neasy/İlaç: İlaç, spor başarısını yapay etkileme ve bunun yasaklanmasıyla bağlantılıdır.\neasy/Sporcu: Sporcu, spor başarısını yapay etkileme ve bunun yasaklanmasıyla bağlantılıdır.\neasy/Yasak: Yasak, spor başarısını yapay etkileme ve bunun yasaklanmasıyla bağlantılıdır.\neasy/Test: Test, spor başarısını yapay etkileme ve bunun yasaklanmasıyla bağlantılıdır.\neasy/Performans: Performans, spor başarısını yapay etkileme ve bunun yasaklanmasıyla bağlantılıdır.\neasy/Ceza: Ceza, spor başarısını yapay etkileme ve bunun yasaklanmasıyla bağlantılıdır.\neasy/Yarış: Yarış, spor başarısını yapay etkileme ve bunun yasaklanmasıyla bağlantılıdır.\neasy/Madde: Madde, spor başarısını yapay etkileme ve bunun yasaklanmasıyla bağlantılıdır.\neasy/Laboratuvar: Laboratuvar, spor başarısını yapay etkileme ve bunun yasaklanmasıyla bağlantılıdır.\nmedium/Kan örneği: Kan örneği, test, madde, sporcu sağlığı ya da ceza sürecinin parçasıdır.\nmedium/İdrar: İdrar, test, madde, sporcu sağlığı ya da ceza sürecinin parçasıdır.\nmedium/Steroid: Steroid, test, madde, sporcu sağlığı ya da ceza sürecinin parçasıdır.\nmedium/Rekor: Yasak maddeyle kazanılmış rekor sonradan geçersiz kılınabilir; testin eş anlamlısı değildir.\nmedium/Kas: Kas, test, madde, sporcu sağlığı ya da ceza sürecinin parçasıdır.\nmedium/Sağlık: Sağlık, test, madde, sporcu sağlığı ya da ceza sürecinin parçasıdır.\nmedium/Madalya: Madalya, test, madde, sporcu sağlığı ya da ceza sürecinin parçasıdır.\nmedium/Diskalifiye: Diskalifiye, test, madde, sporcu sağlığı ya da ceza sürecinin parçasıdır.\nmedium/Mühür: Alınan numune kurcalanmayı gösterecek şekilde mühürlenir; kabın yeniden adı değildir.\nhard/Biyolojik pasaport: Biyolojik pasaport, denetim bulgusu, etik risk veya sonradan sonuç değişikliğidir.\nhard/Yasaklı liste: Yasaklı liste, denetim bulgusu, etik risk veya sonradan sonuç değişikliğidir.\nhard/Numune kabı: Numune kabı, denetim bulgusu, etik risk veya sonradan sonuç değişikliğidir.\nhard/Habersiz ziyaret: Habersiz ziyaret, denetim bulgusu, etik risk veya sonradan sonuç değişikliğidir.\nhard/Etik ihlal: Etik ihlal, denetim bulgusu, etik risk veya sonradan sonuç değişikliğidir.\nhard/Geri alınan unvan: Geri alınan unvan, denetim bulgusu, etik risk veya sonradan sonuç değişikliğidir.\nhard/Anormal değer: Anormal değer, denetim bulgusu, etik risk veya sonradan sonuç değişikliğidir.\nhard/Analiz sonucu: Analiz sonucu, denetim bulgusu, etik risk veya sonradan sonuç değişikliğidir.\nhard/Yarış sonrası: Yarış sonrası, denetim bulgusu, etik risk veya sonradan sonuç değişikliğidir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6008e25450d5b76c5990bf9186fe655577948b10e80a318cfd9d10c2bd29beaf",
+    "batch_id": "c-f7922ec83b99-hard-b0001",
+    "runtime": {
+      "word": "Biatlon",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kayak",
+          "Tüfek",
+          "Kar",
+          "Hedef",
+          "Kış",
+          "Yarış",
+          "Koşu",
+          "Atış",
+          "Pist"
+        ],
+        "medium": [
+          "Nişan",
+          "Nefes",
+          "Ceza turu",
+          "Sırt",
+          "Eldiven",
+          "Yokuş",
+          "Rüzgâr",
+          "Zaman",
+          "Kayak sopası"
+        ],
+        "hard": [
+          "Yüksek nabız",
+          "Ayakta atış",
+          "Yatarak atış",
+          "Küçük hedef",
+          "İsabet",
+          "Geçiş",
+          "Kar gözlüğü",
+          "Kayak bağı",
+          "Soğuk tetik"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0001 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:10.036281+00:00",
+      "rationale": "Kelime zorluğu: Kış sporlarında bilinen kayak-atış birleşimidir; ayrıntısı günlük bilgi değildir. Hard, aşırı nadir değil. Hintability: HIGH: ekipman, kural, beden, sonuç ve kültürel bağlardan 27 farklı kısa çağrışım. İpucu ilişkileri:\neasy/Kayak: Kayak, karda kayak ile hedefe atışı birleştiren yarışın öğesidir.\neasy/Tüfek: Tüfek, karda kayak ile hedefe atışı birleştiren yarışın öğesidir.\neasy/Kar: Kar, karda kayak ile hedefe atışı birleştiren yarışın öğesidir.\neasy/Hedef: Hedef, karda kayak ile hedefe atışı birleştiren yarışın öğesidir.\neasy/Kış: Kış, karda kayak ile hedefe atışı birleştiren yarışın öğesidir.\neasy/Yarış: Yarış, karda kayak ile hedefe atışı birleştiren yarışın öğesidir.\neasy/Koşu: Koşu, karda kayak ile hedefe atışı birleştiren yarışın öğesidir.\neasy/Atış: Atış, karda kayak ile hedefe atışı birleştiren yarışın öğesidir.\neasy/Pist: Pist, karda kayak ile hedefe atışı birleştiren yarışın öğesidir.\nmedium/Nişan: Nişan, hız ve nişan arasında geçişte kullanılan beden/ekipman ilişkisidir.\nmedium/Nefes: Nefes, hız ve nişan arasında geçişte kullanılan beden/ekipman ilişkisidir.\nmedium/Ceza turu: Ceza turu, hız ve nişan arasında geçişte kullanılan beden/ekipman ilişkisidir.\nmedium/Sırt: Sırt, hız ve nişan arasında geçişte kullanılan beden/ekipman ilişkisidir.\nmedium/Eldiven: Eldiven, hız ve nişan arasında geçişte kullanılan beden/ekipman ilişkisidir.\nmedium/Yokuş: Yokuş, hız ve nişan arasında geçişte kullanılan beden/ekipman ilişkisidir.\nmedium/Rüzgâr: Rüzgâr, hız ve nişan arasında geçişte kullanılan beden/ekipman ilişkisidir.\nmedium/Zaman: Zaman, hız ve nişan arasında geçişte kullanılan beden/ekipman ilişkisidir.\nmedium/Kayak sopası: Kayak sopası, hız ve nişan arasında geçişte kullanılan beden/ekipman ilişkisidir.\nhard/Yüksek nabız: Yüksek nabız, yüksek nabızla hassas hedefe yönelmenin özel koşuludur.\nhard/Ayakta atış: Ayakta atış, yüksek nabızla hassas hedefe yönelmenin özel koşuludur.\nhard/Yatarak atış: Yatarak atış, yüksek nabızla hassas hedefe yönelmenin özel koşuludur.\nhard/Küçük hedef: Küçük hedef, yüksek nabızla hassas hedefe yönelmenin özel koşuludur.\nhard/İsabet: İsabet, yüksek nabızla hassas hedefe yönelmenin özel koşuludur.\nhard/Geçiş: Geçiş, yüksek nabızla hassas hedefe yönelmenin özel koşuludur.\nhard/Kar gözlüğü: Kar gözlüğü, yüksek nabızla hassas hedefe yönelmenin özel koşuludur.\nhard/Kayak bağı: Sporcunun botunu kayağa bağlayan düzenek kar üzerindeki yarış ekipmanıdır.\nhard/Soğuk tetik: Soğuk tetik, yüksek nabızla hassas hedefe yönelmenin özel koşuludur."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9acb642224198fb301571e7565f9a3be40e3e4f052b91c7adde19489e68d3180",
+    "batch_id": "c-f7922ec83b99-hard-b0001",
+    "runtime": {
+      "word": "Tie-break",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Tenis",
+          "Set",
+          "Puan",
+          "Raket",
+          "Kort",
+          "Eşitlik",
+          "Servis",
+          "File",
+          "Galibiyet"
+        ],
+        "medium": [
+          "Altıya altı",
+          "Yedi puan",
+          "Skor tabelası",
+          "Top sektirme",
+          "Top",
+          "Maç uzaması",
+          "Oyuncu",
+          "Anons",
+          "Çizgi"
+        ],
+        "hard": [
+          "İki fark",
+          "Servis sırası",
+          "Saha değişimi",
+          "Baskı",
+          "Son bölüm",
+          "Ani hata",
+          "Maç puanı",
+          "Tribün sessizliği",
+          "Son vuruş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0001 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:10.036281+00:00",
+      "rationale": "Kelime zorluğu: Tenis izleyenlerin bildiği eşitlik bozma aşamasıdır; puan düzenini ayırt etmek gerekir. Hard, aşırı nadir değil. Hintability: HIGH: ekipman, kural, beden, sonuç ve kültürel bağlardan 27 farklı kısa çağrışım. İpucu ilişkileri:\neasy/Tenis: Tenis, teniste eşit seti karara bağlayan puanlı aşamayla ilişkilidir.\neasy/Set: Set, teniste eşit seti karara bağlayan puanlı aşamayla ilişkilidir.\neasy/Puan: Puan, teniste eşit seti karara bağlayan puanlı aşamayla ilişkilidir.\neasy/Raket: Raket, teniste eşit seti karara bağlayan puanlı aşamayla ilişkilidir.\neasy/Kort: Kort, teniste eşit seti karara bağlayan puanlı aşamayla ilişkilidir.\neasy/Eşitlik: Eşitlik, teniste eşit seti karara bağlayan puanlı aşamayla ilişkilidir.\neasy/Servis: Servis, teniste eşit seti karara bağlayan puanlı aşamayla ilişkilidir.\neasy/File: File, teniste eşit seti karara bağlayan puanlı aşamayla ilişkilidir.\neasy/Galibiyet: Galibiyet, teniste eşit seti karara bağlayan puanlı aşamayla ilişkilidir.\nmedium/Altıya altı: Altıya altı, puan sayımı veya maç akışının somut bir öğesidir.\nmedium/Yedi puan: Yedi puan, puan sayımı veya maç akışının somut bir öğesidir.\nmedium/Skor tabelası: Eşitliği çözen kısa aşamadaki artan puanlar tabloda izlenir; servis sırası değildir.\nmedium/Top sektirme: Oyuncu servis öncesi topu yere sektirerek kendini hazırlar; puan biriminin eş adı değildir.\nmedium/Top: Top, puan sayımı veya maç akışının somut bir öğesidir.\nmedium/Maç uzaması: Maç uzaması, puan sayımı veya maç akışının somut bir öğesidir.\nmedium/Oyuncu: Oyuncu, puan sayımı veya maç akışının somut bir öğesidir.\nmedium/Anons: Kort görevlisi eşitlik bozma aşamasını ve skoru sesli duyurur.\nmedium/Çizgi: Çizgi, puan sayımı veya maç akışının somut bir öğesidir.\nhard/İki fark: İki fark, eşitliği çözmede oyuncu baskısı, sıra ya da son vuruş ilişkisidir.\nhard/Servis sırası: Servis sırası, eşitliği çözmede oyuncu baskısı, sıra ya da son vuruş ilişkisidir.\nhard/Saha değişimi: Saha değişimi, eşitliği çözmede oyuncu baskısı, sıra ya da son vuruş ilişkisidir.\nhard/Baskı: Baskı, eşitliği çözmede oyuncu baskısı, sıra ya da son vuruş ilişkisidir.\nhard/Son bölüm: Son bölüm, eşitliği çözmede oyuncu baskısı, sıra ya da son vuruş ilişkisidir.\nhard/Ani hata: Ani hata, eşitliği çözmede oyuncu baskısı, sıra ya da son vuruş ilişkisidir.\nhard/Maç puanı: Maç puanı, eşitliği çözmede oyuncu baskısı, sıra ya da son vuruş ilişkisidir.\nhard/Tribün sessizliği: Tribün sessizliği, eşitliği çözmede oyuncu baskısı, sıra ya da son vuruş ilişkisidir.\nhard/Son vuruş: Son vuruş, eşitliği çözmede oyuncu baskısı, sıra ya da son vuruş ilişkisidir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a3fd69e62bbf77fb13ed09c4e68e1123749964f610638796d343dce92b59ddf6",
+    "batch_id": "c-f7922ec83b99-hard-b0001",
+    "runtime": {
+      "word": "Foto finiş",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Yarış",
+          "Çizgi",
+          "Kamera",
+          "Birinci",
+          "Saniye",
+          "Koşu",
+          "At",
+          "Bisiklet",
+          "Yakın"
+        ],
+        "medium": [
+          "Burun farkı",
+          "Kare",
+          "Görüntü",
+          "Eşitlik",
+          "Zaman",
+          "Tekerlek ucu",
+          "Sonuç ekranı",
+          "Hız",
+          "Sprint"
+        ],
+        "hard": [
+          "Milisaniye",
+          "Gövde çizgisi",
+          "Yüksek hız",
+          "Objektif",
+          "Tartışma",
+          "Resmi sonuç",
+          "Çizgi tarama",
+          "Bitiş tabelası",
+          "Son anda öne geçme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0001 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:10.036281+00:00",
+      "rationale": "Kelime zorluğu: Yakın yarışların sonucunu belirleyen tanınır ölçüm tekniğidir; farklı spor ve ölçüm bağları vardır. Hard, aşırı nadir değil. Hintability: HIGH: ekipman, kural, beden, sonuç ve kültürel bağlardan 27 farklı kısa çağrışım. İpucu ilişkileri:\neasy/Yarış: Yarış, çok yakın yarış sonucunun kamerayla belirlendiği ortamdır.\neasy/Çizgi: Çizgi, çok yakın yarış sonucunun kamerayla belirlendiği ortamdır.\neasy/Kamera: Kamera, çok yakın yarış sonucunun kamerayla belirlendiği ortamdır.\neasy/Birinci: Birinci, çok yakın yarış sonucunun kamerayla belirlendiği ortamdır.\neasy/Saniye: Saniye, çok yakın yarış sonucunun kamerayla belirlendiği ortamdır.\neasy/Koşu: Koşu, çok yakın yarış sonucunun kamerayla belirlendiği ortamdır.\neasy/At: At, çok yakın yarış sonucunun kamerayla belirlendiği ortamdır.\neasy/Bisiklet: Bisiklet, çok yakın yarış sonucunun kamerayla belirlendiği ortamdır.\neasy/Yakın: Yakın, çok yakın yarış sonucunun kamerayla belirlendiği ortamdır.\nmedium/Burun farkı: Burun farkı, yarışçılar arasındaki küçük farkın ölçüm ve gösterimidir.\nmedium/Kare: Kare, yarışçılar arasındaki küçük farkın ölçüm ve gösterimidir.\nmedium/Görüntü: Görüntü, yarışçılar arasındaki küçük farkın ölçüm ve gösterimidir.\nmedium/Eşitlik: Eşitlik, yarışçılar arasındaki küçük farkın ölçüm ve gösterimidir.\nmedium/Zaman: Zaman, yarışçılar arasındaki küçük farkın ölçüm ve gösterimidir.\nmedium/Tekerlek ucu: Bisiklet yarışındaki çok yakın bitişte tekerleğin çizgiyi geçtiği an görüntüde ayırt edilir.\nmedium/Sonuç ekranı: Sonuç ekranı, yarışçılar arasındaki küçük farkın ölçüm ve gösterimidir.\nmedium/Hız: Hız, yarışçılar arasındaki küçük farkın ölçüm ve gösterimidir.\nmedium/Sprint: Sprint, yarışçılar arasındaki küçük farkın ölçüm ve gösterimidir.\nhard/Milisaniye: Milisaniye, bitiş çizgisindeki hassas kayıt veya resmî sonuçla ilişkilidir.\nhard/Gövde çizgisi: Gövde çizgisi, bitiş çizgisindeki hassas kayıt veya resmî sonuçla ilişkilidir.\nhard/Yüksek hız: Yüksek hız, bitiş çizgisindeki hassas kayıt veya resmî sonuçla ilişkilidir.\nhard/Objektif: Objektif, bitiş çizgisindeki hassas kayıt veya resmî sonuçla ilişkilidir.\nhard/Tartışma: Tartışma, bitiş çizgisindeki hassas kayıt veya resmî sonuçla ilişkilidir.\nhard/Resmi sonuç: Resmi sonuç, bitiş çizgisindeki hassas kayıt veya resmî sonuçla ilişkilidir.\nhard/Çizgi tarama: Foto finiş kamerası bitiş çizgisi boyunca zamanla değişen ince görüntü dilimlerini kaydeder; ayrı şerit sensörü gerekmez.\nhard/Bitiş tabelası: Bitiş tabelası, bitiş çizgisindeki hassas kayıt veya resmî sonuçla ilişkilidir.\nhard/Son anda öne geçme: Son anda öne geçme, bitiş çizgisindeki hassas kayıt veya resmî sonuçla ilişkilidir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "34dda84fbdabd63776de093b1075b24b9ba1e7d2e3f0f38f11418be84d3dc222",
+    "batch_id": "c-f7922ec83b99-hard-b0001",
+    "runtime": {
+      "word": "Transfer dönemi",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Futbol",
+          "Kulüp",
+          "Oyuncu",
+          "İmza",
+          "Takım",
+          "Para",
+          "Forma",
+          "Haber",
+          "Menajer"
+        ],
+        "medium": [
+          "Sözleşme",
+          "Bonservis",
+          "Görüşme",
+          "Maaş",
+          "Kiralık",
+          "Sağlık kontrolü",
+          "Yeni lig",
+          "Taraftar",
+          "Son gün"
+        ],
+        "hard": [
+          "Takvim",
+          "Serbest kalma",
+          "Yetişen evrak",
+          "Uluslararası onay",
+          "Pencere",
+          "Kadro listesi",
+          "Pazarlık",
+          "Tescil",
+          "Piyasa değeri"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0001 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:10.036281+00:00",
+      "rationale": "Kelime zorluğu: Takım sporlarında bilinen oyuncu hareketi sürecidir; kurallar ve haber akışı çok bağ sunar. Hard, aşırı nadir değil. Hintability: HIGH: ekipman, kural, beden, sonuç ve kültürel bağlardan 27 farklı kısa çağrışım. İpucu ilişkileri:\neasy/Futbol: Futbol, sporcu ve kulüpler arasındaki takım değişiminin görünür öğesidir.\neasy/Kulüp: Kulüp, sporcu ve kulüpler arasındaki takım değişiminin görünür öğesidir.\neasy/Oyuncu: Oyuncu, sporcu ve kulüpler arasındaki takım değişiminin görünür öğesidir.\neasy/İmza: İmza, sporcu ve kulüpler arasındaki takım değişiminin görünür öğesidir.\neasy/Takım: Takım, sporcu ve kulüpler arasındaki takım değişiminin görünür öğesidir.\neasy/Para: Para, sporcu ve kulüpler arasındaki takım değişiminin görünür öğesidir.\neasy/Forma: Forma, sporcu ve kulüpler arasındaki takım değişiminin görünür öğesidir.\neasy/Haber: Haber, sporcu ve kulüpler arasındaki takım değişiminin görünür öğesidir.\neasy/Menajer: Menajer, sporcu ve kulüpler arasındaki takım değişiminin görünür öğesidir.\nmedium/Sözleşme: Sözleşme, anlaşma, para, sağlık veya taraftar sürecinin bir parçasıdır.\nmedium/Bonservis: Bonservis, anlaşma, para, sağlık veya taraftar sürecinin bir parçasıdır.\nmedium/Görüşme: Görüşme, anlaşma, para, sağlık veya taraftar sürecinin bir parçasıdır.\nmedium/Maaş: Maaş, anlaşma, para, sağlık veya taraftar sürecinin bir parçasıdır.\nmedium/Kiralık: Kiralık, anlaşma, para, sağlık veya taraftar sürecinin bir parçasıdır.\nmedium/Sağlık kontrolü: Sağlık kontrolü, anlaşma, para, sağlık veya taraftar sürecinin bir parçasıdır.\nmedium/Yeni lig: Yeni lig, anlaşma, para, sağlık veya taraftar sürecinin bir parçasıdır.\nmedium/Taraftar: Taraftar, anlaşma, para, sağlık veya taraftar sürecinin bir parçasıdır.\nmedium/Son gün: Son gün, anlaşma, para, sağlık veya taraftar sürecinin bir parçasıdır.\nhard/Takvim: Takvim, süre ve tescil kurallarının son dakika etkisini anlatır.\nhard/Serbest kalma: Serbest kalma, süre ve tescil kurallarının son dakika etkisini anlatır.\nhard/Yetişen evrak: Yetişen evrak, süre ve tescil kurallarının son dakika etkisini anlatır.\nhard/Uluslararası onay: Uluslararası onay, süre ve tescil kurallarının son dakika etkisini anlatır.\nhard/Pencere: Pencere, süre ve tescil kurallarının son dakika etkisini anlatır.\nhard/Kadro listesi: Kulüp yeni oyuncusunu müsabaka kadrosuna kaydeder; belirsiz kural ifadesinden farklı somut belgedir.\nhard/Pazarlık: Pazarlık, süre ve tescil kurallarının son dakika etkisini anlatır.\nhard/Tescil: Tescil, süre ve tescil kurallarının son dakika etkisini anlatır.\nhard/Piyasa değeri: Piyasa değeri, süre ve tescil kurallarının son dakika etkisini anlatır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "73fe184beca39144f784b646c295a3ea08da02e4be9ab24bc62a2da8af2f371f",
+    "batch_id": "c-f7922ec83b99-hard-b0001",
+    "runtime": {
+      "word": "Olimpiyat meşalesi",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ateş",
+          "Oyunlar",
+          "Koşucu",
+          "Tören",
+          "Dünya",
+          "Bayrak",
+          "Stadyum",
+          "El",
+          "Kıvılcım"
+        ],
+        "medium": [
+          "Taşıma",
+          "Açılış",
+          "Şehir",
+          "Zincir",
+          "Yolculuk",
+          "Atlet",
+          "Güvenlik",
+          "Kalabalık",
+          "Rota"
+        ],
+        "hard": [
+          "Antik Yunan",
+          "Olympia",
+          "Rüzgâr koruması",
+          "El değiştirme",
+          "Gaz kartuşu",
+          "Son taşıyıcı",
+          "Açılış kazanı",
+          "Birlik simgesi",
+          "Taşıyıcı üniforması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0001 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:10.036281+00:00",
+      "rationale": "Kelime zorluğu: Oyunların tanınır simgesidir; taşıma ve açılış ritüeli daha yaratıcı anlatım ister. Hard, aşırı nadir değil. Hintability: HIGH: ekipman, kural, beden, sonuç ve kültürel bağlardan 27 farklı kısa çağrışım. İpucu ilişkileri:\neasy/Ateş: Ateş, büyük spor oyunlarının ateşli açılış simgesinin ortamıdır.\neasy/Oyunlar: Oyunlar, büyük spor oyunlarının ateşli açılış simgesinin ortamıdır.\neasy/Koşucu: Koşucu, büyük spor oyunlarının ateşli açılış simgesinin ortamıdır.\neasy/Tören: Tören, büyük spor oyunlarının ateşli açılış simgesinin ortamıdır.\neasy/Dünya: Dünya, büyük spor oyunlarının ateşli açılış simgesinin ortamıdır.\neasy/Bayrak: Bayrak, büyük spor oyunlarının ateşli açılış simgesinin ortamıdır.\neasy/Stadyum: Stadyum, büyük spor oyunlarının ateşli açılış simgesinin ortamıdır.\neasy/El: El, büyük spor oyunlarının ateşli açılış simgesinin ortamıdır.\neasy/Kıvılcım: Kıvılcım, büyük spor oyunlarının ateşli açılış simgesinin ortamıdır.\nmedium/Taşıma: Taşıma, simgenin taşınması, açılış yolculuğu veya kalabalıkla ilişkilidir.\nmedium/Açılış: Açılış, simgenin taşınması, açılış yolculuğu veya kalabalıkla ilişkilidir.\nmedium/Şehir: Şehir, simgenin taşınması, açılış yolculuğu veya kalabalıkla ilişkilidir.\nmedium/Zincir: Zincir, simgenin taşınması, açılış yolculuğu veya kalabalıkla ilişkilidir.\nmedium/Yolculuk: Yolculuk, simgenin taşınması, açılış yolculuğu veya kalabalıkla ilişkilidir.\nmedium/Atlet: Atlet, simgenin taşınması, açılış yolculuğu veya kalabalıkla ilişkilidir.\nmedium/Güvenlik: Güvenlik, simgenin taşınması, açılış yolculuğu veya kalabalıkla ilişkilidir.\nmedium/Kalabalık: Kalabalık, simgenin taşınması, açılış yolculuğu veya kalabalıkla ilişkilidir.\nmedium/Rota: Rota, simgenin taşınması, açılış yolculuğu veya kalabalıkla ilişkilidir.\nhard/Antik Yunan: Antik Yunan, tarihsel köken, güvenli taşıma veya son tören aşamasıdır.\nhard/Olympia: Olympia, tarihsel köken, güvenli taşıma veya son tören aşamasıdır.\nhard/Rüzgâr koruması: Rüzgâr koruması, tarihsel köken, güvenli taşıma veya son tören aşamasıdır.\nhard/El değiştirme: El değiştirme, tarihsel köken, güvenli taşıma veya son tören aşamasıdır.\nhard/Gaz kartuşu: Gaz kartuşu, tarihsel köken, güvenli taşıma veya son tören aşamasıdır.\nhard/Son taşıyıcı: Son taşıyıcı, tarihsel köken, güvenli taşıma veya son tören aşamasıdır.\nhard/Açılış kazanı: Açılış kazanı, tarihsel köken, güvenli taşıma veya son tören aşamasıdır.\nhard/Birlik simgesi: Ateşin elden ele taşınması farklı toplulukların ortak spor buluşmasını simgeler; güzergâh tekrarı değildir.\nhard/Taşıyıcı üniforması: Ateşi taşıyan koşucunun törensel kıyafeti aktarımın somut parçasıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d9dd449614703bbc488ebea160d5b77fa7cecb010a48df6539dc1a2c35b9c9d4",
+    "batch_id": "c-f7922ec83b99-hard-b0001",
+    "runtime": {
+      "word": "Su topu",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Havuz",
+          "Yüzme",
+          "File",
+          "Gol",
+          "Kaleci",
+          "Takım",
+          "Atış",
+          "Şapka",
+          "Maç"
+        ],
+        "medium": [
+          "Pas",
+          "Hücum",
+          "Kulaç",
+          "Savunma",
+          "Derinlik",
+          "Nefes",
+          "Faul",
+          "Köşe",
+          "Skor"
+        ],
+        "hard": [
+          "Islak el",
+          "Bacak çırpma",
+          "Oyundan çıkarılma",
+          "Oyuncu değişimi",
+          "Kale direği",
+          "Skor tabelası",
+          "Eşitlik",
+          "Tek elle tutuş",
+          "Düdük"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0001 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:10.036281+00:00",
+      "rationale": "Kelime zorluğu: Havuzda oynanan bilinen takım sporudur; su içi kuralları düşünme gerektirir. Hard, aşırı nadir değil. Hintability: HIGH: ekipman, kural, beden, sonuç ve kültürel bağlardan 27 farklı kısa çağrışım. İpucu ilişkileri:\neasy/Havuz: Havuz, havuzdaki takım ve gol odaklı oyunun görünür öğesidir.\neasy/Yüzme: Yüzme, havuzdaki takım ve gol odaklı oyunun görünür öğesidir.\neasy/File: File, havuzdaki takım ve gol odaklı oyunun görünür öğesidir.\neasy/Gol: Gol, havuzdaki takım ve gol odaklı oyunun görünür öğesidir.\neasy/Kaleci: Kaleci, havuzdaki takım ve gol odaklı oyunun görünür öğesidir.\neasy/Takım: Takım, havuzdaki takım ve gol odaklı oyunun görünür öğesidir.\neasy/Atış: Atış, havuzdaki takım ve gol odaklı oyunun görünür öğesidir.\neasy/Şapka: Şapka, havuzdaki takım ve gol odaklı oyunun görünür öğesidir.\neasy/Maç: Maç, havuzdaki takım ve gol odaklı oyunun görünür öğesidir.\nmedium/Pas: Pas, oyuncuların yüzerken paslaşması ve savunmasıyla ilişkilidir.\nmedium/Hücum: Takımın rakip kaleye yöneldiği oyun evresidir; tek atış hareketinin eş adı değildir.\nmedium/Kulaç: Kulaç, oyuncuların yüzerken paslaşması ve savunmasıyla ilişkilidir.\nmedium/Savunma: Savunma, oyuncuların yüzerken paslaşması ve savunmasıyla ilişkilidir.\nmedium/Derinlik: Derinlik, oyuncuların yüzerken paslaşması ve savunmasıyla ilişkilidir.\nmedium/Nefes: Nefes, oyuncuların yüzerken paslaşması ve savunmasıyla ilişkilidir.\nmedium/Faul: Faul, oyuncuların yüzerken paslaşması ve savunmasıyla ilişkilidir.\nmedium/Köşe: Köşe, oyuncuların yüzerken paslaşması ve savunmasıyla ilişkilidir.\nmedium/Skor: Skor, oyuncuların yüzerken paslaşması ve savunmasıyla ilişkilidir.\nhard/Islak el: Islak el, derin havuzda beden dengesi, kural veya skor sonucudur.\nhard/Bacak çırpma: Bacak çırpma, derin havuzda beden dengesi, kural veya skor sonucudur.\nhard/Oyundan çıkarılma: Oyundan çıkarılma, derin havuzda beden dengesi, kural veya skor sonucudur.\nhard/Oyuncu değişimi: Yüzen takım oyuncuları oyun sırasında değişebilir; köşe durumundan ayrı takım yönetimi ilişkisidir.\nhard/Kale direği: Havuzdaki kalenin topu çevreleyen fiziksel direği, belirsiz çizgiden farklı somut nesnedir.\nhard/Skor tabelası: Skor tabelası, derin havuzda beden dengesi, kural veya skor sonucudur.\nhard/Eşitlik: Eşitlik, derin havuzda beden dengesi, kural veya skor sonucudur.\nhard/Tek elle tutuş: Saha oyuncuları oyun topunu genellikle tek elle kontrol eder; baş üstü gibi eksik ifade değildir.\nhard/Düdük: Düdük, derin havuzda beden dengesi, kural veya skor sonucudur."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0fa2147f3a4c359d96ef8ce48c64110514d3fbca1eac62ebba09b3c8351f3177",
+    "batch_id": "c-f7922ec83b99-hard-b0001",
+    "runtime": {
+      "word": "Senkron yüzme",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Havuz",
+          "Müzik",
+          "Takım",
+          "Hareket",
+          "Ritim",
+          "Dans",
+          "Mayo",
+          "Beraber",
+          "Gösteri"
+        ],
+        "medium": [
+          "Nefes tutma",
+          "Su altı",
+          "Bacak kaldırma",
+          "Makyaj",
+          "Koreografi",
+          "Alkış",
+          "Dönüş",
+          "Daire",
+          "Antrenman"
+        ],
+        "hard": [
+          "Burun klipsi",
+          "Saç sabitleme",
+          "Sualtı hoparlörü",
+          "Havaya kaldırma",
+          "Ters duruş",
+          "Aynı anda çıkış",
+          "Simetri",
+          "Esneklik",
+          "Kısa nefes"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-sport-hard-b0001 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:10.036281+00:00",
+      "rationale": "Kelime zorluğu: Müzikle yapılan bilinen havuz sporudur; eşgüdüm ve su içi teknikleri ayırt edilir. Hard, aşırı nadir değil. Hintability: HIGH: ekipman, kural, beden, sonuç ve kültürel bağlardan 27 farklı kısa çağrışım. İpucu ilişkileri:\neasy/Havuz: Havuz, müzikle birlikte yapılan havuz gösterisinin görünür öğesidir.\neasy/Müzik: Müzik, müzikle birlikte yapılan havuz gösterisinin görünür öğesidir.\neasy/Takım: Takım, müzikle birlikte yapılan havuz gösterisinin görünür öğesidir.\neasy/Hareket: Hareket, müzikle birlikte yapılan havuz gösterisinin görünür öğesidir.\neasy/Ritim: Ritim, müzikle birlikte yapılan havuz gösterisinin görünür öğesidir.\neasy/Dans: Dans, müzikle birlikte yapılan havuz gösterisinin görünür öğesidir.\neasy/Mayo: Mayo, müzikle birlikte yapılan havuz gösterisinin görünür öğesidir.\neasy/Beraber: Beraber, müzikle birlikte yapılan havuz gösterisinin görünür öğesidir.\neasy/Gösteri: Gösteri, müzikle birlikte yapılan havuz gösterisinin görünür öğesidir.\nmedium/Nefes tutma: Nefes tutma, su içinde eşgüdüm için gereken beden, ritim veya hazırlıktır.\nmedium/Su altı: Su altı, su içinde eşgüdüm için gereken beden, ritim veya hazırlıktır.\nmedium/Bacak kaldırma: Bacak kaldırma, su içinde eşgüdüm için gereken beden, ritim veya hazırlıktır.\nmedium/Makyaj: Makyaj, su içinde eşgüdüm için gereken beden, ritim veya hazırlıktır.\nmedium/Koreografi: Koreografi, su içinde eşgüdüm için gereken beden, ritim veya hazırlıktır.\nmedium/Alkış: Alkış, su içinde eşgüdüm için gereken beden, ritim veya hazırlıktır.\nmedium/Dönüş: Dönüş, su içinde eşgüdüm için gereken beden, ritim veya hazırlıktır.\nmedium/Daire: Daire, su içinde eşgüdüm için gereken beden, ritim veya hazırlıktır.\nmedium/Antrenman: Antrenman, su içinde eşgüdüm için gereken beden, ritim veya hazırlıktır.\nhard/Burun klipsi: Burun klipsi, eş zamanlı hareketlerin teknik/bedensel zorluğudur.\nhard/Saç sabitleme: Saç sabitleme, eş zamanlı hareketlerin teknik/bedensel zorluğudur.\nhard/Sualtı hoparlörü: Sporcular hareketlerini eşgüdümlemek için müziği suyun altında hoparlörden duyabilir.\nhard/Havaya kaldırma: Havaya kaldırma, eş zamanlı hareketlerin teknik/bedensel zorluğudur.\nhard/Ters duruş: Ters duruş, eş zamanlı hareketlerin teknik/bedensel zorluğudur.\nhard/Aynı anda çıkış: Aynı anda çıkış, eş zamanlı hareketlerin teknik/bedensel zorluğudur.\nhard/Simetri: Takımın aynı anda oluşturduğu vücut ve diziliş biçimleri görsel simetri yaratır.\nhard/Esneklik: Esneklik, eş zamanlı hareketlerin teknik/bedensel zorluğudur.\nhard/Kısa nefes: Kısa nefes, eş zamanlı hareketlerin teknik/bedensel zorluğudur."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

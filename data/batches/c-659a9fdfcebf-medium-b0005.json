@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "7fa0fcb45b595368b906d9294a4b6f3d608d92c7faaa37f4517f174bc3b2caa3",
+    "batch_id": "c-659a9fdfcebf-medium-b0005",
+    "runtime": {
+      "word": "Otlak",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "İnek",
+          "Koyun",
+          "Çoban",
+          "Sürü",
+          "Yeşil",
+          "Çayır",
+          "Keçi",
+          "Açık alan",
+          "Çiftlik"
+        ],
+        "medium": [
+          "Mera",
+          "Yem",
+          "Kırsal",
+          "Tel çit",
+          "Su yalağı",
+          "Kuzu",
+          "Düzlük",
+          "İlkbahar",
+          "Geviş"
+        ],
+        "hard": [
+          "Mevsimlik göç",
+          "Çan sesi",
+          "Toprak sıkışması",
+          "Yabani çiçek",
+          "Sürü yolu",
+          "Hayvan gübresi",
+          "Elektrikli çit",
+          "Kuruyan zemin",
+          "Çoban köpeği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:06:22.946387+00:00",
+      "rationale": "Kelime zorluğu: Hayvanların otlatıldığı arazi bilinir; kullanımı ve ekolojik bağları orta düzeyde konuşulur. Hintability: HIGH: sürü, çoban, bitki ve arazi. İpucu ilişkileri:\neasy/İnek: Otlak ile görünür özellik ve temel kullanım ilişkisi; İnek bu bağlamda ayrı bir çağrışım verir.\neasy/Koyun: Otlak ile görünür özellik ve temel kullanım ilişkisi; Koyun bu bağlamda ayrı bir çağrışım verir.\neasy/Çoban: Otlak ile görünür özellik ve temel kullanım ilişkisi; Çoban bu bağlamda ayrı bir çağrışım verir.\neasy/Sürü: Otlak ile görünür özellik ve temel kullanım ilişkisi; Sürü bu bağlamda ayrı bir çağrışım verir.\neasy/Yeşil: Otlak ile görünür özellik ve temel kullanım ilişkisi; Yeşil bu bağlamda ayrı bir çağrışım verir.\neasy/Çayır: Otlak ile görünür özellik ve temel kullanım ilişkisi; Çayır bu bağlamda ayrı bir çağrışım verir.\neasy/Keçi: Otlak ile görünür özellik ve temel kullanım ilişkisi; Keçi bu bağlamda ayrı bir çağrışım verir.\neasy/Açık alan: Otlak ile görünür özellik ve temel kullanım ilişkisi; Açık alan bu bağlamda ayrı bir çağrışım verir.\neasy/Çiftlik: Çiftlik hayvanları otlağa çıkarılabilir.\nmedium/Mera: Otlak ile çevre, oluşum ve pratik kullanım ilişkisi; Mera bu bağlamda ayrı bir çağrışım verir.\nmedium/Yem: Otlak ile çevre, oluşum ve pratik kullanım ilişkisi; Yem bu bağlamda ayrı bir çağrışım verir.\nmedium/Kırsal: Otlak ile çevre, oluşum ve pratik kullanım ilişkisi; Kırsal bu bağlamda ayrı bir çağrışım verir.\nmedium/Tel çit: Otlak ile çevre, oluşum ve pratik kullanım ilişkisi; Tel çit bu bağlamda ayrı bir çağrışım verir.\nmedium/Su yalağı: Otlak ile çevre, oluşum ve pratik kullanım ilişkisi; Su yalağı bu bağlamda ayrı bir çağrışım verir.\nmedium/Kuzu: Otlak ile çevre, oluşum ve pratik kullanım ilişkisi; Kuzu bu bağlamda ayrı bir çağrışım verir.\nmedium/Düzlük: Otlak ile çevre, oluşum ve pratik kullanım ilişkisi; Düzlük bu bağlamda ayrı bir çağrışım verir.\nmedium/İlkbahar: Otlak ile çevre, oluşum ve pratik kullanım ilişkisi; İlkbahar bu bağlamda ayrı bir çağrışım verir.\nmedium/Geviş: Otlak ile çevre, oluşum ve pratik kullanım ilişkisi; Geviş bu bağlamda ayrı bir çağrışım verir.\nhard/Mevsimlik göç: Otlak ile dolaylı ekoloji ve deneyim ilişkisi; Mevsimlik göç bu bağlamda ayrı bir çağrışım verir.\nhard/Çan sesi: Otlak ile dolaylı ekoloji ve deneyim ilişkisi; Çan sesi bu bağlamda ayrı bir çağrışım verir.\nhard/Toprak sıkışması: Otlak ile dolaylı ekoloji ve deneyim ilişkisi; Toprak sıkışması bu bağlamda ayrı bir çağrışım verir.\nhard/Yabani çiçek: Otlak ile dolaylı ekoloji ve deneyim ilişkisi; Yabani çiçek bu bağlamda ayrı bir çağrışım verir.\nhard/Sürü yolu: Otlak ile dolaylı ekoloji ve deneyim ilişkisi; Sürü yolu bu bağlamda ayrı bir çağrışım verir.\nhard/Hayvan gübresi: Otlak ile dolaylı ekoloji ve deneyim ilişkisi; Hayvan gübresi bu bağlamda ayrı bir çağrışım verir.\nhard/Elektrikli çit: Otlak ile dolaylı ekoloji ve deneyim ilişkisi; Elektrikli çit bu bağlamda ayrı bir çağrışım verir.\nhard/Kuruyan zemin: Otlak ile dolaylı ekoloji ve deneyim ilişkisi; Kuruyan zemin bu bağlamda ayrı bir çağrışım verir.\nhard/Çoban köpeği: Çoban köpeği otlaktaki sürüyü korumaya yardım eder."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6cf34c1beb5f04cfbcde622cfc7733da59bb3d6c75518387f96719d8426de82d",
+    "batch_id": "c-659a9fdfcebf-medium-b0005",
+    "runtime": {
+      "word": "Fidanlık",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Dikim",
+          "Sulama",
+          "Toprak",
+          "Saksı",
+          "Sera",
+          "Bahçe",
+          "Tohum",
+          "Bitki"
+        ],
+        "medium": [
+          "Aşılama",
+          "Yaprak biti",
+          "Plastik torba",
+          "Gölgelik",
+          "Kök topu",
+          "Etiket",
+          "Bakım",
+          "Bahçıvan",
+          "Toplu satış"
+        ],
+        "hard": [
+          "Tür seçimi",
+          "Nakliye",
+          "Kuraklığa dayanıklılık",
+          "Çelikle çoğaltma",
+          "Budama makası",
+          "Don koruması",
+          "Yabani ot ayıklama",
+          "Kamu ağaçlandırması",
+          "Sevkiyat kamyonu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:11:38.435646+00:00",
+      "rationale": "Kelime zorluğu: Genç ağaç ve bitkilerin yetiştirildiği yer genel kültürde bilinir; üretim ve bakım ayrıntıları için orta düzey konuşma gerekir. Hintability: HIGH: dikim, bakım, sera, satış ve ağaçlandırma. İpucu ilişkileri:\neasy/Ağaç: Ağaç, genç bitkilerin bitki yetiştirme ve görünen ortam bağlamındaki ayrı çağrışımıdır.\neasy/Dikim: Dikim, genç bitkilerin bitki yetiştirme ve görünen ortam bağlamındaki ayrı çağrışımıdır.\neasy/Sulama: Sulama, genç bitkilerin bitki yetiştirme ve görünen ortam bağlamındaki ayrı çağrışımıdır.\neasy/Toprak: Toprak, genç bitkilerin bitki yetiştirme ve görünen ortam bağlamındaki ayrı çağrışımıdır.\neasy/Saksı: Saksı, genç bitkilerin bitki yetiştirme ve görünen ortam bağlamındaki ayrı çağrışımıdır.\neasy/Sera: Sera, genç bitkilerin bitki yetiştirme ve görünen ortam bağlamındaki ayrı çağrışımıdır.\neasy/Bahçe: Bahçe, genç bitkilerin bitki yetiştirme ve görünen ortam bağlamındaki ayrı çağrışımıdır.\neasy/Tohum: Tohum, genç bitkilerin bitki yetiştirme ve görünen ortam bağlamındaki ayrı çağrışımıdır.\neasy/Bitki: Bitki, genç bitkilerin bitki yetiştirme ve görünen ortam bağlamındaki ayrı çağrışımıdır.\nmedium/Aşılama: Aşılama, genç bitkilerin üretim ve bakım işlemi bağlamındaki ayrı çağrışımıdır.\nmedium/Yaprak biti: Yetiştirilen genç bitkilerin yapraklarına zarar verebilen zararlı böcek.\nmedium/Plastik torba: Plastik torba, genç bitkilerin üretim ve bakım işlemi bağlamındaki ayrı çağrışımıdır.\nmedium/Gölgelik: Gölgelik, genç bitkilerin üretim ve bakım işlemi bağlamındaki ayrı çağrışımıdır.\nmedium/Kök topu: Kök topu, genç bitkilerin üretim ve bakım işlemi bağlamındaki ayrı çağrışımıdır.\nmedium/Etiket: Etiket, genç bitkilerin üretim ve bakım işlemi bağlamındaki ayrı çağrışımıdır.\nmedium/Bakım: Bakım, genç bitkilerin üretim ve bakım işlemi bağlamındaki ayrı çağrışımıdır.\nmedium/Bahçıvan: Bahçıvan, genç bitkilerin üretim ve bakım işlemi bağlamındaki ayrı çağrışımıdır.\nmedium/Toplu satış: Toplu satış, genç bitkilerin üretim ve bakım işlemi bağlamındaki ayrı çağrışımıdır.\nhard/Tür seçimi: Tür seçimi, genç bitkilerin çoğaltma, koruma ve dağıtım bağlamındaki ayrı çağrışımıdır.\nhard/Nakliye: Nakliye, genç bitkilerin çoğaltma, koruma ve dağıtım bağlamındaki ayrı çağrışımıdır.\nhard/Kuraklığa dayanıklılık: Kuraklığa dayanıklılık, genç bitkilerin çoğaltma, koruma ve dağıtım bağlamındaki ayrı çağrışımıdır.\nhard/Çelikle çoğaltma: Çelikle çoğaltma, genç bitkilerin çoğaltma, koruma ve dağıtım bağlamındaki ayrı çağrışımıdır.\nhard/Budama makası: Budama makası, genç bitkilerin çoğaltma, koruma ve dağıtım bağlamındaki ayrı çağrışımıdır.\nhard/Don koruması: Don koruması, genç bitkilerin çoğaltma, koruma ve dağıtım bağlamındaki ayrı çağrışımıdır.\nhard/Yabani ot ayıklama: Yabani ot ayıklama, genç bitkilerin çoğaltma, koruma ve dağıtım bağlamındaki ayrı çağrışımıdır.\nhard/Kamu ağaçlandırması: Kamu ağaçlandırması, genç bitkilerin çoğaltma, koruma ve dağıtım bağlamındaki ayrı çağrışımıdır.\nhard/Sevkiyat kamyonu: Sevkiyat kamyonu, genç bitkilerin çoğaltma, koruma ve dağıtım bağlamındaki ayrı çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fbb3d6d4d30f022536b18af757488fc12ba95eff863b57d831efcb1cc6a6b0ad",
+    "batch_id": "c-659a9fdfcebf-medium-b0005",
+    "runtime": {
+      "word": "Sazlık",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Uzun ot",
+          "Bataklık",
+          "Kıyı",
+          "Su",
+          "Kuş",
+          "Yeşil",
+          "Göl",
+          "Rüzgâr",
+          "Kamış"
+        ],
+        "medium": [
+          "Sulak alan",
+          "Kurbağa",
+          "Yuvalanma",
+          "Balçık",
+          "Hışırtı",
+          "Sığlık",
+          "Ördek",
+          "Bitki sapı",
+          "Balık yavrusu"
+        ],
+        "hard": [
+          "Göç molası",
+          "Gizlenen yuva",
+          "Kök ağı",
+          "Hasır örmek",
+          "Su filtresi",
+          "Yusufçuk",
+          "Kuş gözlemi",
+          "Sivrisinek",
+          "Kıyı erozyonu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T19:58:09.574541+00:00",
+      "rationale": "Kelime zorluğu: Sulak kıyı bitkileri bilinir; ekolojik bağları orta çaba ister. Hintability: HIGH: su, kuş, bitki, kıyı ve ses. İpucu ilişkileri:\neasy/Uzun ot: Sazlık ile doğrudan görünüm ve işlev ilişkisi; Uzun ot bu bağlamın ayrı bir çağrışımıdır.\neasy/Bataklık: Sazlık ile doğrudan görünüm ve işlev ilişkisi; Bataklık bu bağlamın ayrı bir çağrışımıdır.\neasy/Kıyı: Sazlık ile doğrudan görünüm ve işlev ilişkisi; Kıyı bu bağlamın ayrı bir çağrışımıdır.\neasy/Su: Sazlık ile doğrudan görünüm ve işlev ilişkisi; Su bu bağlamın ayrı bir çağrışımıdır.\neasy/Kuş: Sazlık ile doğrudan görünüm ve işlev ilişkisi; Kuş bu bağlamın ayrı bir çağrışımıdır.\neasy/Yeşil: Sazlık ile doğrudan görünüm ve işlev ilişkisi; Yeşil bu bağlamın ayrı bir çağrışımıdır.\neasy/Göl: Sazlık ile doğrudan görünüm ve işlev ilişkisi; Göl bu bağlamın ayrı bir çağrışımıdır.\neasy/Rüzgâr: Sazlık ile doğrudan görünüm ve işlev ilişkisi; Rüzgâr bu bağlamın ayrı bir çağrışımıdır.\neasy/Kamış: Sazlık ile doğrudan görünüm ve işlev ilişkisi; Kamış bu bağlamın ayrı bir çağrışımıdır.\nmedium/Sulak alan: Sazlık ile çevre ve kullanım ilişkisi; Sulak alan bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kurbağa: Sazlık ile çevre ve kullanım ilişkisi; Kurbağa bu bağlamın ayrı bir çağrışımıdır.\nmedium/Yuvalanma: Sazlık ile çevre ve kullanım ilişkisi; Yuvalanma bu bağlamın ayrı bir çağrışımıdır.\nmedium/Balçık: Sık sazlar ıslak, balçıklı zeminde büyüyebilir.\nmedium/Hışırtı: Sazlık ile çevre ve kullanım ilişkisi; Hışırtı bu bağlamın ayrı bir çağrışımıdır.\nmedium/Sığlık: Sazlık ile çevre ve kullanım ilişkisi; Sığlık bu bağlamın ayrı bir çağrışımıdır.\nmedium/Ördek: Sazlık ile çevre ve kullanım ilişkisi; Ördek bu bağlamın ayrı bir çağrışımıdır.\nmedium/Bitki sapı: Sazlık ile çevre ve kullanım ilişkisi; Bitki sapı bu bağlamın ayrı bir çağrışımıdır.\nmedium/Balık yavrusu: Sazlık ile çevre ve kullanım ilişkisi; Balık yavrusu bu bağlamın ayrı bir çağrışımıdır.\nhard/Göç molası: Sazlık ile dolaylı ekoloji ve deneyim ilişkisi; Göç molası bu bağlamın ayrı bir çağrışımıdır.\nhard/Gizlenen yuva: Sazlık ile dolaylı ekoloji ve deneyim ilişkisi; Gizlenen yuva bu bağlamın ayrı bir çağrışımıdır.\nhard/Kök ağı: Sazlık ile dolaylı ekoloji ve deneyim ilişkisi; Kök ağı bu bağlamın ayrı bir çağrışımıdır.\nhard/Hasır örmek: Sazlık ile dolaylı ekoloji ve deneyim ilişkisi; Hasır örmek bu bağlamın ayrı bir çağrışımıdır.\nhard/Su filtresi: Sazlık ile dolaylı ekoloji ve deneyim ilişkisi; Su filtresi bu bağlamın ayrı bir çağrışımıdır.\nhard/Yusufçuk: Sazlık ile dolaylı ekoloji ve deneyim ilişkisi; Yusufçuk bu bağlamın ayrı bir çağrışımıdır.\nhard/Kuş gözlemi: Sazlık ile dolaylı ekoloji ve deneyim ilişkisi; Kuş gözlemi bu bağlamın ayrı bir çağrışımıdır.\nhard/Sivrisinek: Sazlık ile dolaylı ekoloji ve deneyim ilişkisi; Sivrisinek bu bağlamın ayrı bir çağrışımıdır.\nhard/Kıyı erozyonu: Sazlık ile dolaylı ekoloji ve deneyim ilişkisi; Kıyı erozyonu bu bağlamın ayrı bir çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "526ce5799ca517aa284b7b8a3882a5dc29a0bef866fa19559106f07bc4bc3e34",
+    "batch_id": "c-659a9fdfcebf-medium-b0005",
+    "runtime": {
+      "word": "Nehir kıvrımı",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Akış",
+          "Su yolu",
+          "Dönemeç",
+          "Harita",
+          "Kıyı",
+          "Vadi",
+          "Çakıl",
+          "Suyun yönü",
+          "Yarımada"
+        ],
+        "medium": [
+          "Dış kenar",
+          "Tortu",
+          "Aşınma",
+          "Kürek manevrası",
+          "Kum adası",
+          "Taşkın ovası",
+          "Hava fotoğrafı",
+          "Sazlık",
+          "Taşkın seti"
+        ],
+        "hard": [
+          "Eski yatak",
+          "At nalı gölü",
+          "Kıyı kayması",
+          "Yavaş akan iç bölüm",
+          "Dışta oyulma",
+          "Balıkçı rotası",
+          "Suya düşen ağaç",
+          "Taşınan kum",
+          "Dönüşte girdap"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:06:22.946387+00:00",
+      "rationale": "Kelime zorluğu: Akarsuyun bükülen yatağı bilinir; arazi oluşumunu anlatmak orta çaba ister. Hintability: HIGH: su, yön, kıyı, aşınma ve harita. İpucu ilişkileri:\neasy/Akış: Nehir kıvrımı ile görünür özellik ve temel kullanım ilişkisi; Akış bu bağlamda ayrı bir çağrışım verir.\neasy/Su yolu: Nehir kıvrımı ile görünür özellik ve temel kullanım ilişkisi; Su yolu bu bağlamda ayrı bir çağrışım verir.\neasy/Dönemeç: Nehir kıvrımı ile görünür özellik ve temel kullanım ilişkisi; Dönemeç bu bağlamda ayrı bir çağrışım verir.\neasy/Harita: Nehir kıvrımı ile görünür özellik ve temel kullanım ilişkisi; Harita bu bağlamda ayrı bir çağrışım verir.\neasy/Kıyı: Nehir kıvrımı ile görünür özellik ve temel kullanım ilişkisi; Kıyı bu bağlamda ayrı bir çağrışım verir.\neasy/Vadi: Nehir kıvrımı ile görünür özellik ve temel kullanım ilişkisi; Vadi bu bağlamda ayrı bir çağrışım verir.\neasy/Çakıl: Nehir kıvrımı ile görünür özellik ve temel kullanım ilişkisi; Çakıl bu bağlamda ayrı bir çağrışım verir.\neasy/Suyun yönü: Nehir kıvrımı ile görünür özellik ve temel kullanım ilişkisi; Suyun yönü bu bağlamda ayrı bir çağrışım verir.\neasy/Yarımada: Akarsu dönüşü kara parçasını üç yandan çevreleyerek yarımada görünümü oluşturabilir.\nmedium/Dış kenar: Nehir kıvrımı ile çevre, oluşum ve pratik kullanım ilişkisi; Dış kenar bu bağlamda ayrı bir çağrışım verir.\nmedium/Tortu: Nehir kıvrımı ile çevre, oluşum ve pratik kullanım ilişkisi; Tortu bu bağlamda ayrı bir çağrışım verir.\nmedium/Aşınma: Nehir kıvrımı ile çevre, oluşum ve pratik kullanım ilişkisi; Aşınma bu bağlamda ayrı bir çağrışım verir.\nmedium/Kürek manevrası: Akarsu dönüşünde teknedeki kürekçi yönünü ayarlamak için manevra yapar.\nmedium/Kum adası: Nehir kıvrımı ile çevre, oluşum ve pratik kullanım ilişkisi; Kum adası bu bağlamda ayrı bir çağrışım verir.\nmedium/Taşkın ovası: Nehir kıvrımı ile çevre, oluşum ve pratik kullanım ilişkisi; Taşkın ovası bu bağlamda ayrı bir çağrışım verir.\nmedium/Hava fotoğrafı: Nehir kıvrımı ile çevre, oluşum ve pratik kullanım ilişkisi; Hava fotoğrafı bu bağlamda ayrı bir çağrışım verir.\nmedium/Sazlık: Nehir kıvrımı ile çevre, oluşum ve pratik kullanım ilişkisi; Sazlık bu bağlamda ayrı bir çağrışım verir.\nmedium/Taşkın seti: Akarsu dönüşü yakınındaki yerleşimi taşkından korumak için set yapılabilir.\nhard/Eski yatak: Nehir kıvrımı ile dolaylı ekoloji ve deneyim ilişkisi; Eski yatak bu bağlamda ayrı bir çağrışım verir.\nhard/At nalı gölü: Akarsu dönüşü ana yataktan ayrıldığında at nalına benzeyen göl oluşabilir.\nhard/Kıyı kayması: Nehir kıvrımı ile dolaylı ekoloji ve deneyim ilişkisi; Kıyı kayması bu bağlamda ayrı bir çağrışım verir.\nhard/Yavaş akan iç bölüm: Nehir kıvrımı ile dolaylı ekoloji ve deneyim ilişkisi; Yavaş akan iç bölüm bu bağlamda ayrı bir çağrışım verir.\nhard/Dışta oyulma: Nehir kıvrımı ile dolaylı ekoloji ve deneyim ilişkisi; Dışta oyulma bu bağlamda ayrı bir çağrışım verir.\nhard/Balıkçı rotası: Nehir kıvrımı ile dolaylı ekoloji ve deneyim ilişkisi; Balıkçı rotası bu bağlamda ayrı bir çağrışım verir.\nhard/Suya düşen ağaç: Nehir kıvrımı ile dolaylı ekoloji ve deneyim ilişkisi; Suya düşen ağaç bu bağlamda ayrı bir çağrışım verir.\nhard/Taşınan kum: Nehir kıvrımı ile dolaylı ekoloji ve deneyim ilişkisi; Taşınan kum bu bağlamda ayrı bir çağrışım verir.\nhard/Dönüşte girdap: Nehir kıvrımı ile dolaylı ekoloji ve deneyim ilişkisi; Dönüşte girdap bu bağlamda ayrı bir çağrışım verir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3641d2cc77c1cba4386d7ecd29fc07a2d555f20c9d59183c54fb533b1511731c",
+    "batch_id": "c-659a9fdfcebf-medium-b0005",
+    "runtime": {
+      "word": "Orman açıklığı",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Boş alan",
+          "Güneş",
+          "Çimen",
+          "Kamp",
+          "Işık",
+          "Gölge",
+          "Patika",
+          "Gökyüzü"
+        ],
+        "medium": [
+          "Çadır yeri",
+          "Ağaç sınırı",
+          "Yabani çiçek",
+          "Geyik otlaması",
+          "Piknik",
+          "Kuş sesi",
+          "Düz zemin",
+          "Mantar halkası",
+          "Çayırlık"
+        ],
+        "hard": [
+          "Kenar habitatı",
+          "Gece yıldızları",
+          "Sis çökmesi",
+          "Hayvan izi",
+          "Yüksek ot",
+          "Rüzgâr geçişi",
+          "Kelebekler",
+          "Yangın şeridi",
+          "Sabah çiyi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T19:58:09.574541+00:00",
+      "rationale": "Kelime zorluğu: Ağaçlar arası açık alan bilinir; çevresel bağları orta çaba ister. Hintability: HIGH: ağaç, ışık, kamp ve ot. İpucu ilişkileri:\neasy/Ağaç: Orman açıklığı ile doğrudan görünüm ve işlev ilişkisi; Ağaç bu bağlamın ayrı bir çağrışımıdır.\neasy/Boş alan: Orman açıklığı ile doğrudan görünüm ve işlev ilişkisi; Boş alan bu bağlamın ayrı bir çağrışımıdır.\neasy/Güneş: Orman açıklığı ile doğrudan görünüm ve işlev ilişkisi; Güneş bu bağlamın ayrı bir çağrışımıdır.\neasy/Çimen: Orman açıklığı ile doğrudan görünüm ve işlev ilişkisi; Çimen bu bağlamın ayrı bir çağrışımıdır.\neasy/Kamp: Orman açıklığı ile doğrudan görünüm ve işlev ilişkisi; Kamp bu bağlamın ayrı bir çağrışımıdır.\neasy/Işık: Orman açıklığı ile doğrudan görünüm ve işlev ilişkisi; Işık bu bağlamın ayrı bir çağrışımıdır.\neasy/Gölge: Orman açıklığı ile doğrudan görünüm ve işlev ilişkisi; Gölge bu bağlamın ayrı bir çağrışımıdır.\neasy/Patika: Orman açıklığı ile doğrudan görünüm ve işlev ilişkisi; Patika bu bağlamın ayrı bir çağrışımıdır.\neasy/Gökyüzü: Orman açıklığı ile doğrudan görünüm ve işlev ilişkisi; Gökyüzü bu bağlamın ayrı bir çağrışımıdır.\nmedium/Çadır yeri: Orman açıklığı ile çevre ve kullanım ilişkisi; Çadır yeri bu bağlamın ayrı bir çağrışımıdır.\nmedium/Ağaç sınırı: Orman açıklığı ile çevre ve kullanım ilişkisi; Ağaç sınırı bu bağlamın ayrı bir çağrışımıdır.\nmedium/Yabani çiçek: Orman açıklığı ile çevre ve kullanım ilişkisi; Yabani çiçek bu bağlamın ayrı bir çağrışımıdır.\nmedium/Geyik otlaması: Ağaçların arasındaki açık alanda otlayan geyik görülebilir.\nmedium/Piknik: Orman açıklığı ile çevre ve kullanım ilişkisi; Piknik bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kuş sesi: Orman açıklığı ile çevre ve kullanım ilişkisi; Kuş sesi bu bağlamın ayrı bir çağrışımıdır.\nmedium/Düz zemin: Orman açıklığı ile çevre ve kullanım ilişkisi; Düz zemin bu bağlamın ayrı bir çağrışımıdır.\nmedium/Mantar halkası: Ağaçlar arasındaki açık çimenli zeminde mantar halkası görülebilir.\nmedium/Çayırlık: Ağaçların arasındaki açık zeminde çayır bitkileri büyüyebilir.\nhard/Kenar habitatı: Orman açıklığı ile dolaylı ekoloji ve deneyim ilişkisi; Kenar habitatı bu bağlamın ayrı bir çağrışımıdır.\nhard/Gece yıldızları: Orman açıklığı ile dolaylı ekoloji ve deneyim ilişkisi; Gece yıldızları bu bağlamın ayrı bir çağrışımıdır.\nhard/Sis çökmesi: Orman açıklığı ile dolaylı ekoloji ve deneyim ilişkisi; Sis çökmesi bu bağlamın ayrı bir çağrışımıdır.\nhard/Hayvan izi: Orman açıklığı ile dolaylı ekoloji ve deneyim ilişkisi; Hayvan izi bu bağlamın ayrı bir çağrışımıdır.\nhard/Yüksek ot: Orman açıklığı ile dolaylı ekoloji ve deneyim ilişkisi; Yüksek ot bu bağlamın ayrı bir çağrışımıdır.\nhard/Rüzgâr geçişi: Orman açıklığı ile dolaylı ekoloji ve deneyim ilişkisi; Rüzgâr geçişi bu bağlamın ayrı bir çağrışımıdır.\nhard/Kelebekler: Orman açıklığı ile dolaylı ekoloji ve deneyim ilişkisi; Kelebekler bu bağlamın ayrı bir çağrışımıdır.\nhard/Yangın şeridi: Orman açıklığı ile dolaylı ekoloji ve deneyim ilişkisi; Yangın şeridi bu bağlamın ayrı bir çağrışımıdır.\nhard/Sabah çiyi: Orman açıklığı ile dolaylı ekoloji ve deneyim ilişkisi; Sabah çiyi bu bağlamın ayrı bir çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4d80ed225655da14cc9764a4c8cfbbe3447df028936ab3f222116513802448b5",
+    "batch_id": "c-659a9fdfcebf-medium-b0005",
+    "runtime": {
+      "word": "Dağ evi",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Barınak",
+          "Taş temel",
+          "Çatı",
+          "Yatak",
+          "Kış",
+          "Odun sobası",
+          "Yürüyüş",
+          "Pencere",
+          "Gecelemek"
+        ],
+        "medium": [
+          "Yamaç",
+          "Patika sonu",
+          "Sıcak çay",
+          "Karla kaplı yol",
+          "Ahşap duvar",
+          "Şömine",
+          "Yüksek rakım",
+          "Anahtar",
+          "Su deposu"
+        ],
+        "hard": [
+          "Erzak taşıma",
+          "Acil sığınma",
+          "Baca dumanı",
+          "Telefon çekmemesi",
+          "Sabah manzarası",
+          "Odun istifi",
+          "Kar küreme",
+          "Isı yalıtımı",
+          "Baca temizliği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T19:58:09.574541+00:00",
+      "rationale": "Kelime zorluğu: Yüksek arazide konaklama bilinir; ortam bağları orta çaba ister. Hintability: HIGH: barınak, ısı, yamaç ve kış. İpucu ilişkileri:\neasy/Barınak: Dağ evi ile doğrudan görünüm ve işlev ilişkisi; Barınak bu bağlamın ayrı bir çağrışımıdır.\neasy/Taş temel: Dağdaki yapının kayalık zemine oturan temeli.\neasy/Çatı: Dağ evi ile doğrudan görünüm ve işlev ilişkisi; Çatı bu bağlamın ayrı bir çağrışımıdır.\neasy/Yatak: Dağ evi ile doğrudan görünüm ve işlev ilişkisi; Yatak bu bağlamın ayrı bir çağrışımıdır.\neasy/Kış: Dağ evi ile doğrudan görünüm ve işlev ilişkisi; Kış bu bağlamın ayrı bir çağrışımıdır.\neasy/Odun sobası: Dağ evi ile doğrudan görünüm ve işlev ilişkisi; Odun sobası bu bağlamın ayrı bir çağrışımıdır.\neasy/Yürüyüş: Dağ evi ile doğrudan görünüm ve işlev ilişkisi; Yürüyüş bu bağlamın ayrı bir çağrışımıdır.\neasy/Pencere: Dağ evi ile doğrudan görünüm ve işlev ilişkisi; Pencere bu bağlamın ayrı bir çağrışımıdır.\neasy/Gecelemek: Dağ evi ile doğrudan görünüm ve işlev ilişkisi; Gecelemek bu bağlamın ayrı bir çağrışımıdır.\nmedium/Yamaç: Dağ evi ile çevre ve kullanım ilişkisi; Yamaç bu bağlamın ayrı bir çağrışımıdır.\nmedium/Patika sonu: Dağ evi ile çevre ve kullanım ilişkisi; Patika sonu bu bağlamın ayrı bir çağrışımıdır.\nmedium/Sıcak çay: Dağ evi ile çevre ve kullanım ilişkisi; Sıcak çay bu bağlamın ayrı bir çağrışımıdır.\nmedium/Karla kaplı yol: Dağ evi ile çevre ve kullanım ilişkisi; Karla kaplı yol bu bağlamın ayrı bir çağrışımıdır.\nmedium/Ahşap duvar: Dağ evi ile çevre ve kullanım ilişkisi; Ahşap duvar bu bağlamın ayrı bir çağrışımıdır.\nmedium/Şömine: Dağ evi ile çevre ve kullanım ilişkisi; Şömine bu bağlamın ayrı bir çağrışımıdır.\nmedium/Yüksek rakım: Dağ evi ile çevre ve kullanım ilişkisi; Yüksek rakım bu bağlamın ayrı bir çağrışımıdır.\nmedium/Anahtar: Dağ evi ile çevre ve kullanım ilişkisi; Anahtar bu bağlamın ayrı bir çağrışımıdır.\nmedium/Su deposu: Şebekeden uzak konaklama yerinde su depolanabilir.\nhard/Erzak taşıma: Dağ evi ile dolaylı ekoloji ve deneyim ilişkisi; Erzak taşıma bu bağlamın ayrı bir çağrışımıdır.\nhard/Acil sığınma: Dağ evi ile dolaylı ekoloji ve deneyim ilişkisi; Acil sığınma bu bağlamın ayrı bir çağrışımıdır.\nhard/Baca dumanı: Dağ evi ile dolaylı ekoloji ve deneyim ilişkisi; Baca dumanı bu bağlamın ayrı bir çağrışımıdır.\nhard/Telefon çekmemesi: Dağ evi ile dolaylı ekoloji ve deneyim ilişkisi; Telefon çekmemesi bu bağlamın ayrı bir çağrışımıdır.\nhard/Sabah manzarası: Dağ evi ile dolaylı ekoloji ve deneyim ilişkisi; Sabah manzarası bu bağlamın ayrı bir çağrışımıdır.\nhard/Odun istifi: Dağ evi ile dolaylı ekoloji ve deneyim ilişkisi; Odun istifi bu bağlamın ayrı bir çağrışımıdır.\nhard/Kar küreme: Dağ evi ile dolaylı ekoloji ve deneyim ilişkisi; Kar küreme bu bağlamın ayrı bir çağrışımıdır.\nhard/Isı yalıtımı: Soğuk yüksek arazideki yapıda ısı kaybını azaltır.\nhard/Baca temizliği: Soba veya şömine kullanılan yapıda bacanın temizlenmesi gerekir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "10ebe14aa084c632430c23051eb81afca83cd67dde9437c61f22e9b512e19f25",
+    "batch_id": "c-659a9fdfcebf-medium-b0005",
+    "runtime": {
+      "word": "Ağaç kökü",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Toprak",
+          "Gövde",
+          "Bitki",
+          "Yer altı",
+          "Su",
+          "Büyümek",
+          "Tutunmak",
+          "Orman",
+          "Fidan"
+        ],
+        "medium": [
+          "Mantar ağı",
+          "Erozyon",
+          "Kaldırım çatlağı",
+          "Toprak kazmak",
+          "Yağmur",
+          "Besin taşıma",
+          "Kütük",
+          "Taş arası",
+          "Kuraklık"
+        ],
+        "hard": [
+          "Devrilen gövde",
+          "Yeraltı borusu",
+          "Dikim çukuru",
+          "Suyu emmek",
+          "Yamaç tutma",
+          "Bahçe kazması",
+          "Çürüyen odun",
+          "Açığa çıkma",
+          "Saksı değiştirme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:06:22.946387+00:00",
+      "rationale": "Kelime zorluğu: Bitkinin toprak altındaki tutunma ve beslenme bölümü bilinir; ilişkileri orta çaba ister. Hintability: HIGH: toprak, su, gövde, büyüme ve erozyon. İpucu ilişkileri:\neasy/Toprak: Ağaç kökü ile görünür özellik ve temel kullanım ilişkisi; Toprak bu bağlamda ayrı bir çağrışım verir.\neasy/Gövde: Ağaç kökü ile görünür özellik ve temel kullanım ilişkisi; Gövde bu bağlamda ayrı bir çağrışım verir.\neasy/Bitki: Ağaç kökü ile görünür özellik ve temel kullanım ilişkisi; Bitki bu bağlamda ayrı bir çağrışım verir.\neasy/Yer altı: Ağaç kökü ile görünür özellik ve temel kullanım ilişkisi; Yer altı bu bağlamda ayrı bir çağrışım verir.\neasy/Su: Ağaç kökü ile görünür özellik ve temel kullanım ilişkisi; Su bu bağlamda ayrı bir çağrışım verir.\neasy/Büyümek: Ağaç kökü ile görünür özellik ve temel kullanım ilişkisi; Büyümek bu bağlamda ayrı bir çağrışım verir.\neasy/Tutunmak: Ağaç kökü ile görünür özellik ve temel kullanım ilişkisi; Tutunmak bu bağlamda ayrı bir çağrışım verir.\neasy/Orman: Ağaç kökü ile görünür özellik ve temel kullanım ilişkisi; Orman bu bağlamda ayrı bir çağrışım verir.\neasy/Fidan: Ağaç kökü ile görünür özellik ve temel kullanım ilişkisi; Fidan bu bağlamda ayrı bir çağrışım verir.\nmedium/Mantar ağı: Ağaç kökü ile çevre, oluşum ve pratik kullanım ilişkisi; Mantar ağı bu bağlamda ayrı bir çağrışım verir.\nmedium/Erozyon: Ağaç kökü ile çevre, oluşum ve pratik kullanım ilişkisi; Erozyon bu bağlamda ayrı bir çağrışım verir.\nmedium/Kaldırım çatlağı: Ağaç kökü ile çevre, oluşum ve pratik kullanım ilişkisi; Kaldırım çatlağı bu bağlamda ayrı bir çağrışım verir.\nmedium/Toprak kazmak: Ağaç kökü ile çevre, oluşum ve pratik kullanım ilişkisi; Toprak kazmak bu bağlamda ayrı bir çağrışım verir.\nmedium/Yağmur: Ağaç kökü ile çevre, oluşum ve pratik kullanım ilişkisi; Yağmur bu bağlamda ayrı bir çağrışım verir.\nmedium/Besin taşıma: Ağaç kökü ile çevre, oluşum ve pratik kullanım ilişkisi; Besin taşıma bu bağlamda ayrı bir çağrışım verir.\nmedium/Kütük: Ağaç kökü ile çevre, oluşum ve pratik kullanım ilişkisi; Kütük bu bağlamda ayrı bir çağrışım verir.\nmedium/Taş arası: Ağaç kökü ile çevre, oluşum ve pratik kullanım ilişkisi; Taş arası bu bağlamda ayrı bir çağrışım verir.\nmedium/Kuraklık: Ağaç kökü ile çevre, oluşum ve pratik kullanım ilişkisi; Kuraklık bu bağlamda ayrı bir çağrışım verir.\nhard/Devrilen gövde: Ağaç kökü ile dolaylı ekoloji ve deneyim ilişkisi; Devrilen gövde bu bağlamda ayrı bir çağrışım verir.\nhard/Yeraltı borusu: Büyüyen kökler yeraltındaki borulara baskı yapabilir.\nhard/Dikim çukuru: Fidan dikiminde köklerin yerleşmesi için çukur açılır.\nhard/Suyu emmek: Ağaç kökü ile dolaylı ekoloji ve deneyim ilişkisi; Suyu emmek bu bağlamda ayrı bir çağrışım verir.\nhard/Yamaç tutma: Ağaç kökü ile dolaylı ekoloji ve deneyim ilişkisi; Yamaç tutma bu bağlamda ayrı bir çağrışım verir.\nhard/Bahçe kazması: Ağaç kökü ile dolaylı ekoloji ve deneyim ilişkisi; Bahçe kazması bu bağlamda ayrı bir çağrışım verir.\nhard/Çürüyen odun: Ağaç kökü ile dolaylı ekoloji ve deneyim ilişkisi; Çürüyen odun bu bağlamda ayrı bir çağrışım verir.\nhard/Açığa çıkma: Ağaç kökü ile dolaylı ekoloji ve deneyim ilişkisi; Açığa çıkma bu bağlamda ayrı bir çağrışım verir.\nhard/Saksı değiştirme: Saksıda büyüyen köklere yeni alan açmak için saksı değiştirilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b85ac8bc06331e9a5243b150301f5c8415429640f562c74b5a30a70674eb61cf",
+    "batch_id": "c-659a9fdfcebf-medium-b0005",
+    "runtime": {
+      "word": "Yamaç",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Eğim",
+          "Dağ",
+          "Tepe",
+          "Tırmanmak",
+          "Aşağı",
+          "Yukarı",
+          "Patika",
+          "Kaymak",
+          "Manzara"
+        ],
+        "medium": [
+          "Dik yol",
+          "Teraslı tarla",
+          "Heyelan",
+          "Kaya düşmesi",
+          "Kar örtüsü",
+          "Keçi yolu",
+          "Gölge taraf",
+          "Vadiye bakış",
+          "Toprak tutma"
+        ],
+        "hard": [
+          "Dağ bisikleti",
+          "Ağaç kökleri",
+          "İnişte diz",
+          "Güneye bakış",
+          "Çığ hattı",
+          "Yağmur akışı",
+          "Kayak pisti",
+          "Kıvrımlı yol",
+          "Güneşlenme farkı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T19:58:09.574541+00:00",
+      "rationale": "Kelime zorluğu: Dağın eğimli yüzeyi bilinir; yön ve tehlikeleri orta çaba ister. Hintability: HIGH: eğim, dağ, yürüyüş ve bitki. İpucu ilişkileri:\neasy/Eğim: Yamaç ile doğrudan görünüm ve işlev ilişkisi; Eğim bu bağlamın ayrı bir çağrışımıdır.\neasy/Dağ: Yamaç ile doğrudan görünüm ve işlev ilişkisi; Dağ bu bağlamın ayrı bir çağrışımıdır.\neasy/Tepe: Yamaç ile doğrudan görünüm ve işlev ilişkisi; Tepe bu bağlamın ayrı bir çağrışımıdır.\neasy/Tırmanmak: Yamaç ile doğrudan görünüm ve işlev ilişkisi; Tırmanmak bu bağlamın ayrı bir çağrışımıdır.\neasy/Aşağı: Yamaç ile doğrudan görünüm ve işlev ilişkisi; Aşağı bu bağlamın ayrı bir çağrışımıdır.\neasy/Yukarı: Yamaç ile doğrudan görünüm ve işlev ilişkisi; Yukarı bu bağlamın ayrı bir çağrışımıdır.\neasy/Patika: Yamaç ile doğrudan görünüm ve işlev ilişkisi; Patika bu bağlamın ayrı bir çağrışımıdır.\neasy/Kaymak: Yamaç ile doğrudan görünüm ve işlev ilişkisi; Kaymak bu bağlamın ayrı bir çağrışımıdır.\neasy/Manzara: Yamaç ile doğrudan görünüm ve işlev ilişkisi; Manzara bu bağlamın ayrı bir çağrışımıdır.\nmedium/Dik yol: Yamaç ile çevre ve kullanım ilişkisi; Dik yol bu bağlamın ayrı bir çağrışımıdır.\nmedium/Teraslı tarla: Yamaç ile çevre ve kullanım ilişkisi; Teraslı tarla bu bağlamın ayrı bir çağrışımıdır.\nmedium/Heyelan: Yamaç ile çevre ve kullanım ilişkisi; Heyelan bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kaya düşmesi: Yamaç ile çevre ve kullanım ilişkisi; Kaya düşmesi bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kar örtüsü: Yamaç ile çevre ve kullanım ilişkisi; Kar örtüsü bu bağlamın ayrı bir çağrışımıdır.\nmedium/Keçi yolu: Yamaç ile çevre ve kullanım ilişkisi; Keçi yolu bu bağlamın ayrı bir çağrışımıdır.\nmedium/Gölge taraf: Yamaç ile çevre ve kullanım ilişkisi; Gölge taraf bu bağlamın ayrı bir çağrışımıdır.\nmedium/Vadiye bakış: Yamaç ile çevre ve kullanım ilişkisi; Vadiye bakış bu bağlamın ayrı bir çağrışımıdır.\nmedium/Toprak tutma: Yamaç ile çevre ve kullanım ilişkisi; Toprak tutma bu bağlamın ayrı bir çağrışımıdır.\nhard/Dağ bisikleti: Eğimli arazi dağ bisikleti sürüşünde iniş ve çıkış oluşturur.\nhard/Ağaç kökleri: Yamaç ile dolaylı ekoloji ve deneyim ilişkisi; Ağaç kökleri bu bağlamın ayrı bir çağrışımıdır.\nhard/İnişte diz: Yamaç ile dolaylı ekoloji ve deneyim ilişkisi; İnişte diz bu bağlamın ayrı bir çağrışımıdır.\nhard/Güneye bakış: Yamaç ile dolaylı ekoloji ve deneyim ilişkisi; Güneye bakış bu bağlamın ayrı bir çağrışımıdır.\nhard/Çığ hattı: Yamaç ile dolaylı ekoloji ve deneyim ilişkisi; Çığ hattı bu bağlamın ayrı bir çağrışımıdır.\nhard/Yağmur akışı: Yamaç ile dolaylı ekoloji ve deneyim ilişkisi; Yağmur akışı bu bağlamın ayrı bir çağrışımıdır.\nhard/Kayak pisti: Yamaç ile dolaylı ekoloji ve deneyim ilişkisi; Kayak pisti bu bağlamın ayrı bir çağrışımıdır.\nhard/Kıvrımlı yol: Yamaç ile dolaylı ekoloji ve deneyim ilişkisi; Kıvrımlı yol bu bağlamın ayrı bir çağrışımıdır.\nhard/Güneşlenme farkı: Yamaç ile dolaylı ekoloji ve deneyim ilişkisi; Güneşlenme farkı bu bağlamın ayrı bir çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "acabdb7b94cbdc055ab956a4a87e5d9b7e50e10bf8420054a904e22571ec691e",
+    "batch_id": "c-659a9fdfcebf-medium-b0005",
+    "runtime": {
+      "word": "Çalılık",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Diken",
+          "Yaprak",
+          "Dal",
+          "Sık bitki",
+          "Kuş",
+          "Yeşil",
+          "Patika",
+          "Saklanmak",
+          "Küçük ağaç"
+        ],
+        "medium": [
+          "Kuş yuvası",
+          "Tavşan izi",
+          "Yaban meyvesi",
+          "Kollara takılma",
+          "Budama",
+          "Kenar bitkisi",
+          "Arı vızıltısı",
+          "Yol kapanması",
+          "Örümcek ağı"
+        ],
+        "hard": [
+          "Yuva örtüsü",
+          "Kene",
+          "Yangın yayılması",
+          "Tohum saçılması",
+          "Ateş yakacağı",
+          "Rüzgâr kesme",
+          "Toprak tutma",
+          "Kuş ötüşü",
+          "Kuru yaprak hışırtısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T19:58:09.574541+00:00",
+      "rationale": "Kelime zorluğu: Sık alçak bitkiler bilinir; canlı ve yürüyüş bağları orta çaba ister. Hintability: HIGH: diken, yaprak, saklanma ve kuş. İpucu ilişkileri:\neasy/Diken: Çalılık ile doğrudan görünüm ve işlev ilişkisi; Diken bu bağlamın ayrı bir çağrışımıdır.\neasy/Yaprak: Çalılık ile doğrudan görünüm ve işlev ilişkisi; Yaprak bu bağlamın ayrı bir çağrışımıdır.\neasy/Dal: Çalılık ile doğrudan görünüm ve işlev ilişkisi; Dal bu bağlamın ayrı bir çağrışımıdır.\neasy/Sık bitki: Çalılık ile doğrudan görünüm ve işlev ilişkisi; Sık bitki bu bağlamın ayrı bir çağrışımıdır.\neasy/Kuş: Çalılık ile doğrudan görünüm ve işlev ilişkisi; Kuş bu bağlamın ayrı bir çağrışımıdır.\neasy/Yeşil: Çalılık ile doğrudan görünüm ve işlev ilişkisi; Yeşil bu bağlamın ayrı bir çağrışımıdır.\neasy/Patika: Çalılık ile doğrudan görünüm ve işlev ilişkisi; Patika bu bağlamın ayrı bir çağrışımıdır.\neasy/Saklanmak: Çalılık ile doğrudan görünüm ve işlev ilişkisi; Saklanmak bu bağlamın ayrı bir çağrışımıdır.\neasy/Küçük ağaç: Çalılık ile doğrudan görünüm ve işlev ilişkisi; Küçük ağaç bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kuş yuvası: Çalılık ile çevre ve kullanım ilişkisi; Kuş yuvası bu bağlamın ayrı bir çağrışımıdır.\nmedium/Tavşan izi: Çalılık ile çevre ve kullanım ilişkisi; Tavşan izi bu bağlamın ayrı bir çağrışımıdır.\nmedium/Yaban meyvesi: Çalılık ile çevre ve kullanım ilişkisi; Yaban meyvesi bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kollara takılma: Çalılık ile çevre ve kullanım ilişkisi; Kollara takılma bu bağlamın ayrı bir çağrışımıdır.\nmedium/Budama: Çalılık ile çevre ve kullanım ilişkisi; Budama bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kenar bitkisi: Çalılık ile çevre ve kullanım ilişkisi; Kenar bitkisi bu bağlamın ayrı bir çağrışımıdır.\nmedium/Arı vızıltısı: Çalılık ile çevre ve kullanım ilişkisi; Arı vızıltısı bu bağlamın ayrı bir çağrışımıdır.\nmedium/Yol kapanması: Çalılık ile çevre ve kullanım ilişkisi; Yol kapanması bu bağlamın ayrı bir çağrışımıdır.\nmedium/Örümcek ağı: Sık bitkilerin dalları arasında örümcek ağı kurulabilir.\nhard/Yuva örtüsü: Çalılık ile dolaylı ekoloji ve deneyim ilişkisi; Yuva örtüsü bu bağlamın ayrı bir çağrışımıdır.\nhard/Kene: Keneler sık alçak bitki örtüsünde bulunabilir.\nhard/Yangın yayılması: Çalılık ile dolaylı ekoloji ve deneyim ilişkisi; Yangın yayılması bu bağlamın ayrı bir çağrışımıdır.\nhard/Tohum saçılması: Çalılık ile dolaylı ekoloji ve deneyim ilişkisi; Tohum saçılması bu bağlamın ayrı bir çağrışımıdır.\nhard/Ateş yakacağı: Kurumuş ince dallar kamp ateşi için yakacak olarak toplanabilir.\nhard/Rüzgâr kesme: Çalılık ile dolaylı ekoloji ve deneyim ilişkisi; Rüzgâr kesme bu bağlamın ayrı bir çağrışımıdır.\nhard/Toprak tutma: Çalılık ile dolaylı ekoloji ve deneyim ilişkisi; Toprak tutma bu bağlamın ayrı bir çağrışımıdır.\nhard/Kuş ötüşü: Çalılık ile dolaylı ekoloji ve deneyim ilişkisi; Kuş ötüşü bu bağlamın ayrı bir çağrışımıdır.\nhard/Kuru yaprak hışırtısı: Sık bitkilerin kuruyan yaprakları geçişte hışırdar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "067e66c7436eedcb59f2849e67696d12cdaac0628dfe9a0e33f2054c0f4dd315",
+    "batch_id": "c-659a9fdfcebf-medium-b0005",
+    "runtime": {
+      "word": "Göl kıyısı",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Su",
+          "Çadır",
+          "Kumsal",
+          "Balık",
+          "Kamp",
+          "Çakıl",
+          "Yüzmek",
+          "Manzara",
+          "Sandal"
+        ],
+        "medium": [
+          "İskele",
+          "Kamış",
+          "Ördek",
+          "Olta",
+          "Piknik",
+          "Sığ su",
+          "Ayak izi",
+          "Gün batımı",
+          "Dalgacık"
+        ],
+        "hard": [
+          "Su çizgisi",
+          "Islak taş",
+          "Sabah sisi",
+          "Taş sektirme",
+          "Yusufçuk",
+          "Suyun çekilmesi",
+          "Kurbağa sesi",
+          "Suya yem atmak",
+          "Ağaç yansıması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T19:58:09.574541+00:00",
+      "rationale": "Kelime zorluğu: Gölün kara ile birleştiği alan bilinir; ekoloji ve kullanım orta çaba ister. Hintability: HIGH: su, iskele, kuş ve kamp. İpucu ilişkileri:\neasy/Su: Göl kıyısı ile doğrudan görünüm ve işlev ilişkisi; Su bu bağlamın ayrı bir çağrışımıdır.\neasy/Çadır: Göl kenarında kamp kurarken kullanılan barınak.\neasy/Kumsal: Göl yanında kumlu şerit bulunabilir.\neasy/Balık: Göl kıyısı ile doğrudan görünüm ve işlev ilişkisi; Balık bu bağlamın ayrı bir çağrışımıdır.\neasy/Kamp: Göl kıyısı ile doğrudan görünüm ve işlev ilişkisi; Kamp bu bağlamın ayrı bir çağrışımıdır.\neasy/Çakıl: Göl kıyısı ile doğrudan görünüm ve işlev ilişkisi; Çakıl bu bağlamın ayrı bir çağrışımıdır.\neasy/Yüzmek: Göl kıyısı ile doğrudan görünüm ve işlev ilişkisi; Yüzmek bu bağlamın ayrı bir çağrışımıdır.\neasy/Manzara: Göl kıyısı ile doğrudan görünüm ve işlev ilişkisi; Manzara bu bağlamın ayrı bir çağrışımıdır.\neasy/Sandal: Göl kıyısı ile doğrudan görünüm ve işlev ilişkisi; Sandal bu bağlamın ayrı bir çağrışımıdır.\nmedium/İskele: Göl kıyısı ile çevre ve kullanım ilişkisi; İskele bu bağlamın ayrı bir çağrışımıdır.\nmedium/Kamış: Göl kıyısı ile çevre ve kullanım ilişkisi; Kamış bu bağlamın ayrı bir çağrışımıdır.\nmedium/Ördek: Göl kıyısı ile çevre ve kullanım ilişkisi; Ördek bu bağlamın ayrı bir çağrışımıdır.\nmedium/Olta: Göl kıyısı ile çevre ve kullanım ilişkisi; Olta bu bağlamın ayrı bir çağrışımıdır.\nmedium/Piknik: Göl kıyısı ile çevre ve kullanım ilişkisi; Piknik bu bağlamın ayrı bir çağrışımıdır.\nmedium/Sığ su: Göl kıyısı ile çevre ve kullanım ilişkisi; Sığ su bu bağlamın ayrı bir çağrışımıdır.\nmedium/Ayak izi: Göl kıyısı ile çevre ve kullanım ilişkisi; Ayak izi bu bağlamın ayrı bir çağrışımıdır.\nmedium/Gün batımı: Göl kıyısı ile çevre ve kullanım ilişkisi; Gün batımı bu bağlamın ayrı bir çağrışımıdır.\nmedium/Dalgacık: Göl kıyısı ile çevre ve kullanım ilişkisi; Dalgacık bu bağlamın ayrı bir çağrışımıdır.\nhard/Su çizgisi: Göl kıyısı ile dolaylı ekoloji ve deneyim ilişkisi; Su çizgisi bu bağlamın ayrı bir çağrışımıdır.\nhard/Islak taş: Göl kıyısı ile dolaylı ekoloji ve deneyim ilişkisi; Islak taş bu bağlamın ayrı bir çağrışımıdır.\nhard/Sabah sisi: Göl kıyısı ile dolaylı ekoloji ve deneyim ilişkisi; Sabah sisi bu bağlamın ayrı bir çağrışımıdır.\nhard/Taş sektirme: Suyun yanındaki taşlar su yüzeyinde sektirilebilir.\nhard/Yusufçuk: Göl kıyısı ile dolaylı ekoloji ve deneyim ilişkisi; Yusufçuk bu bağlamın ayrı bir çağrışımıdır.\nhard/Suyun çekilmesi: Göl kıyısı ile dolaylı ekoloji ve deneyim ilişkisi; Suyun çekilmesi bu bağlamın ayrı bir çağrışımıdır.\nhard/Kurbağa sesi: Su ve kara sınırında kurbağaların sesi duyulabilir.\nhard/Suya yem atmak: Göl yanında balık tutarken yem suya atılır.\nhard/Ağaç yansıması: Göl kıyısı ile dolaylı ekoloji ve deneyim ilişkisi; Ağaç yansıması bu bağlamın ayrı bir çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

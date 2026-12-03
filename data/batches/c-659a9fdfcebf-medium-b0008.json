@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "cad792104275d00aa123d359fefce46fab1f5f28d24355b455f9a12cff5c0119",
+    "batch_id": "c-659a9fdfcebf-medium-b0008",
+    "runtime": {
+      "word": "Çıra",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Odun",
+          "Ateş",
+          "Yakmak",
+          "Çam",
+          "Alev",
+          "Kamp",
+          "İnce çubuk",
+          "Duman",
+          "Kuru parça"
+        ],
+        "medium": [
+          "Reçine",
+          "Kibrit",
+          "Ocak başı",
+          "Bıçakla yontma",
+          "Yakacak sepeti",
+          "Kolay tutuşma",
+          "Çam kokusu",
+          "İnce talaş",
+          "Ateş hazırlığı"
+        ],
+        "hard": [
+          "Yağlı damar",
+          "Çıtırdama",
+          "Ateş çeliği",
+          "Kıvılcım tutma",
+          "Dilimleme",
+          "Yangın riski",
+          "Çam kökü",
+          "Kararmış uç",
+          "Soba başı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:24:48.280514+00:00",
+      "rationale": "Kelime zorluğu: Kamp ateşini başlatmada kullanılan odun parçası tanınır; malzeme ve hazırlığı üzerine konuşmak orta çaba ister. Hintability: HIGH: ağaç, ateş, kamp, koku ve işleme. İpucu ilişkileri:\neasy/Odun: Çıra ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Odun bu bağlamdaki ayrı çağrışımdır.\neasy/Ateş: Çıra ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Ateş bu bağlamdaki ayrı çağrışımdır.\neasy/Yakmak: Çıra ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yakmak bu bağlamdaki ayrı çağrışımdır.\neasy/Çam: Çıra ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Çam bu bağlamdaki ayrı çağrışımdır.\neasy/Alev: Çıra ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Alev bu bağlamdaki ayrı çağrışımdır.\neasy/Kamp: Çıra ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Kamp bu bağlamdaki ayrı çağrışımdır.\neasy/İnce çubuk: Çıra ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; İnce çubuk bu bağlamdaki ayrı çağrışımdır.\neasy/Duman: Çıra ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Duman bu bağlamdaki ayrı çağrışımdır.\neasy/Kuru parça: Çıra ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Kuru parça bu bağlamdaki ayrı çağrışımdır.\nmedium/Reçine: Çıra ile çevre, yapı ve işlev arasında açıklanabilir bağ; Reçine bu bağlamdaki ayrı çağrışımdır.\nmedium/Kibrit: Çıra ile çevre, yapı ve işlev arasında açıklanabilir bağ; Kibrit bu bağlamdaki ayrı çağrışımdır.\nmedium/Ocak başı: Çıra ile çevre, yapı ve işlev arasında açıklanabilir bağ; Ocak başı bu bağlamdaki ayrı çağrışımdır.\nmedium/Bıçakla yontma: Çıra ile çevre, yapı ve işlev arasında açıklanabilir bağ; Bıçakla yontma bu bağlamdaki ayrı çağrışımdır.\nmedium/Yakacak sepeti: Çıra ile çevre, yapı ve işlev arasında açıklanabilir bağ; Yakacak sepeti bu bağlamdaki ayrı çağrışımdır.\nmedium/Kolay tutuşma: Çıra ile çevre, yapı ve işlev arasında açıklanabilir bağ; Kolay tutuşma bu bağlamdaki ayrı çağrışımdır.\nmedium/Çam kokusu: Çıra ile çevre, yapı ve işlev arasında açıklanabilir bağ; Çam kokusu bu bağlamdaki ayrı çağrışımdır.\nmedium/İnce talaş: Çıra ile çevre, yapı ve işlev arasında açıklanabilir bağ; İnce talaş bu bağlamdaki ayrı çağrışımdır.\nmedium/Ateş hazırlığı: Çıra ile çevre, yapı ve işlev arasında açıklanabilir bağ; Ateş hazırlığı bu bağlamdaki ayrı çağrışımdır.\nhard/Yağlı damar: Çıra ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Yağlı damar bu bağlamdaki ayrı çağrışımdır.\nhard/Çıtırdama: Reçineli ince odun yanarken çıtırdayabilir.\nhard/Ateş çeliği: Kamp ateş çeliğinden çıkan kıvılcım çıra üzerinde tutuşabilir; araç ile yakıt bağı.\nhard/Kıvılcım tutma: Çıra ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Kıvılcım tutma bu bağlamdaki ayrı çağrışımdır.\nhard/Dilimleme: Çıra ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Dilimleme bu bağlamdaki ayrı çağrışımdır.\nhard/Yangın riski: Kolay tutuşan çıra dikkatsiz taşınır veya bırakılırsa yangın riski yaratır.\nhard/Çam kökü: Çam kökünün reçineli odunu kolay tutuşan çıra kaynağı olabilir.\nhard/Kararmış uç: Tutuşturulan çıra ucundan başlayarak kararır.\nhard/Soba başı: Çıra ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Soba başı bu bağlamdaki ayrı çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "aeefbe36e31d655c21e60d5d6ee2ff6fb8e229d9e397dd9f9be073433dce5693",
+    "batch_id": "c-659a9fdfcebf-medium-b0008",
+    "runtime": {
+      "word": "Meşale",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ateş",
+          "Işık",
+          "El",
+          "Gece",
+          "Alev",
+          "Yürüyüş",
+          "Odun",
+          "Yakmak",
+          "Taşımak"
+        ],
+        "medium": [
+          "Bez sarma",
+          "Yağ",
+          "Sap",
+          "Mağara",
+          "Duman",
+          "Gece geçişi",
+          "Tören",
+          "Duvar gölgesi",
+          "Eski çağ"
+        ],
+        "hard": [
+          "Rüzgârda sönme",
+          "Ateş aktarma",
+          "Kıvılcım saçılması",
+          "Dar geçitte ışık",
+          "Yanık izleri",
+          "Uzaktan işaret",
+          "Elde sıcaklık",
+          "Kül dökülmesi",
+          "Kararan tavan"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:24:48.280514+00:00",
+      "rationale": "Kelime zorluğu: Elde taşınan alevli aydınlatma aracı tanınır; yapısı ve kullanımı orta düzeyde. Hintability: HIGH: ateş, ışık, yol, tören ve güvenlik. İpucu ilişkileri:\neasy/Ateş: Meşale ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Ateş bu bağlamdaki ayrı çağrışımdır.\neasy/Işık: Meşale ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Işık bu bağlamdaki ayrı çağrışımdır.\neasy/El: Meşale ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; El bu bağlamdaki ayrı çağrışımdır.\neasy/Gece: Meşale ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Gece bu bağlamdaki ayrı çağrışımdır.\neasy/Alev: Meşale ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Alev bu bağlamdaki ayrı çağrışımdır.\neasy/Yürüyüş: Meşale ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yürüyüş bu bağlamdaki ayrı çağrışımdır.\neasy/Odun: Meşale ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Odun bu bağlamdaki ayrı çağrışımdır.\neasy/Yakmak: Meşale ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yakmak bu bağlamdaki ayrı çağrışımdır.\neasy/Taşımak: Meşale ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Taşımak bu bağlamdaki ayrı çağrışımdır.\nmedium/Bez sarma: Meşale ile çevre, yapı ve işlev arasında açıklanabilir bağ; Bez sarma bu bağlamdaki ayrı çağrışımdır.\nmedium/Yağ: Meşale ile çevre, yapı ve işlev arasında açıklanabilir bağ; Yağ bu bağlamdaki ayrı çağrışımdır.\nmedium/Sap: Meşale ile çevre, yapı ve işlev arasında açıklanabilir bağ; Sap bu bağlamdaki ayrı çağrışımdır.\nmedium/Mağara: Meşale ile çevre, yapı ve işlev arasında açıklanabilir bağ; Mağara bu bağlamdaki ayrı çağrışımdır.\nmedium/Duman: Meşale ile çevre, yapı ve işlev arasında açıklanabilir bağ; Duman bu bağlamdaki ayrı çağrışımdır.\nmedium/Gece geçişi: Meşale ile çevre, yapı ve işlev arasında açıklanabilir bağ; Gece geçişi bu bağlamdaki ayrı çağrışımdır.\nmedium/Tören: Meşale ile çevre, yapı ve işlev arasında açıklanabilir bağ; Tören bu bağlamdaki ayrı çağrışımdır.\nmedium/Duvar gölgesi: Meşale ile çevre, yapı ve işlev arasında açıklanabilir bağ; Duvar gölgesi bu bağlamdaki ayrı çağrışımdır.\nmedium/Eski çağ: Meşale ile çevre, yapı ve işlev arasında açıklanabilir bağ; Eski çağ bu bağlamdaki ayrı çağrışımdır.\nhard/Rüzgârda sönme: Meşale ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Rüzgârda sönme bu bağlamdaki ayrı çağrışımdır.\nhard/Ateş aktarma: Meşale ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Ateş aktarma bu bağlamdaki ayrı çağrışımdır.\nhard/Kıvılcım saçılması: Meşale ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Kıvılcım saçılması bu bağlamdaki ayrı çağrışımdır.\nhard/Dar geçitte ışık: Meşale ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Dar geçitte ışık bu bağlamdaki ayrı çağrışımdır.\nhard/Yanık izleri: Meşale ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Yanık izleri bu bağlamdaki ayrı çağrışımdır.\nhard/Uzaktan işaret: Meşale ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Uzaktan işaret bu bağlamdaki ayrı çağrışımdır.\nhard/Elde sıcaklık: Meşale ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Elde sıcaklık bu bağlamdaki ayrı çağrışımdır.\nhard/Kül dökülmesi: Meşale ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Kül dökülmesi bu bağlamdaki ayrı çağrışımdır.\nhard/Kararan tavan: Meşale ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Kararan tavan bu bağlamdaki ayrı çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "89f2c86407df72fc6737336b8609f3f180cf5c4b93f73e4573f0d6e6b40914e7",
+    "batch_id": "c-659a9fdfcebf-medium-b0008",
+    "runtime": {
+      "word": "Termal battaniye",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Soğuk",
+          "Gümüş",
+          "İnce",
+          "Isı",
+          "Kamp",
+          "Acil durum",
+          "Kurtarma",
+          "Sarınmak",
+          "Parlak"
+        ],
+        "medium": [
+          "Alüminyum",
+          "Küçük paket",
+          "Rüzgâr",
+          "Yağmur",
+          "Çadır",
+          "İlk yardım",
+          "Katlanmak",
+          "Vücut sıcaklığı",
+          "Yansıtıcı yüzey"
+        ],
+        "hard": [
+          "Maraton bitişi",
+          "Hipotermi riski",
+          "Kriz çantası",
+          "Çöl gecesi",
+          "Isı kaybını azaltma",
+          "Metalize film",
+          "Afet toplanma alanı",
+          "Kırışma sesi",
+          "Şok sonrası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:24:48.280514+00:00",
+      "rationale": "Kelime zorluğu: Acil durumlarda kullanılan ince koruyucu örtü tanınır; çalışma biçimi ve kullanım koşulları orta çaba ister. Hintability: HIGH: soğuk, yansıtma, çanta, kurtarma ve kamp. İpucu ilişkileri:\neasy/Soğuk: Termal battaniye ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Soğuk bu bağlamdaki ayrı çağrışımdır.\neasy/Gümüş: Termal battaniye ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Gümüş bu bağlamdaki ayrı çağrışımdır.\neasy/İnce: Termal battaniye ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; İnce bu bağlamdaki ayrı çağrışımdır.\neasy/Isı: Termal battaniye ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Isı bu bağlamdaki ayrı çağrışımdır.\neasy/Kamp: Termal battaniye ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Kamp bu bağlamdaki ayrı çağrışımdır.\neasy/Acil durum: Termal battaniye ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Acil durum bu bağlamdaki ayrı çağrışımdır.\neasy/Kurtarma: Termal battaniye ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Kurtarma bu bağlamdaki ayrı çağrışımdır.\neasy/Sarınmak: Termal battaniye ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Sarınmak bu bağlamdaki ayrı çağrışımdır.\neasy/Parlak: Termal battaniye ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Parlak bu bağlamdaki ayrı çağrışımdır.\nmedium/Alüminyum: Termal battaniye ile çevre, yapı ve işlev arasında açıklanabilir bağ; Alüminyum bu bağlamdaki ayrı çağrışımdır.\nmedium/Küçük paket: Termal battaniye ile çevre, yapı ve işlev arasında açıklanabilir bağ; Küçük paket bu bağlamdaki ayrı çağrışımdır.\nmedium/Rüzgâr: Termal battaniye ile çevre, yapı ve işlev arasında açıklanabilir bağ; Rüzgâr bu bağlamdaki ayrı çağrışımdır.\nmedium/Yağmur: Termal battaniye ile çevre, yapı ve işlev arasında açıklanabilir bağ; Yağmur bu bağlamdaki ayrı çağrışımdır.\nmedium/Çadır: Termal battaniye ile çevre, yapı ve işlev arasında açıklanabilir bağ; Çadır bu bağlamdaki ayrı çağrışımdır.\nmedium/İlk yardım: Termal battaniye ile çevre, yapı ve işlev arasında açıklanabilir bağ; İlk yardım bu bağlamdaki ayrı çağrışımdır.\nmedium/Katlanmak: Termal battaniye ile çevre, yapı ve işlev arasında açıklanabilir bağ; Katlanmak bu bağlamdaki ayrı çağrışımdır.\nmedium/Vücut sıcaklığı: Termal battaniye ile çevre, yapı ve işlev arasında açıklanabilir bağ; Vücut sıcaklığı bu bağlamdaki ayrı çağrışımdır.\nmedium/Yansıtıcı yüzey: Termal battaniye ile çevre, yapı ve işlev arasında açıklanabilir bağ; Yansıtıcı yüzey bu bağlamdaki ayrı çağrışımdır.\nhard/Maraton bitişi: Termal battaniye ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Maraton bitişi bu bağlamdaki ayrı çağrışımdır.\nhard/Hipotermi riski: Termal battaniye ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Hipotermi riski bu bağlamdaki ayrı çağrışımdır.\nhard/Kriz çantası: Termal battaniye ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Kriz çantası bu bağlamdaki ayrı çağrışımdır.\nhard/Çöl gecesi: Çöl gecesinde düşen sıcaklıkta ince termal örtü beden ısısını korumaya yardımcı olabilir.\nhard/Isı kaybını azaltma: Termal battaniye ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Isı kaybını azaltma bu bağlamdaki ayrı çağrışımdır.\nhard/Metalize film: Termal battaniye ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Metalize film bu bağlamdaki ayrı çağrışımdır.\nhard/Afet toplanma alanı: Afet sonrası açık alanda bekleyen kişilere ısı kaybını azaltmak için dağıtılabilir.\nhard/Kırışma sesi: Termal battaniye ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Kırışma sesi bu bağlamdaki ayrı çağrışımdır.\nhard/Şok sonrası: Şok yaşayan kişiyi sıcak tutmak için acil termal battaniye kullanılabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "dec424b6f1f9a00901e6e3704a3848fda644c6fd888e735390a4f9a6d1e46668",
+    "batch_id": "c-659a9fdfcebf-medium-b0008",
+    "runtime": {
+      "word": "Su geçirmez kılıf",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Telefon",
+          "Yağmur",
+          "Koruma",
+          "Şeffaf",
+          "Kapak",
+          "Plaj",
+          "Kamp",
+          "Islak",
+          "Ekran"
+        ],
+        "medium": [
+          "Fermuar",
+          "Sızdırmazlık",
+          "Dere geçişi",
+          "Fotoğraf",
+          "Kum",
+          "Çanta",
+          "Boyun askısı",
+          "Havuz",
+          "Belge saklama"
+        ],
+        "hard": [
+          "Conta",
+          "Dokunmatik kullanım",
+          "Buğulanma",
+          "Önceden test",
+          "Kano gezisi",
+          "Çift kilit",
+          "Bilek askısı",
+          "Sıçrayan dalga",
+          "Şnorkelle çekim"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:24:48.280514+00:00",
+      "rationale": "Kelime zorluğu: Eşyayı ıslanmaktan koruyan taşınabilir kap tanınır; kullanım ayrıntıları orta düzeydedir. Hintability: HIGH: telefon, yağmur, kamp, sızdırmazlık ve kıyı. İpucu ilişkileri:\neasy/Telefon: Su geçirmez kılıf ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Telefon bu bağlamdaki ayrı çağrışımdır.\neasy/Yağmur: Su geçirmez kılıf ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yağmur bu bağlamdaki ayrı çağrışımdır.\neasy/Koruma: Su geçirmez kılıf ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Koruma bu bağlamdaki ayrı çağrışımdır.\neasy/Şeffaf: Su geçirmez kılıf ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Şeffaf bu bağlamdaki ayrı çağrışımdır.\neasy/Kapak: Su geçirmez kılıf ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Kapak bu bağlamdaki ayrı çağrışımdır.\neasy/Plaj: Su geçirmez kılıf ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Plaj bu bağlamdaki ayrı çağrışımdır.\neasy/Kamp: Su geçirmez kılıf ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Kamp bu bağlamdaki ayrı çağrışımdır.\neasy/Islak: Su geçirmez kılıf ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Islak bu bağlamdaki ayrı çağrışımdır.\neasy/Ekran: Su geçirmez kılıf ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Ekran bu bağlamdaki ayrı çağrışımdır.\nmedium/Fermuar: Su geçirmez kılıf ile çevre, yapı ve işlev arasında açıklanabilir bağ; Fermuar bu bağlamdaki ayrı çağrışımdır.\nmedium/Sızdırmazlık: Su geçirmez kılıf ile çevre, yapı ve işlev arasında açıklanabilir bağ; Sızdırmazlık bu bağlamdaki ayrı çağrışımdır.\nmedium/Dere geçişi: Su geçirmez kılıf ile çevre, yapı ve işlev arasında açıklanabilir bağ; Dere geçişi bu bağlamdaki ayrı çağrışımdır.\nmedium/Fotoğraf: Su geçirmez kılıf ile çevre, yapı ve işlev arasında açıklanabilir bağ; Fotoğraf bu bağlamdaki ayrı çağrışımdır.\nmedium/Kum: Su geçirmez kılıf ile çevre, yapı ve işlev arasında açıklanabilir bağ; Kum bu bağlamdaki ayrı çağrışımdır.\nmedium/Çanta: Su geçirmez kılıf ile çevre, yapı ve işlev arasında açıklanabilir bağ; Çanta bu bağlamdaki ayrı çağrışımdır.\nmedium/Boyun askısı: Su geçirmez kılıf ile çevre, yapı ve işlev arasında açıklanabilir bağ; Boyun askısı bu bağlamdaki ayrı çağrışımdır.\nmedium/Havuz: Su geçirmez kılıf ile çevre, yapı ve işlev arasında açıklanabilir bağ; Havuz bu bağlamdaki ayrı çağrışımdır.\nmedium/Belge saklama: Su geçirmez kılıf ile çevre, yapı ve işlev arasında açıklanabilir bağ; Belge saklama bu bağlamdaki ayrı çağrışımdır.\nhard/Conta: Su geçirmez kılıf ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Conta bu bağlamdaki ayrı çağrışımdır.\nhard/Dokunmatik kullanım: Su geçirmez kılıf ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Dokunmatik kullanım bu bağlamdaki ayrı çağrışımdır.\nhard/Buğulanma: Su geçirmez kılıf ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Buğulanma bu bağlamdaki ayrı çağrışımdır.\nhard/Önceden test: Su geçirmez kılıf ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Önceden test bu bağlamdaki ayrı çağrışımdır.\nhard/Kano gezisi: Kano gezisinde telefon ve belgeleri sudan korumak için kılıf kullanılır.\nhard/Çift kilit: Su geçirmez kılıf ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Çift kilit bu bağlamdaki ayrı çağrışımdır.\nhard/Bilek askısı: Bazı su geçirmez kılıflar sudaki etkinlikte düşmemesi için bilek askısıyla taşınır.\nhard/Sıçrayan dalga: Su geçirmez kılıf ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Sıçrayan dalga bu bağlamdaki ayrı çağrışımdır.\nhard/Şnorkelle çekim: Şnorkel sırasında telefon veya kamera ıslanmadan görüntü almak için korunur."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "157035c5935e71da9e53f88d6a91d76f5a2c70d65563cde9d75b6567443e8368",
+    "batch_id": "c-659a9fdfcebf-medium-b0008",
+    "runtime": {
+      "word": "Harita okuma",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kâğıt",
+          "Yön",
+          "Yol",
+          "Kuzey",
+          "Pusula",
+          "İşaret",
+          "Dağ",
+          "Yürüyüş",
+          "Konum"
+        ],
+        "medium": [
+          "Ölçek",
+          "Lejant",
+          "Eşyükselti eğrisi",
+          "Dere çizgisi",
+          "Koordinat",
+          "Mesafe",
+          "Patika sembolü",
+          "Yol ayrımı",
+          "Renkler"
+        ],
+        "hard": [
+          "Rakım",
+          "Eğim yönü",
+          "Gerçek uzaklık",
+          "Manyetik sapma",
+          "Araziyle karşılaştırma",
+          "Pusula gülü",
+          "Vadi çizgisi",
+          "Kuzeye çevirme",
+          "Sırt hattını bulma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:24:48.280514+00:00",
+      "rationale": "Kelime zorluğu: Arazi gösterimini yorumlama becerisi tanınır; işaretleri ve ölçeği kullanmak orta çaba ister. Hintability: HIGH: yön, patika, işaret, ölçü ve arazi. İpucu ilişkileri:\neasy/Kâğıt: Harita okuma ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Kâğıt bu bağlamdaki ayrı çağrışımdır.\neasy/Yön: Harita okuma ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yön bu bağlamdaki ayrı çağrışımdır.\neasy/Yol: Harita okuma ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yol bu bağlamdaki ayrı çağrışımdır.\neasy/Kuzey: Harita okuma ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Kuzey bu bağlamdaki ayrı çağrışımdır.\neasy/Pusula: Harita okuma ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Pusula bu bağlamdaki ayrı çağrışımdır.\neasy/İşaret: Harita okuma ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; İşaret bu bağlamdaki ayrı çağrışımdır.\neasy/Dağ: Harita okuma ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Dağ bu bağlamdaki ayrı çağrışımdır.\neasy/Yürüyüş: Harita okuma ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yürüyüş bu bağlamdaki ayrı çağrışımdır.\neasy/Konum: Harita okuma ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Konum bu bağlamdaki ayrı çağrışımdır.\nmedium/Ölçek: Harita okuma ile çevre, yapı ve işlev arasında açıklanabilir bağ; Ölçek bu bağlamdaki ayrı çağrışımdır.\nmedium/Lejant: Harita okuma ile çevre, yapı ve işlev arasında açıklanabilir bağ; Lejant bu bağlamdaki ayrı çağrışımdır.\nmedium/Eşyükselti eğrisi: Harita okuma ile çevre, yapı ve işlev arasında açıklanabilir bağ; Eşyükselti eğrisi bu bağlamdaki ayrı çağrışımdır.\nmedium/Dere çizgisi: Harita okuma ile çevre, yapı ve işlev arasında açıklanabilir bağ; Dere çizgisi bu bağlamdaki ayrı çağrışımdır.\nmedium/Koordinat: Harita okuma ile çevre, yapı ve işlev arasında açıklanabilir bağ; Koordinat bu bağlamdaki ayrı çağrışımdır.\nmedium/Mesafe: Harita okuma ile çevre, yapı ve işlev arasında açıklanabilir bağ; Mesafe bu bağlamdaki ayrı çağrışımdır.\nmedium/Patika sembolü: Harita okuma ile çevre, yapı ve işlev arasında açıklanabilir bağ; Patika sembolü bu bağlamdaki ayrı çağrışımdır.\nmedium/Yol ayrımı: Harita okuma ile çevre, yapı ve işlev arasında açıklanabilir bağ; Yol ayrımı bu bağlamdaki ayrı çağrışımdır.\nmedium/Renkler: Harita okuma ile çevre, yapı ve işlev arasında açıklanabilir bağ; Renkler bu bağlamdaki ayrı çağrışımdır.\nhard/Rakım: Harita okuma ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Rakım bu bağlamdaki ayrı çağrışımdır.\nhard/Eğim yönü: Haritadaki eş yükselti eğrileri arazi eğiminin hangi yöne değiştiğini okumayı sağlar.\nhard/Gerçek uzaklık: Harita okuma ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Gerçek uzaklık bu bağlamdaki ayrı çağrışımdır.\nhard/Manyetik sapma: Harita okuma ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Manyetik sapma bu bağlamdaki ayrı çağrışımdır.\nhard/Araziyle karşılaştırma: Harita okuma ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Araziyle karşılaştırma bu bağlamdaki ayrı çağrışımdır.\nhard/Pusula gülü: Haritadaki pusula gülü ana yönleri gösteren grafik simgedir.\nhard/Vadi çizgisi: Harita okuma ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Vadi çizgisi bu bağlamdaki ayrı çağrışımdır.\nhard/Kuzeye çevirme: Harita okuma ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Kuzeye çevirme bu bağlamdaki ayrı çağrışımdır.\nhard/Sırt hattını bulma: Harita okuma ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Sırt hattını bulma bu bağlamdaki ayrı çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "569755527186a292f701065a2678dc68c54935c5560bebf81b36f7f0d66035fd",
+    "batch_id": "c-659a9fdfcebf-medium-b0008",
+    "runtime": {
+      "word": "Maki",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Akdeniz",
+          "Çalı",
+          "Sıcak",
+          "Kıyı",
+          "Yeşil",
+          "Bodur",
+          "Kurak",
+          "Yamaç",
+          "Bitki"
+        ],
+        "medium": [
+          "Defne",
+          "Yabani zeytin",
+          "Keçi",
+          "Sert yaprak",
+          "Kızılçam",
+          "Kış yağmurları",
+          "Sık doku",
+          "Kokulu bitki",
+          "Taşlık arazi"
+        ],
+        "hard": [
+          "Yangın sonrası sürgün",
+          "Toprağı tutma",
+          "Zeytinlik kenarı",
+          "Yaprak dökmeme",
+          "Küçük yaprak",
+          "Yaban arısı",
+          "Kıyı tepesi",
+          "Kertenkele saklanması",
+          "Kızıl toprak"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:24:48.280514+00:00",
+      "rationale": "Kelime zorluğu: Akdeniz çevresindeki bodur bitki örtüsü genel kültürde bilinir; tür ve iklim bağlantıları orta çaba ister. Hintability: HIGH: çalı, kıyı, kuraklık, keçi ve yangın. İpucu ilişkileri:\neasy/Akdeniz: Maki ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Akdeniz bu bağlamdaki ayrı çağrışımdır.\neasy/Çalı: Maki ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Çalı bu bağlamdaki ayrı çağrışımdır.\neasy/Sıcak: Maki ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Sıcak bu bağlamdaki ayrı çağrışımdır.\neasy/Kıyı: Maki ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Kıyı bu bağlamdaki ayrı çağrışımdır.\neasy/Yeşil: Maki ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yeşil bu bağlamdaki ayrı çağrışımdır.\neasy/Bodur: Maki ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Bodur bu bağlamdaki ayrı çağrışımdır.\neasy/Kurak: Maki ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Kurak bu bağlamdaki ayrı çağrışımdır.\neasy/Yamaç: Maki ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yamaç bu bağlamdaki ayrı çağrışımdır.\neasy/Bitki: Maki ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Bitki bu bağlamdaki ayrı çağrışımdır.\nmedium/Defne: Maki ile çevre, yapı ve işlev arasında açıklanabilir bağ; Defne bu bağlamdaki ayrı çağrışımdır.\nmedium/Yabani zeytin: Maki ile çevre, yapı ve işlev arasında açıklanabilir bağ; Yabani zeytin bu bağlamdaki ayrı çağrışımdır.\nmedium/Keçi: Maki ile çevre, yapı ve işlev arasında açıklanabilir bağ; Keçi bu bağlamdaki ayrı çağrışımdır.\nmedium/Sert yaprak: Maki ile çevre, yapı ve işlev arasında açıklanabilir bağ; Sert yaprak bu bağlamdaki ayrı çağrışımdır.\nmedium/Kızılçam: Maki ile çevre, yapı ve işlev arasında açıklanabilir bağ; Kızılçam bu bağlamdaki ayrı çağrışımdır.\nmedium/Kış yağmurları: Akdeniz bitki örtüsünün yetiştiği bölgede yağış çoğunlukla kışın görülür.\nmedium/Sık doku: Maki ile çevre, yapı ve işlev arasında açıklanabilir bağ; Sık doku bu bağlamdaki ayrı çağrışımdır.\nmedium/Kokulu bitki: Maki ile çevre, yapı ve işlev arasında açıklanabilir bağ; Kokulu bitki bu bağlamdaki ayrı çağrışımdır.\nmedium/Taşlık arazi: Maki ile çevre, yapı ve işlev arasında açıklanabilir bağ; Taşlık arazi bu bağlamdaki ayrı çağrışımdır.\nhard/Yangın sonrası sürgün: Maki ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Yangın sonrası sürgün bu bağlamdaki ayrı çağrışımdır.\nhard/Toprağı tutma: Maki ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Toprağı tutma bu bağlamdaki ayrı çağrışımdır.\nhard/Zeytinlik kenarı: Maki ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Zeytinlik kenarı bu bağlamdaki ayrı çağrışımdır.\nhard/Yaprak dökmeme: Maki içindeki birçok çalı türü yıl boyu yaprağını korur; kuraklık ipucundan farklı bitki özelliği.\nhard/Küçük yaprak: Maki ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Küçük yaprak bu bağlamdaki ayrı çağrışımdır.\nhard/Yaban arısı: Maki ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Yaban arısı bu bağlamdaki ayrı çağrışımdır.\nhard/Kıyı tepesi: Maki ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Kıyı tepesi bu bağlamdaki ayrı çağrışımdır.\nhard/Kertenkele saklanması: Maki ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Kertenkele saklanması bu bağlamdaki ayrı çağrışımdır.\nhard/Kızıl toprak: Akdeniz makileri demir oksitçe zengin kızıl topraklı yamaçlarda da görülebilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9f11b82140cbfc3d522704bc61cbe33a9dc8985349d396e1dadf90a09dbe8133",
+    "batch_id": "c-659a9fdfcebf-medium-b0008",
+    "runtime": {
+      "word": "Çiğdem",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Çiçek",
+          "Mor",
+          "Bahar",
+          "Toprak",
+          "Yaprak",
+          "Soğan",
+          "Sarı",
+          "Dağ",
+          "Çayır"
+        ],
+        "medium": [
+          "Kar erimesi",
+          "Polen",
+          "Arı",
+          "Kelebek",
+          "Çimen",
+          "Tohum",
+          "Erken açma",
+          "İnce sap",
+          "Kısa sap"
+        ],
+        "hard": [
+          "Safran akrabası",
+          "Kış sonu",
+          "Körpe sürgün",
+          "Yayla çiçeği",
+          "Küçük taç yaprak",
+          "Süs bitkisi",
+          "Kır buketi",
+          "Taş arası",
+          "Don sonrası açma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:24:48.280514+00:00",
+      "rationale": "Kelime zorluğu: İlkbaharda açan küçük çiçek tanınır; erken açma ve bitki yapısı orta düzeyde konuşulur. Hintability: HIGH: bahar, kır, renk, soğan ve arı. İpucu ilişkileri:\neasy/Çiçek: Çiğdem ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Çiçek bu bağlamdaki ayrı çağrışımdır.\neasy/Mor: Çiğdem ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Mor bu bağlamdaki ayrı çağrışımdır.\neasy/Bahar: Çiğdem ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Bahar bu bağlamdaki ayrı çağrışımdır.\neasy/Toprak: Çiğdem ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Toprak bu bağlamdaki ayrı çağrışımdır.\neasy/Yaprak: Çiğdem ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yaprak bu bağlamdaki ayrı çağrışımdır.\neasy/Soğan: Çiğdem ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Soğan bu bağlamdaki ayrı çağrışımdır.\neasy/Sarı: Çiğdem ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Sarı bu bağlamdaki ayrı çağrışımdır.\neasy/Dağ: Çiğdem ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Dağ bu bağlamdaki ayrı çağrışımdır.\neasy/Çayır: Çiğdem ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Çayır bu bağlamdaki ayrı çağrışımdır.\nmedium/Kar erimesi: Çiğdem ile çevre, yapı ve işlev arasında açıklanabilir bağ; Kar erimesi bu bağlamdaki ayrı çağrışımdır.\nmedium/Polen: Çiğdem ile çevre, yapı ve işlev arasında açıklanabilir bağ; Polen bu bağlamdaki ayrı çağrışımdır.\nmedium/Arı: Çiğdem ile çevre, yapı ve işlev arasında açıklanabilir bağ; Arı bu bağlamdaki ayrı çağrışımdır.\nmedium/Kelebek: Kelebek çiğdem çiçeğini ziyaret ederek nektar alabilir.\nmedium/Çimen: Çiğdem ile çevre, yapı ve işlev arasında açıklanabilir bağ; Çimen bu bağlamdaki ayrı çağrışımdır.\nmedium/Tohum: Çiğdem ile çevre, yapı ve işlev arasında açıklanabilir bağ; Tohum bu bağlamdaki ayrı çağrışımdır.\nmedium/Erken açma: Çiğdem ile çevre, yapı ve işlev arasında açıklanabilir bağ; Erken açma bu bağlamdaki ayrı çağrışımdır.\nmedium/İnce sap: Çiğdem ile çevre, yapı ve işlev arasında açıklanabilir bağ; İnce sap bu bağlamdaki ayrı çağrışımdır.\nmedium/Kısa sap: Çiğdemin yere yakın, kısa çiçek sapı görünümünün belirgin özelliğidir.\nhard/Safran akrabası: Çiğdem ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Safran akrabası bu bağlamdaki ayrı çağrışımdır.\nhard/Kış sonu: Çiğdem ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Kış sonu bu bağlamdaki ayrı çağrışımdır.\nhard/Körpe sürgün: Çiğdem ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Körpe sürgün bu bağlamdaki ayrı çağrışımdır.\nhard/Yayla çiçeği: Çiğdem ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Yayla çiçeği bu bağlamdaki ayrı çağrışımdır.\nhard/Küçük taç yaprak: Çiğdem ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Küçük taç yaprak bu bağlamdaki ayrı çağrışımdır.\nhard/Süs bitkisi: Çiğdem ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Süs bitkisi bu bağlamdaki ayrı çağrışımdır.\nhard/Kır buketi: Çiğdem açık alanda görülen erken çiçeklerden biri olarak bukette kullanılabilir.\nhard/Taş arası: Bazı yabani çiğdemler taşlık dağ ve kır alanlarının aralarında açabilir.\nhard/Don sonrası açma: Çiğdem ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Don sonrası açma bu bağlamdaki ayrı çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f2b860da073e32cfc20e6783447d4d8df213e439e708136b7587d317b47edce3",
+    "batch_id": "c-659a9fdfcebf-medium-b0008",
+    "runtime": {
+      "word": "Hava durumu",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Yağmur",
+          "Güneş",
+          "Bulut",
+          "Rüzgâr",
+          "Sıcaklık",
+          "Tahmin",
+          "Kar",
+          "Gökyüzü",
+          "Telefon"
+        ],
+        "medium": [
+          "Nem",
+          "Basınç",
+          "Radar",
+          "Uyarı",
+          "Piknik kararı",
+          "Rüzgâr yönü",
+          "Sabah sisi",
+          "Dolu",
+          "Saatlik değişim"
+        ],
+        "hard": [
+          "Cephe geçişi",
+          "Yüzde yağış",
+          "Sıcaklık hissi",
+          "Rüzgâr hamlesi",
+          "Ölçüm istasyonu",
+          "Yolculuk hazırlığı",
+          "Çadır kurulumu",
+          "Akşam soğuğu",
+          "Çiftçi takvimi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:24:48.280514+00:00",
+      "rationale": "Kelime zorluğu: Günlük koşulların izlenmesi bilinir; değişkenleri yorumlamak orta çaba ister. Hintability: HIGH: bulut, yağış, sıcaklık, rüzgâr ve uyarı. İpucu ilişkileri:\neasy/Yağmur: Hava durumu ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yağmur bu bağlamdaki ayrı çağrışımdır.\neasy/Güneş: Hava durumu ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Güneş bu bağlamdaki ayrı çağrışımdır.\neasy/Bulut: Hava durumu ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Bulut bu bağlamdaki ayrı çağrışımdır.\neasy/Rüzgâr: Hava durumu ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Rüzgâr bu bağlamdaki ayrı çağrışımdır.\neasy/Sıcaklık: Hava durumu ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Sıcaklık bu bağlamdaki ayrı çağrışımdır.\neasy/Tahmin: Hava durumu ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Tahmin bu bağlamdaki ayrı çağrışımdır.\neasy/Kar: Hava durumu ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Kar bu bağlamdaki ayrı çağrışımdır.\neasy/Gökyüzü: Hava durumu ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Gökyüzü bu bağlamdaki ayrı çağrışımdır.\neasy/Telefon: Hava durumu ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Telefon bu bağlamdaki ayrı çağrışımdır.\nmedium/Nem: Hava durumu ile çevre, yapı ve işlev arasında açıklanabilir bağ; Nem bu bağlamdaki ayrı çağrışımdır.\nmedium/Basınç: Hava durumu ile çevre, yapı ve işlev arasında açıklanabilir bağ; Basınç bu bağlamdaki ayrı çağrışımdır.\nmedium/Radar: Hava durumu ile çevre, yapı ve işlev arasında açıklanabilir bağ; Radar bu bağlamdaki ayrı çağrışımdır.\nmedium/Uyarı: Hava durumu ile çevre, yapı ve işlev arasında açıklanabilir bağ; Uyarı bu bağlamdaki ayrı çağrışımdır.\nmedium/Piknik kararı: Hava durumu ile çevre, yapı ve işlev arasında açıklanabilir bağ; Piknik kararı bu bağlamdaki ayrı çağrışımdır.\nmedium/Rüzgâr yönü: Hava durumu ile çevre, yapı ve işlev arasında açıklanabilir bağ; Rüzgâr yönü bu bağlamdaki ayrı çağrışımdır.\nmedium/Sabah sisi: Hava durumu ile çevre, yapı ve işlev arasında açıklanabilir bağ; Sabah sisi bu bağlamdaki ayrı çağrışımdır.\nmedium/Dolu: Hava durumu ile çevre, yapı ve işlev arasında açıklanabilir bağ; Dolu bu bağlamdaki ayrı çağrışımdır.\nmedium/Saatlik değişim: Hava durumu ile çevre, yapı ve işlev arasında açıklanabilir bağ; Saatlik değişim bu bağlamdaki ayrı çağrışımdır.\nhard/Cephe geçişi: Hava durumu ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Cephe geçişi bu bağlamdaki ayrı çağrışımdır.\nhard/Yüzde yağış: Hava durumu ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Yüzde yağış bu bağlamdaki ayrı çağrışımdır.\nhard/Sıcaklık hissi: Hava durumu ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Sıcaklık hissi bu bağlamdaki ayrı çağrışımdır.\nhard/Rüzgâr hamlesi: Hava durumu ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Rüzgâr hamlesi bu bağlamdaki ayrı çağrışımdır.\nhard/Ölçüm istasyonu: Hava durumu verileri sıcaklık, rüzgâr ve nem ölçen istasyonlardan toplanır.\nhard/Yolculuk hazırlığı: Hava durumu ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Yolculuk hazırlığı bu bağlamdaki ayrı çağrışımdır.\nhard/Çadır kurulumu: Hava durumu ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Çadır kurulumu bu bağlamdaki ayrı çağrışımdır.\nhard/Akşam soğuğu: Hava durumu ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Akşam soğuğu bu bağlamdaki ayrı çağrışımdır.\nhard/Çiftçi takvimi: Çiftçi ekim ve hasat zamanını hava tahminine göre ayarlayabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a08d21cfe04d1c7063fab7614413ca73ef0015bca132f2fea71a62a45c59b699",
+    "batch_id": "c-659a9fdfcebf-medium-b0008",
+    "runtime": {
+      "word": "Rota planlama",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Harita",
+          "Başlangıç",
+          "Bitiş",
+          "Yol",
+          "Yürüyüş",
+          "Mesafe",
+          "Hedef",
+          "Zaman",
+          "Yön"
+        ],
+        "medium": [
+          "Patika seçimi",
+          "Mola",
+          "İçme kaynağı",
+          "Yükselti",
+          "Tempo",
+          "GPS",
+          "Alternatif yol",
+          "Dönüş saati",
+          "Yağmur tahmini"
+        ],
+        "hard": [
+          "Acil çıkış",
+          "Gün batmadan dönüş",
+          "Ekip sayısı",
+          "Yük paylaşımı",
+          "İşaretli etap",
+          "Kapalı köprü",
+          "Yol notu",
+          "İrtifa farkı",
+          "Acil iletişim"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:24:48.280514+00:00",
+      "rationale": "Kelime zorluğu: Açık hava yürüyüşünün yolunu önceden belirleme tanınır; risk ve süre hesabı orta çaba ister. Hintability: HIGH: harita, mesafe, mola, ekip ve güvenlik. İpucu ilişkileri:\neasy/Harita: Rota planlama ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Harita bu bağlamdaki ayrı çağrışımdır.\neasy/Başlangıç: Rota planlama ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Başlangıç bu bağlamdaki ayrı çağrışımdır.\neasy/Bitiş: Rota planlama ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Bitiş bu bağlamdaki ayrı çağrışımdır.\neasy/Yol: Rota planlama ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yol bu bağlamdaki ayrı çağrışımdır.\neasy/Yürüyüş: Rota planlama ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yürüyüş bu bağlamdaki ayrı çağrışımdır.\neasy/Mesafe: Rota planlama ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Mesafe bu bağlamdaki ayrı çağrışımdır.\neasy/Hedef: Rota planlama ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Hedef bu bağlamdaki ayrı çağrışımdır.\neasy/Zaman: Rota planlama ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Zaman bu bağlamdaki ayrı çağrışımdır.\neasy/Yön: Rota planlama ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yön bu bağlamdaki ayrı çağrışımdır.\nmedium/Patika seçimi: Rota planlama ile çevre, yapı ve işlev arasında açıklanabilir bağ; Patika seçimi bu bağlamdaki ayrı çağrışımdır.\nmedium/Mola: Rota planlama ile çevre, yapı ve işlev arasında açıklanabilir bağ; Mola bu bağlamdaki ayrı çağrışımdır.\nmedium/İçme kaynağı: Rota planlama ile çevre, yapı ve işlev arasında açıklanabilir bağ; İçme kaynağı bu bağlamdaki ayrı çağrışımdır.\nmedium/Yükselti: Rota planlama ile çevre, yapı ve işlev arasında açıklanabilir bağ; Yükselti bu bağlamdaki ayrı çağrışımdır.\nmedium/Tempo: Rota planlama ile çevre, yapı ve işlev arasında açıklanabilir bağ; Tempo bu bağlamdaki ayrı çağrışımdır.\nmedium/GPS: Rota planlama ile çevre, yapı ve işlev arasında açıklanabilir bağ; GPS bu bağlamdaki ayrı çağrışımdır.\nmedium/Alternatif yol: Rota planlama ile çevre, yapı ve işlev arasında açıklanabilir bağ; Alternatif yol bu bağlamdaki ayrı çağrışımdır.\nmedium/Dönüş saati: Rota planlama ile çevre, yapı ve işlev arasında açıklanabilir bağ; Dönüş saati bu bağlamdaki ayrı çağrışımdır.\nmedium/Yağmur tahmini: Rota planlama ile çevre, yapı ve işlev arasında açıklanabilir bağ; Yağmur tahmini bu bağlamdaki ayrı çağrışımdır.\nhard/Acil çıkış: Rota planlama ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Acil çıkış bu bağlamdaki ayrı çağrışımdır.\nhard/Gün batmadan dönüş: Rota planlama ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Gün batmadan dönüş bu bağlamdaki ayrı çağrışımdır.\nhard/Ekip sayısı: Rota planlama ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Ekip sayısı bu bağlamdaki ayrı çağrışımdır.\nhard/Yük paylaşımı: Rota planlama ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Yük paylaşımı bu bağlamdaki ayrı çağrışımdır.\nhard/İşaretli etap: Rota planlama ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; İşaretli etap bu bağlamdaki ayrı çağrışımdır.\nhard/Kapalı köprü: Rota planlama ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Kapalı köprü bu bağlamdaki ayrı çağrışımdır.\nhard/Yol notu: Rota planlama ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Yol notu bu bağlamdaki ayrı çağrışımdır.\nhard/İrtifa farkı: Rota planlama ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; İrtifa farkı bu bağlamdaki ayrı çağrışımdır.\nhard/Acil iletişim: Yürüyüş rotası planlanırken acil durumda kime ve nasıl ulaşılacağı önceden belirlenir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9322145ddc620e875dfae0a601760e0ac05373d96e7c340f7af478dc2ae71b2f",
+    "batch_id": "c-659a9fdfcebf-medium-b0008",
+    "runtime": {
+      "word": "Doğa rehberi",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tur",
+          "Orman",
+          "Grup",
+          "Yürüyüş",
+          "Anlatmak",
+          "Bitki",
+          "Hayvan",
+          "Yol göstermek",
+          "Kamp"
+        ],
+        "medium": [
+          "Tür bilgisi",
+          "İlk yardım",
+          "Harita",
+          "Dürbün",
+          "Güvenlik",
+          "Mevsim",
+          "Kuş sesi",
+          "İzin",
+          "Patika"
+        ],
+        "hard": [
+          "Soruları yanıtlamak",
+          "Yaban hayata mesafe",
+          "Kaybolanı bulmak",
+          "İz tanıma",
+          "Su molası",
+          "Grup temposu",
+          "Yerel bilgi",
+          "Koruma kuralı",
+          "Gece yürüyüşü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:24:48.280514+00:00",
+      "rationale": "Kelime zorluğu: Açık hava gezisinde gruba eşlik eden uzman tanınır; bilgi ve güvenlik sorumlulukları orta çaba ister. Hintability: HIGH: yürüyüş, anlatım, tür bilgisi, rota ve grup. İpucu ilişkileri:\neasy/Tur: Doğa rehberi ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Tur bu bağlamdaki ayrı çağrışımdır.\neasy/Orman: Doğa rehberi ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Orman bu bağlamdaki ayrı çağrışımdır.\neasy/Grup: Doğa rehberi ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Grup bu bağlamdaki ayrı çağrışımdır.\neasy/Yürüyüş: Doğa rehberi ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yürüyüş bu bağlamdaki ayrı çağrışımdır.\neasy/Anlatmak: Doğa rehberi ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Anlatmak bu bağlamdaki ayrı çağrışımdır.\neasy/Bitki: Doğa rehberi ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Bitki bu bağlamdaki ayrı çağrışımdır.\neasy/Hayvan: Doğa rehberi ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Hayvan bu bağlamdaki ayrı çağrışımdır.\neasy/Yol göstermek: Doğa rehberi ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Yol göstermek bu bağlamdaki ayrı çağrışımdır.\neasy/Kamp: Doğa rehberi ile görünür özellik ve temel kullanım arasında açıklanabilir bağ; Kamp bu bağlamdaki ayrı çağrışımdır.\nmedium/Tür bilgisi: Doğa rehberi ile çevre, yapı ve işlev arasında açıklanabilir bağ; Tür bilgisi bu bağlamdaki ayrı çağrışımdır.\nmedium/İlk yardım: Doğa rehberi ile çevre, yapı ve işlev arasında açıklanabilir bağ; İlk yardım bu bağlamdaki ayrı çağrışımdır.\nmedium/Harita: Doğa rehberi ile çevre, yapı ve işlev arasında açıklanabilir bağ; Harita bu bağlamdaki ayrı çağrışımdır.\nmedium/Dürbün: Doğa rehberi ile çevre, yapı ve işlev arasında açıklanabilir bağ; Dürbün bu bağlamdaki ayrı çağrışımdır.\nmedium/Güvenlik: Doğa rehberi ile çevre, yapı ve işlev arasında açıklanabilir bağ; Güvenlik bu bağlamdaki ayrı çağrışımdır.\nmedium/Mevsim: Doğa rehberi ile çevre, yapı ve işlev arasında açıklanabilir bağ; Mevsim bu bağlamdaki ayrı çağrışımdır.\nmedium/Kuş sesi: Doğa rehberi ile çevre, yapı ve işlev arasında açıklanabilir bağ; Kuş sesi bu bağlamdaki ayrı çağrışımdır.\nmedium/İzin: Doğa rehberi ile çevre, yapı ve işlev arasında açıklanabilir bağ; İzin bu bağlamdaki ayrı çağrışımdır.\nmedium/Patika: Doğa rehberi ile çevre, yapı ve işlev arasında açıklanabilir bağ; Patika bu bağlamdaki ayrı çağrışımdır.\nhard/Soruları yanıtlamak: Doğa rehberi ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Soruları yanıtlamak bu bağlamdaki ayrı çağrışımdır.\nhard/Yaban hayata mesafe: Doğa rehberi ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Yaban hayata mesafe bu bağlamdaki ayrı çağrışımdır.\nhard/Kaybolanı bulmak: Doğa rehberi ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Kaybolanı bulmak bu bağlamdaki ayrı çağrışımdır.\nhard/İz tanıma: Doğa rehberi ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; İz tanıma bu bağlamdaki ayrı çağrışımdır.\nhard/Su molası: Doğa rehberi ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Su molası bu bağlamdaki ayrı çağrışımdır.\nhard/Grup temposu: Doğa rehberi ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Grup temposu bu bağlamdaki ayrı çağrışımdır.\nhard/Yerel bilgi: Doğa rehberi ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Yerel bilgi bu bağlamdaki ayrı çağrışımdır.\nhard/Koruma kuralı: Doğa rehberi ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Koruma kuralı bu bağlamdaki ayrı çağrışımdır.\nhard/Gece yürüyüşü: Doğa rehberi ile dolaylı sonuç ve özgül deneyim arasında açıklanabilir bağ; Gece yürüyüşü bu bağlamdaki ayrı çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

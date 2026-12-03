@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "c885a13e1d4e8541b78a99d8fb95ed267b0d25e8b1b5e107877b9b1dda9de58f",
+    "batch_id": "c-659a9fdfcebf-easy-b0008",
+    "runtime": {
+      "word": "Martı",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Deniz",
+          "Beyaz",
+          "Kanat",
+          "Kuş",
+          "Kıyı",
+          "Balık",
+          "Uçmak",
+          "Çığlık",
+          "Liman"
+        ],
+        "medium": [
+          "Gemi",
+          "Dalgalar",
+          "Sürü",
+          "Kumsal",
+          "İskele",
+          "Balıkçı",
+          "Yuva",
+          "Rüzgâr",
+          "Şehir çatısı"
+        ],
+        "hard": [
+          "Ekmek kırıntısı",
+          "Dalgakıran",
+          "Keskin gaga",
+          "Tekne arkası",
+          "Balık artığı",
+          "Kıyı çöplüğü",
+          "Süzülme",
+          "Direkte tüneme",
+          "Kumda ayak izi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:25:56.813572+00:00",
+      "rationale": "Kelime zorluğu: Deniz kıyısında sık görülen kuş tanınır ve kolay anlatılır. Hintability: HIGH: kıyı, uçuş, ses, beslenme ve liman. İpucu ilişkileri:\neasy/Deniz: tanınan kıyı kuşu ve görünüşü\neasy/Beyaz: tanınan kıyı kuşu ve görünüşü\neasy/Kanat: tanınan kıyı kuşu ve görünüşü\neasy/Kuş: tanınan kıyı kuşu ve görünüşü\neasy/Kıyı: tanınan kıyı kuşu ve görünüşü\neasy/Balık: tanınan kıyı kuşu ve görünüşü\neasy/Uçmak: tanınan kıyı kuşu ve görünüşü\neasy/Çığlık: tanınan kıyı kuşu ve görünüşü\neasy/Liman: tanınan kıyı kuşu ve görünüşü\nmedium/Gemi: kıyı yaşamı ve hareket\nmedium/Dalgalar: kıyı yaşamı ve hareket\nmedium/Sürü: kıyı yaşamı ve hareket\nmedium/Kumsal: kıyı yaşamı ve hareket\nmedium/İskele: kıyı yaşamı ve hareket\nmedium/Balıkçı: kıyı yaşamı ve hareket\nmedium/Yuva: kıyı yaşamı ve hareket\nmedium/Rüzgâr: kıyı yaşamı ve hareket\nmedium/Şehir çatısı: kıyı yaşamı ve hareket\nhard/Ekmek kırıntısı: yiyecek, uçuş ve insanla temas\nhard/Dalgakıran: Martılar kıyıdaki dalgakıranın üstüne konabilir; bu somut bir kıyı yapısıdır.\nhard/Keskin gaga: yiyecek, uçuş ve insanla temas\nhard/Tekne arkası: yiyecek, uçuş ve insanla temas\nhard/Balık artığı: yiyecek, uçuş ve insanla temas\nhard/Kıyı çöplüğü: yiyecek, uçuş ve insanla temas\nhard/Süzülme: yiyecek, uçuş ve insanla temas\nhard/Direkte tüneme: Martı limandaki teknenin direğine konup çevreyi gözleyebilir.\nhard/Kumda ayak izi: yiyecek, uçuş ve insanla temas"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b84a4242c0a40de5a0330b4a40ea6453ad07cf6dea38da6d277a6c231af57dc3",
+    "batch_id": "c-659a9fdfcebf-easy-b0008",
+    "runtime": {
+      "word": "Yengeç",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kıskaç",
+          "Yan yürümek",
+          "Deniz",
+          "Kum",
+          "Kabuk",
+          "Kırmızı",
+          "Bacak",
+          "Kıyı",
+          "Kaya"
+        ],
+        "medium": [
+          "Gelgit",
+          "Kaya havuzu",
+          "Kabuklu avı",
+          "Oyuk",
+          "Yosun",
+          "Kabuğunu değiştirmek",
+          "Sığ su",
+          "Martı",
+          "Ağ"
+        ],
+        "hard": [
+          "Kıskaç izi",
+          "Yumurta taşıma",
+          "Kopan bacak",
+          "Tuzlu su",
+          "Gece beslenmesi",
+          "Kum üstünde iz",
+          "Larva",
+          "Kaya gölgesi",
+          "Kayaların arası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:25:56.813572+00:00",
+      "rationale": "Kelime zorluğu: Kıyıda yan yürüyen kıskaçlı canlı kolay tanınır. Hintability: HIGH: deniz, kabuk, hareket, kaya ve kum. İpucu ilişkileri:\neasy/Kıskaç: beden ve yan hareket\neasy/Yan yürümek: beden ve yan hareket\neasy/Deniz: beden ve yan hareket\neasy/Kum: beden ve yan hareket\neasy/Kabuk: beden ve yan hareket\neasy/Kırmızı: beden ve yan hareket\neasy/Bacak: beden ve yan hareket\neasy/Kıyı: beden ve yan hareket\neasy/Kaya: beden ve yan hareket\nmedium/Gelgit: kıyı yaşamı ve korunma\nmedium/Kaya havuzu: kıyı yaşamı ve korunma\nmedium/Kabuklu avı: Yengeçler kıyıdaki küçük kabuklu canlıları yiyebilir; kum yüzeyinden farklı beslenme ilişkisidir.\nmedium/Oyuk: kıyı yaşamı ve korunma\nmedium/Yosun: kıyı yaşamı ve korunma\nmedium/Kabuğunu değiştirmek: kıyı yaşamı ve korunma\nmedium/Sığ su: kıyı yaşamı ve korunma\nmedium/Martı: kıyı yaşamı ve korunma\nmedium/Ağ: kıyı yaşamı ve korunma\nhard/Kıskaç izi: iz, kabuk değişimi ve tehlike\nhard/Yumurta taşıma: iz, kabuk değişimi ve tehlike\nhard/Kopan bacak: iz, kabuk değişimi ve tehlike\nhard/Tuzlu su: iz, kabuk değişimi ve tehlike\nhard/Gece beslenmesi: iz, kabuk değişimi ve tehlike\nhard/Kum üstünde iz: iz, kabuk değişimi ve tehlike\nhard/Larva: Yengeç yavruları yumurtadan çıktıktan sonra suda larva evresi geçirir; saklanma oyugundan farklı yaşam evresidir.\nhard/Kaya gölgesi: iz, kabuk değişimi ve tehlike\nhard/Kayaların arası: iz, kabuk değişimi ve tehlike"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "384891b23fd74848af5bc035bebc5a0ac143166a1c4ce79db95f7e75e6d7feba",
+    "batch_id": "c-659a9fdfcebf-easy-b0008",
+    "runtime": {
+      "word": "Deniz kabuğu",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kum",
+          "Sahil",
+          "Dalga",
+          "Toplamak",
+          "Sert",
+          "Beyaz",
+          "Çakıl",
+          "Su",
+          "Avuç"
+        ],
+        "medium": [
+          "İstiridye",
+          "Salyangoz",
+          "Spiral",
+          "Kova",
+          "Yengeç",
+          "Kolye",
+          "Kulağa tutmak",
+          "Küçük desen",
+          "Kıyı yürüyüşü"
+        ],
+        "hard": [
+          "Kalsiyum karbonat",
+          "Tuzlu koku",
+          "Dalga aşındırması",
+          "Yaşayan yumuşakça",
+          "İnci",
+          "Kıyı çizgisinde birikme",
+          "Çocuk koleksiyonu",
+          "Kırılgan kenar",
+          "Sedef"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:25:56.813572+00:00",
+      "rationale": "Kelime zorluğu: Sahilde bulunan sert doğal parça kolay tanınır. Hintability: HIGH: kum, dalga, canlı, toplama ve biçim. İpucu ilişkileri:\neasy/Kum: sahilde bulunan biçim ve toplama\neasy/Sahil: sahilde bulunan biçim ve toplama\neasy/Dalga: sahilde bulunan biçim ve toplama\neasy/Toplamak: sahilde bulunan biçim ve toplama\neasy/Sert: sahilde bulunan biçim ve toplama\neasy/Beyaz: sahilde bulunan biçim ve toplama\neasy/Çakıl: Deniz kabukları sahilde çakılların arasında bulunabilir.\neasy/Su: sahilde bulunan biçim ve toplama\neasy/Avuç: sahilde bulunan biçim ve toplama\nmedium/İstiridye: deniz canlıları ve kültürel kullanım\nmedium/Salyangoz: deniz canlıları ve kültürel kullanım\nmedium/Spiral: deniz canlıları ve kültürel kullanım\nmedium/Kova: deniz canlıları ve kültürel kullanım\nmedium/Yengeç: deniz canlıları ve kültürel kullanım\nmedium/Kolye: deniz canlıları ve kültürel kullanım\nmedium/Kulağa tutmak: deniz canlıları ve kültürel kullanım\nmedium/Küçük desen: deniz canlıları ve kültürel kullanım\nmedium/Kıyı yürüyüşü: deniz canlıları ve kültürel kullanım\nhard/Kalsiyum karbonat: Deniz kabuğunun sert mineral yapısı büyük ölçüde kalsiyum karbonattan oluşur.\nhard/Tuzlu koku: yapı, aşınma ve renk\nhard/Dalga aşındırması: yapı, aşınma ve renk\nhard/Yaşayan yumuşakça: yapı, aşınma ve renk\nhard/İnci: yapı, aşınma ve renk\nhard/Kıyı çizgisinde birikme: yapı, aşınma ve renk\nhard/Çocuk koleksiyonu: yapı, aşınma ve renk\nhard/Kırılgan kenar: yapı, aşınma ve renk\nhard/Sedef: yapı, aşınma ve renk"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "44ae590fab727a21299aa45914e62160dc9d8d4423dc4b7b01e425d56c6f087b",
+    "batch_id": "c-659a9fdfcebf-easy-b0008",
+    "runtime": {
+      "word": "Böğürtlen",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Siyah",
+          "Meyve",
+          "Diken",
+          "Çalı",
+          "Reçel",
+          "Yaz",
+          "Orman",
+          "Sepet",
+          "Tatlı"
+        ],
+        "medium": [
+          "Mor leke",
+          "Kuş",
+          "Turta",
+          "Yol kenarı",
+          "Toplamak",
+          "Sulu",
+          "Olgunlaşmak",
+          "Arı",
+          "Ekşi tat"
+        ],
+        "hard": [
+          "Dondurma",
+          "Sürgün yayılması",
+          "Yoğurt",
+          "Meyve suyu",
+          "Çiçekten meyveye",
+          "Çalı tüneli",
+          "Tanecikli yüzey",
+          "Küçük çekirdek",
+          "Saklama kavanozu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:25:56.813572+00:00",
+      "rationale": "Kelime zorluğu: Dikenli çalıda yetişen koyu meyve tanınır. Hintability: HIGH: meyve, çalı, yaz, reçel ve toplanma. İpucu ilişkileri:\neasy/Siyah: koyu meyve ve dikenli bitki\neasy/Meyve: koyu meyve ve dikenli bitki\neasy/Diken: koyu meyve ve dikenli bitki\neasy/Çalı: koyu meyve ve dikenli bitki\neasy/Reçel: koyu meyve ve dikenli bitki\neasy/Yaz: koyu meyve ve dikenli bitki\neasy/Orman: koyu meyve ve dikenli bitki\neasy/Sepet: koyu meyve ve dikenli bitki\neasy/Tatlı: koyu meyve ve dikenli bitki\nmedium/Mor leke: toplama, tat ve mutfak\nmedium/Kuş: toplama, tat ve mutfak\nmedium/Turta: toplama, tat ve mutfak\nmedium/Yol kenarı: toplama, tat ve mutfak\nmedium/Toplamak: toplama, tat ve mutfak\nmedium/Sulu: toplama, tat ve mutfak\nmedium/Olgunlaşmak: toplama, tat ve mutfak\nmedium/Arı: toplama, tat ve mutfak\nmedium/Ekşi tat: toplama, tat ve mutfak\nhard/Dondurma: renk izi, büyüme ve saklama\nhard/Sürgün yayılması: Böğürtlen uzun sürgünleriyle yeni alana yayılabilir; diken etkisinden farklı bir büyüme bağıdır.\nhard/Yoğurt: renk izi, büyüme ve saklama\nhard/Meyve suyu: renk izi, büyüme ve saklama\nhard/Çiçekten meyveye: renk izi, büyüme ve saklama\nhard/Çalı tüneli: renk izi, büyüme ve saklama\nhard/Tanecikli yüzey: Böğürtlenin çok sayıda küçük meyvecikten oluşan tanecikli bir yüzeyi vardır.\nhard/Küçük çekirdek: renk izi, büyüme ve saklama\nhard/Saklama kavanozu: renk izi, büyüme ve saklama"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d71f6edff90bac120afe185dbef7a3807d6cac3ee23cb39a78560851ee3c2e0e",
+    "batch_id": "c-659a9fdfcebf-easy-b0008",
+    "runtime": {
+      "word": "Çınar",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Gölge",
+          "Yaprak",
+          "Gövde",
+          "Park",
+          "Büyük",
+          "Dal",
+          "Kök",
+          "Yaz"
+        ],
+        "medium": [
+          "Meydan",
+          "Bank",
+          "Soyulan kabuk",
+          "Tohum topu",
+          "Kuş yuvası",
+          "Uzun ömür",
+          "Sokak",
+          "Geniş taç",
+          "Sonbahar"
+        ],
+        "hard": [
+          "Yaprak damarı",
+          "Yaş halkası",
+          "Kahve önü",
+          "Köklerin taşı kaldırması",
+          "Oyukta baykuş",
+          "Bahar alerjisi",
+          "Çocuk oyun alanı",
+          "Gövdede kovuk",
+          "Kuş tüneği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:25:56.813572+00:00",
+      "rationale": "Kelime zorluğu: Büyük gövdesi ve geniş yapraklarıyla bilinen ağaç easy. Hintability: HIGH: gölge, meydan, yaş, yaprak ve gövde. İpucu ilişkileri:\neasy/Ağaç: iri ağaç ve gölgesi\neasy/Gölge: iri ağaç ve gölgesi\neasy/Yaprak: iri ağaç ve gölgesi\neasy/Gövde: iri ağaç ve gölgesi\neasy/Park: iri ağaç ve gölgesi\neasy/Büyük: iri ağaç ve gölgesi\neasy/Dal: iri ağaç ve gölgesi\neasy/Kök: iri ağaç ve gölgesi\neasy/Yaz: iri ağaç ve gölgesi\nmedium/Meydan: meydan, mevsim ve biçim\nmedium/Bank: meydan, mevsim ve biçim\nmedium/Soyulan kabuk: meydan, mevsim ve biçim\nmedium/Tohum topu: meydan, mevsim ve biçim\nmedium/Kuş yuvası: meydan, mevsim ve biçim\nmedium/Uzun ömür: meydan, mevsim ve biçim\nmedium/Sokak: meydan, mevsim ve biçim\nmedium/Geniş taç: meydan, mevsim ve biçim\nmedium/Sonbahar: meydan, mevsim ve biçim\nhard/Yaprak damarı: yaş, kök ve insan deneyimi\nhard/Yaş halkası: yaş, kök ve insan deneyimi\nhard/Kahve önü: yaş, kök ve insan deneyimi\nhard/Köklerin taşı kaldırması: yaş, kök ve insan deneyimi\nhard/Oyukta baykuş: yaş, kök ve insan deneyimi\nhard/Bahar alerjisi: Çınar polenleri ilkbaharda bazı kişilerde alerji oluşturabilir.\nhard/Çocuk oyun alanı: yaş, kök ve insan deneyimi\nhard/Gövdede kovuk: yaş, kök ve insan deneyimi\nhard/Kuş tüneği: yaş, kök ve insan deneyimi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "128a416a417e935c39efb60b421c16e5498f76c0e9a9ef4967ef3307028bd6cc",
+    "batch_id": "c-659a9fdfcebf-easy-b0008",
+    "runtime": {
+      "word": "Orman çileği",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kırmızı",
+          "Küçük",
+          "Meyve",
+          "Tatlı",
+          "Yaprak",
+          "Beyaz çiçek",
+          "Yaz",
+          "Sepet",
+          "Reçel"
+        ],
+        "medium": [
+          "Yer örtüsü",
+          "Patika kenarı",
+          "Koku",
+          "Arı",
+          "Toplamak",
+          "Çekirdek",
+          "Kuş",
+          "Nemli toprak",
+          "Ekşi tat"
+        ],
+        "hard": [
+          "Sürünücü gövde",
+          "Çiçek tablası",
+          "Karınca ziyareti",
+          "Kırmızı parmak",
+          "Çalı altı",
+          "Beş taç yaprak",
+          "Yumuşak doku",
+          "Salyangoz ısırığı",
+          "Üç yaprakçık"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0008 native targeted word/hint recovery",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:34:41.643947+00:00",
+      "rationale": "Kelime zorluğu: Doğada yetişen küçük yabani meyve geniş oyuncu kitlesince tanınabilir; easy. Hintability: HIGH: bitki yapısı, çiçek, yetişme ortamı, toplama, tat ve hayvan ilişkileriyle farklı doğal çağrışımlar sunar. İpucu ilişkileri:\neasy/Kırmızı: Olgun yabani meyvenin belirgin rengidir.\neasy/Küçük: Kültür meyvesine göre genellikle küçük boyutludur.\neasy/Meyve: Yenen kırmızı kısmıyla bilinen yabani bir meyvedir.\neasy/Tatlı: Olgun meyvesinin doğal tatlılığı vardır.\neasy/Yaprak: Bitkinin yeşil yaprakları meyveye eşlik eder.\neasy/Beyaz çiçek: Meyveden önce küçük beyaz çiçek açar.\neasy/Yaz: Meyvesi çoğunlukla sıcak dönemde toplanır.\neasy/Sepet: Küçük meyveler doğa yürüyüşünde sepette biriktirilebilir.\neasy/Reçel: Toplanan meyveler reçel yapımında kullanılabilir.\nmedium/Yer örtüsü: Alçak bitki toprağa yakın yayılıp örtü oluşturabilir.\nmedium/Patika kenarı: Yabani bitki orman patikalarının kenarında görülebilir.\nmedium/Koku: Olgun küçük meyvenin belirgin hoş kokusu vardır.\nmedium/Arı: Arılar bitkinin çiçeklerini ziyaret edebilir.\nmedium/Toplamak: Olgun yabani meyveler elle toplanabilir.\nmedium/Çekirdek: Meyve yüzeyindeki küçük tanecikler halk arasında çekirdek diye anılır.\nmedium/Kuş: Kuşlar olgun yabani meyveleri yiyebilir.\nmedium/Nemli toprak: Bitki nemli ve yarı gölgeli toprakta yetişebilir.\nmedium/Ekşi tat: Tam olgunlaşmamış meyve ekşimsi tat verebilir.\nhard/Sürünücü gövde: Bitkinin ince sürünücü kolları yeni yavru bitkiler oluşturur.\nhard/Çiçek tablası: Yenen etli kısım botanik olarak şişkin çiçek tablasından gelişir.\nhard/Karınca ziyareti: Karıncalar yere yakın olgun meyvelerin çevresinde görülebilir.\nhard/Kırmızı parmak: Elle toplanırken olgun meyve parmakları kırmızıya boyayabilir.\nhard/Çalı altı: Yarı gölgeli çalı altları bu yabani bitkiye yaşam alanı sağlayabilir.\nhard/Beş taç yaprak: Beyaz çiçeğinin çoğunlukla beş taç yaprağı vardır.\nhard/Yumuşak doku: Olgun meyve kolay ezilebilen yumuşak yapılıdır.\nhard/Salyangoz ısırığı: Yere yakın olgun meyveleri salyangozlar kemirebilir.\nhard/Üç yaprakçık: Yaprağı genellikle üç yaprakçıktan oluşur."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "216fa9877704d2a745bfb39d16367f4613bf0b3a6d006767503cb05657073f20",
+    "batch_id": "c-659a9fdfcebf-easy-b0008",
+    "runtime": {
+      "word": "Kamp masası",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Katlamak",
+          "Yemek",
+          "Sandalye",
+          "Piknik",
+          "Açık hava",
+          "Tabak",
+          "Oturmak",
+          "Taşımak",
+          "Çadır"
+        ],
+        "medium": [
+          "Kısa ayak",
+          "Alüminyum",
+          "Bardak",
+          "Düz zemin",
+          "Taşıma çantası",
+          "Hafiflik",
+          "Kurulum",
+          "Sofra",
+          "Termos"
+        ],
+        "hard": [
+          "Dengesiz toprak",
+          "Kumaş yüzey",
+          "Bardak izi",
+          "Tencere koymak",
+          "Ayak kilidi",
+          "Bagaja sığma",
+          "Çim lekesi",
+          "Rüzgârda sallanma",
+          "Silinebilir üst"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:25:56.813572+00:00",
+      "rationale": "Kelime zorluğu: Açık havada kullanılan katlanır eşya tanınır, easy. Hintability: HIGH: yemek, sandalye, taşıma, kurulum ve zemin. İpucu ilişkileri:\neasy/Katlamak: açık hava yemeği ve taşınma\neasy/Yemek: açık hava yemeği ve taşınma\neasy/Sandalye: açık hava yemeği ve taşınma\neasy/Piknik: açık hava yemeği ve taşınma\neasy/Açık hava: açık hava yemeği ve taşınma\neasy/Tabak: açık hava yemeği ve taşınma\neasy/Oturmak: açık hava yemeği ve taşınma\neasy/Taşımak: açık hava yemeği ve taşınma\neasy/Çadır: açık hava yemeği ve taşınma\nmedium/Kısa ayak: parçalar ve kurulum\nmedium/Alüminyum: parçalar ve kurulum\nmedium/Bardak: parçalar ve kurulum\nmedium/Düz zemin: parçalar ve kurulum\nmedium/Taşıma çantası: parçalar ve kurulum\nmedium/Hafiflik: parçalar ve kurulum\nmedium/Kurulum: parçalar ve kurulum\nmedium/Sofra: parçalar ve kurulum\nmedium/Termos: parçalar ve kurulum\nhard/Dengesiz toprak: zemin, kullanım ve temizlik\nhard/Kumaş yüzey: zemin, kullanım ve temizlik\nhard/Bardak izi: Bardağın masa yüzeyinde bıraktığı halka, kullanımın somut bir izidir.\nhard/Tencere koymak: zemin, kullanım ve temizlik\nhard/Ayak kilidi: zemin, kullanım ve temizlik\nhard/Bagaja sığma: zemin, kullanım ve temizlik\nhard/Çim lekesi: zemin, kullanım ve temizlik\nhard/Rüzgârda sallanma: zemin, kullanım ve temizlik\nhard/Silinebilir üst: zemin, kullanım ve temizlik"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9b4a16cff2047aeda07db2989c043d21bc766249887adc13ce8c4645be2deed6",
+    "batch_id": "c-659a9fdfcebf-easy-b0008",
+    "runtime": {
+      "word": "Güneş gözlüğü",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Koyu cam",
+          "Kulak",
+          "Yaz",
+          "Plaj",
+          "Parlaklık",
+          "Çerçeve",
+          "Takmak",
+          "Korunmak",
+          "Burun"
+        ],
+        "medium": [
+          "UV",
+          "Yansıma",
+          "Deniz",
+          "Dağ",
+          "Kılıf",
+          "Cam silme bezi",
+          "Polarize cam",
+          "Araç kullanmak",
+          "Alın"
+        ],
+        "hard": [
+          "Kar körlüğü",
+          "Çizilen mercek",
+          "Sap menteşesi",
+          "Kum tanesi",
+          "Şapka",
+          "Kıyı yürüyüşü",
+          "Cam buğusu",
+          "Bulutsuz öğle",
+          "Bronzluk çizgisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:25:56.813572+00:00",
+      "rationale": "Kelime zorluğu: Parlak açık havada gözleri koruyan yaygın eşya kolay tanınır. Hintability: HIGH: görüş, plaj, yaz, UV, yansıma ve taşıma. İpucu ilişkileri:\neasy/Koyu cam: parlaklıkta göz koruma ve biçim\neasy/Kulak: Güneş gözlüğünün sapları kulakların üzerine oturur.\neasy/Yaz: parlaklıkta göz koruma ve biçim\neasy/Plaj: parlaklıkta göz koruma ve biçim\neasy/Parlaklık: parlaklıkta göz koruma ve biçim\neasy/Çerçeve: parlaklıkta göz koruma ve biçim\neasy/Takmak: parlaklıkta göz koruma ve biçim\neasy/Korunmak: parlaklıkta göz koruma ve biçim\neasy/Burun: parlaklıkta göz koruma ve biçim\nmedium/UV: ışın, yüzey yansıması ve kullanım\nmedium/Yansıma: ışın, yüzey yansıması ve kullanım\nmedium/Deniz: ışın, yüzey yansıması ve kullanım\nmedium/Dağ: ışın, yüzey yansıması ve kullanım\nmedium/Kılıf: ışın, yüzey yansıması ve kullanım\nmedium/Cam silme bezi: Gözlüğün camındaki leke özel bezle silinebilir.\nmedium/Polarize cam: ışın, yüzey yansıması ve kullanım\nmedium/Araç kullanmak: ışın, yüzey yansıması ve kullanım\nmedium/Alın: Güneş gözlüğü çıkarıldığında başın alın bölümüne kaldırılabilir.\nhard/Kar körlüğü: göz sağlığı, bakım ve açık hava koşulu\nhard/Çizilen mercek: göz sağlığı, bakım ve açık hava koşulu\nhard/Sap menteşesi: göz sağlığı, bakım ve açık hava koşulu\nhard/Kum tanesi: göz sağlığı, bakım ve açık hava koşulu\nhard/Şapka: göz sağlığı, bakım ve açık hava koşulu\nhard/Kıyı yürüyüşü: göz sağlığı, bakım ve açık hava koşulu\nhard/Cam buğusu: Soğuk ve nemli havada güneş gözlüğünün camı buğulanabilir.\nhard/Bulutsuz öğle: göz sağlığı, bakım ve açık hava koşulu\nhard/Bronzluk çizgisi: Güneş altında uzun süre takılan çerçeve yüzde çevresine göre açık renkli iz bırakabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5adb1d7d0edfd0a7697f7e55a1a45395209a752993dc92e28bd277965c77bf3a",
+    "batch_id": "c-659a9fdfcebf-easy-b0008",
+    "runtime": {
+      "word": "Yol tabelası",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ok",
+          "Yön",
+          "Mesafe",
+          "Yazı",
+          "Kavşak",
+          "Harita",
+          "Dönmek",
+          "Direk",
+          "Yürüyüş"
+        ],
+        "medium": [
+          "Rakım",
+          "Kilometre taşı",
+          "Patika",
+          "Yol numarası",
+          "Rota",
+          "İzci",
+          "Renkli işaret",
+          "Köy adı",
+          "Araba"
+        ],
+        "hard": [
+          "Solmuş boya",
+          "Fırtınada eğilme",
+          "Uzak yerleşim",
+          "Yürüyüş süresi",
+          "Dağ geçidi",
+          "Yansıtıcı yüzey",
+          "Görüş mesafesi",
+          "Yanlış dönüş",
+          "Rota kapanması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:25:56.813572+00:00",
+      "rationale": "Kelime zorluğu: Gidilecek yönü ve mesafeyi gösteren levha tanınır. Hintability: HIGH: yön, harita, kavşak, yürüyüş ve güvenlik. İpucu ilişkileri:\neasy/Ok: yön ve mesafe bildirimi\neasy/Yön: yön ve mesafe bildirimi\neasy/Mesafe: yön ve mesafe bildirimi\neasy/Yazı: yön ve mesafe bildirimi\neasy/Kavşak: yön ve mesafe bildirimi\neasy/Harita: yön ve mesafe bildirimi\neasy/Dönmek: yön ve mesafe bildirimi\neasy/Direk: yön ve mesafe bildirimi\neasy/Yürüyüş: yön ve mesafe bildirimi\nmedium/Rakım: Dağ patikasındaki yön tabelası yürüyüşçüye bulunduğu yüksekliği gösterebilir.\nmedium/Kilometre taşı: rota ve kırsal ulaşım\nmedium/Patika: rota ve kırsal ulaşım\nmedium/Yol numarası: Bazı yol tabelaları yolun harf veya sayı kodunu gösterir; dönüş eyleminden farklı bilgi türüdür.\nmedium/Rota: rota ve kırsal ulaşım\nmedium/İzci: rota ve kırsal ulaşım\nmedium/Renkli işaret: rota ve kırsal ulaşım\nmedium/Köy adı: rota ve kırsal ulaşım\nmedium/Araba: rota ve kırsal ulaşım\nhard/Solmuş boya: Güneşte eskimiş yol tabelasının boyası solabilir; direkten ayrı bir yüzey etkisidir.\nhard/Fırtınada eğilme: kavşak, görünürlük ve yön hatası\nhard/Uzak yerleşim: kavşak, görünürlük ve yön hatası\nhard/Yürüyüş süresi: kavşak, görünürlük ve yön hatası\nhard/Dağ geçidi: kavşak, görünürlük ve yön hatası\nhard/Yansıtıcı yüzey: kavşak, görünürlük ve yön hatası\nhard/Görüş mesafesi: kavşak, görünürlük ve yön hatası\nhard/Yanlış dönüş: kavşak, görünürlük ve yön hatası\nhard/Rota kapanması: kavşak, görünürlük ve yön hatası"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "34c58af7a80783460d4b7febefa95d0331715ed1daa9f41b1a5e457dc304ef57",
+    "batch_id": "c-659a9fdfcebf-easy-b0008",
+    "runtime": {
+      "word": "Kardan adam",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Havuç",
+          "Burun",
+          "Atkı",
+          "Şapka",
+          "Kış",
+          "Çocuk",
+          "Yuvarlamak",
+          "Göz",
+          "Soğuk"
+        ],
+        "medium": [
+          "Üç yuvarlak",
+          "Kömür düğme",
+          "Eldiven",
+          "Bahçe",
+          "Güneş",
+          "Erimek",
+          "Oyun",
+          "Dal kol",
+          "Fotoğraf"
+        ],
+        "hard": [
+          "Büyük alt parça",
+          "Küçük baş",
+          "Rüzgârda devrilme",
+          "Sabah donu",
+          "Sulu zemin",
+          "Taş ağız",
+          "Kapı önü",
+          "Kürek",
+          "Birlikte yapmak"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:25:56.813572+00:00",
+      "rationale": "Kelime zorluğu: Çocukların kışın yaptığı insan biçimli figür herkesçe bilinir. Hintability: HIGH: kış, havuç, atkı, çocuk, yuvarlama ve erime. İpucu ilişkileri:\neasy/Havuç: kış figürü ve süsleri\neasy/Burun: kış figürü ve süsleri\neasy/Atkı: kış figürü ve süsleri\neasy/Şapka: kış figürü ve süsleri\neasy/Kış: kış figürü ve süsleri\neasy/Çocuk: kış figürü ve süsleri\neasy/Yuvarlamak: kış figürü ve süsleri\neasy/Göz: kış figürü ve süsleri\neasy/Soğuk: kış figürü ve süsleri\nmedium/Üç yuvarlak: oyun, erime ve biçim\nmedium/Kömür düğme: oyun, erime ve biçim\nmedium/Eldiven: oyun, erime ve biçim\nmedium/Bahçe: oyun, erime ve biçim\nmedium/Güneş: oyun, erime ve biçim\nmedium/Erimek: oyun, erime ve biçim\nmedium/Oyun: oyun, erime ve biçim\nmedium/Dal kol: oyun, erime ve biçim\nmedium/Fotoğraf: oyun, erime ve biçim\nhard/Büyük alt parça: bölümler ve mevsimsel değişim\nhard/Küçük baş: bölümler ve mevsimsel değişim\nhard/Rüzgârda devrilme: Güçlü rüzgâr gevşek kar yapısını yana yatırıp devirebilir; yüz ayrıntısından farklı fiziksel olaydır.\nhard/Sabah donu: bölümler ve mevsimsel değişim\nhard/Sulu zemin: bölümler ve mevsimsel değişim\nhard/Taş ağız: Kardan adamın ağzı küçük taşlarla yapılabilir.\nhard/Kapı önü: bölümler ve mevsimsel değişim\nhard/Kürek: Kürekle toplanan kar kardan adam yapımında kullanılabilir.\nhard/Birlikte yapmak: bölümler ve mevsimsel değişim"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

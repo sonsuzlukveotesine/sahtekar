@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "7ecab7f1a62446ea788599c809d0f125fb2d17a9ed035af32eec7513cd4d7c52",
+    "batch_id": "c-f7922ec83b99-easy-b0001",
+    "runtime": {
+      "word": "Boks",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Eldiven",
+          "Ring",
+          "Yumruk",
+          "Rakip",
+          "Dövüş",
+          "Hakem",
+          "Raund",
+          "Şampiyon",
+          "Antrenman"
+        ],
+        "medium": [
+          "Köşe",
+          "Gard",
+          "Kroşe",
+          "Dişlik",
+          "Kum torbası",
+          "Havlu",
+          "Sayı",
+          "Sağ direk",
+          "Maç süresi"
+        ],
+        "hard": [
+          "Nakavt",
+          "Aparkat",
+          "Vücut darbesi",
+          "Kondisyon",
+          "Tartı",
+          "Burun kanaması",
+          "Köşe antrenörü",
+          "İp atlama",
+          "Sıklet"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "sport easy b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:00.235144+00:00",
+      "rationale": "Eldivenli ring sporu herkesçe tanınır; vuruş, kural, ekipman ve maç ritmi 27 ayrı ipucu sağlar. Hintability HIGH. İpucu ilişkileri:\neasy/Eldiven: Boks ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Ring: Boks ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Yumruk: Boks ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Rakip: Boks ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Dövüş: Boks ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Hakem: Boks ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Raund: Boks ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Şampiyon: Boks ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Antrenman: Boks ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\nmedium/Köşe: Boks ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Gard: Boks ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Kroşe: Boks ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Dişlik: Boks ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Kum torbası: Boks ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Havlu: Boks ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Sayı: Boks ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Sağ direk: Boks ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Maç süresi: Boks ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nhard/Nakavt: Boks ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Aparkat: Boks ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Vücut darbesi: Boks ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Kondisyon: Boks ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Tartı: Boks ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Burun kanaması: Boks ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Köşe antrenörü: Boks ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/İp atlama: Boks ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Sıklet: Boks ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c5a8534ea04a586216de3e0e099a4ad4e18e6e7ad0e3070e996b9cde3a879d3f",
+    "batch_id": "c-f7922ec83b99-easy-b0001",
+    "runtime": {
+      "word": "Golf",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Top",
+          "Sopa",
+          "Çim",
+          "Delik",
+          "Vuruş",
+          "Açık alan",
+          "Bayrak",
+          "Oyuncu",
+          "Eğim"
+        ],
+        "medium": [
+          "Green",
+          "Kum çukuru",
+          "Tee",
+          "Eldiven",
+          "Uzun saha",
+          "Skor kartı",
+          "Sessizlik",
+          "Yürüyüş",
+          "Sınır kazığı"
+        ],
+        "hard": [
+          "Par",
+          "Birdie",
+          "Putter",
+          "Çim biçimi",
+          "Su engeli",
+          "Caddie",
+          "İlk vuruş",
+          "Rüzgâr hesabı",
+          "Saha turu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "sport easy b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:00.235144+00:00",
+      "rationale": "Çimli alanda deliğe top gönderme oyunu yaygın bilinir; araç, saha, puan ve engel çeşitliliği vardır. Hintability HIGH. İpucu ilişkileri:\neasy/Top: Golf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Sopa: Golf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Çim: Golf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Delik: Golf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Vuruş: Golf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Açık alan: Golf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Bayrak: Golf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Oyuncu: Golf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Eğim: Golf sahasında vuruşun yönünü etkileyen eğimli çim yüzeyi, oyuna doğrudan bağlanır.\nmedium/Green: Golf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Kum çukuru: Golf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Tee: Golf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Eldiven: Golf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Uzun saha: Golf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Skor kartı: Golf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Sessizlik: Golf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Yürüyüş: Golf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Sınır kazığı: Saha dışına çıkan topu belirleyen işaretleyici, golf parkurunun ayrı kural nesnesidir.\nhard/Par: Golf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Birdie: Golf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Putter: Golf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Çim biçimi: Golf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Su engeli: Golf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Caddie: Golf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/İlk vuruş: Golf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Rüzgâr hesabı: Golf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Saha turu: Golf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "acd7a94a9c92f19da61c94fad83ad423f5d1372c8f56152505952d24618beda0",
+    "batch_id": "c-f7922ec83b99-easy-b0001",
+    "runtime": {
+      "word": "Kayak",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kar",
+          "Kış",
+          "Dağ",
+          "Hız",
+          "Dağ evi",
+          "Sopa",
+          "Yokuş",
+          "Eldiven",
+          "Kask"
+        ],
+        "medium": [
+          "Telesiyej",
+          "Pist",
+          "Bot",
+          "Dönüş",
+          "Fren",
+          "Gözlük",
+          "Soğuk",
+          "Zirve",
+          "Düşmek"
+        ],
+        "hard": [
+          "Slalom",
+          "Kar makinesi",
+          "Kenar çeliği",
+          "Pist kapanması",
+          "Sert zemin",
+          "Çığ riski",
+          "Gece pisti",
+          "Bilet turnikesi",
+          "Bacak dengesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "sport easy b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:00.235144+00:00",
+      "rationale": "Karlı yamaçta kayma etkinliği tanınır; pist, ekipman, hava ve denge ilişkileri çoktur. Hintability HIGH. İpucu ilişkileri:\neasy/Kar: Kayak ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Kış: Kayak ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Dağ: Kayak ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Hız: Kayak ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Dağ evi: Karlı pist yakınındaki konaklama yeri, kış sporu deneyimiyle açıkça ilişkilidir.\neasy/Sopa: Kayak ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Yokuş: Kayak ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Eldiven: Kayak ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Kask: Kayak ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\nmedium/Telesiyej: Kayak ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Pist: Kayak ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Bot: Kayak ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Dönüş: Kayak ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Fren: Kayak ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Gözlük: Kayak ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Soğuk: Kayak ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Zirve: Kayak ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Düşmek: Kayak ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nhard/Slalom: Kayak ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Kar makinesi: Kayak ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Kenar çeliği: Kayak ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Pist kapanması: Kayak ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Sert zemin: Kayak ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Çığ riski: Kayak ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Gece pisti: Kayak ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Bilet turnikesi: Kayak ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Bacak dengesi: Kayak ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "74f1c61ecf7f8756926aeab5cd855a45a949934d99615e37a7fb62c1809a08c7",
+    "batch_id": "c-f7922ec83b99-easy-b0001",
+    "runtime": {
+      "word": "Paten",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Tekerlek",
+          "Ayak",
+          "Kaymak",
+          "Park",
+          "Denge",
+          "Kask",
+          "Hız",
+          "Çocuk",
+          "Yol"
+        ],
+        "medium": [
+          "Rampa",
+          "Diz koruyucu",
+          "Bilek",
+          "Asfalt",
+          "Fren",
+          "Dönüş",
+          "Yokuş",
+          "Çift sıra",
+          "Dört teker"
+        ],
+        "hard": [
+          "Rulman",
+          "Tek ayak",
+          "Geri kayma",
+          "Zemin çatlağı",
+          "Bilek sıkılığı",
+          "Teker aşınması",
+          "Viraj",
+          "Parkur",
+          "Düşüş tekniği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "sport easy b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:00.235144+00:00",
+      "rationale": "Ayakta tekerlekle kayma etkinliği çocuklar ve yetişkinlerce bilinir; zemin, koruma ve hareket çeşitliliği sunar. Hintability HIGH. İpucu ilişkileri:\neasy/Tekerlek: Paten ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Ayak: Paten ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Kaymak: Paten ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Park: Paten ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Denge: Paten ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Kask: Paten ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Hız: Paten ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Çocuk: Paten ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Yol: Paten ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\nmedium/Rampa: Paten ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Diz koruyucu: Paten ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Bilek: Paten ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Asfalt: Paten ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Fren: Paten ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Dönüş: Paten ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Yokuş: Paten ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Çift sıra: Paten ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Dört teker: Paten ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nhard/Rulman: Paten ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Tek ayak: Paten ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Geri kayma: Paten ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Zemin çatlağı: Paten ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Bilek sıkılığı: Paten ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Teker aşınması: Paten ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Viraj: Paten ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Parkur: Paten ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Düşüş tekniği: Paten ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "67bf87d6c56b3ccccc38859aa7df1153645d4bc0a43fab1eb5c44009f7dc8169",
+    "batch_id": "c-f7922ec83b99-easy-b0001",
+    "runtime": {
+      "word": "Hentbol",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Top",
+          "El",
+          "Kale",
+          "Gol",
+          "Takım",
+          "Saha",
+          "Atış",
+          "Koşmak",
+          "File"
+        ],
+        "medium": [
+          "Kaleci",
+          "Pas",
+          "Zıplamak",
+          "Savunma",
+          "Yedi metre",
+          "Sarı kart",
+          "Köşe",
+          "Altı metre",
+          "Hücum"
+        ],
+        "hard": [
+          "İki dakika cezası",
+          "Hızlı hücum",
+          "Çizgi oyuncusu",
+          "Top sürme",
+          "Serbest atış",
+          "Blok",
+          "Tutkallı top",
+          "Hakem işareti",
+          "Son saniye"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "sport easy b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:00.235144+00:00",
+      "rationale": "Elle oynanan kale sporunun adı genel kültürde tanınır; pozisyon, çizgi, ceza ve atış ipuçları çeşitlidir. Hintability HIGH. İpucu ilişkileri:\neasy/Top: Hentbol ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/El: Hentbol ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Kale: Hentbol ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Gol: Hentbol ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Takım: Hentbol ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Saha: Hentbol ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Atış: Hentbol ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Koşmak: Hentbol ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/File: Hentbol ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\nmedium/Kaleci: Hentbol ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Pas: Hentbol ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Zıplamak: Hentbol ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Savunma: Hentbol ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Yedi metre: Hentbol ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Sarı kart: Hentbol ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Köşe: Hentbol ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Altı metre: Hentbol ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Hücum: Hentbol ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nhard/İki dakika cezası: Hentbol ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Hızlı hücum: Hentbol ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Çizgi oyuncusu: Hentbol ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Top sürme: Hentbol ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Serbest atış: Hentbol ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Blok: Hentbol ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Tutkallı top: Hentbol ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Hakem işareti: Hentbol kurallarının sahada el işaretleriyle açıklanması; oyuncu rolünü yinelemez.\nhard/Son saniye: Hentbol ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d259aae574c062f40e135d0f4301025bd0e066660f46fa51d4d59980c67d5cf4",
+    "batch_id": "c-f7922ec83b99-easy-b0001",
+    "runtime": {
+      "word": "Jimnastik",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Esneklik",
+          "Takla",
+          "Minder",
+          "Denge",
+          "Spor salonu",
+          "Beden",
+          "Hareket",
+          "Çocuk",
+          "Antrenman"
+        ],
+        "medium": [
+          "Barfiks",
+          "Halka",
+          "Paralel bar",
+          "Yer serisi",
+          "Köprü",
+          "Amut",
+          "Öne eğilme",
+          "Müzik",
+          "Puan"
+        ],
+        "hard": [
+          "Sıçrama masası",
+          "Dönüş açısı",
+          "Hakem notu",
+          "Bant",
+          "Salto",
+          "İniş dengesi",
+          "Bilek kuvveti",
+          "Kiriş",
+          "Havada dönüş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "sport easy b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:00.235144+00:00",
+      "rationale": "Salon ve yerde yapılan esneklik-hareket sporu yaygın tanınır; araç, hareket ve değerlendirme alanları geniştir. Hintability HIGH. İpucu ilişkileri:\neasy/Esneklik: Jimnastik ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Takla: Jimnastik ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Minder: Jimnastik ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Denge: Jimnastik ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Spor salonu: Jimnastik ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Beden: Jimnastik ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Hareket: Jimnastik ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Çocuk: Jimnastik ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Antrenman: Jimnastik ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\nmedium/Barfiks: Jimnastik ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Halka: Jimnastik ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Paralel bar: Jimnastik ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Yer serisi: Jimnastik ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Köprü: Jimnastik ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Amut: Jimnastik ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Öne eğilme: Jimnastik ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Müzik: Jimnastik ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Puan: Jimnastik ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nhard/Sıçrama masası: Jimnastik ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Dönüş açısı: Jimnastik ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Hakem notu: Jimnastik ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Bant: Jimnastik ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Salto: Jimnastik ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/İniş dengesi: Jimnastik ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Bilek kuvveti: Jimnastik ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Kiriş: Jimnastik ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Havada dönüş: Jimnastik ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "339eebfda6743d5af1a1d16771b2d8acc7dc1113f37df673f15fadc2d48c918c",
+    "batch_id": "c-f7922ec83b99-easy-b0001",
+    "runtime": {
+      "word": "Okçuluk",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yay",
+          "Çekmek",
+          "Hedef",
+          "Nişan",
+          "Atmak",
+          "Çember",
+          "Sporcu",
+          "Kol",
+          "Uzak"
+        ],
+        "medium": [
+          "Sadak",
+          "Kiriş",
+          "Parmak koruyucu",
+          "Rüzgâr",
+          "Ayak yerleşimi",
+          "On puan",
+          "Duruş",
+          "Göz hizası",
+          "Yarışma"
+        ],
+        "hard": [
+          "Dengeleyici",
+          "Güvenlik ağı",
+          "Serbest bırakış",
+          "Kol koruyucu",
+          "İnce nişangâh",
+          "Mesafe çizgisi",
+          "Gruplama",
+          "Kuş tüyü",
+          "Uçuş eğrisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "sport easy b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:00.235144+00:00",
+      "rationale": "Yay ve okla hedef vurma sporu tanınır; araç, nişan, teknik ve yarışma çağrışımları farklıdır. Hintability HIGH. İpucu ilişkileri:\neasy/Yay: Okçuluk ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Çekmek: Yayın kirişini geriye çekme hareketidir; cevap kökü içermez.\neasy/Hedef: Okçuluk ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Nişan: Okçuluk ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Atmak: Okçuluk ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Çember: Okçuluk ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Sporcu: Okçuluk ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Kol: Okçuluk ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Uzak: Okçuluk ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\nmedium/Sadak: Okçuluk ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Kiriş: Okçuluk ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Parmak koruyucu: Okçuluk ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Rüzgâr: Okçuluk ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Ayak yerleşimi: Atış sırasında ayakların çizgiye göre konumu, hedef nesnesinden ayrı teknik ayrıntıdır.\nmedium/On puan: Okçuluk ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Duruş: Okçuluk ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Göz hizası: Okçuluk ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Yarışma: Okçuluk ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nhard/Dengeleyici: Okçuluk ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Güvenlik ağı: Okçuluk ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Serbest bırakış: Okçuluk ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Kol koruyucu: Okçuluk ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/İnce nişangâh: Okçuluk ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Mesafe çizgisi: Okçuluk ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Gruplama: Okçuluk ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Kuş tüyü: Okçuluk ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Uçuş eğrisi: Okçuluk ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "98e40ee0485d13663ff137e7b8826a3de4e69f0bdacd628e9a420a0723114039",
+    "batch_id": "c-f7922ec83b99-easy-b0001",
+    "runtime": {
+      "word": "Sörf",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Dalga",
+          "Deniz",
+          "Tahta",
+          "Plaj",
+          "Ayakta",
+          "Denge",
+          "Su",
+          "Yaz",
+          "Kıyı"
+        ],
+        "medium": [
+          "Dalış giysisi",
+          "Rüzgâr",
+          "Köpük",
+          "Kürek çekmek",
+          "Derinlik",
+          "Bekleme",
+          "Düşmek",
+          "Kordon",
+          "Güneş"
+        ],
+        "hard": [
+          "Tahta mumu",
+          "Akıntı",
+          "Kırılan dalga",
+          "Tepe noktası",
+          "Ayak konumu",
+          "Sığ kayalık",
+          "Diz bükmek",
+          "Gelgit",
+          "Dalgayı okumak"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "sport easy b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:00.235144+00:00",
+      "rationale": "Dalgada tahta üstünde kayma sporu yaygın bilinir; su, araç, güvenlik ve dalga okuma ilişkileri sağlar. Hintability HIGH. İpucu ilişkileri:\neasy/Dalga: Sörf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Deniz: Sörf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Tahta: Sörf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Plaj: Sörf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Ayakta: Sörf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Denge: Sörf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Su: Sörf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Yaz: Sörf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Kıyı: Sörf ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\nmedium/Dalış giysisi: Soğuk suda sörfçünün giydiği yerleşik adı olan koruyucu kıyafettir.\nmedium/Rüzgâr: Sörf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Köpük: Sörf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Kürek çekmek: Sörf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Derinlik: Sörf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Bekleme: Sörf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Düşmek: Sörf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Kordon: Sörf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Güneş: Sörf ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nhard/Tahta mumu: Sörf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Akıntı: Sörf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Kırılan dalga: Sörf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Tepe noktası: Sörf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Ayak konumu: Sörf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Sığ kayalık: Sörf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Diz bükmek: Sörf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Gelgit: Deniz seviyesinin yükselip alçalması sörf noktasındaki dalganın kırılma biçimini etkiler; akıntıdan ayrı bir deniz olayıdır.\nhard/Dalgayı okumak: Sörf ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "73cf7efed639d70cfc0253981724e5348c9983fa14056169562a810715333dc2",
+    "batch_id": "c-f7922ec83b99-easy-b0001",
+    "runtime": {
+      "word": "Raket",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Tenis",
+          "Top",
+          "Sap",
+          "Ağ",
+          "Vurmak",
+          "El",
+          "Spor",
+          "Saha",
+          "Maç"
+        ],
+        "medium": [
+          "Kordaj",
+          "Kılıf",
+          "Grip",
+          "Ağırlık",
+          "Servis",
+          "Açık kort",
+          "Bilek",
+          "Kenar",
+          "Badminton"
+        ],
+        "hard": [
+          "Tel gerginliği",
+          "Titreşim",
+          "Çerçeve",
+          "Topa falso",
+          "Kırık sap",
+          "Yedek tel",
+          "Denge noktası",
+          "Kol açısı",
+          "Vuruş yüzeyi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "sport easy b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:00.235144+00:00",
+      "rationale": "Birçok top oyununda kullanılan elde tutulan araç kolay tanınır; sap, tel, vuruş ve spor çeşitliliği vardır. Hintability HIGH. İpucu ilişkileri:\neasy/Tenis: Raket ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Top: Raket ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Sap: Raket ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Ağ: Raket ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Vurmak: Raket ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/El: Raket ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Spor: Raket ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Saha: Raket ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Maç: Raket ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\nmedium/Kordaj: Raketin topa temas eden gerili tellerine verilen spor terimidir; çit çağrışımı yoktur.\nmedium/Kılıf: Raket ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Grip: Raket ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Ağırlık: Raket ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Servis: Raket ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Açık kort: Raket ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Bilek: Raket ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Kenar: Raket ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Badminton: Raket ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nhard/Tel gerginliği: Raket ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Titreşim: Raket ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Çerçeve: Raket ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Topa falso: Raket ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Kırık sap: Raket ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Yedek tel: Raket ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Denge noktası: Raket ağırlığının sap ile baş arasında dağıldığı konumu ifade eder; farklı bir teknik özelliktir.\nhard/Kol açısı: Raket ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Vuruş yüzeyi: Raket ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fde680e52354e4d5930b9c14c8e3fa233274f2db85ad0deb968892105efff600",
+    "batch_id": "c-f7922ec83b99-easy-b0001",
+    "runtime": {
+      "word": "Antrenman",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Spor",
+          "Ter",
+          "Çalışmak",
+          "Hareket",
+          "Tekrar",
+          "Hedef",
+          "Sağlık",
+          "Kas",
+          "Salon"
+        ],
+        "medium": [
+          "Isınma",
+          "Esneme",
+          "Koşu",
+          "Plan",
+          "Düzen",
+          "Mola",
+          "Su",
+          "Kronometre",
+          "Gelişim"
+        ],
+        "hard": [
+          "Yük artışı",
+          "Nabız",
+          "Dinlenme günü",
+          "Teknik düzeltme",
+          "Koç notu",
+          "Uyku",
+          "Beslenme",
+          "Sakatlık önleme",
+          "Kişisel rekor"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "sport easy b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:21:00.235144+00:00",
+      "rationale": "Spor için düzenli çalışma eylemi gündelik bilinir; plan, efor, toparlanma ve ölçüm alanlarında çeşitlilik vardır. Hintability HIGH. İpucu ilişkileri:\neasy/Spor: Antrenman ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Ter: Antrenman ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Çalışmak: Antrenman ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Hareket: Antrenman ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Tekrar: Antrenman ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Hedef: Antrenman ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Sağlık: Antrenman ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Kas: Antrenman ile doğrudan nesne, eylem veya ortam üzerinden açıklanabilir ayrı çağrışım.\neasy/Salon: Spor çalışmasının yapıldığı yaygın somut mekândır; genel süre ipucundan güçlüdür.\nmedium/Isınma: Antrenman ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Esneme: Antrenman ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Koşu: Antrenman ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Plan: Antrenman ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Düzen: Antrenman ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Mola: Antrenman ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Su: Antrenman ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Kronometre: Antrenman ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nmedium/Gelişim: Antrenman ile teknik, araç veya oyun bağlamı üzerinden açıklanabilir ayrı çağrışım.\nhard/Yük artışı: Antrenman ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Nabız: Antrenman ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Dinlenme günü: Antrenman ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Teknik düzeltme: Antrenman ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Koç notu: Antrenman ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Uyku: Antrenman ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Beslenme: Antrenman ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Sakatlık önleme: Antrenman ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım.\nhard/Kişisel rekor: Antrenman ile dolaylı kural, deneyim veya sonuç üzerinden açıklanabilir ayrı çağrışım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

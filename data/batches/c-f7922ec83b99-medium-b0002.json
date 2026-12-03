@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "296fd61a5a7a2203c8b7b679ee5014b984ba171bd89bd858c08fdd6b81507b41",
+    "batch_id": "c-f7922ec83b99-medium-b0002",
+    "runtime": {
+      "word": "Kürek yarışı",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Göl",
+          "Tekne",
+          "Su",
+          "Madalya",
+          "Takım",
+          "Nehir",
+          "Sporcu",
+          "Kollar",
+          "Hız"
+        ],
+        "medium": [
+          "Kokpit",
+          "Parkur",
+          "Küpeşte",
+          "Ekip uyumu",
+          "Çekiş",
+          "Bitiş çizgisi",
+          "Denge",
+          "Dümen",
+          "Start"
+        ],
+        "hard": [
+          "Iskarmoz",
+          "Pala",
+          "Pruva",
+          "Sekizli",
+          "Sürat farkı",
+          "Kayıcı koltuk",
+          "Ritim",
+          "Su direnci",
+          "Kıyı hakemi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0002 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:33:40.582060+00:00",
+      "rationale": "Kürek yarışı, Spor kategorisinde tanınabilir ve tek bir günlük nesneden daha fazla alan bilgisi/konuşma gerektirdiği için medium. Hintability HIGH: ekipman, alan, hareket, kural, yarışma ve deneyim çağrışımları.\nİpucu ilişkileri:\neasy/Göl: Durgun su parkuru.\neasy/Tekne: Kürek yarışı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Su: Kürek yarışı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Madalya: Derece ödülü.\neasy/Takım: Kürek yarışı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Nehir: Kürek yarışı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Sporcu: Kürek yarışı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Kollar: Kürek yarışı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Hız: Kürek yarışı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Kokpit: Kürek yarışı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Parkur: Kürek yarışı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Küpeşte: Teknenin yan üst kenarı.\nmedium/Ekip uyumu: Kürek yarışı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Çekiş: Kürek yarışı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Bitiş çizgisi: Kürek yarışı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Denge: Kürek yarışı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Dümen: Kürek yarışı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Start: Kürek yarışı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Iskarmoz: Kürek yarışı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Pala: Kürek yarışı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Pruva: Teknenin ilerlediği ön bölümüdür; sporcuların oturuş yönünden ayrı fiziksel tekne bölgesi.\nhard/Sekizli: Kürek yarışı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Sürat farkı: Kürek yarışı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Kayıcı koltuk: Kürek yarışı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Ritim: Kürek yarışı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Su direnci: İlerlemeyi zorlaştıran fiziksel kuvvet.\nhard/Kıyı hakemi: Kürek yarışı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7e254f2ab4406d6114cc36c103c8c2bc868ef3a51177356e0384c2c2abcf7e7f",
+    "batch_id": "c-f7922ec83b99-medium-b0002",
+    "runtime": {
+      "word": "Dağ bisikleti",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Gidon",
+          "Tepe",
+          "Pedal",
+          "Kask",
+          "Tekerlek",
+          "Patika",
+          "Yokuş",
+          "Çamur",
+          "Sporcu"
+        ],
+        "medium": [
+          "Engebeli yol",
+          "Fren",
+          "Vites",
+          "İniş",
+          "Taş",
+          "Süspansiyon",
+          "Parkur",
+          "Denge",
+          "Orman"
+        ],
+        "hard": [
+          "Teknik iniş",
+          "Lastik dişi",
+          "Dar geçit",
+          "Zincir",
+          "Toprak sıçraması",
+          "Sele ayarı",
+          "Kök engeli",
+          "Keskin viraj",
+          "Yol tutuşu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0002 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:33:40.582170+00:00",
+      "rationale": "Dağ bisikleti, Spor kategorisinde tanınabilir ve tek bir günlük nesneden daha fazla alan bilgisi/konuşma gerektirdiği için medium. Hintability HIGH: ekipman, alan, hareket, kural, yarışma ve deneyim çağrışımları.\nİpucu ilişkileri:\neasy/Gidon: Yön verme parçası.\neasy/Tepe: Engebeli yükselti.\neasy/Pedal: Dağ bisikleti için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Kask: Dağ bisikleti için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Tekerlek: Dağ bisikleti için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Patika: Dağ bisikleti için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Yokuş: Dağ bisikleti için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Çamur: Dağ bisikleti için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Sporcu: Dağ bisikleti için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Engebeli yol: Dağ bisikleti için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Fren: Dağ bisikleti için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Vites: Dağ bisikleti için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/İniş: Dağ bisikleti için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Taş: Dağ bisikleti için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Süspansiyon: Dağ bisikleti için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Parkur: Dağ bisikleti için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Denge: Dağ bisikleti için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Orman: Dağ bisikleti için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Teknik iniş: Dağ bisikleti için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Lastik dişi: Dağ bisikleti için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Dar geçit: Dağ bisikleti için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Zincir: Dağ bisikleti için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Toprak sıçraması: Dağ bisikleti için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Sele ayarı: Dağ bisikleti için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Kök engeli: Dağ bisikleti için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Keskin viraj: Dağ bisikleti için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Yol tutuşu: Dağ bisikleti için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8030dab5b85d6839f46b261545d3610d2aad9a56c26b47f3a65a2e175e57929a",
+    "batch_id": "c-f7922ec83b99-medium-b0002",
+    "runtime": {
+      "word": "Plaj voleybolu",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kum",
+          "Deniz",
+          "File",
+          "Top",
+          "İki kişi",
+          "Güneş",
+          "Saha",
+          "Zıplamak",
+          "Yarış"
+        ],
+        "medium": [
+          "Pas",
+          "Blok",
+          "Servis",
+          "Çıplak ayak",
+          "Kıyı",
+          "Kum çizgisi",
+          "Top karşılama",
+          "Dalga sesi",
+          "Sıcak zemin"
+        ],
+        "hard": [
+          "Rüzgâr etkisi",
+          "Smaç",
+          "Kumda dalış",
+          "Saha değişimi",
+          "Açık hava",
+          "Parmak pas",
+          "Kısa hücum",
+          "Ayak izi",
+          "Kum sıçraması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0002 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:33:40.582207+00:00",
+      "rationale": "Plaj voleybolu, Spor kategorisinde tanınabilir ve tek bir günlük nesneden daha fazla alan bilgisi/konuşma gerektirdiği için medium. Hintability HIGH: ekipman, alan, hareket, kural, yarışma ve deneyim çağrışımları.\nİpucu ilişkileri:\neasy/Kum: Plaj voleybolu için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Deniz: Kum sahanın kıyı çevresi.\neasy/File: Plaj voleybolu için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Top: Plaj voleybolu için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/İki kişi: Plaj voleybolu için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Güneş: Plaj voleybolu için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Saha: Plaj voleybolu için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Zıplamak: Plaj voleybolu için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Yarış: Plaj voleybolu için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Pas: Plaj voleybolu için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Blok: Plaj voleybolu için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Servis: Plaj voleybolu için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Çıplak ayak: Plaj voleybolu için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Kıyı: Plaj voleybolu için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Kum çizgisi: Plaj voleybolu için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Top karşılama: Gelen hücumu kontrolle alma.\nmedium/Dalga sesi: Plaj voleybolu için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Sıcak zemin: Plaj voleybolu için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Rüzgâr etkisi: Plaj voleybolu için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Smaç: Plaj voleybolu için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Kumda dalış: Plaj voleybolu için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Saha değişimi: Plaj voleybolu için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Açık hava: Plaj voleybolu için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Parmak pas: Plaj voleybolu için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Kısa hücum: Plaj voleybolu için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Ayak izi: Plaj voleybolu için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Kum sıçraması: Atlayışta savrulan taneler."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a2aa999e6ca8221f1d82832a1bde86bf05cb8446410abc084be7fc834273661d",
+    "batch_id": "c-f7922ec83b99-medium-b0002",
+    "runtime": {
+      "word": "Artistik patinaj",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Buz",
+          "Madalya",
+          "Kaymak",
+          "Müzik",
+          "Yarışma",
+          "Dönüş",
+          "Sporcu",
+          "Kostüm",
+          "Gösteri"
+        ],
+        "medium": [
+          "Pist",
+          "Koreografi",
+          "Zıplama",
+          "Denge",
+          "Çiftler",
+          "Jüri",
+          "Ritim",
+          "Figür",
+          "Bıçak"
+        ],
+        "hard": [
+          "Üçlü atlayış",
+          "Buz izi",
+          "Spiral",
+          "Eşli kaldırış",
+          "Dönüş ekseni",
+          "Puan kesintisi",
+          "Serbest program",
+          "Açılış pozu",
+          "İniş dengesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0002 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:33:40.582240+00:00",
+      "rationale": "Artistik patinaj, Spor kategorisinde tanınabilir ve tek bir günlük nesneden daha fazla alan bilgisi/konuşma gerektirdiği için medium. Hintability HIGH: ekipman, alan, hareket, kural, yarışma ve deneyim çağrışımları.\nİpucu ilişkileri:\neasy/Buz: Artistik patinaj için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Madalya: Derece ödülü.\neasy/Kaymak: Artistik patinaj için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Müzik: Artistik patinaj için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Yarışma: Artistik patinaj için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Dönüş: Artistik patinaj için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Sporcu: Artistik patinaj için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Kostüm: Artistik patinaj için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Gösteri: Artistik patinaj için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Pist: Artistik patinaj için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Koreografi: Artistik patinaj için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Zıplama: Artistik patinaj için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Denge: Artistik patinaj için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Çiftler: Artistik patinaj için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Jüri: Artistik patinaj için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Ritim: Artistik patinaj için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Figür: Artistik patinaj için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Bıçak: Artistik patinaj için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Üçlü atlayış: Havada üç dönüşlü sıçrama.\nhard/Buz izi: Artistik patinaj için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Spiral: Artistik patinaj için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Eşli kaldırış: Artistik patinaj için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Dönüş ekseni: Artistik patinaj için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Puan kesintisi: Artistik patinaj için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Serbest program: Artistik patinaj için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Açılış pozu: Artistik patinaj için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/İniş dengesi: Artistik patinaj için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c4d41b0bb0d23257e3db31e080c16487f5d2f60b65faebf69ef447740c9c7ad7",
+    "batch_id": "c-f7922ec83b99-medium-b0002",
+    "runtime": {
+      "word": "Smaç",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Top",
+          "Voleybol",
+          "Basketbol",
+          "File",
+          "Pota",
+          "Zıplamak",
+          "El",
+          "Sporcu",
+          "Puan"
+        ],
+        "medium": [
+          "Yükseklik",
+          "Hücum",
+          "Pas",
+          "Blok",
+          "Sert vuruş",
+          "Bilek",
+          "Saha",
+          "Takım",
+          "Rakip"
+        ],
+        "hard": [
+          "Kısa set",
+          "Ağ üstü",
+          "Alçalan top",
+          "Zamanlama",
+          "Hızlı kol",
+          "Çapraz açı",
+          "Savunma boşluğu",
+          "Havada temas",
+          "Ribaund"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0002 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:33:40.582269+00:00",
+      "rationale": "Smaç, Spor kategorisinde tanınabilir ve tek bir günlük nesneden daha fazla alan bilgisi/konuşma gerektirdiği için medium. Hintability HIGH: ekipman, alan, hareket, kural, yarışma ve deneyim çağrışımları.\nİpucu ilişkileri:\neasy/Top: Smaç için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Voleybol: Smaç için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Basketbol: Smaç için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/File: Smaç için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Pota: Smaç için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Zıplamak: Smaç için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/El: Smaç için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Sporcu: Smaç için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Puan: Smaç için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Yükseklik: Smaç için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Hücum: Smaç için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Pas: Smaç için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Blok: Smaç için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Sert vuruş: Smaç için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Bilek: Smaç için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Saha: Smaç için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Takım: Smaç için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Rakip: Smaç için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Kısa set: Smaç için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Ağ üstü: Smaç için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Alçalan top: Smaç için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Zamanlama: Smaç için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Hızlı kol: Smaç için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Çapraz açı: Smaç için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Savunma boşluğu: Smaç için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Havada temas: Smaç için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Ribaund: Smaç için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "cf5ea62ff2d7e233d79ebe7d336faf5c15512179ebe7459331792fe68aece425",
+    "batch_id": "c-f7922ec83b99-medium-b0002",
+    "runtime": {
+      "word": "Penaltı",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Futbol",
+          "Top",
+          "Kaleci",
+          "Kale",
+          "Şut",
+          "Hakem",
+          "Gol",
+          "Oyuncu",
+          "Saha"
+        ],
+        "medium": [
+          "Beyaz nokta",
+          "Faul",
+          "Ceza sahası",
+          "On bir metre",
+          "Tek vuruş",
+          "Düdük",
+          "Elle oynama",
+          "Kurtarış",
+          "Köşe"
+        ],
+        "hard": [
+          "Seri atış",
+          "Direk",
+          "Aldatma",
+          "Kritik an",
+          "Kaleci çizgisi",
+          "VAR incelemesi",
+          "Duran top",
+          "Psikolojik baskı",
+          "Uzatma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0002 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:33:40.582299+00:00",
+      "rationale": "Penaltı, Spor kategorisinde tanınabilir ve tek bir günlük nesneden daha fazla alan bilgisi/konuşma gerektirdiği için medium. Hintability HIGH: ekipman, alan, hareket, kural, yarışma ve deneyim çağrışımları.\nİpucu ilişkileri:\neasy/Futbol: Penaltı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Top: Penaltı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Kaleci: Penaltı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Kale: Penaltı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Şut: Penaltı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Hakem: Penaltı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Gol: Penaltı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Oyuncu: Penaltı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Saha: Penaltı için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Beyaz nokta: Penaltı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Faul: Penaltı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Ceza sahası: Penaltı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/On bir metre: Penaltı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Tek vuruş: Penaltı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Düdük: Penaltı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Elle oynama: Ceza sahasında ihlal nedeni.\nmedium/Kurtarış: Penaltı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Köşe: Penaltı için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Seri atış: Penaltı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Direk: Penaltı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Aldatma: Penaltı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Kritik an: Penaltı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Kaleci çizgisi: Penaltı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/VAR incelemesi: Görüntüyle karar değerlendirmesi.\nhard/Duran top: Penaltı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Psikolojik baskı: Penaltı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Uzatma: Penaltı için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "48463185bf773ff65ef2e968d3f0d997f6cf4b2aa2b7db85b0c8bbcf54b2808c",
+    "batch_id": "c-f7922ec83b99-medium-b0002",
+    "runtime": {
+      "word": "Masa tenisi",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Avuç",
+          "Raket",
+          "Top",
+          "File",
+          "Sporcu",
+          "Vuruş",
+          "Salon",
+          "İki kişi",
+          "Puan"
+        ],
+        "medium": [
+          "Servis sırası",
+          "Servis",
+          "Ön kol",
+          "Spin",
+          "Hız",
+          "Çiftler",
+          "Karşılama",
+          "Köşe",
+          "Sekme"
+        ],
+        "hard": [
+          "Lastik yüzey",
+          "Kısa ralli",
+          "Masa kenarı",
+          "Kesme vuruşu",
+          "Bilek",
+          "Hızlı refleks",
+          "Arka çizgi",
+          "Yan falsolu top",
+          "Set sayısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0002 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:33:40.582329+00:00",
+      "rationale": "Masa tenisi, Spor kategorisinde tanınabilir ve tek bir günlük nesneden daha fazla alan bilgisi/konuşma gerektirdiği için medium. Hintability HIGH: ekipman, alan, hareket, kural, yarışma ve deneyim çağrışımları.\nİpucu ilişkileri:\neasy/Avuç: Serviste topun açık elde tutulması.\neasy/Raket: Masa tenisi için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Top: Masa tenisi için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/File: Masa tenisi için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Sporcu: Masa tenisi için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Vuruş: Masa tenisi için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Salon: Masa tenisi için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/İki kişi: Masa tenisi için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Puan: Masa tenisi için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Servis sırası: Oyun içinde servis atma hakkının puan aralıklarıyla oyuncular arasında el değiştirmesi.\nmedium/Servis: Masa tenisi için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Ön kol: Vuruş yönlendiren uzuv.\nmedium/Spin: Masa tenisi için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Hız: Masa tenisi için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Çiftler: Masa tenisi için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Karşılama: Masa tenisi için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Köşe: Masa tenisi için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Sekme: Masa tenisi için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Lastik yüzey: Masa tenisi için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Kısa ralli: Masa tenisi için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Masa kenarı: Masa tenisi için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Kesme vuruşu: Masa tenisi için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Bilek: Masa tenisi için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Hızlı refleks: Masa tenisi için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Arka çizgi: Masa tenisi için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Yan falsolu top: Masa tenisi için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Set sayısı: Masa tenisi için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4ab984c5052018a159ead044595310375641e526cec7eed3100129344e1bd5ee",
+    "batch_id": "c-f7922ec83b99-medium-b0002",
+    "runtime": {
+      "word": "Güreş",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Minder",
+          "Rakip",
+          "Tutuş",
+          "Sporcu",
+          "Güç",
+          "Yarış",
+          "Düşürme",
+          "Hakem",
+          "Madalya"
+        ],
+        "medium": [
+          "Er meydanı",
+          "Yağlı",
+          "Sıklet",
+          "Denge",
+          "Omuz",
+          "Kavrama",
+          "Serbest stil",
+          "Puan",
+          "Bel"
+        ],
+        "hard": [
+          "Tuş",
+          "Kispet",
+          "Başpehlivan",
+          "Köprü",
+          "Kundak",
+          "Çember dışı",
+          "Rakibi çevirme",
+          "Minder merkezi",
+          "Hamle karşılığı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0002 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:33:40.582360+00:00",
+      "rationale": "Güreş, Spor kategorisinde tanınabilir ve tek bir günlük nesneden daha fazla alan bilgisi/konuşma gerektirdiği için medium. Hintability HIGH: ekipman, alan, hareket, kural, yarışma ve deneyim çağrışımları.\nİpucu ilişkileri:\neasy/Minder: Güreş için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Rakip: Güreş için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Tutuş: Güreş için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Sporcu: Güreş için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Güç: Güreş için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Yarış: Güreş için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Düşürme: Güreş için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Hakem: Güreş için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Madalya: Güreş için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Er meydanı: Güreş için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Yağlı: Güreş için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Sıklet: Güreş için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Denge: Güreş için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Omuz: Güreş için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Kavrama: Güreş için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Serbest stil: Güreş için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Puan: Güreş için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Bel: Güreş için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Tuş: Güreş için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Kispet: Güreş için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Başpehlivan: Güreş için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Köprü: Güreş için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Kundak: Güreş için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Çember dışı: Güreş için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Rakibi çevirme: Güreş için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Minder merkezi: Güreş için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Hamle karşılığı: Güreş için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "de9bc4f7be1ea9443f7412d66f2be713b5f5c1384232c47fd05b3dbd2fb9b3a6",
+    "batch_id": "c-f7922ec83b99-medium-b0002",
+    "runtime": {
+      "word": "Atletizm",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Koşu",
+          "Yarış",
+          "Pist",
+          "Sporcu",
+          "Stadyum",
+          "Hız",
+          "Rekor",
+          "Madalya",
+          "Çizgi"
+        ],
+        "medium": [
+          "Kulvar",
+          "Atlama",
+          "Atma",
+          "Engel",
+          "Start",
+          "Bitiş",
+          "Mesafe",
+          "Kronometre",
+          "Pist ayakkabısı"
+        ],
+        "hard": [
+          "Bayrak değişimi",
+          "Sırık",
+          "Gülle",
+          "Çekiç",
+          "Çıkış takozu",
+          "Dekatlon",
+          "Finiş kamerası",
+          "Rüzgâr ölçümü",
+          "Tur zamanı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0002 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:33:40.582387+00:00",
+      "rationale": "Atletizm, Spor kategorisinde tanınabilir ve tek bir günlük nesneden daha fazla alan bilgisi/konuşma gerektirdiği için medium. Hintability HIGH: ekipman, alan, hareket, kural, yarışma ve deneyim çağrışımları.\nİpucu ilişkileri:\neasy/Koşu: Atletizm için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Yarış: Atletizm için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Pist: Atletizm için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Sporcu: Atletizm için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Stadyum: Atletizm için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Hız: Atletizm için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Rekor: Atletizm için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Madalya: Atletizm için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Çizgi: Atletizm için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Kulvar: Atletizm için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Atlama: Atletizm için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Atma: Atletizm için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Engel: Atletizm için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Start: Atletizm için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Bitiş: Atletizm için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Mesafe: Atletizm için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Kronometre: Atletizm için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Pist ayakkabısı: Atletizm için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Bayrak değişimi: Atletizm için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Sırık: Atletizm için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Gülle: Atletizm için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Çekiç: Atletizm için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Çıkış takozu: Atletizm için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Dekatlon: Atletizm için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Finiş kamerası: Atletizm için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Rüzgâr ölçümü: Atletizm için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Tur zamanı: Atletizm için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7b5aca8218a394b860595bfae9ca4fce72f8d80780cf1d1dbf94148680add05d",
+    "batch_id": "c-f7922ec83b99-medium-b0002",
+    "runtime": {
+      "word": "Hız pateni",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Buz",
+          "Soğuk",
+          "Yarış",
+          "Hız",
+          "Sporcu",
+          "Pist",
+          "Dönüş",
+          "Kask",
+          "Kış"
+        ],
+        "medium": [
+          "Uzun bıçak",
+          "Start",
+          "Kronometre",
+          "Düşük duruş",
+          "Denge",
+          "Tur",
+          "Viraj",
+          "Kayma",
+          "Rakip"
+        ],
+        "hard": [
+          "Yan itiş",
+          "Buz sürtünmesi",
+          "İç kulvar",
+          "Dış kulvar",
+          "Bitiş düzlüğü",
+          "Vücut eğimi",
+          "Bıçak bileme",
+          "Çapraz adım",
+          "Son tur"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0002 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T06:33:40.582417+00:00",
+      "rationale": "Hız pateni, Spor kategorisinde tanınabilir ve tek bir günlük nesneden daha fazla alan bilgisi/konuşma gerektirdiği için medium. Hintability HIGH: ekipman, alan, hareket, kural, yarışma ve deneyim çağrışımları.\nİpucu ilişkileri:\neasy/Buz: Hız pateni için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Soğuk: Buz ortamının özelliği.\neasy/Yarış: Hız pateni için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Hız: Hız pateni için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Sporcu: Hız pateni için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Pist: Hız pateni için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Dönüş: Hız pateni için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Kask: Hız pateni için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\neasy/Kış: Hız pateni için doğrudan bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Uzun bıçak: Hız pateni için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Start: Yarışın çıkış anı.\nmedium/Kronometre: Hız pateni için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Düşük duruş: Hız pateni için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Denge: Hız pateni için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Tur: Hız pateni için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Viraj: Hız pateni için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Kayma: Hız pateni için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nmedium/Rakip: Hız pateni için anlamlı ve dolaylı bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Yan itiş: Hız pateni için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Buz sürtünmesi: Hız pateni için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/İç kulvar: Hız pateni için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Dış kulvar: Hız pateni için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Bitiş düzlüğü: Oval parkurun son düz bölümü.\nhard/Vücut eğimi: Hız pateni için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Bıçak bileme: Hız pateni için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Çapraz adım: Hız pateni için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır.\nhard/Son tur: Hız pateni için uzak fakat açıklanabilir bir ekipman, ortam, hareket, kural veya deneyim çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

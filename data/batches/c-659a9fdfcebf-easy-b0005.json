@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "3b8f84fbe970f2f5c980ea1a169e513f78e2ea07026bacf40fa571cc1dd6add7",
+    "batch_id": "c-659a9fdfcebf-easy-b0005",
+    "runtime": {
+      "word": "Çamur",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yağmur",
+          "Toprak",
+          "Islak",
+          "Çizme",
+          "Kir",
+          "Yol",
+          "Ayak izi",
+          "Kaygan",
+          "Bahçe"
+        ],
+        "medium": [
+          "Yumuşak zemin",
+          "Dere kenarı",
+          "Çukur",
+          "Çocuk oyunu",
+          "Tekerlek izi",
+          "Kuruyunca çatlama",
+          "Futbol sahası",
+          "El izi",
+          "Tarla"
+        ],
+        "hard": [
+          "Yapışkan taban",
+          "Kahverengi sıçrama",
+          "Toprak kokusu",
+          "Kuru kabuk",
+          "Köpek patisi",
+          "Araba lastiği",
+          "Temizlik fırçası",
+          "Kilin yumuşaması",
+          "Yavaş yürüyüş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:56:16.254318+00:00",
+      "rationale": "Kelime zorluğu: Yağış sonrası sık görülen ıslak zemin; doğrudan tanınır. Hintability: HIGH: toprak, yağmur, oyun, iz ve temizlik. İpucu ilişkileri:\neasy/Yağmur: ıslak zeminin görünüşü ve dokunma deneyimi\neasy/Toprak: ıslak zeminin görünüşü ve dokunma deneyimi\neasy/Islak: ıslak zeminin görünüşü ve dokunma deneyimi\neasy/Çizme: ıslak zeminin görünüşü ve dokunma deneyimi\neasy/Kir: ıslak zeminin görünüşü ve dokunma deneyimi\neasy/Yol: ıslak zeminin görünüşü ve dokunma deneyimi\neasy/Ayak izi: ıslak zeminin görünüşü ve dokunma deneyimi\neasy/Kaygan: ıslak zeminin görünüşü ve dokunma deneyimi\neasy/Bahçe: ıslak zeminin görünüşü ve dokunma deneyimi\nmedium/Yumuşak zemin: iz, oyun ve kuruma ilişkisi\nmedium/Dere kenarı: iz, oyun ve kuruma ilişkisi\nmedium/Çukur: iz, oyun ve kuruma ilişkisi\nmedium/Çocuk oyunu: iz, oyun ve kuruma ilişkisi\nmedium/Tekerlek izi: iz, oyun ve kuruma ilişkisi\nmedium/Kuruyunca çatlama: iz, oyun ve kuruma ilişkisi\nmedium/Futbol sahası: Yağış sonrası futbol sahasında zemin çamura dönüşebilir.\nmedium/El izi: iz, oyun ve kuruma ilişkisi\nmedium/Tarla: iz, oyun ve kuruma ilişkisi\nhard/Yapışkan taban: ayakkabı, araç ve temizleme etkisi\nhard/Kahverengi sıçrama: ayakkabı, araç ve temizleme etkisi\nhard/Toprak kokusu: ayakkabı, araç ve temizleme etkisi\nhard/Kuru kabuk: ayakkabı, araç ve temizleme etkisi\nhard/Köpek patisi: ayakkabı, araç ve temizleme etkisi\nhard/Araba lastiği: ayakkabı, araç ve temizleme etkisi\nhard/Temizlik fırçası: ayakkabı, araç ve temizleme etkisi\nhard/Kilin yumuşaması: ayakkabı, araç ve temizleme etkisi\nhard/Yavaş yürüyüş: ayakkabı, araç ve temizleme etkisi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2090c515d68c55fc13a463941c778ec8d6bdfe20c983826e64dcabae5ad8690c",
+    "batch_id": "c-659a9fdfcebf-easy-b0005",
+    "runtime": {
+      "word": "Böcek",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Karınca",
+          "Kelebek",
+          "Arı",
+          "Kanat",
+          "Küçük",
+          "Çimen",
+          "Uçmak",
+          "Yaprak",
+          "Çiçek"
+        ],
+        "medium": [
+          "Uğur böceği",
+          "Sivrisinek",
+          "Anten",
+          "Altı bacak",
+          "Kabuk",
+          "Kamp lambası",
+          "Bahçe",
+          "Vızıltı",
+          "Larva"
+        ],
+        "hard": [
+          "Büyüteç",
+          "Ağaç kabuğu",
+          "Toprak altı",
+          "Gece ışığı",
+          "Isırık izi",
+          "Çürüyen odun",
+          "Kuş yemi",
+          "Pencere sinekliği",
+          "Kovan çevresi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:56:16.254318+00:00",
+      "rationale": "Kelime zorluğu: Doğada rastlanan küçük canlılar grubu herkesçe bilinir. Hintability: HIGH: türler, hareket, bitki, gözlem ve kamp. İpucu ilişkileri:\neasy/Karınca: tanınan tür ve görünür özellik\neasy/Kelebek: tanınan tür ve görünür özellik\neasy/Arı: tanınan tür ve görünür özellik\neasy/Kanat: tanınan tür ve görünür özellik\neasy/Küçük: tanınan tür ve görünür özellik\neasy/Çimen: tanınan tür ve görünür özellik\neasy/Uçmak: tanınan tür ve görünür özellik\neasy/Yaprak: tanınan tür ve görünür özellik\neasy/Çiçek: tanınan tür ve görünür özellik\nmedium/Uğur böceği: vücut, yaşam evresi ve yaşam alanı\nmedium/Sivrisinek: vücut, yaşam evresi ve yaşam alanı\nmedium/Anten: vücut, yaşam evresi ve yaşam alanı\nmedium/Altı bacak: vücut, yaşam evresi ve yaşam alanı\nmedium/Kabuk: vücut, yaşam evresi ve yaşam alanı\nmedium/Kamp lambası: vücut, yaşam evresi ve yaşam alanı\nmedium/Bahçe: vücut, yaşam evresi ve yaşam alanı\nmedium/Vızıltı: vücut, yaşam evresi ve yaşam alanı\nmedium/Larva: vücut, yaşam evresi ve yaşam alanı\nhard/Büyüteç: gözlem ve ekolojik ilişki\nhard/Ağaç kabuğu: gözlem ve ekolojik ilişki\nhard/Toprak altı: gözlem ve ekolojik ilişki\nhard/Gece ışığı: gözlem ve ekolojik ilişki\nhard/Isırık izi: gözlem ve ekolojik ilişki\nhard/Çürüyen odun: gözlem ve ekolojik ilişki\nhard/Kuş yemi: gözlem ve ekolojik ilişki\nhard/Pencere sinekliği: Pencere sinekliği böceklerin içeri girmesini önler.\nhard/Kovan çevresi: gözlem ve ekolojik ilişki"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a66adfd359d48a67304249c313e9348cd2da934c94d66e646ec118a1485d8649",
+    "batch_id": "c-659a9fdfcebf-easy-b0005",
+    "runtime": {
+      "word": "Balık",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Deniz",
+          "Göl",
+          "Yüzmek",
+          "Solungaç",
+          "Olta",
+          "Pul",
+          "Su",
+          "Akvaryum",
+          "Kuyruk"
+        ],
+        "medium": [
+          "Sürü",
+          "Ağ",
+          "Yem",
+          "Nehir",
+          "Yüzgeç",
+          "Kıyı",
+          "Tekne",
+          "Kum tabanı",
+          "Mercan"
+        ],
+        "hard": [
+          "Akıntı",
+          "Yumurtlama",
+          "Kanca",
+          "Kılçık",
+          "Buz üstü av",
+          "Göç",
+          "Kuş gagası",
+          "Pazar tezgâhı",
+          "Derinlik"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:56:16.254318+00:00",
+      "rationale": "Kelime zorluğu: Suda yaşayan çok tanınan hayvan; kolay düzeyde konuşulur. Hintability: HIGH: su, solunum, yüzme, besin ve avcılık. İpucu ilişkileri:\neasy/Deniz: suda yaşayan hayvanın görünür özelliği\neasy/Göl: suda yaşayan hayvanın görünür özelliği\neasy/Yüzmek: suda yaşayan hayvanın görünür özelliği\neasy/Solungaç: suda yaşayan hayvanın görünür özelliği\neasy/Olta: suda yaşayan hayvanın görünür özelliği\neasy/Pul: suda yaşayan hayvanın görünür özelliği\neasy/Su: suda yaşayan hayvanın görünür özelliği\neasy/Akvaryum: suda yaşayan hayvanın görünür özelliği\neasy/Kuyruk: suda yaşayan hayvanın görünür özelliği\nmedium/Sürü: avlanma ve yaşam ortamı\nmedium/Ağ: avlanma ve yaşam ortamı\nmedium/Yem: avlanma ve yaşam ortamı\nmedium/Nehir: avlanma ve yaşam ortamı\nmedium/Yüzgeç: avlanma ve yaşam ortamı\nmedium/Kıyı: avlanma ve yaşam ortamı\nmedium/Tekne: avlanma ve yaşam ortamı\nmedium/Kum tabanı: avlanma ve yaşam ortamı\nmedium/Mercan: avlanma ve yaşam ortamı\nhard/Akıntı: hareket, üreme ve besin zinciri\nhard/Yumurtlama: hareket, üreme ve besin zinciri\nhard/Kanca: hareket, üreme ve besin zinciri\nhard/Kılçık: Balığın yenirken ayrılan ince kemiksi parçasıdır.\nhard/Buz üstü av: hareket, üreme ve besin zinciri\nhard/Göç: hareket, üreme ve besin zinciri\nhard/Kuş gagası: hareket, üreme ve besin zinciri\nhard/Pazar tezgâhı: Balık pazarda tezgâhta satılabilir.\nhard/Derinlik: hareket, üreme ve besin zinciri"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "71fe4e7308719bf2333768376d4fbe06fe9e7857d5ed30799b97ecc660f8a196",
+    "batch_id": "c-659a9fdfcebf-easy-b0005",
+    "runtime": {
+      "word": "Gökyüzü",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Mavi",
+          "Bulut",
+          "Güneş",
+          "Yıldız",
+          "Ay",
+          "Kuş",
+          "Uçak",
+          "Yukarı",
+          "Yağmur"
+        ],
+        "medium": [
+          "Gökkuşağı",
+          "Ufuk",
+          "Rüzgâr",
+          "Gece",
+          "Şafak",
+          "Gün batımı",
+          "Kara bulut",
+          "Kuş sürüsü",
+          "Uçurtma"
+        ],
+        "hard": [
+          "Samanyolu",
+          "Meteor",
+          "Teleskop",
+          "Fırtına önü",
+          "Bulutsuz akşam",
+          "Ay tutulması",
+          "Şimşek",
+          "Dağ silueti",
+          "Kuzey ışıkları"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:56:16.254318+00:00",
+      "rationale": "Kelime zorluğu: Başımızın üstündeki açık alan günlük hayatta doğrudan tanınır. Hintability: HIGH: hava, renk, zaman, uçuş ve gözlem. İpucu ilişkileri:\neasy/Mavi: yukarı bakınca görülen nesne ve olay\neasy/Bulut: yukarı bakınca görülen nesne ve olay\neasy/Güneş: yukarı bakınca görülen nesne ve olay\neasy/Yıldız: yukarı bakınca görülen nesne ve olay\neasy/Ay: yukarı bakınca görülen nesne ve olay\neasy/Kuş: yukarı bakınca görülen nesne ve olay\neasy/Uçak: yukarı bakınca görülen nesne ve olay\neasy/Yukarı: yukarı bakınca görülen nesne ve olay\neasy/Yağmur: yukarı bakınca görülen nesne ve olay\nmedium/Gökkuşağı: zaman, hava ve uçuş\nmedium/Ufuk: zaman, hava ve uçuş\nmedium/Rüzgâr: zaman, hava ve uçuş\nmedium/Gece: zaman, hava ve uçuş\nmedium/Şafak: zaman, hava ve uçuş\nmedium/Gün batımı: zaman, hava ve uçuş\nmedium/Kara bulut: zaman, hava ve uçuş\nmedium/Kuş sürüsü: zaman, hava ve uçuş\nmedium/Uçurtma: zaman, hava ve uçuş\nhard/Samanyolu: gece göğü ve uzak görünüm\nhard/Meteor: gece göğü ve uzak görünüm\nhard/Teleskop: Gökteki uzak cisimleri gözlemlemek için kullanılır.\nhard/Fırtına önü: gece göğü ve uzak görünüm\nhard/Bulutsuz akşam: gece göğü ve uzak görünüm\nhard/Ay tutulması: gece göğü ve uzak görünüm\nhard/Şimşek: Şimşek gökte görülen kısa süreli parlaklıktır.\nhard/Dağ silueti: gece göğü ve uzak görünüm\nhard/Kuzey ışıkları: gece göğü ve uzak görünüm"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a21ed611741eafdd4d41130d95ded7f5bd2e1a7c634442ee71de2b9c3459d7b8",
+    "batch_id": "c-659a9fdfcebf-easy-b0005",
+    "runtime": {
+      "word": "Çizme",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ayak",
+          "Yağmur",
+          "Çamur",
+          "Lastik",
+          "Giymek",
+          "Su geçirmez",
+          "Yürümek",
+          "Kış",
+          "Islak zemin"
+        ],
+        "medium": [
+          "Bilek",
+          "Taban",
+          "Çorap",
+          "Diz boyu",
+          "Su birikintisi",
+          "Tarla",
+          "Orman yolu",
+          "Kurulamak",
+          "Yağmurluk"
+        ],
+        "hard": [
+          "Patika geçişi",
+          "Topuk aşınması",
+          "Uzun konç",
+          "İç astar",
+          "Dere kenarı",
+          "Kuruyan balçık",
+          "Ayakkabılık",
+          "Çamura saplanma",
+          "Yağmur sonrası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:56:16.254318+00:00",
+      "rationale": "Kelime zorluğu: Yağışlı ve çamurlu zeminde giyilen bilinir ayakkabı; kolay. Hintability: HIGH: ayak, yağmur, kamp, çamur ve malzeme. İpucu ilişkileri:\neasy/Ayak: yağışta ayak koruma\neasy/Yağmur: yağışta ayak koruma\neasy/Çamur: yağışta ayak koruma\neasy/Lastik: yağışta ayak koruma\neasy/Giymek: yağışta ayak koruma\neasy/Su geçirmez: yağışta ayak koruma\neasy/Yürümek: yağışta ayak koruma\neasy/Kış: yağışta ayak koruma\neasy/Islak zemin: yağışta ayak koruma\nmedium/Bilek: yapı ve kullanım alanı\nmedium/Taban: yapı ve kullanım alanı\nmedium/Çorap: yapı ve kullanım alanı\nmedium/Diz boyu: yapı ve kullanım alanı\nmedium/Su birikintisi: yapı ve kullanım alanı\nmedium/Tarla: yapı ve kullanım alanı\nmedium/Orman yolu: yapı ve kullanım alanı\nmedium/Kurulamak: yapı ve kullanım alanı\nmedium/Yağmurluk: Yağmurda çizmeyle birlikte giyilen koruyucu giysidir.\nhard/Patika geçişi: zemin, bakım ve yürüyüş deneyimi\nhard/Topuk aşınması: Uzun yürüyüşte çizmenin topuğu aşınabilir.\nhard/Uzun konç: zemin, bakım ve yürüyüş deneyimi\nhard/İç astar: zemin, bakım ve yürüyüş deneyimi\nhard/Dere kenarı: zemin, bakım ve yürüyüş deneyimi\nhard/Kuruyan balçık: zemin, bakım ve yürüyüş deneyimi\nhard/Ayakkabılık: zemin, bakım ve yürüyüş deneyimi\nhard/Çamura saplanma: zemin, bakım ve yürüyüş deneyimi\nhard/Yağmur sonrası: zemin, bakım ve yürüyüş deneyimi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "05646e6cd74482033480d48db30cd3326d73817d42d355e386c0e252a365b26a",
+    "batch_id": "c-659a9fdfcebf-easy-b0005",
+    "runtime": {
+      "word": "Balta",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Odun",
+          "Kesmek",
+          "Sap",
+          "Metal",
+          "Ateş",
+          "Kütük",
+          "El",
+          "Kamp",
+          "Ağaç"
+        ],
+        "medium": [
+          "Keskin ağız",
+          "Kama",
+          "Yarma",
+          "Koruyucu kılıf",
+          "Orman işi",
+          "Odunluk",
+          "Eldiven",
+          "Güvenli mesafe",
+          "Kuru dal"
+        ],
+        "hard": [
+          "Çelik baş",
+          "Bileyleme",
+          "İki elle tutuş",
+          "Kütük üstü",
+          "Yonga",
+          "Yakacak hazırlığı",
+          "İsabet",
+          "Sap çatlağı",
+          "Oduncu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:56:16.254318+00:00",
+      "rationale": "Kelime zorluğu: Odun kesmeye yarayan tanınmış kamp aleti; kolay. Hintability: HIGH: odun, kesme, metal, güvenlik ve tarih. İpucu ilişkileri:\neasy/Odun: kesme aletinin parçası ve işlevi\neasy/Kesmek: kesme aletinin parçası ve işlevi\neasy/Sap: kesme aletinin parçası ve işlevi\neasy/Metal: kesme aletinin parçası ve işlevi\neasy/Ateş: kesme aletinin parçası ve işlevi\neasy/Kütük: kesme aletinin parçası ve işlevi\neasy/El: kesme aletinin parçası ve işlevi\neasy/Kamp: kesme aletinin parçası ve işlevi\neasy/Ağaç: kesme aletinin parçası ve işlevi\nmedium/Keskin ağız: odun hazırlığı ve güvenlik\nmedium/Kama: odun hazırlığı ve güvenlik\nmedium/Yarma: odun hazırlığı ve güvenlik\nmedium/Koruyucu kılıf: odun hazırlığı ve güvenlik\nmedium/Orman işi: odun hazırlığı ve güvenlik\nmedium/Odunluk: odun hazırlığı ve güvenlik\nmedium/Eldiven: odun hazırlığı ve güvenlik\nmedium/Güvenli mesafe: odun hazırlığı ve güvenlik\nmedium/Kuru dal: odun hazırlığı ve güvenlik\nhard/Çelik baş: bakım, darbe ve taşıma\nhard/Bileyleme: bakım, darbe ve taşıma\nhard/İki elle tutuş: bakım, darbe ve taşıma\nhard/Kütük üstü: bakım, darbe ve taşıma\nhard/Yonga: bakım, darbe ve taşıma\nhard/Yakacak hazırlığı: bakım, darbe ve taşıma\nhard/İsabet: bakım, darbe ve taşıma\nhard/Sap çatlağı: bakım, darbe ve taşıma\nhard/Oduncu: Oduncu ağacı ve odunu balta kullanarak kesebilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "077d99b9e4c1b8d3f0381143dd1176c5dadad9dc79b18cad3836a56579446bc3",
+    "batch_id": "c-659a9fdfcebf-easy-b0005",
+    "runtime": {
+      "word": "Piknik örtüsü",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Çimen",
+          "Serilmek",
+          "Oturmak",
+          "Yemek",
+          "Aile",
+          "Sepet",
+          "Park",
+          "Yer",
+          "Kumaş"
+        ],
+        "medium": [
+          "Kareli desen",
+          "Sandviç",
+          "Termos",
+          "Ağaç gölgesi",
+          "Toplamak",
+          "Katlamak",
+          "Kırıntı",
+          "Su geçirmez alt",
+          "Çocuklar"
+        ],
+        "hard": [
+          "Çiyli zemin",
+          "Karınca izi",
+          "Köşeyi tutmak",
+          "Rüzgârda uçmak",
+          "Kuru yaprak",
+          "Sert taş",
+          "Araba bagajı",
+          "Dökülen meyve suyu",
+          "Çimen lekesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:56:16.254318+00:00",
+      "rationale": "Kelime zorluğu: Açık havada yere serilen tanıdık eşya; kolay. Hintability: HIGH: çimen, yemek, aile, oturma ve taşıma. İpucu ilişkileri:\neasy/Çimen: yere serilen kumaş ve açık hava öğünü\neasy/Serilmek: yere serilen kumaş ve açık hava öğünü\neasy/Oturmak: yere serilen kumaş ve açık hava öğünü\neasy/Yemek: yere serilen kumaş ve açık hava öğünü\neasy/Aile: yere serilen kumaş ve açık hava öğünü\neasy/Sepet: yere serilen kumaş ve açık hava öğünü\neasy/Park: yere serilen kumaş ve açık hava öğünü\neasy/Yer: yere serilen kumaş ve açık hava öğünü\neasy/Kumaş: yere serilen kumaş ve açık hava öğünü\nmedium/Kareli desen: malzeme, desen ve kullanım\nmedium/Sandviç: malzeme, desen ve kullanım\nmedium/Termos: malzeme, desen ve kullanım\nmedium/Ağaç gölgesi: malzeme, desen ve kullanım\nmedium/Toplamak: malzeme, desen ve kullanım\nmedium/Katlamak: malzeme, desen ve kullanım\nmedium/Kırıntı: malzeme, desen ve kullanım\nmedium/Su geçirmez alt: malzeme, desen ve kullanım\nmedium/Çocuklar: malzeme, desen ve kullanım\nhard/Çiyli zemin: zemin ve toplama deneyimi\nhard/Karınca izi: zemin ve toplama deneyimi\nhard/Köşeyi tutmak: zemin ve toplama deneyimi\nhard/Rüzgârda uçmak: zemin ve toplama deneyimi\nhard/Kuru yaprak: zemin ve toplama deneyimi\nhard/Sert taş: zemin ve toplama deneyimi\nhard/Araba bagajı: zemin ve toplama deneyimi\nhard/Dökülen meyve suyu: Piknik sırasında örtüye içecek dökülebilir.\nhard/Çimen lekesi: zemin ve toplama deneyimi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "75f4e026696e31e82e225ae3e1fd75d7e3f17dc770d8021c5e5830a6e7b4c62c",
+    "batch_id": "c-659a9fdfcebf-easy-b0005",
+    "runtime": {
+      "word": "Su birikintisi",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yağmur",
+          "Çukur",
+          "Islak",
+          "Yol",
+          "Sıçramak",
+          "Çizme",
+          "Yansıma",
+          "Kaldırım",
+          "Bulut"
+        ],
+        "medium": [
+          "Çocuk oyunu",
+          "Araba tekeri",
+          "Güneş",
+          "Damlalar",
+          "Çamur",
+          "Geçici göl",
+          "Kenar",
+          "Gider ızgarası",
+          "Cam gibi yüzey"
+        ],
+        "hard": [
+          "Kuşun içmesi",
+          "Ayak izi",
+          "Buharlaşma",
+          "Yoldan kaçınma",
+          "Sivrisinek larvası",
+          "Donunca kayma",
+          "Yaprak yüzmesi",
+          "Sabah ışığı",
+          "Yavaş kuruma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:56:16.254318+00:00",
+      "rationale": "Kelime zorluğu: Yağmurdan sonra zeminde kalan küçük su alanı kolay tanınır. Hintability: HIGH: yağmur, yansıma, yol, oyun ve kuruma. İpucu ilişkileri:\neasy/Yağmur: yağmur sonrası zemindeki görünüm\neasy/Çukur: yağmur sonrası zemindeki görünüm\neasy/Islak: yağmur sonrası zemindeki görünüm\neasy/Yol: yağmur sonrası zemindeki görünüm\neasy/Sıçramak: yağmur sonrası zemindeki görünüm\neasy/Çizme: yağmur sonrası zemindeki görünüm\neasy/Yansıma: yağmur sonrası zemindeki görünüm\neasy/Kaldırım: yağmur sonrası zemindeki görünüm\neasy/Bulut: yağmur sonrası zemindeki görünüm\nmedium/Çocuk oyunu: oyun, araç ve kuruma\nmedium/Araba tekeri: oyun, araç ve kuruma\nmedium/Güneş: oyun, araç ve kuruma\nmedium/Damlalar: oyun, araç ve kuruma\nmedium/Çamur: oyun, araç ve kuruma\nmedium/Geçici göl: oyun, araç ve kuruma\nmedium/Kenar: oyun, araç ve kuruma\nmedium/Gider ızgarası: Yoldaki su birikintisinin boşalmasını sağlar.\nmedium/Cam gibi yüzey: oyun, araç ve kuruma\nhard/Kuşun içmesi: yansıma, canlı ve günlük geçiş\nhard/Ayak izi: yansıma, canlı ve günlük geçiş\nhard/Buharlaşma: yansıma, canlı ve günlük geçiş\nhard/Yoldan kaçınma: yansıma, canlı ve günlük geçiş\nhard/Sivrisinek larvası: Durgun küçük su birikintilerinde sivrisinek larvaları gelişebilir.\nhard/Donunca kayma: Donan su birikintisi zeminde kayma tehlikesi yaratır.\nhard/Yaprak yüzmesi: yansıma, canlı ve günlük geçiş\nhard/Sabah ışığı: yansıma, canlı ve günlük geçiş\nhard/Yavaş kuruma: yansıma, canlı ve günlük geçiş"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "355211cfaa561210b00f1f2af7bbc82c5c49ed58b5df2fd00c157f983e20400f",
+    "batch_id": "c-659a9fdfcebf-easy-b0005",
+    "runtime": {
+      "word": "Tohum",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Toprak",
+          "Ekmek",
+          "Filiz",
+          "Bitki",
+          "Çiçek",
+          "Bahçe",
+          "Küçük",
+          "Büyümek",
+          "Sulamak"
+        ],
+        "medium": [
+          "Kabuk",
+          "Çimlenmek",
+          "Rüzgâr",
+          "Meyve",
+          "Çiftçi",
+          "Saksı",
+          "Kuş",
+          "Kök",
+          "Güneş"
+        ],
+        "hard": [
+          "Uyku dönemi",
+          "Nemli pamuk",
+          "Fide tepsisi",
+          "Saklama zarfı",
+          "Kuş gagası",
+          "Kanatçık",
+          "Toprağa gömülme",
+          "İlk yaprak",
+          "Hasat sonrası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:56:16.254318+00:00",
+      "rationale": "Kelime zorluğu: Bitkinin çoğalmasını sağlayan küçük parça herkesçe bilinir. Hintability: HIGH: bahçe, toprak, çiçek, filiz ve yayılma. İpucu ilişkileri:\neasy/Toprak: bitkinin büyümesi ve ekilmesi\neasy/Ekmek: bitkinin büyümesi ve ekilmesi\neasy/Filiz: bitkinin büyümesi ve ekilmesi\neasy/Bitki: bitkinin büyümesi ve ekilmesi\neasy/Çiçek: bitkinin büyümesi ve ekilmesi\neasy/Bahçe: bitkinin büyümesi ve ekilmesi\neasy/Küçük: bitkinin büyümesi ve ekilmesi\neasy/Büyümek: bitkinin büyümesi ve ekilmesi\neasy/Sulamak: bitkinin büyümesi ve ekilmesi\nmedium/Kabuk: çimlenme ve yayılma\nmedium/Çimlenmek: çimlenme ve yayılma\nmedium/Rüzgâr: çimlenme ve yayılma\nmedium/Meyve: çimlenme ve yayılma\nmedium/Çiftçi: çimlenme ve yayılma\nmedium/Saksı: çimlenme ve yayılma\nmedium/Kuş: çimlenme ve yayılma\nmedium/Kök: çimlenme ve yayılma\nmedium/Güneş: çimlenme ve yayılma\nhard/Uyku dönemi: saklama ve ilk gelişim\nhard/Nemli pamuk: saklama ve ilk gelişim\nhard/Fide tepsisi: saklama ve ilk gelişim\nhard/Saklama zarfı: saklama ve ilk gelişim\nhard/Kuş gagası: saklama ve ilk gelişim\nhard/Kanatçık: saklama ve ilk gelişim\nhard/Toprağa gömülme: saklama ve ilk gelişim\nhard/İlk yaprak: saklama ve ilk gelişim\nhard/Hasat sonrası: saklama ve ilk gelişim"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e36a8c03bc21f190d2fa820fb0dd3bb64df26e2205146643adb7b2df4c0dbaeb",
+    "batch_id": "c-659a9fdfcebf-easy-b0005",
+    "runtime": {
+      "word": "Gün ışığı",
+      "category": "Doğa ve kamp",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Güneş",
+          "Sabah",
+          "Aydınlık",
+          "Pencere",
+          "Gölge",
+          "Öğle",
+          "Dışarı",
+          "Sıcak",
+          "Görmek"
+        ],
+        "medium": [
+          "Perde",
+          "Ağaç yaprağı",
+          "Bulut arası",
+          "Bitki büyümesi",
+          "Kahvaltı",
+          "Göz kamaşması",
+          "Fotoğraf",
+          "Dağ yamacı",
+          "Yaz"
+        ],
+        "hard": [
+          "Pencere yönü",
+          "Altın saat",
+          "Uzayan gölge",
+          "Güneşte kurutma",
+          "D vitamini",
+          "Orman açıklığı",
+          "Kışın kısalma",
+          "Isınan taş",
+          "Sabah sisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-easy-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:56:16.254318+00:00",
+      "rationale": "Kelime zorluğu: Gündüz dışarıda görülen doğal aydınlık herkesçe bilinir. Hintability: HIGH: sabah, gölge, bitki, pencere ve açık hava. İpucu ilişkileri:\neasy/Güneş: doğal aydınlık ve gün deneyimi\neasy/Sabah: doğal aydınlık ve gün deneyimi\neasy/Aydınlık: doğal aydınlık ve gün deneyimi\neasy/Pencere: doğal aydınlık ve gün deneyimi\neasy/Gölge: doğal aydınlık ve gün deneyimi\neasy/Öğle: doğal aydınlık ve gün deneyimi\neasy/Dışarı: doğal aydınlık ve gün deneyimi\neasy/Sıcak: doğal aydınlık ve gün deneyimi\neasy/Görmek: doğal aydınlık ve gün deneyimi\nmedium/Perde: pencere, bitki ve fotoğraf\nmedium/Ağaç yaprağı: pencere, bitki ve fotoğraf\nmedium/Bulut arası: pencere, bitki ve fotoğraf\nmedium/Bitki büyümesi: pencere, bitki ve fotoğraf\nmedium/Kahvaltı: pencere, bitki ve fotoğraf\nmedium/Göz kamaşması: Parlak gün ışığı gözleri kamaştırabilir.\nmedium/Fotoğraf: pencere, bitki ve fotoğraf\nmedium/Dağ yamacı: pencere, bitki ve fotoğraf\nmedium/Yaz: pencere, bitki ve fotoğraf\nhard/Pencere yönü: açı, mevsim ve açık hava etkisi\nhard/Altın saat: açı, mevsim ve açık hava etkisi\nhard/Uzayan gölge: açı, mevsim ve açık hava etkisi\nhard/Güneşte kurutma: açı, mevsim ve açık hava etkisi\nhard/D vitamini: Gün ışığındaki güneş ışınları vücutta D vitamini üretimine katkı sağlar.\nhard/Orman açıklığı: açı, mevsim ve açık hava etkisi\nhard/Kışın kısalma: açı, mevsim ve açık hava etkisi\nhard/Isınan taş: açı, mevsim ve açık hava etkisi\nhard/Sabah sisi: açı, mevsim ve açık hava etkisi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

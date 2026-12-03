@@ -1,0 +1,900 @@
+{
+  "batch_id": "c-659a9fdfcebf-hard-b0010",
+  "checkpoint_sha256": "aee833082c63ae4c8fcf6e9a03fc47f6abf6e02dc7b69689eb4767e3940af881",
+  "reviewer": "native-independent-quality-agent-hard-b0010-final-pass",
+  "decision": "PASS",
+  "records": [
+    {
+      "record_id": "c582ae8de3b15dbf206bad916c5edf41e326dfa88fc04869223cf0738d10a4bf",
+      "record_sha256": "24f165c7a1520ddc7efdb2cd1aee0782a10b6c200b7b5dc0b16ee0484f38f9b8",
+      "decision": "PASS",
+      "word": "Taşkın ovası",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Taşkın ovası, Doğa ve kamp ile doğrudan doğal süreç/yaşam bağı kurar; hard düzeyinde tanınabilir ama konuşmak ilişki kurmayı gerektirir. İpucu üretilebilirliği nitel olarak yeterlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Nehir",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Nehir, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sel",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Sel, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Düzlük",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Düzlük, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Su, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Toprak",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Toprak, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yağmur",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Yağmur, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çamur",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Çamur, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tarla",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Tarla, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kıyı",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Kıyı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nehir kıvrımı",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Nehir kıvrımı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Alüvyon",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Alüvyon, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kış yağışı",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Kış yağışı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Köy",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Köy, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sazlık",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Sazlık, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sığ birikinti",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Sığ birikinti, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bereketli arazi",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Bereketli arazi, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Set",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Set, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sivrisinek",
+          "decision": "PASS",
+          "reason": "Sığ ve durgun su birikintileri taşkın ovasında sivrisineklerin üremesine ortam oluşturabilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eski yatak",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Eski yatak, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Taban suyu",
+          "decision": "PASS",
+          "reason": "Nehir yakınındaki düz arazide yeraltı su düzeyi yüksek olabilir; alüvyonun yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kanal değişimi",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Kanal değişimi, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nemli çayır",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Nemli çayır, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yükselti farkı",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Yükselti farkı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tarım riski",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Tarım riski, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uydu görüntüsü",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Uydu görüntüsü, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bahar ekimi",
+          "decision": "PASS",
+          "reason": "Çiftçiler su çekildikten sonra ovadaki tarlalarda bahar ekimine başlayabilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Köy tahliyesi",
+          "decision": "PASS",
+          "reason": "Taşkın ovası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Köy tahliyesi, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        }
+      ]
+    },
+    {
+      "record_id": "d41faf55a94b2c590d8c23ee0c7d2441b42de348527ef5449a3a56551540e541",
+      "record_sha256": "7c092a8e485e6c009a9851128604eb6de0af385364f867420d799f6eb1a6766c",
+      "decision": "PASS",
+      "word": "Toprak tuzlanması",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Toprak tuzlanması, Doğa ve kamp ile doğrudan doğal süreç/yaşam bağı kurar; hard düzeyinde tanınabilir ama konuşmak ilişki kurmayı gerektirir. İpucu üretilebilirliği nitel olarak yeterlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Çorak",
+          "decision": "PASS",
+          "reason": "Biriken çözünmüş mineraller bitki yetişmesini zorlaştırıp araziyi çoraklaştırabilir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tarla",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Tarla, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Su, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kuraklık",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Kuraklık, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Beyaz",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Beyaz, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bitki",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Bitki, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çiftçi",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Çiftçi, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sulama",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Sulama, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çöl",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Çöl, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Buharlaşma",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Buharlaşma, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Verimsiz ekin",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Verimsiz ekin, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yeraltı suyu",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Yeraltı suyu, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kötü drenaj",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Kötü drenaj, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıcak iklim",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Sıcak iklim, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kök zorlanması",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Kök zorlanması, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deniz suyu",
+          "decision": "PASS",
+          "reason": "Kıyıda deniz suyunun yeraltı suyuna karışması tarım arazisinde mineral birikimini artırabilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Göl kıyısı",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Göl kıyısı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çimlenme güçlüğü",
+          "decision": "PASS",
+          "reason": "Yüksek çözünmüş mineral yoğunluğu tohumun su almasını zorlaştırarak çimlenmeyi azaltabilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Elektriksel iletkenlik",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Elektriksel iletkenlik, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sodyum birikimi",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Sodyum birikimi, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Drenaj kanalı",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Drenaj kanalı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yaprak yanığı",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Yaprak yanığı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yüzey kabuğu",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Yüzey kabuğu, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mera kaybı",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Mera kaybı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tatlı su yıkaması",
+          "decision": "PASS",
+          "reason": "Toprak tuzlanması ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Tatlı su yıkaması, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Maliyetli ıslah",
+          "decision": "PASS",
+          "reason": "Etkilenmiş tarım arazisini yeniden üretken kılmak drenaj ve yıkama maliyeti doğurabilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kapiler yükselme",
+          "decision": "PASS",
+          "reason": "Yeraltındaki mineral yüklü nemin ince gözeneklerden yüzeye çıkması yüzeyde birikime yol açabilir."
+        }
+      ]
+    },
+    {
+      "record_id": "5e82501a01503685253ec1d39153283fea79ae8a828e2b329154211986524c54",
+      "record_sha256": "6b738484874f48aae6daae66d72123eb626af0a1fded64bb77f8a822348caef5",
+      "decision": "PASS",
+      "word": "Çöl fırtınası",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Çöl fırtınası, Doğa ve kamp ile doğrudan doğal süreç/yaşam bağı kurar; hard düzeyinde tanınabilir ama konuşmak ilişki kurmayı gerektirir. İpucu üretilebilirliği nitel olarak yeterlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kum",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Kum, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Rüzgâr, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Toz",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Toz, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıcak",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Sıcak, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gökyüzü",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Gökyüzü, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Görüş",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Görüş, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Göz",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Göz, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Açık arazi",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Açık arazi, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maske",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Maske, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yön kaybı",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Yön kaybı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sığınak",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Sığınak, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kapanan yol",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Kapanan yol, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güneş kaybolması",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Güneş kaybolması, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çadır",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Çadır, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Motor filtresi",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Motor filtresi, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuru hava",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Kuru hava, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Karavan",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Karavan, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kum birikimi",
+          "decision": "PASS",
+          "reason": "Şiddetli rüzgârın taşıdığı kum yol ve çadır çevresinde birikebilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sahra",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Sahra, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uydu görüntüsü",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Uydu görüntüsü, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hava tahmini",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Hava tahmini, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uçuş iptali",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Uçuş iptali, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Akciğer tahrişi",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Akciğer tahrişi, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Erozyon",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Erozyon, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güneş paneli",
+          "decision": "PASS",
+          "reason": "Havada taşınan toz panellerin yüzeyini kaplayarak elektrik üretimini azaltabilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Cam aşınması",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Cam aşınması, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kamp tahliyesi",
+          "decision": "PASS",
+          "reason": "Çöl fırtınası ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Kamp tahliyesi, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        }
+      ]
+    },
+    {
+      "record_id": "d1a2878b9b9e4834fa39163cd3014d79d5d90e4c1371d5d8ff5dd8ce9366660e",
+      "record_sha256": "05c0d23b14b95eb1321db7d39a1b117afb041fd870238fc0ee7e4c0a8c7b43a4",
+      "decision": "PASS",
+      "word": "Yağış rejimi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yağış rejimi, Doğa ve kamp ile doğrudan doğal süreç/yaşam bağı kurar; hard düzeyinde tanınabilir ama konuşmak ilişki kurmayı gerektirir. İpucu üretilebilirliği nitel olarak yeterlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yağmur",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Yağmur, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kar",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Kar, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mevsim",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Mevsim, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bulut",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Bulut, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Su, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İklim",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. İklim, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hava",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Hava, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kuraklık",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Kuraklık, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yıl",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Yıl, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Aylık grafik",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Aylık grafik, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Muson",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Muson, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rüzgâr yönü",
+          "decision": "PASS",
+          "reason": "Nem taşıyan hâkim rüzgârların yönü, bir bölgedeki yağmur ve karın mevsimlere dağılımını etkileyebilir. Hâkim rüzgâr, nemin taşındığı yönü değiştirir; cevap bileşeni içermez ve mevsim/iklim ipuçlarının eş anlamlısı değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Baraj doluluğu",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Baraj doluluğu, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kar örtüsü",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Kar örtüsü, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Akdeniz",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Akdeniz, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tarım planı",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Tarım planı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nem",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Nem, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sel riski",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Sel riski, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Enlem",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Enlem, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yükselti",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Yükselti, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dağ yamacı",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Dağ yamacı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su bütçesi",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Su bütçesi, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İklim sınıflaması",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. İklim sınıflaması, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dönemsel dağılım",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Dönemsel dağılım, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Otuz yıllık veri",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Otuz yıllık veri, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İstasyon verisi",
+          "decision": "PASS",
+          "reason": "Yağış rejimi ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. İstasyon verisi, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nehir debisi",
+          "decision": "PASS",
+          "reason": "Yıl boyunca düşen yağışın düzeni akarsuyun mevsimlik akımını etkiler."
+        }
+      ]
+    },
+    {
+      "record_id": "ac187820fefe19eeb3cafa3ef99a2efb4141aa8b5d407ffebca0d45066f0e838",
+      "record_sha256": "cfb5f95a2bb71f594c8e0de8d008da1c87aaab8f65c0f309ca9c35778b5e56dd",
+      "decision": "PASS",
+      "word": "Yaban hayatı koridoru",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yaban hayatı koridoru, Doğa ve kamp ile doğrudan doğal süreç/yaşam bağı kurar; hard düzeyinde tanınabilir ama konuşmak ilişki kurmayı gerektirir. İpucu üretilebilirliği nitel olarak yeterlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Hayvan",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Hayvan, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Orman",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Orman, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yol",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Yol, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Geçiş",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Geçiş, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Güvenlik",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Güvenlik, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ağaç",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Ağaç, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dağ",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Dağ, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Köprü",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Köprü, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bağlantı",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile doğrudan görünüm, ortam veya sonuç üzerinden açıklanabilir ayrı çağrışım. Bağlantı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çit",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Çit, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tünel",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Tünel, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Geyik",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Geyik, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Göç",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Göç, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Parçalı arazi",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Parçalı arazi, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dere hattı",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Dere hattı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tarla sınırı",
+          "decision": "PASS",
+          "reason": "Çalılı bitki şeritleri tarla kenarında canlıların alanlar arasında geçmesine yardımcı olabilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Patika",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Patika, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ayı",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile nesne, yapı veya kullanım üzerinden açıklanabilir ayrı çağrışım. Ayı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gen akışı",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Gen akışı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İzolasyon",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. İzolasyon, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "GPS tasması",
+          "decision": "PASS",
+          "reason": "İşaretlenmiş hayvanların hareketleri izlenerek geçiş güzergâhının kullanımı incelenebilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geçiş sayımı",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Geçiş sayımı, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fotokapan",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Fotokapan, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Toprak şeridi",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Toprak şeridi, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Canlı izleri",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Canlı izleri, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tür rotası",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Tür rotası, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Araç çarpması",
+          "decision": "PASS",
+          "reason": "Yaban hayatı koridoru ile dolaylı süreç, ölçüm veya ekoloji üzerinden açıklanabilir ayrı çağrışım. Araç çarpması, bu kayıtta ayrı nesne, olay veya sonuç olarak ilişkilidir."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "words": {
+      "PASS": 5,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 135,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Son checkpoint için 5 hard kelime ve 135 ipucunun bağımsız tam semantik incelemesi; yapısal kontrol ve normalize tekrar taraması ayrı yapıldı. Kota: 90 kanonik hard + bu batch 5 + korunmuş legacy 5 = 100; oyuncu testi değildir."
+  },
+  "hesitations": [
+    {
+      "word": "Yağış rejimi",
+      "hint": "Rüzgâr yönü",
+      "reason": "Dolaylı iklim bağı ayrıca değerlendirildi; nem taşıyan hâkim rüzgâr yönü yağışın mevsimsel dağılımını etkileyebilir, PASS."
+    }
+  ]
+}

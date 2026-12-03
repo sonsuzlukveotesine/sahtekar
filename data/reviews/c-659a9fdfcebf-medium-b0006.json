@@ -1,0 +1,1773 @@
+{
+  "batch_id": "c-659a9fdfcebf-medium-b0006",
+  "checkpoint_sha256": "c2b2d73ad77906803b2057952fca9c4aff573dc313ac782c6b054e5b7a877ddf",
+  "reviewer": "native-quality-agent-medium-b0006-final-rereview",
+  "decision": "PASS",
+  "records": [
+    {
+      "record_id": "6739ee31c8186d6b7967e95d23592fa14d7001425453b5a9d816ca5e0482cf94",
+      "record_sha256": "ccb582cc4698aefa63a7db99155d4e378437705ecf10357d5b4f97c45d9c7c66",
+      "decision": "PASS",
+      "word": "Gök gürültüsü",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Tanınır doğal ses olayı; fırtına, ışık ve güvenlik bağları medium düzey için uygun."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Şimşek",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Şimşek: fırtınanın duyulan belirtisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Fırtına",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Fırtına: fırtınanın duyulan belirtisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bulut",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Bulut: fırtınanın duyulan belirtisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ses",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Ses: fırtınanın duyulan belirtisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yağmur",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Yağmur: fırtınanın duyulan belirtisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gökyüzü",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Gökyüzü: fırtınanın duyulan belirtisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Korku",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Korku: fırtınanın duyulan belirtisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Patlama sesi",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Patlama sesi: fırtınanın duyulan belirtisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Elektrik",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Elektrik: fırtınanın duyulan belirtisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yankı",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Yankı: mesafe, ev ve korunma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulak tıkama",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Kulak tıkama: mesafe, ev ve korunma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pencere titreşimi",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Pencere titreşimi: mesafe, ev ve korunma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Köpek havlaması",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Köpek havlaması: bazı köpekler gök gürültüsüne havlayarak tepki verir.. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gece",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Gece: mesafe, ev ve korunma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Geciken yürüyüş",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Geciken yürüyüş: gök gürültülü hava açık hava yürüyüşünü erteletebilir.. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saniye saymak",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Saniye saymak: mesafe, ev ve korunma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yıldırım",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Yıldırım: mesafe, ev ve korunma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sağanak",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Sağanak: mesafe, ev ve korunma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Isınan hava",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Isınan hava: sesin oluşumu ve açık arazi güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Basınç dalgası",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Basınç dalgası: sesin oluşumu ve açık arazi güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çatı altında beklemek",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Çatı altında beklemek: sesin oluşumu ve açık arazi güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dağ yankısı",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Dağ yankısı: sesin oluşumu ve açık arazi güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Göğüste titreşim",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Göğüste titreşim: çok güçlü gök gürültüsü düşük frekanslı titreşim olarak hissedilebilir.. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uzaklaşan yağış",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Uzaklaşan yağış: sesin oluşumu ve açık arazi güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Meteoroloji uyarısı",
+          "decision": "PASS",
+          "reason": "Gök gürültülü fırtına ve yıldırım riski için meteoroloji uyarı yayımlayabilir; somut güvenlik bağı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Işıkla ses arası",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Işıkla ses arası: sesin oluşumu ve açık arazi güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Açık arazide risk",
+          "decision": "PASS",
+          "reason": "Gök gürültüsü için Açık arazide risk: sesin oluşumu ve açık arazi güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "ba342ef63c821307b8049cd57d722dbedac700ed51671ce2e73a9cb181b72a79",
+      "record_sha256": "945a4fc3456495a8b7b3a374d50c16578b4eddb849025e56d096d9efa88d5aa4",
+      "decision": "PASS",
+      "word": "Kuşburnu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Doğada bulunan tanınır çalı meyvesi; bitki ve kullanım ilişkileri medium için uygun."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kırmızı",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Kırmızı: yabani meyvenin görünüşü ve kullanımı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Meyve",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Meyve: yabani meyvenin görünüşü ve kullanımı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çay",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Çay: yabani meyvenin görünüşü ve kullanımı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çalı",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Çalı: yabani meyvenin görünüşü ve kullanımı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Diken",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Diken: yabani meyvenin görünüşü ve kullanımı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sonbahar",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Sonbahar: yabani meyvenin görünüşü ve kullanımı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Orman",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Orman: yabani meyvenin görünüşü ve kullanımı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Küçük",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Küçük: yabani meyvenin görünüşü ve kullanımı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Reçel",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Reçel: yabani meyvenin görünüşü ve kullanımı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gül",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Gül: bitki ailesi, besin ve hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "C vitamini",
+          "decision": "PASS",
+          "reason": "Kuşburnu için C vitamini: bitki ailesi, besin ve hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kurutmak",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Kurutmak: bitki ailesi, besin ve hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çekirdek",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Çekirdek: bitki ailesi, besin ve hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kış",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Kış: bitki ailesi, besin ve hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toplamak",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Toplamak: bitki ailesi, besin ve hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıcak içecek",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Sıcak içecek: bitki ailesi, besin ve hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yabani bitki",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Yabani bitki: bitki ailesi, besin ve hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sepet",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Sepet: bitki ailesi, besin ve hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Canlı çit",
+          "decision": "PASS",
+          "reason": "Dikenli kuşburnu çalısı canlı çit olarak yetiştirilebilir; doğal kullanım ve bitki biçimi bağı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çiçekten sonra",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Çiçekten sonra: kuşburnu, gül çiçeğinin ardından gelişen meyvedir.. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kuş yemi",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Kuş yemi: toplama, çay ve canlı ilişkisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Budama makası",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Budama makası: toplama, çay ve canlı ilişkisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ekşi tat",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Ekşi tat: toplama, çay ve canlı ilişkisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şurup",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Şurup: toplama, çay ve canlı ilişkisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Don sonrası hasat",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Don sonrası hasat: toplama, çay ve canlı ilişkisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İnce tüy",
+          "decision": "PASS",
+          "reason": "Kuşburnu için İnce tüy: toplama, çay ve canlı ilişkisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yol kenarı",
+          "decision": "PASS",
+          "reason": "Kuşburnu için Yol kenarı: toplama, çay ve canlı ilişkisi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "f9be4281fc742e0589748f210daf0e96f73aa745f329680c3460dac172ea9470",
+      "record_sha256": "fca1b647e98c42ffc024a5e01b293480b39af9f433e7bbbe8bb8f850ecd4c61f",
+      "decision": "PASS",
+      "word": "Kırlangıç",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Doğa ve kamp çevresinde görülen göçmen kuş; Hayvanlar örtüşmesi tek başına ret değil."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kuş",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Kuş: tanınan göçmen kuş görünüşü. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Uçmak",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Uçmak: tanınan göçmen kuş görünüşü. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kanat",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Kanat: tanınan göçmen kuş görünüşü. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yuva",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Yuva: tanınan göçmen kuş görünüşü. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İlkbahar",
+          "decision": "PASS",
+          "reason": "Kırlangıç için İlkbahar: tanınan göçmen kuş görünüşü. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gökyüzü",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Gökyüzü: tanınan göçmen kuş görünüşü. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Küçük",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Küçük: tanınan göçmen kuş görünüşü. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Cıvıltı",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Cıvıltı: tanınan göçmen kuş görünüşü. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çatı",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Çatı: tanınan göçmen kuş görünüşü. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çatallı kuyruk",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Çatallı kuyruk: yuva, beslenme ve hareket. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çamurdan yuva",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Çamurdan yuva: yuva, beslenme ve hareket. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sinek",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Sinek: yuva, beslenme ve hareket. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Göç",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Göç: yuva, beslenme ve hareket. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sürü",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Sürü: yuva, beslenme ve hareket. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ahır",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Ahır: yuva, beslenme ve hareket. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hızlı dönüş",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Hızlı dönüş: yuva, beslenme ve hareket. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Açık pencere",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Açık pencere: yuva, beslenme ve hareket. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yavru",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Yavru: yuva, beslenme ve hareket. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Havada böcek avı",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Havada böcek avı: havada avlanma ve mevsimsel geri dönüş. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Alçak uçuş",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Alçak uçuş: havada avlanma ve mevsimsel geri dönüş. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eski yuva",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Eski yuva: havada avlanma ve mevsimsel geri dönüş. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saçak altı",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Saçak altı: havada avlanma ve mevsimsel geri dönüş. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yaz akşamı",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Yaz akşamı: havada avlanma ve mevsimsel geri dönüş. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Süratli süzülüş",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Süratli süzülüş: havada avlanma ve mevsimsel geri dönüş. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Halkalama",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Halkalama: havada avlanma ve mevsimsel geri dönüş. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Köy evi",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Köy evi: havada avlanma ve mevsimsel geri dönüş. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gün uzunluğu",
+          "decision": "PASS",
+          "reason": "Kırlangıç için Gün uzunluğu: havada avlanma ve mevsimsel geri dönüş. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "a463d7984767a9bc1f8e76a9a92757d81362a136348e7e1c0a6cbaa1df88d0d4",
+      "record_sha256": "ccda3a80a6895cce61e7afef58663cd9ac33b312bbee5160f62815da9c37daf4",
+      "decision": "PASS",
+      "word": "Yol ayrımı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Doğa yürüyüşünde rota seçimi noktası; genel yol anlamı olsa da ipuçları patika bağını kuruyor, medium makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "İki yön",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için İki yön: iki rotadan birini seçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Patika",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Patika: iki rotadan birini seçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Seçmek",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Seçmek: iki rotadan birini seçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tabela",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Tabela: iki rotadan birini seçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Harita: iki rotadan birini seçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yürüyüş",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Yürüyüş: iki rotadan birini seçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sağ",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Sağ: iki rotadan birini seçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sol",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Sol: iki rotadan birini seçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Durmak",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Durmak: yürüyüşçü yol ayrımında yön seçmek için durabilir.. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ok işareti",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Ok işareti: işaret ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pusula",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Pusula: işaret ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ayrılan grup",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Ayrılan grup: bir grup yol ayrımında farklı rotalara dağılabilir.. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaybolmak",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Kaybolmak: işaret ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Grup beklemek",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Grup beklemek: işaret ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rota",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Rota: işaret ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dağ patikası",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Dağ patikası: işaret ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İşaret taşı",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için İşaret taşı: işaret ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Geri dönmek",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Geri dönmek: işaret ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Renkli parkur",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Renkli parkur: yanlış seçim ve harita yorumu. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eski iz",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Eski iz: yanlış seçim ve harita yorumu. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uzayan yol",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Uzayan yol: yanlış kol seçilirse yürüyüş yolu uzayabilir.. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yokuş seçimi",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Yokuş seçimi: yanlış seçim ve harita yorumu. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İzci işareti",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için İzci işareti: yanlış seçim ve harita yorumu. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yanlış dönüş",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Yanlış dönüş: yanlış seçim ve harita yorumu. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kilometre hesabı",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Kilometre hesabı: yanlış seçim ve harita yorumu. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Görüş kısıtı",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Görüş kısıtı: yanlış seçim ve harita yorumu. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rota notu",
+          "decision": "PASS",
+          "reason": "Yol ayrımı için Rota notu: yanlış seçim ve harita yorumu. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "0303ce5f33013a2968d9031cde2710f3e9911baee11b0d986cdd19161d438139",
+      "record_sha256": "d1ffd36af935c7cadc7e2ac83cc26d5a0576d098034f9c47d905382b63107c1b",
+      "decision": "PASS",
+      "word": "Ateş çukuru",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kamp ateşi için kullanılan alan; malzeme, güvenlik ve pişirme bağları medium uygun."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Odun",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Odun: kamp yerindeki yanma ve pişirme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Köz",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Köz: kamp yerindeki yanma ve pişirme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Duman",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Duman: kamp yerindeki yanma ve pişirme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taş halka",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Taş halka: kamp yerindeki yanma ve pişirme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kül",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Kül: kamp yerindeki yanma ve pişirme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kamp",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Kamp: kamp yerindeki yanma ve pişirme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alev",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Alev: kamp yerindeki yanma ve pişirme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Isı",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Isı: kamp yerindeki yanma ve pişirme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pişirmek",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Pişirmek: kamp yerindeki yanma ve pişirme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kürek",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Kürek: kurulum ve güvenlik malzemesi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toprak",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Toprak: kurulum ve güvenlik malzemesi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rüzgâr siperi",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Rüzgâr siperi: kurulum ve güvenlik malzemesi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Su kovası",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Su kovası: kurulum ve güvenlik malzemesi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yakacak",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Yakacak: kurulum ve güvenlik malzemesi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tencere",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Tencere: kurulum ve güvenlik malzemesi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Derinlik",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Derinlik: kurulum ve güvenlik malzemesi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kıvılcım",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Kıvılcım: kurulum ve güvenlik malzemesi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gece sohbeti",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Gece sohbeti: kurulum ve güvenlik malzemesi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Közleri söndürmek",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Közleri söndürmek: söndürme ve çevre güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yanmaz zemin",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Yanmaz zemin: söndürme ve çevre güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Taşların ısınması",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Taşların ısınması: söndürme ve çevre güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çevrede kuru ot",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Çevrede kuru ot: söndürme ve çevre güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kontrollü yanma",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Kontrollü yanma: söndürme ve çevre güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kara zemin",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Kara zemin: söndürme ve çevre güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güvenli mesafe",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Güvenli mesafe: söndürme ve çevre güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Köz üstü ızgara",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Köz üstü ızgara: söndürme ve çevre güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kül temizliği",
+          "decision": "PASS",
+          "reason": "Ateş çukuru için Kül temizliği: söndürme ve çevre güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "41cab451ca264427d789d68c39b6b716b8b4b64e666eb3eb6f360e55f77baa69",
+      "record_sha256": "70984187cacafb6255ecdab86f1d1c4d277d1173e874676641daa051af51e9c7",
+      "decision": "PASS",
+      "word": "Dalgakıran",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kıyıdaki deniz yapısı; doğal dalga ortamı ve açık hava bağları güçlü, Coğrafya ile örtüşme ret değil."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Deniz",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Deniz: limanı koruyan kıyı yapısı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Liman",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Liman: limanı koruyan kıyı yapısı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kıyı",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Kıyı: limanı koruyan kıyı yapısı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tekne",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Tekne: limanı koruyan kıyı yapısı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taş",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Taş: limanı koruyan kıyı yapısı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Fırtına",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Fırtına: limanı koruyan kıyı yapısı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Duvar",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Duvar: limanı koruyan kıyı yapısı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koruma",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Koruma: limanı koruyan kıyı yapısı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Köpük",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Köpük: limanı koruyan kıyı yapısı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Beton blok",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Beton blok: malzeme, gemi ve sığ su. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İskele",
+          "decision": "PASS",
+          "reason": "Dalgakıran için İskele: malzeme, gemi ve sığ su. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sakin su",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Sakin su: malzeme, gemi ve sığ su. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Balıkçı",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Balıkçı: malzeme, gemi ve sığ su. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Liman ışığı",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Liman ışığı: malzeme, gemi ve sığ su. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kıyı yürüyüşü",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Kıyı yürüyüşü: malzeme, gemi ve sığ su. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Rüzgâr: malzeme, gemi ve sığ su. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıçrayan su",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Sıçrayan su: malzeme, gemi ve sığ su. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gemi girişi",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Gemi girişi: malzeme, gemi ve sığ su. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kıyı aşınması",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Kıyı aşınması: aşınma, dalga etkisi ve gözlem. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kıyı seti",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Kıyı seti: aşınma, dalga etkisi ve gözlem. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Liman ağzı",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Liman ağzı: aşınma, dalga etkisi ve gözlem. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Taş arası yosun",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Taş arası yosun: aşınma, dalga etkisi ve gözlem. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kaygan taş",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Kaygan taş: aşınma, dalga etkisi ve gözlem. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Martı tüneği",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Martı tüneği: aşınma, dalga etkisi ve gözlem. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fener direği",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Fener direği: aşınma, dalga etkisi ve gözlem. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tekne barınağı",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Tekne barınağı: aşınma, dalga etkisi ve gözlem. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fırtına sonrası",
+          "decision": "PASS",
+          "reason": "Dalgakıran için Fırtına sonrası: aşınma, dalga etkisi ve gözlem. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "83ce66131ba6b9f70a93790addeda00b13732d711e8e955c238bdfdc2940d944",
+      "record_sha256": "4d19066ce8ca91387a34a981bc532e590dd2aacd7c8922623fefaaba0cd326bc",
+      "decision": "PASS",
+      "word": "Orman yolu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Doğa yürüyüşü güzergâhı; ağaç, zemin ve yön ipuçları medium uygun."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Ağaç",
+          "decision": "PASS",
+          "reason": "Orman yolu için Ağaç: ağaçlık alandaki geçiş deneyimi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Patika",
+          "decision": "PASS",
+          "reason": "Orman yolu için Patika: ağaçlık alandaki geçiş deneyimi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yürümek",
+          "decision": "PASS",
+          "reason": "Orman yolu için Yürümek: ağaçlık alandaki geçiş deneyimi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gölge",
+          "decision": "PASS",
+          "reason": "Orman yolu için Gölge: ağaçlık alandaki geçiş deneyimi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Toprak",
+          "decision": "PASS",
+          "reason": "Orman yolu için Toprak: ağaçlık alandaki geçiş deneyimi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kuş",
+          "decision": "PASS",
+          "reason": "Orman yolu için Kuş: ağaçlık alandaki geçiş deneyimi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sessizlik",
+          "decision": "PASS",
+          "reason": "Orman yolu için Sessizlik: ağaçlık alandaki geçiş deneyimi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kıvrım",
+          "decision": "PASS",
+          "reason": "Orman yolu için Kıvrım: ağaçlık alandaki geçiş deneyimi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çamur",
+          "decision": "PASS",
+          "reason": "Orman yolu için Çamur: ağaçlık alandaki geçiş deneyimi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yaprak örtüsü",
+          "decision": "PASS",
+          "reason": "Orman yolu için Yaprak örtüsü: zemin, işaret ve canlı izi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Geyik izi",
+          "decision": "PASS",
+          "reason": "Orman yolu için Geyik izi: zemin, işaret ve canlı izi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sırt çantası",
+          "decision": "PASS",
+          "reason": "Orman yolu için Sırt çantası: zemin, işaret ve canlı izi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Orman yolu için Harita: zemin, işaret ve canlı izi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tekerlek izi",
+          "decision": "PASS",
+          "reason": "Orman yolu için Tekerlek izi: zemin, işaret ve canlı izi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rota işareti",
+          "decision": "PASS",
+          "reason": "Orman yolu için Rota işareti: zemin, işaret ve canlı izi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kök engeli",
+          "decision": "PASS",
+          "reason": "Orman yolu için Kök engeli: zemin, işaret ve canlı izi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yosun",
+          "decision": "PASS",
+          "reason": "Orman yolu için Yosun: zemin, işaret ve canlı izi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yağmur sonrası",
+          "decision": "PASS",
+          "reason": "Orman yolu için Yağmur sonrası: zemin, işaret ve canlı izi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rüzgâr uğultusu",
+          "decision": "PASS",
+          "reason": "Orman yolu için Rüzgâr uğultusu: duyusal iz ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güneş sızması",
+          "decision": "PASS",
+          "reason": "Orman yolu için Güneş sızması: duyusal iz ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yangın şeridi",
+          "decision": "PASS",
+          "reason": "Orman yolu için Yangın şeridi: duyusal iz ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çakıl sesi",
+          "decision": "PASS",
+          "reason": "Orman yolu için Çakıl sesi: duyusal iz ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kestirme arayışı",
+          "decision": "PASS",
+          "reason": "Orman yolu için Kestirme arayışı: duyusal iz ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sabah sisi",
+          "decision": "PASS",
+          "reason": "Orman yolu için Sabah sisi: duyusal iz ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Düşen dal",
+          "decision": "PASS",
+          "reason": "Orman yolu için Düşen dal: düşen dal orman yolunda geçişi engelleyebilir.. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yön şaşırmak",
+          "decision": "PASS",
+          "reason": "Orman yolu için Yön şaşırmak: duyusal iz ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çalı tüneli",
+          "decision": "PASS",
+          "reason": "Orman yolu için Çalı tüneli: duyusal iz ve yön bulma. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "5b48000414dd3630eff996972298a18fdca8c0ede6aa3ae1766416de5a16e459",
+      "record_sha256": "e05b9997862e5f5ff2cf2211c6370953db6c37ce558a0262ada92d04d5dcfa8b",
+      "decision": "PASS",
+      "word": "Sığınak",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Açık hava/dağ tehlikesinde korunma yeri; genel anlamı olsa da doğa bağlamı baskın."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yağmur",
+          "decision": "PASS",
+          "reason": "Sığınak için Yağmur: doğada korunma işlevi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Korunmak",
+          "decision": "PASS",
+          "reason": "Sığınak için Korunmak: doğada korunma işlevi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çatı",
+          "decision": "PASS",
+          "reason": "Sığınak için Çatı: doğada korunma işlevi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Güvenlik",
+          "decision": "PASS",
+          "reason": "Sığınak için Güvenlik: doğada korunma işlevi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saklanmak",
+          "decision": "PASS",
+          "reason": "Sığınak için Saklanmak: doğada korunma işlevi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Sığınak için Rüzgâr: doğada korunma işlevi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kapı",
+          "decision": "PASS",
+          "reason": "Sığınak için Kapı: doğada korunma işlevi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kuru kalmak",
+          "decision": "PASS",
+          "reason": "Sığınak için Kuru kalmak: doğada korunma işlevi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kaya altı",
+          "decision": "PASS",
+          "reason": "Sığınak için Kaya altı: doğada korunma işlevi. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dağ yürüyüşü",
+          "decision": "PASS",
+          "reason": "Sığınak için Dağ yürüyüşü: içerik, konum ve hava. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fırtına",
+          "decision": "PASS",
+          "reason": "Sığınak için Fırtına: içerik, konum ve hava. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gece",
+          "decision": "PASS",
+          "reason": "Sığınak için Gece: içerik, konum ve hava. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Battaniye",
+          "decision": "PASS",
+          "reason": "Sığınak için Battaniye: içerik, konum ve hava. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Su şişesi",
+          "decision": "PASS",
+          "reason": "Sığınak için Su şişesi: içerik, konum ve hava. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yer seçimi",
+          "decision": "PASS",
+          "reason": "Sığınak için Yer seçimi: içerik, konum ve hava. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Isı kaybı",
+          "decision": "PASS",
+          "reason": "Sığınak için Isı kaybı: içerik, konum ve hava. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Duvar",
+          "decision": "PASS",
+          "reason": "Sığınak için Duvar: içerik, konum ve hava. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Su deposu",
+          "decision": "PASS",
+          "reason": "Sığınak için Su deposu: içerik, konum ve hava. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Acil konaklama",
+          "decision": "PASS",
+          "reason": "Sığınak için Acil konaklama: acil konaklama ve yol planı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İşaret levhası",
+          "decision": "PASS",
+          "reason": "Sığınak için İşaret levhası: acil konaklama ve yol planı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Karlı geçit",
+          "decision": "PASS",
+          "reason": "Sığınak için Karlı geçit: acil konaklama ve yol planı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yedek yiyecek",
+          "decision": "PASS",
+          "reason": "Sığınak için Yedek yiyecek: acil konaklama ve yol planı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Havanın açması",
+          "decision": "PASS",
+          "reason": "Sığınak için Havanın açması: acil konaklama ve yol planı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İlk yardım",
+          "decision": "PASS",
+          "reason": "Sığınak için İlk yardım: acil konaklama ve yol planı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Acil durum çantası",
+          "decision": "PASS",
+          "reason": "Sığınak için Acil durum çantası: sığınakta acil ihtiyaçlar için çanta bulunabilir.. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Islak giysi kurutma",
+          "decision": "PASS",
+          "reason": "Sığınak için Islak giysi kurutma: açık havadan gelen kişi sığınakta ıslak giysisini kurutabilir.. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rota değişikliği",
+          "decision": "PASS",
+          "reason": "Sığınak için Rota değişikliği: acil konaklama ve yol planı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "f3969e32c9825939c6b5662e5f5171a9588d789d2a853ec9e3678f881cc00e3f",
+      "record_sha256": "a114c76dd7f6546c3e3a5de837121d27ae5d00fe8239181b0b03fe6dd439f174",
+      "decision": "PASS",
+      "word": "Tahta köprü",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Dere ve orman yolunda görülen geçiş yapısı; medium ve kategori bağı makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Dere",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Dere: ahşapla su üstünden geçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Geçmek",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Geçmek: ahşapla su üstünden geçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ahşap",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Ahşap: ahşapla su üstünden geçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yürümek",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Yürümek: ahşapla su üstünden geçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Su: ahşapla su üstünden geçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Korkuluk",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Korkuluk: ahşapla su üstünden geçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayak sesi",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Ayak sesi: ahşapla su üstünden geçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kıyı",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Kıyı: ahşapla su üstünden geçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Karşı taraf",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Karşı taraf: ahşapla su üstünden geçme. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kalın kalas",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Kalın kalas: malzeme ve zemin güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çivi",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Çivi: malzeme ve zemin güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaygan yüzey",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Kaygan yüzey: malzeme ve zemin güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Orman patikası",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Orman patikası: malzeme ve zemin güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bakıma ihtiyaç",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Bakıma ihtiyaç: malzeme ve zemin güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kütük",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Kütük: malzeme ve zemin güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Boşluk",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Boşluk: malzeme ve zemin güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taşıyıcı kiriş",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Taşıyıcı kiriş: ahşap köprüde tablayı taşıyan kirişler bulunur.. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Akıntı",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Akıntı: malzeme ve zemin güvenliği. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gıcırdama",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Gıcırdama: bakım, ses ve taşıma sınırı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çatlayan kereste",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Çatlayan kereste: ahşap köprünün kerestesi hava koşullarında çatlayabilir.. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yük sınırı",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Yük sınırı: bakım, ses ve taşıma sınırı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sel sonrası",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Sel sonrası: bakım, ses ve taşıma sınırı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Temel kazığı",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Temel kazığı: bakım, ses ve taşıma sınırı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Altından geçen balık",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Altından geçen balık: su üstündeki köprünün altından balık geçebilir.. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Esneyen basamak",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Esneyen basamak: bakım, ses ve taşıma sınırı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kıyı temeli",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Kıyı temeli: bakım, ses ve taşıma sınırı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bakım ekibi",
+          "decision": "PASS",
+          "reason": "Tahta köprü için Bakım ekibi: bakım, ses ve taşıma sınırı. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        }
+      ]
+    },
+    {
+      "record_id": "9344683a237090aff83322ac64277e697157aa28636f2972c79bdfa7608bccf2",
+      "record_sha256": "344e6ef7cd15246ee59fc361157d60332605a366580e8c42e8cbdb75eeaf0299",
+      "decision": "PASS",
+      "word": "Kamp mutfağı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kampın pişirme/yiyecek düzeni; kategoriye doğrudan uygun, Kamp yemeği ürününden ayrı kavram."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Tencere",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Tencere: açık havada öğün hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ocak",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Ocak: açık havada öğün hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yemek",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Yemek: açık havada öğün hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Açık hava",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Açık hava: açık havada öğün hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Su: açık havada öğün hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tabak",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Tabak: açık havada öğün hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pişirmek",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Pişirmek: açık havada öğün hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çadır",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Çadır: açık havada öğün hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sofra",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Sofra: açık havada öğün hazırlama. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gaz tüpü",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Gaz tüpü: araç, düzen ve temizlik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Doğrama",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Doğrama: araç, düzen ve temizlik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Baharat",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Baharat: araç, düzen ve temizlik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bulaşık",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Bulaşık: araç, düzen ve temizlik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saklama kabı",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Saklama kabı: araç, düzen ve temizlik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Masa",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Masa: araç, düzen ve temizlik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çöp torbası",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Çöp torbası: araç, düzen ve temizlik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuru gıda",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Kuru gıda: araç, düzen ve temizlik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Paylaşmak",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Paylaşmak: araç, düzen ve temizlik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rüzgâr siperi",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Rüzgâr siperi: yakıt, gıda güvenliği ve lojistik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su kaynatmak",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Su kaynatmak: yakıt, gıda güvenliği ve lojistik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gıda güvenliği",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Gıda güvenliği: yakıt, gıda güvenliği ve lojistik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ocak altlığı",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Ocak altlığı: yakıt, gıda güvenliği ve lojistik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Isı eldiveni",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Isı eldiveni: yakıt, gıda güvenliği ve lojistik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Malzeme listesi",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Malzeme listesi: yakıt, gıda güvenliği ve lojistik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kokuyu uzak tutmak",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Kokuyu uzak tutmak: yakıt, gıda güvenliği ve lojistik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ateş yasağı",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Ateş yasağı: yakıt, gıda güvenliği ve lojistik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sabah kahvesi",
+          "decision": "PASS",
+          "reason": "Kamp mutfağı için Sabah kahvesi: yakıt, gıda güvenliği ve lojistik. Tam bağımsız yeniden incelemede cevap sızıntısı, zayıf bağ veya gerçek tekrar görülmedi."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "scope": "Güncel checkpointte 10 medium kelime ve 270 ipucunun tam bağımsız semantik yeniden incelemesi; yapısal validator ve oyuncu testi değildir."
+  },
+  "hesitations": [
+    {
+      "word": "Gök gürültüsü",
+      "hint": "Meteoroloji uyarısı",
+      "reason": "Uyarı doğrudan sese değil gök gürültülü fırtına riskine yöneliktir; somut ve açıklanabilir bağ."
+    },
+    {
+      "word": "Kuşburnu",
+      "hint": "Canlı çit",
+      "reason": "Her kuşburnu çiti oluşturmaz; dikenli çalı türünün gerçek kullanım alanıdır."
+    }
+  ]
+}

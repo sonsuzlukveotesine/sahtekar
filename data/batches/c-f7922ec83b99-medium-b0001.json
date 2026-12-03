@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "10d2b73d90e5daf0cb1ea0cd8c0bfeef4052e651d7496cd19a20ef1d0c101a8c",
+    "batch_id": "c-f7922ec83b99-medium-b0001",
+    "runtime": {
+      "word": "Badminton",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Raket",
+          "Tüy",
+          "File",
+          "Salon",
+          "Vuruş",
+          "İki oyuncu",
+          "Hafif",
+          "Saha",
+          "Servis"
+        ],
+        "medium": [
+          "Mekik",
+          "Kort",
+          "Tekler",
+          "Çiftler",
+          "Arka çizgi",
+          "Yüksek vuruş",
+          "Bilek",
+          "Puan",
+          "Hızlı değişim"
+        ],
+        "hard": [
+          "Smash",
+          "Drop",
+          "Çapraz",
+          "Tüy kırılması",
+          "Hava akımı",
+          "Kısa servis",
+          "Arka alan",
+          "Gergin tel",
+          "Ayak çalışması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:24:58.467437+00:00",
+      "rationale": "Raketli salon sporu bilinir; mekik uçuşu ve çizgi kuralları orta düzey dikkat ister. Hintability HIGH: raket, file, tüy, hız, alan ve eşleşmeler. İpucu ilişkileri:\neasy/Raket: Oyuncular vuruş için raket kullanır.\neasy/Tüy: Geleneksel mekikte tüy bulunabilir.\neasy/File: Oyun alanı fileyle bölünür.\neasy/Salon: Hava akımını sınırlayan kapalı alanda oynanır.\neasy/Vuruş: Oyuncu oyun aracına raketle vurur.\neasy/İki oyuncu: Teklerde karşılıklı iki kişi vardır.\neasy/Hafif: Oyun aracı çok hafiftir.\neasy/Saha: Sınır çizgileri alanı belirler.\neasy/Servis: Ralli bu hareketle başlar.\nmedium/Mekik: Top yerine konik uçuşlu araç kullanılır.\nmedium/Kort: Oyun çizgili kortta sürer.\nmedium/Tekler: Birer oyunculu eşleşme biçimidir.\nmedium/Çiftler: İkişer oyunculu eşleşme biçimidir.\nmedium/Arka çizgi: Uzak vuruşun sınırını gösterir.\nmedium/Yüksek vuruş: Araç rakibin arka alanına kaldırılır.\nmedium/Bilek: Hızlı raket hareketinde bilek kullanılır.\nmedium/Puan: Ralli sonucu skora yansır.\nmedium/Hızlı değişim: Araç file üzerinde art arda yön değiştirir.\nhard/Smash: Sert ve aşağı yönlü bitirici vuruştur.\nhard/Drop: File yakınına yumuşak bırakma vuruşudur.\nhard/Çapraz: Vuruş karşı köşeye yönelir.\nhard/Tüy kırılması: Yıpranan tüy uçuşu etkiler.\nhard/Hava akımı: Hafif araç hava hareketinden etkilenir.\nhard/Kısa servis: Araç filenin hemen gerisine düşürülür.\nhard/Arka alan: Rakibi geriye iten hedef bölgedir.\nhard/Gergin tel: Raket tellerinin gerilimi vuruşu değiştirir.\nhard/Ayak çalışması: Kısa adımlarla kort köşelerine yetişilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "cfffc826d0ef9ef9c1e3968af03ffe00b56cde104ee4ac363220a7ddd88d217f",
+    "batch_id": "c-f7922ec83b99-medium-b0001",
+    "runtime": {
+      "word": "Tekvando",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tekme",
+          "Dövüş",
+          "Kuşak",
+          "Beyaz giysi",
+          "Salon",
+          "Rakip",
+          "Sporcu",
+          "Ayak",
+          "Maç"
+        ],
+        "medium": [
+          "Puan",
+          "Koruyucu",
+          "Denge",
+          "Dönüş",
+          "Hakem",
+          "Minder",
+          "Hızlı hamle",
+          "Yüksek vuruş",
+          "Eldiven"
+        ],
+        "hard": [
+          "Elektronik yelek",
+          "Baş teması",
+          "Ayak sensörü",
+          "Kırmızı köşe",
+          "Ceza puanı",
+          "Esneklik",
+          "Kısa mesafe",
+          "Olimpiyat",
+          "Saygı selamı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:24:58.467437+00:00",
+      "rationale": "Kuşaklı dövüş sporu bilinir; puan bölgeleri ve koruyucular orta düzey açıklama ister. Hintability HIGH: tekme, kuşak, müsabaka, koruma ve selam. İpucu ilişkileri:\neasy/Tekme: Ayak vuruşları öne çıkar.\neasy/Dövüş: İki rakip kurallı mücadele eder.\neasy/Kuşak: Derece kuşakla gösterilir.\neasy/Beyaz giysi: Geleneksel antrenman kıyafeti beyazdır.\neasy/Salon: Antrenman salonda yapılır.\neasy/Rakip: Karşı sporcuya kurallı hamle yapılır.\neasy/Sporcu: Müsabakada iki yarışmacı bulunur.\neasy/Ayak: Vuruşlarda ayak sık kullanılır.\neasy/Maç: Süreli karşılaşma yapılır.\nmedium/Puan: Geçerli vuruşlar skora eklenir.\nmedium/Koruyucu: Vücut için koruyucu ekipman takılır.\nmedium/Denge: Yüksek hareket sonrası ayakta kalınır.\nmedium/Dönüş: Vuruş öncesi gövde çevrilebilir.\nmedium/Hakem: Kurallar hakemce denetlenir.\nmedium/Minder: Yumuşak zeminde mücadele edilir.\nmedium/Hızlı hamle: Rakibin açığına çabuk tepki verilir.\nmedium/Yüksek vuruş: Baş hizasına yönelen teknik vardır.\nmedium/Eldiven: Eller için hafif koruma giyilir.\nhard/Elektronik yelek: Gövdeye gelen darbeyi algılayabilir.\nhard/Baş teması: Kurallı baş vuruşu ayrı puan getirebilir.\nhard/Ayak sensörü: Vuruşu algılayan elektronik parça kullanılabilir.\nhard/Kırmızı köşe: Rakiplerden biri renkle tanımlanır.\nhard/Ceza puanı: İhlal rakibin skoruna yansır.\nhard/Esneklik: Yüksek bacak hareketi geniş açı ister.\nhard/Kısa mesafe: Yakınlıkta vuruş alanı daralır.\nhard/Olimpiyat: Spor olimpiyat programındadır.\nhard/Saygı selamı: Rakipler karşılaşma öncesi selamlaşır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "eaed424bba400a9e665cdf9ce29c3cd1326344d22672473d1fac06f309db519e",
+    "batch_id": "c-f7922ec83b99-medium-b0001",
+    "runtime": {
+      "word": "Kano",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tekne",
+          "Su",
+          "Nehir",
+          "Göl",
+          "Kürek",
+          "Yarış",
+          "Oturmak",
+          "Akıntı",
+          "İki kişi"
+        ],
+        "medium": [
+          "Dar gövde",
+          "Can yeleği",
+          "Denge",
+          "Kıyı",
+          "Parkur",
+          "Kol gücü",
+          "Dalga",
+          "Kask",
+          "Kapı"
+        ],
+        "hard": [
+          "Sığ geçit",
+          "Salınım",
+          "Çekiş ritmi",
+          "Su sıçraması",
+          "Borda",
+          "Kıvrım",
+          "Devrilme",
+          "Sivri burun",
+          "Kurtarma ipi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:24:58.467437+00:00",
+      "rationale": "Dar su aracı ve spor dalı bilinir; tekne biçimi, çekiş ve akarsu parkuru orta düzey çağrışım ister. Hintability HIGH: su, tekne, kürek, akıntı ve güvenlik. İpucu ilişkileri:\neasy/Tekne: Dar gövdeli su aracı kullanılır.\neasy/Su: Etkinlik su üzerinde yapılır.\neasy/Nehir: Akarsuda kullanılabilir.\neasy/Göl: Durgun suda sürülebilir.\neasy/Kürek: Araç elle tutulan palayla ilerler.\neasy/Yarış: Bu araçla hız yarışması yapılır.\neasy/Oturmak: Sporcu tekne içinde oturabilir.\neasy/Akıntı: Akarsu akıntısı rotayı etkiler.\neasy/İki kişi: Bazı teknelerde iki sporcu bulunur.\nmedium/Dar gövde: İnce biçim suda ilerlemeyi kolaylaştırır.\nmedium/Can yeleği: Güvenlik için giyilir.\nmedium/Denge: Teknede devrilmemek gerekir.\nmedium/Kıyı: Suya kıyıdan inilerek başlanır.\nmedium/Parkur: Yarış rotası işaretlenir.\nmedium/Kol gücü: Çekişi kollar sağlar.\nmedium/Dalga: Çalkantı dar tekneyi sarsar.\nmedium/Kask: Akarsu parkurunda başı korur.\nmedium/Kapı: Slalomda geçilen asılı hedeflerdir.\nhard/Sığ geçit: Taşlı akarsu bölgesinden dikkatle geçilir.\nhard/Salınım: Teknenin yana yatması dengeyi etkiler.\nhard/Çekiş ritmi: Uyumlu çekişler hızı artırır.\nhard/Su sıçraması: Hızlı akıntıda damlalar tekneye girer.\nhard/Borda: Teknenin yan gövde bölümüdür.\nhard/Kıvrım: Nehir virajı uygun çizgiyle dönülür.\nhard/Devrilme: Dengesiz akıntıda teknenin ters dönme riskidir.\nhard/Sivri burun: Ön biçim suyu yarar.\nhard/Kurtarma ipi: Devrilen sporcuya güvenlik ipi uzatılabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b33d708cba12f0349940498ccd92ad3267e6a0cb0ed408b6b3ee867d9677e92b",
+    "batch_id": "c-f7922ec83b99-medium-b0001",
+    "runtime": {
+      "word": "Eleme turu",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Yarışma",
+          "Maç",
+          "Spor",
+          "Takım",
+          "Rakip",
+          "Kazanmak",
+          "Kaybetmek",
+          "Final",
+          "Üst tur"
+        ],
+        "medium": [
+          "Eşleşme",
+          "Grup",
+          "Puan",
+          "Seri başı",
+          "Kura",
+          "Sıralama",
+          "Tek maç",
+          "Rövanş",
+          "Çeyrek final"
+        ],
+        "hard": [
+          "Baraj",
+          "Kontenjan",
+          "Torbalar",
+          "Averaj",
+          "Deplasman",
+          "İki ayak",
+          "Üst tablo",
+          "Eşit puan",
+          "Playoff"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:24:58.467437+00:00",
+      "rationale": "Turnuva aşaması tanınır; eşleşme, kura ve kontenjan üzerinden üst aşamaya geçiş orta düzey açıklama ister. Hintability HIGH: rakip, skor, tablo ve turnuva yapısı. İpucu ilişkileri:\neasy/Yarışma: Katılımcılar üst aşama için yarışır.\neasy/Maç: Eşleşme maçla sonuçlanabilir.\neasy/Spor: Spor turnuvalarında görülür.\neasy/Takım: Takımlar ilerleme hakkı arar.\neasy/Rakip: Katılımcı karşısındakiyle eşleşir.\neasy/Kazanmak: Başarılı olan ilerler.\neasy/Kaybetmek: Başarısız olan çıkabilir.\neasy/Final: Bu aşama finale giden yoldadır.\neasy/Üst tur: Kazananın geçmek istediği sonraki aşamadır.\nmedium/Eşleşme: Katılımcılar karşılıklı mücadeleye ayrılır.\nmedium/Grup: Bazı turnuvalarda gruptan çıkış gerekir.\nmedium/Puan: Sıralama puana bağlı olabilir.\nmedium/Seri başı: Güçlü katılımcılar kura öncesi ayrılır.\nmedium/Kura: Rakip dağılımını belirleyebilir.\nmedium/Sıralama: İlerleyecekler derecelendirilir.\nmedium/Tek maç: Bazı eşleşmeler bir karşılaşmada biter.\nmedium/Rövanş: Bazıları ikinci maçla tamamlanır.\nmedium/Çeyrek final: Öncesinde katılımcı sayısı azaltılır.\nhard/Baraj: Belirli başarı eşiği aşılır.\nhard/Kontenjan: Üst aşamaya sınırlı kişi alınır.\nhard/Torbalar: Kura için güç grupları oluşturulur.\nhard/Averaj: Eşit puanda ek ölçüt olabilir.\nhard/Deplasman: İki maçlı eşleşmede dış saha vardır.\nhard/İki ayak: Eşleşme iki maçta karara bağlanır.\nhard/Üst tablo: Başarılı kişi turnuva şemasında ilerler.\nhard/Eşit puan: Eşitlik durumunda eleme hesabı ek kurala dayanabilir.\nhard/Playoff: Bazı liglerde ayrı yükselme serisidir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "93181f44108d7752a570d0ae825d217b716c5c33a4c30b4186d59a88a779167f",
+    "batch_id": "c-f7922ec83b99-medium-b0001",
+    "runtime": {
+      "word": "Servis atışı",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Top",
+          "Başlangıç",
+          "Rakip",
+          "Saha",
+          "File",
+          "Raket",
+          "Vuruş",
+          "Oyuncu",
+          "Puan"
+        ],
+        "medium": [
+          "Çizgi",
+          "Sıra",
+          "İkinci deneme",
+          "Hız",
+          "Hata",
+          "Karşılama",
+          "Köşe",
+          "Top atışı",
+          "Açı"
+        ],
+        "hard": [
+          "Top sektirme",
+          "Çift hata",
+          "Ace",
+          "Ayak hatası",
+          "Dışarı",
+          "Spin",
+          "Bilek",
+          "Ritim",
+          "Çapraz kutu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:24:58.467437+00:00",
+      "rationale": "Fileli sporlarda oyunu başlatan hareket tanınır; sıra, bölge ve hata kuralları orta düzey dikkat ister. Hintability HIGH: top, file, raket, çizgi, karşılık ve skor. İpucu ilişkileri:\neasy/Top: Top oyuna sokulur.\neasy/Başlangıç: Rallinin ilk hareketidir.\neasy/Rakip: Top karşı tarafa yönelir.\neasy/Saha: Belirli oyun alanında yapılır.\neasy/File: Top karşı bölgeye üzerinden geçer.\neasy/Raket: Teniste topa bununla vurulur.\neasy/Vuruş: Topa kontrollü darbe uygulanır.\neasy/Oyuncu: Sırası gelen kişi yapar.\neasy/Puan: Başarılı başlangıç puana dönebilir.\nmedium/Çizgi: Oyuncu sınırın gerisinde durur.\nmedium/Sıra: Başlatma hakkı oyuncular arasında değişir.\nmedium/İkinci deneme: Teniste ilk hata sonrası yeni hak vardır.\nmedium/Hız: Hızlı topu karşılamak zordur.\nmedium/Hata: Kurala aykırı başlangıç cezalandırılır.\nmedium/Karşılama: Rakip ilk tepkiyi verir.\nmedium/Köşe: Top alanın köşesine gönderilebilir.\nmedium/Top atışı: Vuruştan hemen önce top yukarı bırakılır.\nmedium/Açı: Topun yönü seçilebilir.\nhard/Top sektirme: Tenisçi önce topu yere vurabilir.\nhard/Çift hata: İki başarısız deneme puan kaybettirir.\nhard/Ace: Karşılanamayan başlangıç doğrudan puan verir.\nhard/Ayak hatası: Çizgiye erken basmak ihlaldir.\nhard/Dışarı: Top hedef alan dışına düşebilir.\nhard/Spin: Topa dönüş verilir.\nhard/Bilek: Raket açısı bilekle ayarlanır.\nhard/Ritim: Oyuncu önce düzenli hareket kurar.\nhard/Çapraz kutu: Teniste top karşıdaki çapraz alana gönderilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d67a3cdd5d4fb42c93c5e513c00513f1df1a27dd3f835e2a5f042c4305340419",
+    "batch_id": "c-f7922ec83b99-medium-b0001",
+    "runtime": {
+      "word": "Kronometre",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Zaman",
+          "Saniye",
+          "Saat",
+          "Başlatmak",
+          "Durdurmak",
+          "Süre",
+          "Ekran",
+          "Yarış",
+          "Koşucu"
+        ],
+        "medium": [
+          "Tur zamanı",
+          "Düğme",
+          "Hakem",
+          "Koşu",
+          "Hassasiyet",
+          "Rekor",
+          "Dijital",
+          "Bitiş çizgisi",
+          "Antrenör"
+        ],
+        "hard": [
+          "Salise",
+          "Ara zaman",
+          "Fotofiniş",
+          "El ölçümü",
+          "Veri kaydı",
+          "Başlama sinyali",
+          "Pil ömrü",
+          "Kalibrasyon",
+          "Tur belleği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:24:58.467437+00:00",
+      "rationale": "Spor yarışlarında süre ölçen araç tanınır; ara zaman ve hassas ölçüm ayrıntıları orta düzey düşünme ister. Hintability HIGH: düğme, ekran, saniye, tur, hakem ve rekor. İpucu ilişkileri:\neasy/Zaman: Geçen zamanı ölçer.\neasy/Saniye: Sonuç saniyeyle okunur.\neasy/Saat: Zaman gösteren araç sınıfındadır.\neasy/Başlatmak: Ölçüm düğmeyle başlatılır.\neasy/Durdurmak: Bitişte ölçüm kesilir.\neasy/Süre: Başlangıçla bitiş aralığını verir.\neasy/Ekran: Dijital sayı burada görünür.\neasy/Yarış: Spor sonucunu belirlemeye yardım eder.\neasy/Koşucu: Koşucunun derecesi izlenir.\nmedium/Tur zamanı: Bir pist turunun süresi kaydedilir.\nmedium/Düğme: Ölçümü yöneten fiziksel kontrol vardır.\nmedium/Hakem: Görevli başlangıç ve bitişi işaretler.\nmedium/Koşu: Koşu derecesi ölçülür.\nmedium/Hassasiyet: Küçük zaman farkı okunabilir.\nmedium/Rekor: Sonuç önceki en iyiyle karşılaştırılır.\nmedium/Dijital: Elektronik gösterge olabilir.\nmedium/Bitiş çizgisi: Geçilince ölçüm durur.\nmedium/Antrenör: Çalışma aralığını ölçer.\nhard/Salise: Çok küçük zaman farkı ayırt edilir.\nhard/Ara zaman: Yarış içindeki değer ayrıca kaydedilir.\nhard/Fotofiniş: Yakın bitişte görüntüyle karşılaştırılır.\nhard/El ölçümü: Görevli düğmeyle manuel ölçer.\nhard/Veri kaydı: Elektronik model dereceleri saklar.\nhard/Başlama sinyali: İlk işaret ölçümü başlatır.\nhard/Pil ömrü: Elektronik süre ölçer pil gücüyle çalışır.\nhard/Kalibrasyon: Doğruluk kontrol edilir.\nhard/Tur belleği: Birden çok tur ayrı saklanır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6757a7a97c5c685497fb9f3318dd22bafee403e25148043646c1cf6c41b95f11",
+    "batch_id": "c-f7922ec83b99-medium-b0001",
+    "runtime": {
+      "word": "Judo",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Dövüş",
+          "Kuşak",
+          "Minder",
+          "Rakip",
+          "Tutuş",
+          "Düşmek",
+          "Sporcu",
+          "Maç",
+          "Beyaz giysi"
+        ],
+        "medium": [
+          "Denge",
+          "Fırlatma",
+          "Yer mücadelesi",
+          "Hakem",
+          "Omuz",
+          "Kavrama",
+          "Selam",
+          "Süre",
+          "Köşe"
+        ],
+        "hard": [
+          "İppon",
+          "Waza-ari",
+          "Sırt üstü",
+          "Yaka",
+          "Kol kilidi",
+          "Boğma",
+          "Ceza",
+          "Ağırlık sınıfı",
+          "Olimpiyat"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:24:58.467437+00:00",
+      "rationale": "Kuşaklı mücadele sporu bilinir; tutuş, denge bozma ve puanlı fırlatma orta düzey açıklama ister. Hintability HIGH: minder, giysi, teknik, hakem ve saygı. İpucu ilişkileri:\neasy/Dövüş: İki sporcu kurallı mücadele eder.\neasy/Kuşak: Giysinin üstünden bağlanır ve dereceyi gösterir.\neasy/Minder: Karşılaşma yumuşak zeminde olur.\neasy/Rakip: Karşıdaki sporcuyla mücadele edilir.\neasy/Tutuş: Giysiden kavrayarak teknik hazırlanır.\neasy/Düşmek: Sporcu yere düşürülebilir.\neasy/Sporcu: İki yarışmacı bulunur.\neasy/Maç: Süreli karşılaşma yapılır.\neasy/Beyaz giysi: Geleneksel kıyafet rengidir.\nmedium/Denge: Rakibin dengesi bozulur.\nmedium/Fırlatma: Rakip kontrollü teknikle yere gönderilir.\nmedium/Yer mücadelesi: Yere indikten sonra da devam eder.\nmedium/Hakem: Puan ve ihlali denetler.\nmedium/Omuz: Bazı tekniklerde rakip omuz üzerinden çevrilir.\nmedium/Kavrama: Giysiyi doğru yerden tutmak önemlidir.\nmedium/Selam: Başlangıçta rakibe saygı gösterilir.\nmedium/Süre: Müsabaka zamanla sınırlıdır.\nmedium/Köşe: Rakipler farklı taraflardan alana çıkar.\nhard/İppon: Tam puan karşılaşmayı bitirebilir.\nhard/Waza-ari: İppon düzeyine ulaşmayan yüksek değerli judo skorudur.\nhard/Sırt üstü: Rakibin sırt üstüne düşüşü puanlamayı etkiler.\nhard/Yaka: Giysinin bu bölümü tutulabilir.\nhard/Kol kilidi: Yerde uygulanan teslim tekniğidir.\nhard/Boğma: Kurallı teslim tekniklerinden biridir.\nhard/Ceza: Pasiflik veya ihlal için verilir.\nhard/Ağırlık sınıfı: Rakipler beden ağırlığına göre ayrılır.\nhard/Olimpiyat: Bu spor olimpiyat programındadır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "57a8a8bd420848c74ab20bd514905ebed69169cfb3ea69c240d3a2a1f21159e1",
+    "batch_id": "c-f7922ec83b99-medium-b0001",
+    "runtime": {
+      "word": "Yelken",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tekne",
+          "Rüzgâr",
+          "Deniz",
+          "Direk",
+          "Halat",
+          "Su",
+          "Kıyı",
+          "Yarış",
+          "Beyaz kumaş"
+        ],
+        "medium": [
+          "Dümen",
+          "Pupa",
+          "Tramola",
+          "Liman",
+          "Dalga",
+          "Mürettebat",
+          "Omurga",
+          "Açı",
+          "Parkur"
+        ],
+        "hard": [
+          "Iskota",
+          "Orsa",
+          "Şamandıra",
+          "Yatış",
+          "Ağırlık aktarımı",
+          "Kontra",
+          "Kıç",
+          "Rüzgâr gölgesi",
+          "Fora"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:24:58.467437+00:00",
+      "rationale": "Rüzgârla ilerleyen su sporu ve donanımı bilinir; rüzgâr açısı ve tekne kontrolü orta düzey düşünme ister. Hintability HIGH: rüzgâr, direk, halat, yarış ve kıyı. İpucu ilişkileri:\neasy/Tekne: Suda kullanılan araçtır.\neasy/Rüzgâr: İlerleme gücünü sağlar.\neasy/Deniz: Yaygın uygulama alanıdır.\neasy/Direk: Kumaşı taşır.\neasy/Halat: Donanımın ayarı için çekilir.\neasy/Su: Araç su üstünde ilerler.\neasy/Kıyı: Tekne kıyıdan açılır.\neasy/Yarış: Tekneler parkurda yarışabilir.\neasy/Beyaz kumaş: Rüzgârı tutan yüzey sıkça bu renktedir.\nmedium/Dümen: Yön kontrolüne yarar.\nmedium/Pupa: Rüzgârı arkadan alma yönüdür.\nmedium/Tramola: Rüzgâra karşı yön değişimidir.\nmedium/Liman: Tekne burada barınır.\nmedium/Dalga: Gövdenin hareketini etkiler.\nmedium/Mürettebat: Tekneyi birlikte yönetir.\nmedium/Omurga: Gövdenin altındaki denge yapısıyla ilişkilidir.\nmedium/Açı: Rüzgâra göre yön seçilir.\nmedium/Parkur: Yarış rotası şamandıralarla çizilir.\nhard/Iskota: Kumaşın açısını ayarlayan halattır.\nhard/Orsa: Rüzgâra yakın seyir yönüdür.\nhard/Şamandıra: Yarışta dönülecek noktayı işaretler.\nhard/Yatış: Rüzgâr basıncı tekneyi yana yatırır.\nhard/Ağırlık aktarımı: Sporcular devrilmeyi önlemek için konum değiştirir.\nhard/Kontra: Rüzgârın teknenin hangi yanında olduğunu belirtir.\nhard/Kıç: Teknenin arka bölümü ve manevra çevresidir.\nhard/Rüzgâr gölgesi: Başka tekne arkada kalan havayı kesebilir.\nhard/Fora: Bağlı kumaş açılıp rüzgâra sunulur."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8c4c93604eb6e2e2ce9b1928437b2e7b3922df3108aa6942e3e556d83963f759",
+    "batch_id": "c-f7922ec83b99-medium-b0001",
+    "runtime": {
+      "word": "Beyzbol",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sopa",
+          "Top",
+          "Eldiven",
+          "Koşmak",
+          "Takım",
+          "Saha",
+          "Vuruş",
+          "Hakem",
+          "Şapka"
+        ],
+        "medium": [
+          "Atıcı",
+          "Yakalayıcı",
+          "Kale",
+          "Tur",
+          "Vuruş sırası",
+          "Saha dışı",
+          "Iska",
+          "Tribün",
+          "Dokuz devre"
+        ],
+        "hard": [
+          "Home run",
+          "Strike",
+          "Ball",
+          "Çalıntı kale",
+          "Elmas",
+          "Faul çizgisi",
+          "Üç out",
+          "Antrenör işareti",
+          "Top dikişi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:24:58.467437+00:00",
+      "rationale": "Sopa ve eldivenli takım sporu filmlerden bilinir; vuruş sonrası istasyon koşusu ve atış kuralları orta düzey düşünme ister. Hintability HIGH: sopa, top, eldiven, koşu, saha ve seyir kültürü. İpucu ilişkileri:\neasy/Sopa: Topa vurmak için kullanılır.\neasy/Top: Oyunun temel aracıdır.\neasy/Eldiven: Saha oyuncusu topu yakalar.\neasy/Koşmak: Vuruş sonrası oyuncu ilerler.\neasy/Takım: İki takım karşılaşır.\neasy/Saha: Açık oyun alanı kullanılır.\neasy/Vuruş: Topa sopayla darbe yapılır.\neasy/Hakem: Kararları denetler.\neasy/Şapka: Oyuncuların yaygın kıyafetidir.\nmedium/Atıcı: Topu vurucuya gönderen oyuncudur.\nmedium/Yakalayıcı: Atılan topu eldivenle karşılar.\nmedium/Kale: Dört istasyon çevresinde koşulur.\nmedium/Tur: İstasyonlar tamamlanınca sayı olur.\nmedium/Vuruş sırası: Takım oyuncuları belirli sırayla vurur.\nmedium/Saha dışı: Top sınırların dışına çıkabilir.\nmedium/Iska: Topa vurulamayan denemedir.\nmedium/Tribün: Seyirciler açık alanda izler.\nmedium/Dokuz devre: Klasik maç dokuz bölümden oluşur.\nhard/Home run: Top uzağa gidince oyuncu tüm istasyonları koşabilir.\nhard/Strike: Kurallı bölgedeki kaçırılan atış sayılır.\nhard/Ball: Hedef bölge dışındaki atış türüdür.\nhard/Çalıntı kale: Koşucu vuruş beklemeden istasyon değiştirir.\nhard/Elmas: Dört istasyonun saha üzerindeki şeklidir.\nhard/Faul çizgisi: Geçerli vuruş alanını sınırlar.\nhard/Üç out: Bir takımın üç oyuncusu elenince devre yarısı biter.\nhard/Antrenör işareti: Koşucuya taktik verilebilir.\nhard/Top dikişi: Atıcı dikişleri tutarak topa dönüş verebilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2f81b28894533b9569c36c483da5acab4d3bc73f1caa68f45af952c75a2eb156",
+    "batch_id": "c-f7922ec83b99-medium-b0001",
+    "runtime": {
+      "word": "Atıcılık",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Hedef",
+          "Nişan",
+          "Tetik",
+          "Poligon",
+          "Gözlük",
+          "Kulaklık",
+          "Duruş",
+          "Puan",
+          "Silah"
+        ],
+        "medium": [
+          "Havalı tüfek",
+          "Tabanca",
+          "Nefes",
+          "Merkez halka",
+          "Geri tepme",
+          "Güvenlik",
+          "Sabit kol",
+          "Mesafe",
+          "Hakem"
+        ],
+        "hard": [
+          "Arpacık",
+          "Gez",
+          "Tetik düşürme",
+          "Namlu",
+          "Saçma",
+          "Elektronik hedef",
+          "Seri",
+          "Grupman",
+          "Boş kovan"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0001 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-02T14:24:58.467437+00:00",
+      "rationale": "Hedefe isabet amaçlı yarışma bilinir; duruş, nefes, emniyet ve puanlama orta düzey açıklama ister. Hintability HIGH: hedef, nişan, araç, poligon ve disiplin. İpucu ilişkileri:\neasy/Hedef: Sporcu belirlenmiş noktayı vurur.\neasy/Nişan: Göz ve araç hedefe hizalanır.\neasy/Tetik: Kontrollü basılır.\neasy/Poligon: Güvenli çalışma alanıdır.\neasy/Gözlük: Göz koruması takılır.\neasy/Kulaklık: Gürültüye karşı kulak korunur.\neasy/Duruş: Bedenin sabitliği önemlidir.\neasy/Puan: İsabetin yeri skoru belirler.\neasy/Silah: Bazı disiplinlerde kontrollü araçtır.\nmedium/Havalı tüfek: Bir yarışma disiplininde kullanılır.\nmedium/Tabanca: Başka bir yarışma aracıdır.\nmedium/Nefes: Tetik anında solunum denetlenir.\nmedium/Merkez halka: Hedefin ortası yüksek puan getirir.\nmedium/Geri tepme: Aracın tepki hareketi kontrol edilir.\nmedium/Güvenlik: Namlu yönü ve boş kontrolü esastır.\nmedium/Sabit kol: Eli titretmeden tutmak gerekir.\nmedium/Mesafe: Hedef önceden belirlenmiş uzaklıktadır.\nmedium/Hakem: Kurallı işlemi ve puanı gözetir.\nhard/Arpacık: Ön nişan parçasıdır.\nhard/Gez: Arka nişan parçasıdır.\nhard/Tetik düşürme: Ani sarsıntıyı önleyecek kontrollü harekettir.\nhard/Namlu: Aracın hedefe çevrilen bölümüdür.\nhard/Saçma: Havalı araçta kullanılan küçük mühimmattır.\nhard/Elektronik hedef: İsabetin yerini sensörle ölçer.\nhard/Seri: Belirli sayıda deneme peş peşe yapılır.\nhard/Grupman: Yakın isabetlerin bir arada toplanmasıdır.\nhard/Boş kovan: Ateşli disiplinlerde işlem sonrası çıkan parçadır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

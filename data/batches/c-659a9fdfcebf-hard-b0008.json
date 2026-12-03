@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "5bc8d23b9c8c1089a22d7482f5ce311688a3e3aa250e14e01792210e972400a2",
+    "batch_id": "c-659a9fdfcebf-hard-b0008",
+    "runtime": {
+      "word": "Besin zinciri",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Bitki",
+          "Otçul",
+          "Etçil",
+          "Yırtıcı",
+          "Böcek",
+          "Kuş",
+          "Balık",
+          "Güneş",
+          "Ekosistem"
+        ],
+        "medium": [
+          "Üretici",
+          "Tüketici",
+          "Ayrıştırıcı",
+          "Fare",
+          "Tilki",
+          "Mantar",
+          "Kurbağa",
+          "Çimen",
+          "Kartal"
+        ],
+        "hard": [
+          "Trofik basamak",
+          "Azalan enerji",
+          "Leşçil",
+          "Alg",
+          "Zooplankton",
+          "Çekirge artışı",
+          "Otlama baskısı",
+          "Avcı azalması",
+          "Çürüyen yaprak"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:32:34.007558+00:00",
+      "rationale": "Kelime zorluğu: Ekosistemde canlıların birbirini tüketmesi bilinir; rolleri ve enerji aktarımı hakkında konuşmak daha yaratıcı çaba ister. Hintability: HIGH: bitki, hayvan, enerji, ayrıştırıcı ve denge. İpucu ilişkileri:\neasy/Bitki: Besin zinciri ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Bitki bu bağlamda ayrı çağrışım verir.\neasy/Otçul: Besin zinciri ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Otçul bu bağlamda ayrı çağrışım verir.\neasy/Etçil: Besin zinciri ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Etçil bu bağlamda ayrı çağrışım verir.\neasy/Yırtıcı: Besin zinciri ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Yırtıcı bu bağlamda ayrı çağrışım verir.\neasy/Böcek: Besin zinciri ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Böcek bu bağlamda ayrı çağrışım verir.\neasy/Kuş: Besin zinciri ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Kuş bu bağlamda ayrı çağrışım verir.\neasy/Balık: Besin zinciri ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Balık bu bağlamda ayrı çağrışım verir.\neasy/Güneş: Besin zinciri ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Güneş bu bağlamda ayrı çağrışım verir.\neasy/Ekosistem: Besin zinciri ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Ekosistem bu bağlamda ayrı çağrışım verir.\nmedium/Üretici: Besin zinciri ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Üretici bu bağlamda ayrı çağrışım verir.\nmedium/Tüketici: Besin zinciri ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Tüketici bu bağlamda ayrı çağrışım verir.\nmedium/Ayrıştırıcı: Besin zinciri ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Ayrıştırıcı bu bağlamda ayrı çağrışım verir.\nmedium/Fare: Besin zinciri ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Fare bu bağlamda ayrı çağrışım verir.\nmedium/Tilki: Besin zinciri ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Tilki bu bağlamda ayrı çağrışım verir.\nmedium/Mantar: Besin zinciri ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Mantar bu bağlamda ayrı çağrışım verir.\nmedium/Kurbağa: Besin zinciri ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Kurbağa bu bağlamda ayrı çağrışım verir.\nmedium/Çimen: Besin zinciri ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Çimen bu bağlamda ayrı çağrışım verir.\nmedium/Kartal: Besin zinciri ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Kartal bu bağlamda ayrı çağrışım verir.\nhard/Trofik basamak: Besin zinciri ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Trofik basamak bu bağlamda ayrı çağrışım verir.\nhard/Azalan enerji: Besin zinciri ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Azalan enerji bu bağlamda ayrı çağrışım verir.\nhard/Leşçil: Besin zinciri ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Leşçil bu bağlamda ayrı çağrışım verir.\nhard/Alg: Besin zinciri ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Alg bu bağlamda ayrı çağrışım verir.\nhard/Zooplankton: Besin zinciri ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Zooplankton bu bağlamda ayrı çağrışım verir.\nhard/Çekirge artışı: Bir otçulun çoğalması, bitki ve avcı halkalarını etkileyen somut zincir örneğidir.\nhard/Otlama baskısı: Besin zinciri ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Otlama baskısı bu bağlamda ayrı çağrışım verir.\nhard/Avcı azalması: Besin zinciri ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Avcı azalması bu bağlamda ayrı çağrışım verir.\nhard/Çürüyen yaprak: Besin zinciri ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Çürüyen yaprak bu bağlamda ayrı çağrışım verir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2320e891c16531992b3736b45a03287fa7d0d5f691bbbe043db6cb909186068c",
+    "batch_id": "c-659a9fdfcebf-hard-b0008",
+    "runtime": {
+      "word": "Endemik tür",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ada",
+          "Yerel",
+          "Nadir",
+          "Bitki",
+          "Hayvan",
+          "Dağ",
+          "Koruma",
+          "Anadolu",
+          "Yok olma"
+        ],
+        "medium": [
+          "İzole vadi",
+          "Sınırlı alan",
+          "Milli park",
+          "Tohum",
+          "Kıyı",
+          "Genetik farklılık",
+          "Yayılış haritası",
+          "Yüksek yayla",
+          "Korunan çiçek"
+        ],
+        "hard": [
+          "Ada kertenkelesi",
+          "Tohum bankası",
+          "Kaçak toplama",
+          "Orman yangını",
+          "İklim hassasiyeti",
+          "Yerinde koruma",
+          "Yöre adı",
+          "Popülasyon sayımı",
+          "Kayıtlı örnek"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:32:34.007558+00:00",
+      "rationale": "Kelime zorluğu: Yalnız sınırlı coğrafyada yaşayan canlı kavramı genel kültürde bilinir; koruma ve yayılımı anlatmak hard çaba ister. Hintability: MEDIUM: yerellik, izolasyon, koruma ve tehdit; birbirinden farklı 27 bağ sınırda. İpucu ilişkileri:\neasy/Ada: Endemik tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Ada bu bağlamda ayrı çağrışım verir.\neasy/Yerel: Endemik tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Yerel bu bağlamda ayrı çağrışım verir.\neasy/Nadir: Endemik tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Nadir bu bağlamda ayrı çağrışım verir.\neasy/Bitki: Endemik tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Bitki bu bağlamda ayrı çağrışım verir.\neasy/Hayvan: Endemik tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Hayvan bu bağlamda ayrı çağrışım verir.\neasy/Dağ: Endemik tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Dağ bu bağlamda ayrı çağrışım verir.\neasy/Koruma: Endemik tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Koruma bu bağlamda ayrı çağrışım verir.\neasy/Anadolu: Endemik tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Anadolu bu bağlamda ayrı çağrışım verir.\neasy/Yok olma: Endemik tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Yok olma bu bağlamda ayrı çağrışım verir.\nmedium/İzole vadi: Endemik tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; İzole vadi bu bağlamda ayrı çağrışım verir.\nmedium/Sınırlı alan: Endemik tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Sınırlı alan bu bağlamda ayrı çağrışım verir.\nmedium/Milli park: Endemik tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Milli park bu bağlamda ayrı çağrışım verir.\nmedium/Tohum: Endemik tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Tohum bu bağlamda ayrı çağrışım verir.\nmedium/Kıyı: Endemik tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Kıyı bu bağlamda ayrı çağrışım verir.\nmedium/Genetik farklılık: Endemik tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Genetik farklılık bu bağlamda ayrı çağrışım verir.\nmedium/Yayılış haritası: Endemik tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Yayılış haritası bu bağlamda ayrı çağrışım verir.\nmedium/Yüksek yayla: Endemik tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Yüksek yayla bu bağlamda ayrı çağrışım verir.\nmedium/Korunan çiçek: Endemik tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Korunan çiçek bu bağlamda ayrı çağrışım verir.\nhard/Ada kertenkelesi: Endemik tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Ada kertenkelesi bu bağlamda ayrı çağrışım verir.\nhard/Tohum bankası: Endemik tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Tohum bankası bu bağlamda ayrı çağrışım verir.\nhard/Kaçak toplama: Endemik tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Kaçak toplama bu bağlamda ayrı çağrışım verir.\nhard/Orman yangını: Endemik tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Orman yangını bu bağlamda ayrı çağrışım verir.\nhard/İklim hassasiyeti: Endemik tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; İklim hassasiyeti bu bağlamda ayrı çağrışım verir.\nhard/Yerinde koruma: Endemik tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Yerinde koruma bu bağlamda ayrı çağrışım verir.\nhard/Yöre adı: Yalnız belirli yörede bulunan canlılar o yerin adıyla anılabilir; uydurma tür örneği değildir.\nhard/Popülasyon sayımı: Endemik tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Popülasyon sayımı bu bağlamda ayrı çağrışım verir.\nhard/Kayıtlı örnek: Endemik tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Kayıtlı örnek bu bağlamda ayrı çağrışım verir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c06776a382fd892abb4968e323a057191273613f3824616254a5b95dc5ef6f6c",
+    "batch_id": "c-659a9fdfcebf-hard-b0008",
+    "runtime": {
+      "word": "İstilacı tür",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Yabancı",
+          "Yayılma",
+          "Rekabet",
+          "Bitki",
+          "Hayvan",
+          "Zarar",
+          "Yeni bölge",
+          "Hızlı çoğalma",
+          "Ekosistem"
+        ],
+        "medium": [
+          "Balast suyu",
+          "Süs bitkisi",
+          "Yerli canlı",
+          "Bahçe kaçkını",
+          "Ticaret",
+          "Göl",
+          "Kontrol",
+          "Tohum taşınması",
+          "Zirai ilaçlama"
+        ],
+        "hard": [
+          "Karantina",
+          "Adada avcı eksikliği",
+          "Kargo gemisi",
+          "Yuva ele geçirme",
+          "Tekne pervanesi",
+          "Ekonomik kayıp",
+          "Kışa dayanma",
+          "Elle ayıklama",
+          "Yerel nüfusun azalması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:32:34.007558+00:00",
+      "rationale": "Kelime zorluğu: Dışarıdan gelip yerel yaşamı etkileyen canlı fikri tanınır; ekolojik sonuçlarını anlatmak hard düzeyindedir. Hintability: HIGH: taşınma, rekabet, üreme, yerel canlı ve kontrol. İpucu ilişkileri:\neasy/Yabancı: İstilacı tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Yabancı bu bağlamda ayrı çağrışım verir.\neasy/Yayılma: İstilacı tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Yayılma bu bağlamda ayrı çağrışım verir.\neasy/Rekabet: İstilacı tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Rekabet bu bağlamda ayrı çağrışım verir.\neasy/Bitki: İstilacı tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Bitki bu bağlamda ayrı çağrışım verir.\neasy/Hayvan: İstilacı tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Hayvan bu bağlamda ayrı çağrışım verir.\neasy/Zarar: İstilacı tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Zarar bu bağlamda ayrı çağrışım verir.\neasy/Yeni bölge: İstilacı tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Yeni bölge bu bağlamda ayrı çağrışım verir.\neasy/Hızlı çoğalma: İstilacı tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Hızlı çoğalma bu bağlamda ayrı çağrışım verir.\neasy/Ekosistem: İstilacı tür ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Ekosistem bu bağlamda ayrı çağrışım verir.\nmedium/Balast suyu: İstilacı tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Balast suyu bu bağlamda ayrı çağrışım verir.\nmedium/Süs bitkisi: İstilacı tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Süs bitkisi bu bağlamda ayrı çağrışım verir.\nmedium/Yerli canlı: İstilacı tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Yerli canlı bu bağlamda ayrı çağrışım verir.\nmedium/Bahçe kaçkını: İstilacı tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Bahçe kaçkını bu bağlamda ayrı çağrışım verir.\nmedium/Ticaret: İstilacı tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Ticaret bu bağlamda ayrı çağrışım verir.\nmedium/Göl: İstilacı tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Göl bu bağlamda ayrı çağrışım verir.\nmedium/Kontrol: İstilacı tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Kontrol bu bağlamda ayrı çağrışım verir.\nmedium/Tohum taşınması: İstilacı tür ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Tohum taşınması bu bağlamda ayrı çağrışım verir.\nmedium/Zirai ilaçlama: Yayılmış yabancı bitki veya zararlıya karşı kullanılan kontrol yöntemidir.\nhard/Karantina: İstilacı tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Karantina bu bağlamda ayrı çağrışım verir.\nhard/Adada avcı eksikliği: İstilacı tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Adada avcı eksikliği bu bağlamda ayrı çağrışım verir.\nhard/Kargo gemisi: İstilacı tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Kargo gemisi bu bağlamda ayrı çağrışım verir.\nhard/Yuva ele geçirme: İstilacı tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Yuva ele geçirme bu bağlamda ayrı çağrışım verir.\nhard/Tekne pervanesi: Suda yaşayan yabancı canlılar tekne parçalarına tutunup başka suya taşınabilir.\nhard/Ekonomik kayıp: İstilacı tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Ekonomik kayıp bu bağlamda ayrı çağrışım verir.\nhard/Kışa dayanma: Yeni bölgedeki soğuğa dayanabilmek yabancı canlıların yerleşmesini etkiler.\nhard/Elle ayıklama: İstilacı tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Elle ayıklama bu bağlamda ayrı çağrışım verir.\nhard/Yerel nüfusun azalması: İstilacı tür ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Yerel nüfusun azalması bu bağlamda ayrı çağrışım verir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6126e6fe7e8fedf6d02fb71c0143506f7d9af5d0f4da71acad2c8c17b8c7569c",
+    "batch_id": "c-659a9fdfcebf-hard-b0008",
+    "runtime": {
+      "word": "Karbon yutağı",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Orman",
+          "Toprak",
+          "İklim",
+          "Atmosfer",
+          "Bitki",
+          "Okyanus",
+          "Fotosentez",
+          "Küresel ısınma"
+        ],
+        "medium": [
+          "Bataklık",
+          "Kök",
+          "Organik madde",
+          "Büyüyen gövde",
+          "Deniz çayırı",
+          "Odun",
+          "Koruma",
+          "Yosun",
+          "Emisyon"
+        ],
+        "hard": [
+          "Turba",
+          "Mangrov",
+          "Derin deniz",
+          "Toprak humusu",
+          "Ağaçlandırma",
+          "Arazi açma",
+          "Tundra çözülmesi",
+          "Yaprak döküntüsü",
+          "Uydu ölçümü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "hard b0008 targeted recovery: native Word+Hint agent",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:38:53.820868+00:00",
+      "rationale": "Hard: iklimle bağlantılı tanınır bir kavramdır; depolama ile salımı ayırmak ve farklı doğal ortamları ilişkilendirmek kavramsal çaba ister. Hintability HIGH: ağaç, toprak, sulak alan, okyanus, fotosentez, koruma ve iklim politikası ayrı ilişkiler sunar. Karbon döngüsü bütün dolaşım sürecidir; bu kelime doğal depolama alanı/işlevidir. İpucu ilişkileri:\neasy/Ağaç: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Orman: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Toprak: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/İklim: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Atmosfer: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Bitki: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Okyanus: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Fotosentez: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Küresel ısınma: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Bataklık: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Kök: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Organik madde: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Büyüyen gövde: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Deniz çayırı: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Odun: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Koruma: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Yosun: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Emisyon: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Turba: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Mangrov: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Derin deniz: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Toprak humusu: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Ağaçlandırma: Yeni ağaç dikimi büyüyen bitki örtüsünün atmosferden karbon almasını artırabilir; tekil ağaçtan farklı bir uygulamadır.\nhard/Arazi açma: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Tundra çözülmesi: Karbon yutağı için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Yaprak döküntüsü: Düşen yaprakların organik karbonu toprağa geçip orada tutulabilir; net depolama bağıdır.\nhard/Uydu ölçümü: Uydu görüntüleri orman biyokütlesinin değişimini izleyip karbon tutumunu tahmin etmekte kullanılabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fad3f97a614f4bcadcd7167fa56633a7be16d6fc164886214fb77228999ffa0d",
+    "batch_id": "c-659a9fdfcebf-hard-b0008",
+    "runtime": {
+      "word": "Ekoturizm",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Doğa",
+          "Gezi",
+          "Rehber",
+          "Yürüyüş",
+          "Kuş",
+          "Konaklama",
+          "Yerel halk",
+          "Milli park",
+          "Orman"
+        ],
+        "medium": [
+          "Küçük grup",
+          "Köy pansiyonu",
+          "Yerel ürün",
+          "Atık taşımak",
+          "Sessiz gözlem",
+          "Patika",
+          "Gönüllü temizlik",
+          "Yaban hayatı",
+          "Ziyaretçi kuralları"
+        ],
+        "hard": [
+          "Taşıma kapasitesi",
+          "Ziyaretçi sınırı",
+          "Köye gelir",
+          "Koruma payı",
+          "Yaban hayata mesafe",
+          "Sezon dışı gezi",
+          "Yerel rehber ücreti",
+          "Erozyon önleme",
+          "Karbon izi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:32:34.007558+00:00",
+      "rationale": "Kelime zorluğu: Doğayı gözeten gezi yaklaşımı tanınır; yerel halk ve koruma dengesi hard konuşma alanı açar. Hintability: HIGH: gezi, koruma, rehber, yerel gelir ve ziyaretçi etkisi. İpucu ilişkileri:\neasy/Doğa: Ekoturizm ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Doğa bu bağlamda ayrı çağrışım verir.\neasy/Gezi: Ekoturizm ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Gezi bu bağlamda ayrı çağrışım verir.\neasy/Rehber: Ekoturizm ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Rehber bu bağlamda ayrı çağrışım verir.\neasy/Yürüyüş: Ekoturizm ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Yürüyüş bu bağlamda ayrı çağrışım verir.\neasy/Kuş: Ekoturizm ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Kuş bu bağlamda ayrı çağrışım verir.\neasy/Konaklama: Ekoturizm ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Konaklama bu bağlamda ayrı çağrışım verir.\neasy/Yerel halk: Ekoturizm ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Yerel halk bu bağlamda ayrı çağrışım verir.\neasy/Milli park: Ekoturizm ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Milli park bu bağlamda ayrı çağrışım verir.\neasy/Orman: Ekoturizm ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Orman bu bağlamda ayrı çağrışım verir.\nmedium/Küçük grup: Ekoturizm ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Küçük grup bu bağlamda ayrı çağrışım verir.\nmedium/Köy pansiyonu: Ekoturizm ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Köy pansiyonu bu bağlamda ayrı çağrışım verir.\nmedium/Yerel ürün: Ekoturizm ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Yerel ürün bu bağlamda ayrı çağrışım verir.\nmedium/Atık taşımak: Ekoturizm ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Atık taşımak bu bağlamda ayrı çağrışım verir.\nmedium/Sessiz gözlem: Ekoturizm ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Sessiz gözlem bu bağlamda ayrı çağrışım verir.\nmedium/Patika: Ekoturizm ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Patika bu bağlamda ayrı çağrışım verir.\nmedium/Gönüllü temizlik: Ekoturizm ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Gönüllü temizlik bu bağlamda ayrı çağrışım verir.\nmedium/Yaban hayatı: Ekoturizm ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Yaban hayatı bu bağlamda ayrı çağrışım verir.\nmedium/Ziyaretçi kuralları: Ekoturizm ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Ziyaretçi kuralları bu bağlamda ayrı çağrışım verir.\nhard/Taşıma kapasitesi: Ekoturizm ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Taşıma kapasitesi bu bağlamda ayrı çağrışım verir.\nhard/Ziyaretçi sınırı: Ekoturizm ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Ziyaretçi sınırı bu bağlamda ayrı çağrışım verir.\nhard/Köye gelir: Ekoturizm ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Köye gelir bu bağlamda ayrı çağrışım verir.\nhard/Koruma payı: Ekoturizm ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Koruma payı bu bağlamda ayrı çağrışım verir.\nhard/Yaban hayata mesafe: Ekoturizm ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Yaban hayata mesafe bu bağlamda ayrı çağrışım verir.\nhard/Sezon dışı gezi: Ekoturizm ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Sezon dışı gezi bu bağlamda ayrı çağrışım verir.\nhard/Yerel rehber ücreti: Ekoturizm ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Yerel rehber ücreti bu bağlamda ayrı çağrışım verir.\nhard/Erozyon önleme: Ekoturizm ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Erozyon önleme bu bağlamda ayrı çağrışım verir.\nhard/Karbon izi: Ekoturizm ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Karbon izi bu bağlamda ayrı çağrışım verir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ddcd4673a947696b46709c160a64506a795a9ecae776ff5488fd0abd5409598d",
+    "batch_id": "c-659a9fdfcebf-hard-b0008",
+    "runtime": {
+      "word": "Orman yenilenmesi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Fidan",
+          "Tohum",
+          "Toprak",
+          "Yağmur",
+          "Güneş",
+          "Yaprak",
+          "Kuş",
+          "Yeşil"
+        ],
+        "medium": [
+          "Çimlenme",
+          "Kozalak",
+          "Filiz",
+          "Yangın sonrası",
+          "Böcek",
+          "Açıklık",
+          "Gölge",
+          "Rüzgârla taşınma",
+          "Kök"
+        ],
+        "hard": [
+          "Öncü bitki",
+          "Toprak mantarı",
+          "Kül minerali",
+          "Kabuk böceği",
+          "Kuşla taşınma",
+          "Çürüyen kütük",
+          "Nem tutma",
+          "Kök sürgünü",
+          "Fidan sayımı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "hard b0008 targeted recovery: native Word+Hint agent",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:38:53.821059+00:00",
+      "rationale": "Hard: ağaçların yeniden ortaya çıkması gündelikçe anlaşılır, fakat yangın ve açıklık sonrası ekolojik aşamalar, tohum taşınması ve toprak ilişkisi kavramsal düşünme gerektirir. Hintability HIGH: tohum, canlı taşıyıcı, ışık, nem, bitki sıralanması ve izleme farklı çağrışımlar verir. Orman yangını olayından ve ağaç dikme eyleminden ayrı, doğal toparlanma sürecidir. İpucu ilişkileri:\neasy/Ağaç: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Fidan: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Tohum: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Toprak: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Yağmur: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Güneş: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Yaprak: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Kuş: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\neasy/Yeşil: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Çimlenme: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Kozalak: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Filiz: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Yangın sonrası: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Böcek: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Açıklık: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Gölge: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Rüzgârla taşınma: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nmedium/Kök: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Öncü bitki: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Toprak mantarı: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Kül minerali: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Kabuk böceği: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Kuşla taşınma: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Çürüyen kütük: Çürüyen kütük nemli zemin ve besin sağlayarak ağaç fidesinin gelişmesine yardım edebilir.\nhard/Nem tutma: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır.\nhard/Kök sürgünü: Bazı ağaçların köklerinden çıkan sürgünler alanın tekrar ağaçlanmasına katkı verir.\nhard/Fidan sayımı: Orman yenilenmesi için ayrı, açıklanabilir bir fiziksel ortam, canlı, süreç, etki veya koruma çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "339b739a4229e569798a32663541c5e89527fcbaf1906054b890d4b17f66ecab",
+    "batch_id": "c-659a9fdfcebf-hard-b0008",
+    "runtime": {
+      "word": "Habitat kaybı",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Orman",
+          "Kesim",
+          "Beton",
+          "Hayvan",
+          "Yangın",
+          "Yol",
+          "Tarla",
+          "Yuvasız kalma",
+          "Yok olma"
+        ],
+        "medium": [
+          "Parçalanma",
+          "Göç",
+          "Beslenme alanı",
+          "Kıyı doldurma",
+          "Yeni bina",
+          "Kuş yuvası",
+          "Su kaynağı",
+          "Koruma alanı",
+          "Gürültü artışı"
+        ],
+        "hard": [
+          "Ekolojik koridor",
+          "Geçiş engeli",
+          "Yalıtılmış nüfus",
+          "Yeni yuva arama",
+          "Kuruyan dere",
+          "Erozyon",
+          "Toprak örtüsünün kalkması",
+          "Üreme azalması",
+          "Kenar etkisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:32:34.007558+00:00",
+      "rationale": "Kelime zorluğu: Canlıların yaşadığı yerin ortadan kalkması bilinir; neden ve zincirleme sonuçlar hard konuşma gerektirir. Hintability: HIGH: orman, yol, yangın, bölünme ve canlı göçü. İpucu ilişkileri:\neasy/Orman: Habitat kaybı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Orman bu bağlamda ayrı çağrışım verir.\neasy/Kesim: Habitat kaybı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Kesim bu bağlamda ayrı çağrışım verir.\neasy/Beton: Habitat kaybı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Beton bu bağlamda ayrı çağrışım verir.\neasy/Hayvan: Habitat kaybı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Hayvan bu bağlamda ayrı çağrışım verir.\neasy/Yangın: Habitat kaybı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Yangın bu bağlamda ayrı çağrışım verir.\neasy/Yol: Habitat kaybı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Yol bu bağlamda ayrı çağrışım verir.\neasy/Tarla: Habitat kaybı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Tarla bu bağlamda ayrı çağrışım verir.\neasy/Yuvasız kalma: Habitat kaybı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Yuvasız kalma bu bağlamda ayrı çağrışım verir.\neasy/Yok olma: Habitat kaybı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Yok olma bu bağlamda ayrı çağrışım verir.\nmedium/Parçalanma: Habitat kaybı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Parçalanma bu bağlamda ayrı çağrışım verir.\nmedium/Göç: Habitat kaybı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Göç bu bağlamda ayrı çağrışım verir.\nmedium/Beslenme alanı: Habitat kaybı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Beslenme alanı bu bağlamda ayrı çağrışım verir.\nmedium/Kıyı doldurma: Habitat kaybı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Kıyı doldurma bu bağlamda ayrı çağrışım verir.\nmedium/Yeni bina: Habitat kaybı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Yeni bina bu bağlamda ayrı çağrışım verir.\nmedium/Kuş yuvası: Habitat kaybı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Kuş yuvası bu bağlamda ayrı çağrışım verir.\nmedium/Su kaynağı: Habitat kaybı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Su kaynağı bu bağlamda ayrı çağrışım verir.\nmedium/Koruma alanı: Habitat kaybı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Koruma alanı bu bağlamda ayrı çağrışım verir.\nmedium/Gürültü artışı: Yapılaşmanın yükselttiği gürültü canlıların yaşam alanından çekilmesine yol açabilir.\nhard/Ekolojik koridor: Habitat kaybı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Ekolojik koridor bu bağlamda ayrı çağrışım verir.\nhard/Geçiş engeli: Habitat kaybı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Geçiş engeli bu bağlamda ayrı çağrışım verir.\nhard/Yalıtılmış nüfus: Habitat kaybı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Yalıtılmış nüfus bu bağlamda ayrı çağrışım verir.\nhard/Yeni yuva arama: Habitat kaybı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Yeni yuva arama bu bağlamda ayrı çağrışım verir.\nhard/Kuruyan dere: Habitat kaybı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Kuruyan dere bu bağlamda ayrı çağrışım verir.\nhard/Erozyon: Habitat kaybı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Erozyon bu bağlamda ayrı çağrışım verir.\nhard/Toprak örtüsünün kalkması: Habitat kaybı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Toprak örtüsünün kalkması bu bağlamda ayrı çağrışım verir.\nhard/Üreme azalması: Habitat kaybı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Üreme azalması bu bağlamda ayrı çağrışım verir.\nhard/Kenar etkisi: Habitat kaybı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Kenar etkisi bu bağlamda ayrı çağrışım verir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c9f3a3d77f9503f6c27e179c5ae3842b7e2cc7b788863037b134cfb85bcd8d9c",
+    "batch_id": "c-659a9fdfcebf-hard-b0008",
+    "runtime": {
+      "word": "Av yasağı",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Hayvan",
+          "Koruma",
+          "Orman",
+          "Tabela",
+          "Ceza",
+          "Tüfek",
+          "Mevsim",
+          "Milli park",
+          "Kuş"
+        ],
+        "medium": [
+          "Üreme dönemi",
+          "Denetim",
+          "Ruhsat",
+          "Saha görevlisi",
+          "Belirli bölge",
+          "Yavru",
+          "Sezon kapanışı",
+          "Sayım",
+          "Sınır çizgisi"
+        ],
+        "hard": [
+          "Yaban nüfusu",
+          "Kaçak atış",
+          "İhbar hattı",
+          "Fotokapan",
+          "Göç yolu",
+          "Saha devriyesi",
+          "Ceza tutanağı",
+          "Dürbünlü gözlem",
+          "Nesli tehlikede canlı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:32:34.007558+00:00",
+      "rationale": "Kelime zorluğu: Yaban canlılarının vurulmasını belirli zaman ve alanlarda engelleme fikri tanınır; uygulama gerekçeleri hard düzeyindedir. Hintability: HIGH: koruma, üreme, denetim, silah ve nüfus. İpucu ilişkileri:\neasy/Hayvan: Av yasağı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Hayvan bu bağlamda ayrı çağrışım verir.\neasy/Koruma: Av yasağı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Koruma bu bağlamda ayrı çağrışım verir.\neasy/Orman: Av yasağı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Orman bu bağlamda ayrı çağrışım verir.\neasy/Tabela: Av yasağı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Tabela bu bağlamda ayrı çağrışım verir.\neasy/Ceza: Av yasağı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Ceza bu bağlamda ayrı çağrışım verir.\neasy/Tüfek: Av yasağı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Tüfek bu bağlamda ayrı çağrışım verir.\neasy/Mevsim: Av yasağı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Mevsim bu bağlamda ayrı çağrışım verir.\neasy/Milli park: Av yasağı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Milli park bu bağlamda ayrı çağrışım verir.\neasy/Kuş: Av yasağı ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Kuş bu bağlamda ayrı çağrışım verir.\nmedium/Üreme dönemi: Av yasağı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Üreme dönemi bu bağlamda ayrı çağrışım verir.\nmedium/Denetim: Av yasağı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Denetim bu bağlamda ayrı çağrışım verir.\nmedium/Ruhsat: Av yasağı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Ruhsat bu bağlamda ayrı çağrışım verir.\nmedium/Saha görevlisi: Av yasağı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Saha görevlisi bu bağlamda ayrı çağrışım verir.\nmedium/Belirli bölge: Av yasağı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Belirli bölge bu bağlamda ayrı çağrışım verir.\nmedium/Yavru: Av yasağı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Yavru bu bağlamda ayrı çağrışım verir.\nmedium/Sezon kapanışı: Belirlenen dönem kapanınca yaban hayvanlarının vurulmasına izin verilmez; cevap kökü kullanılmaz.\nmedium/Sayım: Av yasağı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Sayım bu bağlamda ayrı çağrışım verir.\nmedium/Sınır çizgisi: Av yasağı ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Sınır çizgisi bu bağlamda ayrı çağrışım verir.\nhard/Yaban nüfusu: Av yasağı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Yaban nüfusu bu bağlamda ayrı çağrışım verir.\nhard/Kaçak atış: Yasak dönemde veya yerde tüfekle ateş edilmesi düzenleme ihlalidir.\nhard/İhbar hattı: Yasa dışı avın bildirilmesini sağlayan iletişim kanalıdır.\nhard/Fotokapan: Av yasağı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Fotokapan bu bağlamda ayrı çağrışım verir.\nhard/Göç yolu: Av yasağı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Göç yolu bu bağlamda ayrı çağrışım verir.\nhard/Saha devriyesi: Av yasağı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Saha devriyesi bu bağlamda ayrı çağrışım verir.\nhard/Ceza tutanağı: Av yasağı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Ceza tutanağı bu bağlamda ayrı çağrışım verir.\nhard/Dürbünlü gözlem: Av yasağı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Dürbünlü gözlem bu bağlamda ayrı çağrışım verir.\nhard/Nesli tehlikede canlı: Av yasağı ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Nesli tehlikede canlı bu bağlamda ayrı çağrışım verir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8b98b2cb4f2b21d808ee9166bee453908f95091a8eef10d6560e31b0ab0a33f1",
+    "batch_id": "c-659a9fdfcebf-hard-b0008",
+    "runtime": {
+      "word": "Su havzası",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Göl",
+          "Nehir",
+          "Yağmur",
+          "Baraj",
+          "Dere",
+          "Dağ",
+          "Vadi",
+          "Akış",
+          "Toprak"
+        ],
+        "medium": [
+          "Yan kollar",
+          "Drenaj",
+          "Yağış alanı",
+          "Baraj gölü",
+          "Kaynak",
+          "Tarım",
+          "Kuraklık",
+          "Sınır haritası",
+          "Yamaç"
+        ],
+        "hard": [
+          "Akış yönü",
+          "Dağ sırtı",
+          "Orman örtüsü",
+          "Yeraltı akımı",
+          "Kirlilik yükü",
+          "Taşkın hesabı",
+          "Ortak çıkış",
+          "Nehir ağzı",
+          "Bölgesel planlama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:32:34.007558+00:00",
+      "rationale": "Kelime zorluğu: Yağışın ortak bir nehir ya da göle toplandığı bölge fikri bilinir; sınır ve yönetim ilişkileri hard düzeyindedir. Hintability: HIGH: yağış, akarsu, göl, baraj, tarım ve kirlilik. İpucu ilişkileri:\neasy/Göl: Su havzası ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Göl bu bağlamda ayrı çağrışım verir.\neasy/Nehir: Su havzası ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Nehir bu bağlamda ayrı çağrışım verir.\neasy/Yağmur: Su havzası ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Yağmur bu bağlamda ayrı çağrışım verir.\neasy/Baraj: Su havzası ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Baraj bu bağlamda ayrı çağrışım verir.\neasy/Dere: Su havzası ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Dere bu bağlamda ayrı çağrışım verir.\neasy/Dağ: Su havzası ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Dağ bu bağlamda ayrı çağrışım verir.\neasy/Vadi: Su havzası ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Vadi bu bağlamda ayrı çağrışım verir.\neasy/Akış: Su havzası ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Akış bu bağlamda ayrı çağrışım verir.\neasy/Toprak: Su havzası ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Toprak bu bağlamda ayrı çağrışım verir.\nmedium/Yan kollar: Su havzası ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Yan kollar bu bağlamda ayrı çağrışım verir.\nmedium/Drenaj: Su havzası ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Drenaj bu bağlamda ayrı çağrışım verir.\nmedium/Yağış alanı: Su havzası ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Yağış alanı bu bağlamda ayrı çağrışım verir.\nmedium/Baraj gölü: Su havzası ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Baraj gölü bu bağlamda ayrı çağrışım verir.\nmedium/Kaynak: Su havzası ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Kaynak bu bağlamda ayrı çağrışım verir.\nmedium/Tarım: Su havzası ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Tarım bu bağlamda ayrı çağrışım verir.\nmedium/Kuraklık: Su havzası ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Kuraklık bu bağlamda ayrı çağrışım verir.\nmedium/Sınır haritası: Su havzası ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Sınır haritası bu bağlamda ayrı çağrışım verir.\nmedium/Yamaç: Su havzası ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Yamaç bu bağlamda ayrı çağrışım verir.\nhard/Akış yönü: Su havzası ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Akış yönü bu bağlamda ayrı çağrışım verir.\nhard/Dağ sırtı: Yüksek sırt, yağışın hangi yöne akacağını belirleyen doğal ayırım çizgisi olabilir.\nhard/Orman örtüsü: Su havzası ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Orman örtüsü bu bağlamda ayrı çağrışım verir.\nhard/Yeraltı akımı: Su havzası ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Yeraltı akımı bu bağlamda ayrı çağrışım verir.\nhard/Kirlilik yükü: Su havzası ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Kirlilik yükü bu bağlamda ayrı çağrışım verir.\nhard/Taşkın hesabı: Su havzası ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Taşkın hesabı bu bağlamda ayrı çağrışım verir.\nhard/Ortak çıkış: Su havzası ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Ortak çıkış bu bağlamda ayrı çağrışım verir.\nhard/Nehir ağzı: Su havzası ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Nehir ağzı bu bağlamda ayrı çağrışım verir.\nhard/Bölgesel planlama: Su havzası ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Bölgesel planlama bu bağlamda ayrı çağrışım verir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e38721dd6c11c44793ad7c8ab0ed69789cfbbdff07a1b48769e2ba5b23c385c5",
+    "batch_id": "c-659a9fdfcebf-hard-b0008",
+    "runtime": {
+      "word": "Kutup iklimi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Buz",
+          "Kar",
+          "Soğuk",
+          "Penguen",
+          "Beyaz",
+          "Rüzgâr",
+          "Uzun kış",
+          "Don",
+          "Ayı"
+        ],
+        "medium": [
+          "Buzul",
+          "Kısa yaz",
+          "Az bitki",
+          "Donmuş zemin",
+          "Kuzey ışıkları",
+          "Deniz buzu",
+          "Alçak güneş",
+          "Karanlık dönem",
+          "Çadır"
+        ],
+        "hard": [
+          "Beyaz tilki",
+          "Güneşin batmaması",
+          "Tundra",
+          "Ağaç sınırı",
+          "Göçmen kuş",
+          "Balina",
+          "Eriyen deniz buzu",
+          "Uzun alacakaranlık",
+          "Kalın kürk"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0008 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T11:32:34.007558+00:00",
+      "rationale": "Kelime zorluğu: Yeryüzünün soğuk uç bölgelerindeki koşullar tanınır; ışık, canlılar ve mevsim ilişkileri hard çaba ister. Hintability: HIGH: buz, soğuk, ışık, canlı ve uyum. İpucu ilişkileri:\neasy/Buz: Kutup iklimi ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Buz bu bağlamda ayrı çağrışım verir.\neasy/Kar: Kutup iklimi ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Kar bu bağlamda ayrı çağrışım verir.\neasy/Soğuk: Kutup iklimi ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Soğuk bu bağlamda ayrı çağrışım verir.\neasy/Penguen: Kutup iklimi ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Penguen bu bağlamda ayrı çağrışım verir.\neasy/Beyaz: Kutup iklimi ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Beyaz bu bağlamda ayrı çağrışım verir.\neasy/Rüzgâr: Kutup iklimi ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Rüzgâr bu bağlamda ayrı çağrışım verir.\neasy/Uzun kış: Kutup iklimi ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Uzun kış bu bağlamda ayrı çağrışım verir.\neasy/Don: Kutup iklimi ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Don bu bağlamda ayrı çağrışım verir.\neasy/Ayı: Kutup iklimi ile doğrudan kavram ve çevre üzerinden açıklanabilir ilişki; Ayı bu bağlamda ayrı çağrışım verir.\nmedium/Buzul: Kutup iklimi ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Buzul bu bağlamda ayrı çağrışım verir.\nmedium/Kısa yaz: Kutup iklimi ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Kısa yaz bu bağlamda ayrı çağrışım verir.\nmedium/Az bitki: Kutup iklimi ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Az bitki bu bağlamda ayrı çağrışım verir.\nmedium/Donmuş zemin: Kutup iklimi ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Donmuş zemin bu bağlamda ayrı çağrışım verir.\nmedium/Kuzey ışıkları: Kutup iklimi ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Kuzey ışıkları bu bağlamda ayrı çağrışım verir.\nmedium/Deniz buzu: Kutup iklimi ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Deniz buzu bu bağlamda ayrı çağrışım verir.\nmedium/Alçak güneş: Kutup iklimi ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Alçak güneş bu bağlamda ayrı çağrışım verir.\nmedium/Karanlık dönem: Kutup iklimi ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Karanlık dönem bu bağlamda ayrı çağrışım verir.\nmedium/Çadır: Kutup iklimi ile işlev, ortam ve süreç üzerinden açıklanabilir ilişki; Çadır bu bağlamda ayrı çağrışım verir.\nhard/Beyaz tilki: Soğuk kuşağa uyum sağlamış ayrı bir hayvan örneğidir.\nhard/Güneşin batmaması: Kutup iklimi ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Güneşin batmaması bu bağlamda ayrı çağrışım verir.\nhard/Tundra: Kutup iklimi ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Tundra bu bağlamda ayrı çağrışım verir.\nhard/Ağaç sınırı: Kutup iklimi ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Ağaç sınırı bu bağlamda ayrı çağrışım verir.\nhard/Göçmen kuş: Kutup iklimi ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Göçmen kuş bu bağlamda ayrı çağrışım verir.\nhard/Balina: Kutup iklimi ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Balina bu bağlamda ayrı çağrışım verir.\nhard/Eriyen deniz buzu: Kutup iklimi ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Eriyen deniz buzu bu bağlamda ayrı çağrışım verir.\nhard/Uzun alacakaranlık: Kutup iklimi ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Uzun alacakaranlık bu bağlamda ayrı çağrışım verir.\nhard/Kalın kürk: Kutup iklimi ile dolaylı sonuç ve özgül örnek üzerinden açıklanabilir ilişki; Kalın kürk bu bağlamda ayrı çağrışım verir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

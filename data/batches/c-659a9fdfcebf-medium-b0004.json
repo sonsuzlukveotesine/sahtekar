@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "2a5e46cd4349c090b807dcf5b9a274c004691e07cf1bfeffc083cf4ae3741f96",
+    "batch_id": "c-659a9fdfcebf-medium-b0004",
+    "runtime": {
+      "word": "Kırağı",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Beyaz",
+          "Sabah",
+          "Çimen",
+          "Soğuk",
+          "Don",
+          "Yaprak",
+          "Kış",
+          "Buz",
+          "Çatı"
+        ],
+        "medium": [
+          "Çit",
+          "İnce kristal",
+          "Güneş",
+          "Ayaz",
+          "Tarlalar",
+          "Eldiven",
+          "Erime",
+          "Açık gökyüzü",
+          "Cam kenarı"
+        ],
+        "hard": [
+          "Gece nemi",
+          "Sabah ışığı",
+          "Ürün zararı",
+          "Toprak yüzeyi",
+          "Donmuş örümcek ağı",
+          "Gölgelik",
+          "Hava sıcaklığı",
+          "Çiçek tomurcuğu",
+          "Koruyucu örtü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0004 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:53:29.085618+00:00",
+      "rationale": "Kelime zorluğu: Soğuk sabah yüzeyindeki buz tabakası bilinir; çiy ve don ayrımını konuşmak orta çaba ister. Hintability: HIGH: gece, hava, bitki, cam ve tarım. İpucu ilişkileri:\neasy/Beyaz: soğuk sabahın görünen izi\neasy/Sabah: soğuk sabahın görünen izi\neasy/Çimen: soğuk sabahın görünen izi\neasy/Soğuk: soğuk sabahın görünen izi\neasy/Don: soğuk sabahın görünen izi\neasy/Yaprak: soğuk sabahın görünen izi\neasy/Kış: soğuk sabahın görünen izi\neasy/Buz: soğuk sabahın görünen izi\neasy/Çatı: soğuk sabahın görünen izi\nmedium/Çit: buz oluşumu ve çevre\nmedium/İnce kristal: buz oluşumu ve çevre\nmedium/Güneş: buz oluşumu ve çevre\nmedium/Ayaz: buz oluşumu ve çevre\nmedium/Tarlalar: buz oluşumu ve çevre\nmedium/Eldiven: buz oluşumu ve çevre\nmedium/Erime: buz oluşumu ve çevre\nmedium/Açık gökyüzü: buz oluşumu ve çevre\nmedium/Cam kenarı: buz oluşumu ve çevre\nhard/Gece nemi: tarım, hava ve mevsimsel sonuç\nhard/Sabah ışığı: tarım, hava ve mevsimsel sonuç\nhard/Ürün zararı: tarım, hava ve mevsimsel sonuç\nhard/Toprak yüzeyi: tarım, hava ve mevsimsel sonuç\nhard/Donmuş örümcek ağı: İnce ağ ipliklerinin soğuk sabah buz kristalleriyle kaplanabilmesi\nhard/Gölgelik: tarım, hava ve mevsimsel sonuç\nhard/Hava sıcaklığı: tarım, hava ve mevsimsel sonuç\nhard/Çiçek tomurcuğu: tarım, hava ve mevsimsel sonuç\nhard/Koruyucu örtü: Fideleri yüzey donundan korumak için geceden serilen malzeme"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "caea50037eb5c422c6716d78e5a16725fc4add440c28c2ff232b3ff5935189cf",
+    "batch_id": "c-659a9fdfcebf-medium-b0004",
+    "runtime": {
+      "word": "Pınar",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Su",
+          "Kaynak",
+          "Dağ",
+          "Serin",
+          "Akmak",
+          "Orman",
+          "İçmek",
+          "Berrak",
+          "Kaya"
+        ],
+        "medium": [
+          "Yeraltı suyu",
+          "Dere başlangıcı",
+          "Yürüyüş molası",
+          "Su sesi",
+          "Çeşme",
+          "Yosun",
+          "Vadi",
+          "Şişe doldurma",
+          "Islak zemin"
+        ],
+        "hard": [
+          "Kaya çatlağı",
+          "Kuşların içmesi",
+          "Sızma",
+          "Yamaç dibi",
+          "Kökler",
+          "Su sıcaklığı",
+          "Taş havuz",
+          "Kurak mevsim",
+          "Taş oluk"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0004 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:53:29.085618+00:00",
+      "rationale": "Kelime zorluğu: Doğal su çıkışı tanınır; suyun kaynağı ve kamp bağlantıları medium çaba ister. Hintability: HIGH: su, kayalık, orman, içme ve akış. İpucu ilişkileri:\neasy/Su: doğal su çıkışı ve deneyim\neasy/Kaynak: doğal su çıkışı ve deneyim\neasy/Dağ: doğal su çıkışı ve deneyim\neasy/Serin: doğal su çıkışı ve deneyim\neasy/Akmak: doğal su çıkışı ve deneyim\neasy/Orman: doğal su çıkışı ve deneyim\neasy/İçmek: doğal su çıkışı ve deneyim\neasy/Berrak: doğal su çıkışı ve deneyim\neasy/Kaya: doğal su çıkışı ve deneyim\nmedium/Yeraltı suyu: yeraltı bağlantısı ve gezi\nmedium/Dere başlangıcı: yeraltı bağlantısı ve gezi\nmedium/Yürüyüş molası: yeraltı bağlantısı ve gezi\nmedium/Su sesi: yeraltı bağlantısı ve gezi\nmedium/Çeşme: yeraltı bağlantısı ve gezi\nmedium/Yosun: yeraltı bağlantısı ve gezi\nmedium/Vadi: yeraltı bağlantısı ve gezi\nmedium/Şişe doldurma: yeraltı bağlantısı ve gezi\nmedium/Islak zemin: yeraltı bağlantısı ve gezi\nhard/Kaya çatlağı: kayadaki çıkış ve mevsimsel akış\nhard/Kuşların içmesi: Doğal su çıkışının yaban hayatına içme olanağı sağlaması\nhard/Sızma: kayadaki çıkış ve mevsimsel akış\nhard/Yamaç dibi: kayadaki çıkış ve mevsimsel akış\nhard/Kökler: kayadaki çıkış ve mevsimsel akış\nhard/Su sıcaklığı: kayadaki çıkış ve mevsimsel akış\nhard/Taş havuz: kayadaki çıkış ve mevsimsel akış\nhard/Kurak mevsim: kayadaki çıkış ve mevsimsel akış\nhard/Taş oluk: Kaynak suyunu küçük hazneye taşıyan geleneksel yapı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7f680b45a94d24836dfeb9a17718799fa17e98ddbd8ce6a40b03638027c6321f",
+    "batch_id": "c-659a9fdfcebf-medium-b0004",
+    "runtime": {
+      "word": "Dere yatağı",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Akıntı",
+          "Çakıl",
+          "Kenar",
+          "Su",
+          "Kayalar",
+          "Köprü",
+          "Islak",
+          "Kıvrım",
+          "Balık"
+        ],
+        "medium": [
+          "Kuru yaz",
+          "Taşkın",
+          "Kum birikimi",
+          "Sığlık",
+          "Sürüklenen dal",
+          "Yamaç",
+          "Sığ geçiş",
+          "Su seviyesi",
+          "Kıyı otu"
+        ],
+        "hard": [
+          "Yağmur sonrası",
+          "Aşınma",
+          "Çökeller",
+          "Eski akış izi",
+          "Çamur çatlağı",
+          "Sel uyarısı",
+          "Köklerin açılması",
+          "Alüvyon",
+          "Kanal derinliği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0004 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:53:29.085618+00:00",
+      "rationale": "Kelime zorluğu: Akarsuyun aktığı veya kuruyunca iz bıraktığı arazi biçimi medium. Hintability: HIGH: su, çakıl, taşkın, yürüyüş ve arazi. İpucu ilişkileri:\neasy/Akıntı: akan suyun çevresi ve geçiş\neasy/Çakıl: akan suyun çevresi ve geçiş\neasy/Kenar: akan suyun çevresi ve geçiş\neasy/Su: akan suyun çevresi ve geçiş\neasy/Kayalar: akan suyun çevresi ve geçiş\neasy/Köprü: akan suyun çevresi ve geçiş\neasy/Islak: akan suyun çevresi ve geçiş\neasy/Kıvrım: akan suyun çevresi ve geçiş\neasy/Balık: akan suyun çevresi ve geçiş\nmedium/Kuru yaz: mevsim ve su taşıması\nmedium/Taşkın: mevsim ve su taşıması\nmedium/Kum birikimi: mevsim ve su taşıması\nmedium/Sığlık: mevsim ve su taşıması\nmedium/Sürüklenen dal: mevsim ve su taşıması\nmedium/Yamaç: mevsim ve su taşıması\nmedium/Sığ geçiş: mevsim ve su taşıması\nmedium/Su seviyesi: mevsim ve su taşıması\nmedium/Kıyı otu: mevsim ve su taşıması\nhard/Yağmur sonrası: taşkın, aşınma ve tortu\nhard/Aşınma: taşkın, aşınma ve tortu\nhard/Çökeller: taşkın, aşınma ve tortu\nhard/Eski akış izi: taşkın, aşınma ve tortu\nhard/Çamur çatlağı: Suyu çekilmiş akış tabanında kuruyan ince çamurun bıraktığı iz\nhard/Sel uyarısı: taşkın, aşınma ve tortu\nhard/Köklerin açılması: taşkın, aşınma ve tortu\nhard/Alüvyon: taşkın, aşınma ve tortu\nhard/Kanal derinliği: taşkın, aşınma ve tortu"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "26692f566b82d4fa7483a01fa16c38d54a955fa1a2fbbc7c31e0b1582cd048cd",
+    "batch_id": "c-659a9fdfcebf-medium-b0004",
+    "runtime": {
+      "word": "Isırgan otu",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Yakmak",
+          "Kaşıntı",
+          "Yaprak",
+          "Yeşil",
+          "Eldiven",
+          "Bahçe",
+          "Dokunmak",
+          "Sızı",
+          "Kızarıklık"
+        ],
+        "medium": [
+          "Çay",
+          "Çorba",
+          "Minik tüy",
+          "Bahar",
+          "Sap",
+          "Toplama",
+          "Nemli toprak",
+          "Yabani bitki",
+          "Kaynar su"
+        ],
+        "hard": [
+          "Cilt kabarması",
+          "Kök sökme",
+          "Kurutma",
+          "Demleme",
+          "Böcek konakçısı",
+          "Diken sanısı",
+          "Yol kenarı",
+          "Sıvı gübre",
+          "Haşlama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0004 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:53:29.085618+00:00",
+      "rationale": "Kelime zorluğu: Temasta yakmasıyla bilinen doğal bitki; mutfak ve botanik ilişkileri medium. Hintability: HIGH: dokunma, yaprak, yemek, şifa ve bahçe. İpucu ilişkileri:\neasy/Yakmak: dokunma etkisi ve görünüş\neasy/Kaşıntı: dokunma etkisi ve görünüş\neasy/Yaprak: dokunma etkisi ve görünüş\neasy/Yeşil: dokunma etkisi ve görünüş\neasy/Eldiven: dokunma etkisi ve görünüş\neasy/Bahçe: dokunma etkisi ve görünüş\neasy/Dokunmak: dokunma etkisi ve görünüş\neasy/Sızı: Dokunulduğunda deride oluşabilen batma hissi\neasy/Kızarıklık: dokunma etkisi ve görünüş\nmedium/Çay: toplama, kullanım ve yaşam alanı\nmedium/Çorba: toplama, kullanım ve yaşam alanı\nmedium/Minik tüy: toplama, kullanım ve yaşam alanı\nmedium/Bahar: toplama, kullanım ve yaşam alanı\nmedium/Sap: toplama, kullanım ve yaşam alanı\nmedium/Toplama: toplama, kullanım ve yaşam alanı\nmedium/Nemli toprak: toplama, kullanım ve yaşam alanı\nmedium/Yabani bitki: toplama, kullanım ve yaşam alanı\nmedium/Kaynar su: toplama, kullanım ve yaşam alanı\nhard/Cilt kabarması: korunma, botanik ve işleme\nhard/Kök sökme: korunma, botanik ve işleme\nhard/Kurutma: korunma, botanik ve işleme\nhard/Demleme: korunma, botanik ve işleme\nhard/Böcek konakçısı: korunma, botanik ve işleme\nhard/Diken sanısı: korunma, botanik ve işleme\nhard/Yol kenarı: korunma, botanik ve işleme\nhard/Sıvı gübre: Bitkinin suda bekletilerek bahçede besin kaynağına dönüştürülmesi\nhard/Haşlama: Yakıcı etkisini azaltmak için pişirme öncesi uygulanan işlem"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9e7f6317b87e3dc77d48f764533adeb4df8cdf796e6ab5dbcece0c16f570b2ea",
+    "batch_id": "c-659a9fdfcebf-medium-b0004",
+    "runtime": {
+      "word": "Yaban mersini",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Mavi",
+          "Meyve",
+          "Küçük",
+          "Orman",
+          "Reçel",
+          "Tatlı",
+          "Çalı",
+          "Yaz",
+          "Sepet"
+        ],
+        "medium": [
+          "Mor leke",
+          "Turta",
+          "Yoğurt",
+          "Kuşlar",
+          "Toplamak",
+          "Ekşi tat",
+          "Pazar",
+          "Dağ yamacı",
+          "Smoothie"
+        ],
+        "hard": [
+          "Asitli toprak",
+          "Mumlu kabuk",
+          "Meyve suyu",
+          "Arı tozlaşması",
+          "Kek hamuru",
+          "Çiçeklenme",
+          "Yaprak dökümü",
+          "Kışın çıplak dal",
+          "Doğal boya"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0004 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:53:29.085618+00:00",
+      "rationale": "Kelime zorluğu: Ormanda yetişen tanıdık küçük meyve; bitki ve kullanım bağları medium. Hintability: HIGH: meyve, orman, toplama, tat ve yiyecek. İpucu ilişkileri:\neasy/Mavi: küçük meyvenin görünüşü ve kullanımı\neasy/Meyve: küçük meyvenin görünüşü ve kullanımı\neasy/Küçük: küçük meyvenin görünüşü ve kullanımı\neasy/Orman: küçük meyvenin görünüşü ve kullanımı\neasy/Reçel: küçük meyvenin görünüşü ve kullanımı\neasy/Tatlı: küçük meyvenin görünüşü ve kullanımı\neasy/Çalı: küçük meyvenin görünüşü ve kullanımı\neasy/Yaz: küçük meyvenin görünüşü ve kullanımı\neasy/Sepet: küçük meyvenin görünüşü ve kullanımı\nmedium/Mor leke: toplama, tat ve tüketim\nmedium/Turta: toplama, tat ve tüketim\nmedium/Yoğurt: toplama, tat ve tüketim\nmedium/Kuşlar: toplama, tat ve tüketim\nmedium/Toplamak: toplama, tat ve tüketim\nmedium/Ekşi tat: toplama, tat ve tüketim\nmedium/Pazar: toplama, tat ve tüketim\nmedium/Dağ yamacı: toplama, tat ve tüketim\nmedium/Smoothie: toplama, tat ve tüketim\nhard/Asitli toprak: bitki yetişmesi ve mutfak izi\nhard/Mumlu kabuk: bitki yetişmesi ve mutfak izi\nhard/Meyve suyu: bitki yetişmesi ve mutfak izi\nhard/Arı tozlaşması: Meyve veren çiçeklerin böcekler aracılığıyla döllenmesi\nhard/Kek hamuru: bitki yetişmesi ve mutfak izi\nhard/Çiçeklenme: bitki yetişmesi ve mutfak izi\nhard/Yaprak dökümü: bitki yetişmesi ve mutfak izi\nhard/Kışın çıplak dal: bitki yetişmesi ve mutfak izi\nhard/Doğal boya: bitki yetişmesi ve mutfak izi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "77dbd8d2b99181b7a45b23418fe305994baddc8531f8438b2dc5e55880d00c8c",
+    "batch_id": "c-659a9fdfcebf-medium-b0004",
+    "runtime": {
+      "word": "Çakmak taşı",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ateş",
+          "Kıvılcım",
+          "Sert",
+          "Kamp",
+          "Yakmak",
+          "Köz",
+          "Bıçak",
+          "Eski çağ",
+          "Kuru odun"
+        ],
+        "medium": [
+          "Çelik",
+          "Vuruş",
+          "Keskin kenar",
+          "Tutuşturma",
+          "Avcı",
+          "Kuru ot",
+          "Ocak",
+          "Ateş başlatıcı",
+          "Kesici uç"
+        ],
+        "hard": [
+          "Yontma",
+          "Silis",
+          "Kibritsiz ateş",
+          "Çelik halka",
+          "Kesik izleri",
+          "Ok ucu",
+          "Çıra",
+          "Kav",
+          "Arkeoloji"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0004 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:53:29.085618+00:00",
+      "rationale": "Kelime zorluğu: Kıvılcım çıkaran geleneksel malzeme genel kültürde bilinir; medium. Hintability: HIGH: ateş, sürtme, keskin kenar, tarih ve doğada kullanım. İpucu ilişkileri:\neasy/Ateş: ateş yakma ve sert malzeme\neasy/Kıvılcım: ateş yakma ve sert malzeme\neasy/Sert: ateş yakma ve sert malzeme\neasy/Kamp: ateş yakma ve sert malzeme\neasy/Yakmak: ateş yakma ve sert malzeme\neasy/Köz: ateş yakma ve sert malzeme\neasy/Bıçak: ateş yakma ve sert malzeme\neasy/Eski çağ: ateş yakma ve sert malzeme\neasy/Kuru odun: ateş yakma ve sert malzeme\nmedium/Çelik: çelikle vurma ve tarihsel kullanım\nmedium/Vuruş: çelikle vurma ve tarihsel kullanım\nmedium/Keskin kenar: çelikle vurma ve tarihsel kullanım\nmedium/Tutuşturma: çelikle vurma ve tarihsel kullanım\nmedium/Avcı: çelikle vurma ve tarihsel kullanım\nmedium/Kuru ot: çelikle vurma ve tarihsel kullanım\nmedium/Ocak: çelikle vurma ve tarihsel kullanım\nmedium/Ateş başlatıcı: çelikle vurma ve tarihsel kullanım\nmedium/Kesici uç: çelikle vurma ve tarihsel kullanım\nhard/Yontma: yontma, mineral ve ateş başlatma\nhard/Silis: yontma, mineral ve ateş başlatma\nhard/Kibritsiz ateş: yontma, mineral ve ateş başlatma\nhard/Çelik halka: yontma, mineral ve ateş başlatma\nhard/Kesik izleri: yontma, mineral ve ateş başlatma\nhard/Ok ucu: Keskin kenarından tarihsel av aleti yapımında yararlanılması\nhard/Çıra: yontma, mineral ve ateş başlatma\nhard/Kav: yontma, mineral ve ateş başlatma\nhard/Arkeoloji: yontma, mineral ve ateş başlatma"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "760ab4cf8ab6fe774863434d77f3ad51b0f51536653b6b67156bc00cfddccf21",
+    "batch_id": "c-659a9fdfcebf-medium-b0004",
+    "runtime": {
+      "word": "Kamp yemeği",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tencere",
+          "Ateş",
+          "Pişirmek",
+          "Tabak",
+          "Çorba",
+          "Açık hava",
+          "Açlık",
+          "Sofra",
+          "Çatal"
+        ],
+        "medium": [
+          "Ocak",
+          "Makarna",
+          "Konserve",
+          "Su kaynatmak",
+          "Paylaşmak",
+          "Duman",
+          "Baharat",
+          "Tava",
+          "Bulaşık"
+        ],
+        "hard": [
+          "Tek kapta pişirme",
+          "Kuru gıda",
+          "Yakıt",
+          "Rüzgâr siperi",
+          "Isı dayanıklı kap",
+          "Tencere dibi",
+          "Akşam molası",
+          "Porsiyon hesabı",
+          "Artıkları toplama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0004 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:53:29.085618+00:00",
+      "rationale": "Kelime zorluğu: Açık havada hazırlanan öğün bilinir; pratik hazırlık bağlantıları medium. Hintability: HIGH: ateş, tencere, malzeme, paylaşım ve güvenlik. İpucu ilişkileri:\neasy/Tencere: açık havada temel öğün\neasy/Ateş: açık havada temel öğün\neasy/Pişirmek: açık havada temel öğün\neasy/Tabak: açık havada temel öğün\neasy/Çorba: açık havada temel öğün\neasy/Açık hava: açık havada temel öğün\neasy/Açlık: açık havada temel öğün\neasy/Sofra: açık havada temel öğün\neasy/Çatal: açık havada temel öğün\nmedium/Ocak: malzeme, paylaşma ve pişirme\nmedium/Makarna: malzeme, paylaşma ve pişirme\nmedium/Konserve: malzeme, paylaşma ve pişirme\nmedium/Su kaynatmak: malzeme, paylaşma ve pişirme\nmedium/Paylaşmak: malzeme, paylaşma ve pişirme\nmedium/Duman: malzeme, paylaşma ve pişirme\nmedium/Baharat: malzeme, paylaşma ve pişirme\nmedium/Tava: malzeme, paylaşma ve pişirme\nmedium/Bulaşık: malzeme, paylaşma ve pişirme\nhard/Tek kapta pişirme: taşınabilir hazırlık ve güvenlik\nhard/Kuru gıda: taşınabilir hazırlık ve güvenlik\nhard/Yakıt: taşınabilir hazırlık ve güvenlik\nhard/Rüzgâr siperi: taşınabilir hazırlık ve güvenlik\nhard/Isı dayanıklı kap: taşınabilir hazırlık ve güvenlik\nhard/Tencere dibi: taşınabilir hazırlık ve güvenlik\nhard/Akşam molası: taşınabilir hazırlık ve güvenlik\nhard/Porsiyon hesabı: Taşınacak malzemeyi kişi sayısına göre önceden ayarlama\nhard/Artıkları toplama: taşınabilir hazırlık ve güvenlik"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d9407525565ae004754f67bd583ba0ef7cbb9289ab9a147bfd5e09173de62b51",
+    "batch_id": "c-659a9fdfcebf-medium-b0004",
+    "runtime": {
+      "word": "Yaban domuzu",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Orman",
+          "Burun",
+          "Homurdanma",
+          "Çamur",
+          "Gece",
+          "Sürü",
+          "Yavru",
+          "Koşmak",
+          "Koyu tüy"
+        ],
+        "medium": [
+          "Sivri diş",
+          "Toprağı eşelemek",
+          "Ayak izi",
+          "Kök yemek",
+          "Sık çalılık",
+          "Su birikintisi",
+          "Çiftçi",
+          "Yol kenarı",
+          "Yaprak hışırtısı"
+        ],
+        "hard": [
+          "Çamur banyosu",
+          "Mısır tarlası",
+          "Koku alma",
+          "Dikenli çalı",
+          "Gece kamerası",
+          "Yavruları koruma",
+          "Toprak kabartısı",
+          "Sürtünme izi",
+          "Uzaktan izleme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0004 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:53:29.085618+00:00",
+      "rationale": "Kelime zorluğu: Ormanda görülebilen iri yabani hayvan bilinir; davranışı medium konuşma ister. Hintability: HIGH: orman, iz, çamur, beslenme ve güvenlik. İpucu ilişkileri:\neasy/Orman: iri orman hayvanının görünüşü\neasy/Burun: iri orman hayvanının görünüşü\neasy/Homurdanma: iri orman hayvanının görünüşü\neasy/Çamur: iri orman hayvanının görünüşü\neasy/Gece: iri orman hayvanının görünüşü\neasy/Sürü: iri orman hayvanının görünüşü\neasy/Yavru: iri orman hayvanının görünüşü\neasy/Koşmak: iri orman hayvanının görünüşü\neasy/Koyu tüy: iri orman hayvanının görünüşü\nmedium/Sivri diş: beslenme ve izleri\nmedium/Toprağı eşelemek: beslenme ve izleri\nmedium/Ayak izi: beslenme ve izleri\nmedium/Kök yemek: beslenme ve izleri\nmedium/Sık çalılık: beslenme ve izleri\nmedium/Su birikintisi: beslenme ve izleri\nmedium/Çiftçi: beslenme ve izleri\nmedium/Yol kenarı: beslenme ve izleri\nmedium/Yaprak hışırtısı: Orman zeminini eşeleyerek beslenirken duyulabilen ses\nhard/Çamur banyosu: yaşam alanı, koruma ve gözlem\nhard/Mısır tarlası: yaşam alanı, koruma ve gözlem\nhard/Koku alma: yaşam alanı, koruma ve gözlem\nhard/Dikenli çalı: yaşam alanı, koruma ve gözlem\nhard/Gece kamerası: yaşam alanı, koruma ve gözlem\nhard/Yavruları koruma: yaşam alanı, koruma ve gözlem\nhard/Toprak kabartısı: yaşam alanı, koruma ve gözlem\nhard/Sürtünme izi: yaşam alanı, koruma ve gözlem\nhard/Uzaktan izleme: yaşam alanı, koruma ve gözlem"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9837b73c9be0e4b87af7e80d997c868cf416245e0313adf4389e5f7f97d0ba09",
+    "batch_id": "c-659a9fdfcebf-medium-b0004",
+    "runtime": {
+      "word": "Poyraz",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Rüzgâr",
+          "Soğuk",
+          "Deniz",
+          "Dalga",
+          "Kış",
+          "Uğultu",
+          "Bayrak",
+          "Ceket",
+          "Gökyüzü"
+        ],
+        "medium": [
+          "Kuzeydoğu",
+          "Boğaz",
+          "Beyaz köpük",
+          "Yelken",
+          "Hava tahmini",
+          "Kuru hava",
+          "Kıyı yürüyüşü",
+          "Üşüyen yüz",
+          "Bulut geçişi"
+        ],
+        "hard": [
+          "Gemi rotası",
+          "Dalgakıran",
+          "Tuz serpintisi",
+          "Kapı çarpması",
+          "Kıyıda sığınak",
+          "Şapka uçması",
+          "Deniz seferi",
+          "Savrulan çamaşır",
+          "Açık pencere"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0004 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:53:29.085618+00:00",
+      "rationale": "Kelime zorluğu: Kuzeydoğudan esen adı bilinen serin rüzgâr; yön ve etkiler medium. Hintability: HIGH: yön, deniz, soğuk, yelken ve hava. İpucu ilişkileri:\neasy/Rüzgâr: serin rüzgârın hissi ve çevresi\neasy/Soğuk: serin rüzgârın hissi ve çevresi\neasy/Deniz: serin rüzgârın hissi ve çevresi\neasy/Dalga: serin rüzgârın hissi ve çevresi\neasy/Kış: serin rüzgârın hissi ve çevresi\neasy/Uğultu: serin rüzgârın hissi ve çevresi\neasy/Bayrak: serin rüzgârın hissi ve çevresi\neasy/Ceket: serin rüzgârın hissi ve çevresi\neasy/Gökyüzü: serin rüzgârın hissi ve çevresi\nmedium/Kuzeydoğu: yön, deniz ve hava koşulu\nmedium/Boğaz: yön, deniz ve hava koşulu\nmedium/Beyaz köpük: yön, deniz ve hava koşulu\nmedium/Yelken: yön, deniz ve hava koşulu\nmedium/Hava tahmini: yön, deniz ve hava koşulu\nmedium/Kuru hava: Kuzeydoğudan gelen serin rüzgârın çoğu zaman taşıdığı nemsiz hava\nmedium/Kıyı yürüyüşü: yön, deniz ve hava koşulu\nmedium/Üşüyen yüz: yön, deniz ve hava koşulu\nmedium/Bulut geçişi: yön, deniz ve hava koşulu\nhard/Gemi rotası: ulaşım ve gündelik rüzgâr etkisi\nhard/Dalgakıran: ulaşım ve gündelik rüzgâr etkisi\nhard/Tuz serpintisi: ulaşım ve gündelik rüzgâr etkisi\nhard/Kapı çarpması: ulaşım ve gündelik rüzgâr etkisi\nhard/Kıyıda sığınak: ulaşım ve gündelik rüzgâr etkisi\nhard/Şapka uçması: ulaşım ve gündelik rüzgâr etkisi\nhard/Deniz seferi: ulaşım ve gündelik rüzgâr etkisi\nhard/Savrulan çamaşır: Açıkta asılı kumaşın kuvvetli rüzgârda hareket etmesi\nhard/Açık pencere: ulaşım ve gündelik rüzgâr etkisi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c266b984b75b1a2524ef6fcbbbf331d69cdb609177606ef0efd91a02c0b860eb",
+    "batch_id": "c-659a9fdfcebf-medium-b0004",
+    "runtime": {
+      "word": "Ağaç kovuğu",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Gövde",
+          "Delik",
+          "Kuş",
+          "Sincap",
+          "Yuva",
+          "Kabuk",
+          "Orman",
+          "Saklanmak",
+          "Baykuş"
+        ],
+        "medium": [
+          "Orman faresi",
+          "Gaga vuruşu",
+          "Çürük odun",
+          "Yumurta",
+          "Böcek",
+          "Dal kırığı",
+          "Yağmur birikmesi",
+          "Arı kolonisi",
+          "Kuru yaprak"
+        ],
+        "hard": [
+          "Yarasa",
+          "Yağmurdan korunma",
+          "Mantar çürümesi",
+          "Kuş tüyü",
+          "Yavru sesi",
+          "Oyuk kenarı",
+          "Kış barınağı",
+          "Fotokapan",
+          "Dökülen talaş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0004 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T12:53:29.085618+00:00",
+      "rationale": "Kelime zorluğu: Gövde içindeki doğal boşluk bilinir; orman canlılarıyla konuşma medium. Hintability: HIGH: yuva, kabuk, yaşlı gövde, saklanma ve böcek. İpucu ilişkileri:\neasy/Gövde: gövdedeki boşluk ve içindeki canlı\neasy/Delik: gövdedeki boşluk ve içindeki canlı\neasy/Kuş: gövdedeki boşluk ve içindeki canlı\neasy/Sincap: gövdedeki boşluk ve içindeki canlı\neasy/Yuva: gövdedeki boşluk ve içindeki canlı\neasy/Kabuk: gövdedeki boşluk ve içindeki canlı\neasy/Orman: gövdedeki boşluk ve içindeki canlı\neasy/Saklanmak: gövdedeki boşluk ve içindeki canlı\neasy/Baykuş: gövdedeki boşluk ve içindeki canlı\nmedium/Orman faresi: Gövde içindeki doğal oyukları barınak olarak kullanabilen canlı\nmedium/Gaga vuruşu: Kuşun gövdeyi oyarak boşluk oluşturabilen davranışı\nmedium/Çürük odun: oluşumu, yuva ve giriş\nmedium/Yumurta: oluşumu, yuva ve giriş\nmedium/Böcek: oluşumu, yuva ve giriş\nmedium/Dal kırığı: oluşumu, yuva ve giriş\nmedium/Yağmur birikmesi: Açık oyuğun içine su dolabilen hava olayı\nmedium/Arı kolonisi: İçi boş yaşlı gövdenin yaban arıları için yuva olabilmesi\nmedium/Kuru yaprak: oluşumu, yuva ve giriş\nhard/Yarasa: çürüme, barınma ve gözlem\nhard/Yağmurdan korunma: çürüme, barınma ve gözlem\nhard/Mantar çürümesi: çürüme, barınma ve gözlem\nhard/Kuş tüyü: çürüme, barınma ve gözlem\nhard/Yavru sesi: çürüme, barınma ve gözlem\nhard/Oyuk kenarı: çürüme, barınma ve gözlem\nhard/Kış barınağı: çürüme, barınma ve gözlem\nhard/Fotokapan: çürüme, barınma ve gözlem\nhard/Dökülen talaş: çürüme, barınma ve gözlem"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

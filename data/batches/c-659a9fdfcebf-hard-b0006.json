@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "08fee2513be20d3eefabd644ad3bb9a88a7b7a2d7dd2a00b678b088f02cbb1c9",
+    "batch_id": "c-659a9fdfcebf-hard-b0006",
+    "runtime": {
+      "word": "Tsunami",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Dev dalga",
+          "Deniz",
+          "Deprem",
+          "Kıyı",
+          "Kaçış",
+          "Japonya",
+          "Alarm",
+          "Yıkım",
+          "Su baskını"
+        ],
+        "medium": [
+          "Deniz tabanı",
+          "Geri çekilen su",
+          "Liman",
+          "Sahil uyarısı",
+          "Tahliye",
+          "Ada",
+          "Tekne",
+          "Kıyı haritası",
+          "Yükseğe çıkış"
+        ],
+        "hard": [
+          "Derin okyanus",
+          "Uyarı şamandırası",
+          "Dip kırılması",
+          "İkinci dalga",
+          "Alçak kıyı",
+          "Sığlaşma",
+          "Rıhtım hasarı",
+          "Pasifik",
+          "Artçı tehlike"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:20:16.281443+00:00",
+      "rationale": "Kelime zorluğu: Tanınan kıyı afeti; suyun oluşumu, yaklaşması ve etkisi hakkında konuşma hard. Hintability: HIGH: deniz, deprem, kıyı, uyarı, tahliye ve tarih. İpucu ilişkileri:\neasy/Dev dalga: depremle ilişkili kıyı afetinin görünümü\neasy/Deniz: depremle ilişkili kıyı afetinin görünümü\neasy/Deprem: depremle ilişkili kıyı afetinin görünümü\neasy/Kıyı: depremle ilişkili kıyı afetinin görünümü\neasy/Kaçış: depremle ilişkili kıyı afetinin görünümü\neasy/Japonya: depremle ilişkili kıyı afetinin görünümü\neasy/Alarm: depremle ilişkili kıyı afetinin görünümü\neasy/Yıkım: depremle ilişkili kıyı afetinin görünümü\neasy/Su baskını: depremle ilişkili kıyı afetinin görünümü\nmedium/Deniz tabanı: yaklaşma belirtisi ve tahliye\nmedium/Geri çekilen su: yaklaşma belirtisi ve tahliye\nmedium/Liman: yaklaşma belirtisi ve tahliye\nmedium/Sahil uyarısı: yaklaşma belirtisi ve tahliye\nmedium/Tahliye: yaklaşma belirtisi ve tahliye\nmedium/Ada: yaklaşma belirtisi ve tahliye\nmedium/Tekne: yaklaşma belirtisi ve tahliye\nmedium/Kıyı haritası: yaklaşma belirtisi ve tahliye\nmedium/Yükseğe çıkış: yaklaşma belirtisi ve tahliye\nhard/Derin okyanus: deniz tabanı hareketi ve uyarı sistemi\nhard/Uyarı şamandırası: deniz tabanı hareketi ve uyarı sistemi\nhard/Dip kırılması: deniz tabanı hareketi ve uyarı sistemi\nhard/İkinci dalga: İlk yükselişten sonra gelen yeni su kütlesi tehlikesi\nhard/Alçak kıyı: deniz tabanı hareketi ve uyarı sistemi\nhard/Sığlaşma: deniz tabanı hareketi ve uyarı sistemi\nhard/Rıhtım hasarı: deniz tabanı hareketi ve uyarı sistemi\nhard/Pasifik: deniz tabanı hareketi ve uyarı sistemi\nhard/Artçı tehlike: deniz tabanı hareketi ve uyarı sistemi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6d5e13b6aa09f0ae9983a17495157d658f96410dc2286dcb07eceea5f9b949ec",
+    "batch_id": "c-659a9fdfcebf-hard-b0006",
+    "runtime": {
+      "word": "Hipotermi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Soğuk",
+          "Titreme",
+          "Kış",
+          "Islak giysi",
+          "Battaniye",
+          "Buz",
+          "Dağ",
+          "Gece",
+          "Kurtarma"
+        ],
+        "medium": [
+          "Vücut sıcaklığı",
+          "Uyuşma",
+          "Rüzgâr",
+          "Yorgunluk",
+          "Kuru kıyafet",
+          "Uyku hali",
+          "Barınak",
+          "Isı kaybı",
+          "Solgun cilt"
+        ],
+        "hard": [
+          "Yavaş nabız",
+          "Bilinç bulanıklığı",
+          "Kar altında bekleme",
+          "Soğuk su",
+          "Islak çorap",
+          "Dağda mahsur kalma",
+          "Çadır yalıtımı",
+          "Mor dudak",
+          "Acil yardım"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:20:16.281443+00:00",
+      "rationale": "Kelime zorluğu: Soğukta beden ısısının tehlikeli düşmesi genel kültürde bilinir; belirtileri hard. Hintability: HIGH: soğuk, ıslak giysi, gece, barınak ve beden. İpucu ilişkileri:\neasy/Soğuk: soğuğun bedendeki görünür etkisi\neasy/Titreme: soğuğun bedendeki görünür etkisi\neasy/Kış: soğuğun bedendeki görünür etkisi\neasy/Islak giysi: soğuğun bedendeki görünür etkisi\neasy/Battaniye: soğuğun bedendeki görünür etkisi\neasy/Buz: soğuğun bedendeki görünür etkisi\neasy/Dağ: soğuğun bedendeki görünür etkisi\neasy/Gece: soğuğun bedendeki görünür etkisi\neasy/Kurtarma: soğuğun bedendeki görünür etkisi\nmedium/Vücut sıcaklığı: ısı kaybı ve korunma koşulu\nmedium/Uyuşma: ısı kaybı ve korunma koşulu\nmedium/Rüzgâr: ısı kaybı ve korunma koşulu\nmedium/Yorgunluk: ısı kaybı ve korunma koşulu\nmedium/Kuru kıyafet: ısı kaybı ve korunma koşulu\nmedium/Uyku hali: ısı kaybı ve korunma koşulu\nmedium/Barınak: ısı kaybı ve korunma koşulu\nmedium/Isı kaybı: ısı kaybı ve korunma koşulu\nmedium/Solgun cilt: ısı kaybı ve korunma koşulu\nhard/Yavaş nabız: ciddi belirti ve doğada kalma durumu\nhard/Bilinç bulanıklığı: ciddi belirti ve doğada kalma durumu\nhard/Kar altında bekleme: ciddi belirti ve doğada kalma durumu\nhard/Soğuk su: ciddi belirti ve doğada kalma durumu\nhard/Islak çorap: ciddi belirti ve doğada kalma durumu\nhard/Dağda mahsur kalma: Soğuk havada uzun süre barınaksız kalma durumu\nhard/Çadır yalıtımı: ciddi belirti ve doğada kalma durumu\nhard/Mor dudak: Ciddi soğumada görülebilen belirgin renk değişimi\nhard/Acil yardım: ciddi belirti ve doğada kalma durumu"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fbf64bb8e3a8bf46e6b5977e59771a5fe50f1e1fa179425efdecaa68e6c9543d",
+    "batch_id": "c-659a9fdfcebf-hard-b0006",
+    "runtime": {
+      "word": "Sıcak çarpması",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Güneş",
+          "Yaz",
+          "Bayılma",
+          "Ter",
+          "Susuzluk",
+          "Gölge",
+          "Kızgın asfalt",
+          "Baş ağrısı",
+          "Su"
+        ],
+        "medium": [
+          "Bulantı",
+          "Sersemlik",
+          "Koşu",
+          "Kapalı araba",
+          "Öğle vakti",
+          "Kızarmış yüz",
+          "Dinlenme",
+          "Nem",
+          "Hızlı nabız"
+        ],
+        "hard": [
+          "Bilinç karışıklığı",
+          "Terleme bozulması",
+          "Uzun maraton",
+          "Gölgesiz parkur",
+          "Beden ısısı",
+          "Acil müdahale",
+          "Yaşlılık",
+          "Kusma",
+          "Islak bez"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:20:16.281443+00:00",
+      "rationale": "Kelime zorluğu: Aşırı sıcakta bedenin tehlikeli tepkisi tanınır; belirtiler ve nedenler hard. Hintability: HIGH: güneş, gölge, su, spor, sağlık ve açık hava. İpucu ilişkileri:\neasy/Güneş: aşırı sıcakta bedensel belirti\neasy/Yaz: aşırı sıcakta bedensel belirti\neasy/Bayılma: aşırı sıcakta bedensel belirti\neasy/Ter: aşırı sıcakta bedensel belirti\neasy/Susuzluk: aşırı sıcakta bedensel belirti\neasy/Gölge: aşırı sıcakta bedensel belirti\neasy/Kızgın asfalt: aşırı sıcakta bedensel belirti\neasy/Baş ağrısı: aşırı sıcakta bedensel belirti\neasy/Su: aşırı sıcakta bedensel belirti\nmedium/Bulantı: etkinlik, ortam ve risk\nmedium/Sersemlik: etkinlik, ortam ve risk\nmedium/Koşu: etkinlik, ortam ve risk\nmedium/Kapalı araba: etkinlik, ortam ve risk\nmedium/Öğle vakti: etkinlik, ortam ve risk\nmedium/Kızarmış yüz: etkinlik, ortam ve risk\nmedium/Dinlenme: etkinlik, ortam ve risk\nmedium/Nem: etkinlik, ortam ve risk\nmedium/Hızlı nabız: etkinlik, ortam ve risk\nhard/Bilinç karışıklığı: ciddi sağlık etkisi ve yardım\nhard/Terleme bozulması: ciddi sağlık etkisi ve yardım\nhard/Uzun maraton: ciddi sağlık etkisi ve yardım\nhard/Gölgesiz parkur: ciddi sağlık etkisi ve yardım\nhard/Beden ısısı: ciddi sağlık etkisi ve yardım\nhard/Acil müdahale: ciddi sağlık etkisi ve yardım\nhard/Yaşlılık: ciddi sağlık etkisi ve yardım\nhard/Kusma: ciddi sağlık etkisi ve yardım\nhard/Islak bez: ciddi sağlık etkisi ve yardım"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "869dc8ce3d5e92d6059ef3b636a816e1413bbf7d10d4d9d7e684dbbe5fcd8880",
+    "batch_id": "c-659a9fdfcebf-hard-b0006",
+    "runtime": {
+      "word": "Işık kirliliği",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Şehir",
+          "Lamba",
+          "Yıldız",
+          "Gece",
+          "Gökyüzü",
+          "Neon",
+          "Sokak",
+          "Parlaklık",
+          "Karanlık"
+        ],
+        "medium": [
+          "Gök gözlemi",
+          "Teleskop",
+          "Reklam panosu",
+          "Park lambası",
+          "Uyku",
+          "Kuş göçü",
+          "Enerji tüketimi",
+          "Kamp alanı",
+          "Şehir parıltısı"
+        ],
+        "hard": [
+          "Yön değiştiren kuş",
+          "Deniz kaplumbağası",
+          "Köprü aydınlatması",
+          "Gece kelebeği",
+          "Kalkanlı armatür",
+          "Kırsal gözlem noktası",
+          "Kaybolan Samanyolu",
+          "Astrofotoğraf",
+          "Yıldız sayımı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:20:16.281443+00:00",
+      "rationale": "Kelime zorluğu: Yapay aydınlatmanın geceyi değiştirmesi bilinir; ekoloji ve gözlem etkisi hard. Hintability: HIGH: şehir, yıldız, lamba, hayvan, enerji ve gece. İpucu ilişkileri:\neasy/Şehir: geceye taşan yapay aydınlık\neasy/Lamba: geceye taşan yapay aydınlık\neasy/Yıldız: geceye taşan yapay aydınlık\neasy/Gece: geceye taşan yapay aydınlık\neasy/Gökyüzü: geceye taşan yapay aydınlık\neasy/Neon: geceye taşan yapay aydınlık\neasy/Sokak: geceye taşan yapay aydınlık\neasy/Parlaklık: geceye taşan yapay aydınlık\neasy/Karanlık: geceye taşan yapay aydınlık\nmedium/Gök gözlemi: gözlem, canlı ve enerji etkisi\nmedium/Teleskop: gözlem, canlı ve enerji etkisi\nmedium/Reklam panosu: gözlem, canlı ve enerji etkisi\nmedium/Park lambası: gözlem, canlı ve enerji etkisi\nmedium/Uyku: gözlem, canlı ve enerji etkisi\nmedium/Kuş göçü: gözlem, canlı ve enerji etkisi\nmedium/Enerji tüketimi: gözlem, canlı ve enerji etkisi\nmedium/Kamp alanı: gözlem, canlı ve enerji etkisi\nmedium/Şehir parıltısı: gözlem, canlı ve enerji etkisi\nhard/Yön değiştiren kuş: ekolojik etki ve aydınlatma tasarımı\nhard/Deniz kaplumbağası: ekolojik etki ve aydınlatma tasarımı\nhard/Köprü aydınlatması: ekolojik etki ve aydınlatma tasarımı\nhard/Gece kelebeği: ekolojik etki ve aydınlatma tasarımı\nhard/Kalkanlı armatür: ekolojik etki ve aydınlatma tasarımı\nhard/Kırsal gözlem noktası: ekolojik etki ve aydınlatma tasarımı\nhard/Kaybolan Samanyolu: ekolojik etki ve aydınlatma tasarımı\nhard/Astrofotoğraf: ekolojik etki ve aydınlatma tasarımı\nhard/Yıldız sayımı: Gece göğünün görünürlüğünü yapay aydınlığın etkisiyle karşılaştırma yolu"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "eefdea3c25baa70734bc01ab9c91b79cb34e2104c959d68911e58bbc101ab0b1",
+    "batch_id": "c-659a9fdfcebf-hard-b0006",
+    "runtime": {
+      "word": "Çöl iklimi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kum",
+          "Sıcak",
+          "Kurak",
+          "Kaktüs",
+          "Deve",
+          "Güneş",
+          "Su azlığı",
+          "Vaha",
+          "Diken"
+        ],
+        "medium": [
+          "Gece soğuğu",
+          "Seyrek yerleşim",
+          "Kum tepesi",
+          "Çalı",
+          "Rüzgâr",
+          "Serap",
+          "Uzun yol",
+          "Taşlık düzlük",
+          "Gölge arayışı"
+        ],
+        "hard": [
+          "Buharlaşma",
+          "Geniş sıcaklık farkı",
+          "Kuru dere",
+          "Toz perdesi",
+          "Yüzeyi çatlayan toprak",
+          "Tuzlu düzlük",
+          "Ani sel",
+          "Yeraltı kaynağı",
+          "Isı yansıması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:20:16.281443+00:00",
+      "rationale": "Kelime zorluğu: Tanıdık kurak bölgenin uzun süreli hava düzeni, gece-gündüz farkıyla hard konuşulur. Hintability: HIGH: yağış, sıcaklık, bitki, hayvan, su ve yolculuk. İpucu ilişkileri:\neasy/Kum: kurak çevrenin tanınan görüntüsü\neasy/Sıcak: kurak çevrenin tanınan görüntüsü\neasy/Kurak: kurak çevrenin tanınan görüntüsü\neasy/Kaktüs: kurak çevrenin tanınan görüntüsü\neasy/Deve: kurak çevrenin tanınan görüntüsü\neasy/Güneş: kurak çevrenin tanınan görüntüsü\neasy/Su azlığı: kurak çevrenin tanınan görüntüsü\neasy/Vaha: kurak çevrenin tanınan görüntüsü\neasy/Diken: kurak çevrenin tanınan görüntüsü\nmedium/Gece soğuğu: gündüz-gece, su ve yolculuk\nmedium/Seyrek yerleşim: Su kıtlığının insan yerleşimine yansıması\nmedium/Kum tepesi: gündüz-gece, su ve yolculuk\nmedium/Çalı: gündüz-gece, su ve yolculuk\nmedium/Rüzgâr: gündüz-gece, su ve yolculuk\nmedium/Serap: gündüz-gece, su ve yolculuk\nmedium/Uzun yol: gündüz-gece, su ve yolculuk\nmedium/Taşlık düzlük: gündüz-gece, su ve yolculuk\nmedium/Gölge arayışı: gündüz-gece, su ve yolculuk\nhard/Buharlaşma: uzun dönem su dengesi ve sıcaklık farkı\nhard/Geniş sıcaklık farkı: uzun dönem su dengesi ve sıcaklık farkı\nhard/Kuru dere: uzun dönem su dengesi ve sıcaklık farkı\nhard/Toz perdesi: uzun dönem su dengesi ve sıcaklık farkı\nhard/Yüzeyi çatlayan toprak: uzun dönem su dengesi ve sıcaklık farkı\nhard/Tuzlu düzlük: uzun dönem su dengesi ve sıcaklık farkı\nhard/Ani sel: uzun dönem su dengesi ve sıcaklık farkı\nhard/Yeraltı kaynağı: uzun dönem su dengesi ve sıcaklık farkı\nhard/Isı yansıması: uzun dönem su dengesi ve sıcaklık farkı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0c5018798b26d33929f6bba276bc434c74e368b982f24bbd7daaf4aa8d45d444",
+    "batch_id": "c-659a9fdfcebf-hard-b0006",
+    "runtime": {
+      "word": "Doğa koruma",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Orman",
+          "Hayvan",
+          "Temiz su",
+          "Çöp",
+          "Ağaç",
+          "Park",
+          "Gönüllü",
+          "Yasak av",
+          "Temiz kıyı"
+        ],
+        "medium": [
+          "Milli park",
+          "Yaşam alanı",
+          "Çevre eğitimi",
+          "Atık toplama",
+          "Tür çeşitliliği",
+          "Yangın önleme",
+          "Su tasarrufu",
+          "Yaban geçidi",
+          "Kamp kuralları"
+        ],
+        "hard": [
+          "Ekolojik koridor",
+          "Yeniden ağaçlandırma",
+          "Fotokapan",
+          "Kaçak av denetimi",
+          "Sulak alan restorasyonu",
+          "Nadir tür",
+          "Yerel halk",
+          "Ziyaretçi sınırı",
+          "Popülasyon sayımı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:20:16.281443+00:00",
+      "rationale": "Kelime zorluğu: Yaşam alanlarını ve canlıları sürdürme fikri bilinir; karar ve uygulama ilişkileri hard. Hintability: HIGH: orman, tür, su, gönüllü, park ve eğitim. İpucu ilişkileri:\neasy/Orman: canlı ve alanı sürdürme amacı\neasy/Hayvan: canlı ve alanı sürdürme amacı\neasy/Temiz su: canlı ve alanı sürdürme amacı\neasy/Çöp: canlı ve alanı sürdürme amacı\neasy/Ağaç: canlı ve alanı sürdürme amacı\neasy/Park: canlı ve alanı sürdürme amacı\neasy/Gönüllü: canlı ve alanı sürdürme amacı\neasy/Yasak av: canlı ve alanı sürdürme amacı\neasy/Temiz kıyı: Kirlilikten arındırılmış doğal alan örneği\nmedium/Milli park: kurum, eğitim ve uygulama\nmedium/Yaşam alanı: kurum, eğitim ve uygulama\nmedium/Çevre eğitimi: kurum, eğitim ve uygulama\nmedium/Atık toplama: kurum, eğitim ve uygulama\nmedium/Tür çeşitliliği: kurum, eğitim ve uygulama\nmedium/Yangın önleme: kurum, eğitim ve uygulama\nmedium/Su tasarrufu: kurum, eğitim ve uygulama\nmedium/Yaban geçidi: kurum, eğitim ve uygulama\nmedium/Kamp kuralları: kurum, eğitim ve uygulama\nhard/Ekolojik koridor: tür, restorasyon ve yönetim\nhard/Yeniden ağaçlandırma: tür, restorasyon ve yönetim\nhard/Fotokapan: tür, restorasyon ve yönetim\nhard/Kaçak av denetimi: tür, restorasyon ve yönetim\nhard/Sulak alan restorasyonu: tür, restorasyon ve yönetim\nhard/Nadir tür: tür, restorasyon ve yönetim\nhard/Yerel halk: tür, restorasyon ve yönetim\nhard/Ziyaretçi sınırı: tür, restorasyon ve yönetim\nhard/Popülasyon sayımı: tür, restorasyon ve yönetim"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a889e0e1d47630f932970b4933b4aaaf5709f0fb25fb78f89eb19aa6215ff8bb",
+    "batch_id": "c-659a9fdfcebf-hard-b0006",
+    "runtime": {
+      "word": "Deprem",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Sarsıntı",
+          "Yer",
+          "Bina",
+          "Fay",
+          "Yıkım",
+          "Korku",
+          "Acil durum",
+          "Artçı",
+          "Masa altı"
+        ],
+        "medium": [
+          "Yer kabuğu",
+          "Merkez üssü",
+          "Büyüklük",
+          "Sismograf",
+          "Toplanma alanı",
+          "Düşen eşya",
+          "Çadır",
+          "Enkaz",
+          "Yapı dayanımı"
+        ],
+        "hard": [
+          "Levha sınırı",
+          "Sıvılaşan zemin",
+          "Dalga yayılması",
+          "Acil çanta",
+          "Kıyı uyarısı",
+          "Kolon çatlağı",
+          "Kırık doğalgaz hattı",
+          "Güçlendirme",
+          "İvme ölçer"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:20:16.281443+00:00",
+      "rationale": "Kelime zorluğu: Yer sarsılması çok tanınır; yerbilimi, yapı ve hazırlık ağını konuşmak hard. Hintability: HIGH: yer kabuğu, bina, acil durum, iz ve tarih. İpucu ilişkileri:\neasy/Sarsıntı: yer sarsılmasının görünür etkisi\neasy/Yer: yer sarsılmasının görünür etkisi\neasy/Bina: yer sarsılmasının görünür etkisi\neasy/Fay: yer sarsılmasının görünür etkisi\neasy/Yıkım: yer sarsılmasının görünür etkisi\neasy/Korku: yer sarsılmasının görünür etkisi\neasy/Acil durum: yer sarsılmasının görünür etkisi\neasy/Artçı: yer sarsılmasının görünür etkisi\neasy/Masa altı: yer sarsılmasının görünür etkisi\nmedium/Yer kabuğu: ölçüm, yapı ve acil durum\nmedium/Merkez üssü: ölçüm, yapı ve acil durum\nmedium/Büyüklük: ölçüm, yapı ve acil durum\nmedium/Sismograf: ölçüm, yapı ve acil durum\nmedium/Toplanma alanı: ölçüm, yapı ve acil durum\nmedium/Düşen eşya: ölçüm, yapı ve acil durum\nmedium/Çadır: ölçüm, yapı ve acil durum\nmedium/Enkaz: ölçüm, yapı ve acil durum\nmedium/Yapı dayanımı: ölçüm, yapı ve acil durum\nhard/Levha sınırı: fay hareketi ve hazırlık\nhard/Sıvılaşan zemin: fay hareketi ve hazırlık\nhard/Dalga yayılması: fay hareketi ve hazırlık\nhard/Acil çanta: fay hareketi ve hazırlık\nhard/Kıyı uyarısı: fay hareketi ve hazırlık\nhard/Kolon çatlağı: Sarsıntı sonrası taşıyıcı yapıdaki görülebilen hasar\nhard/Kırık doğalgaz hattı: Yer hareketinin oluşturabildiği altyapı tehlikesi\nhard/Güçlendirme: fay hareketi ve hazırlık\nhard/İvme ölçer: fay hareketi ve hazırlık"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5376a4719b8e326c02ffa1f543fc5ae48302fe95e72ef86c9d52e6f7fd00bce7",
+    "batch_id": "c-659a9fdfcebf-hard-b0006",
+    "runtime": {
+      "word": "Meteor yağmuru",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Gece",
+          "Gökyüzü",
+          "Kayan yıldız",
+          "Parıltı",
+          "Dilek",
+          "Kamp",
+          "Battaniye",
+          "Gözlem",
+          "Yaz"
+        ],
+        "medium": [
+          "Atmosfer",
+          "Kuyruklu yıldız",
+          "Uzun iz",
+          "Açık alan",
+          "Işık kirliliği",
+          "Saatlerce beklemek",
+          "Ağustos",
+          "Takvim",
+          "Bulutsuzluk"
+        ],
+        "hard": [
+          "Perseid",
+          "Radyant",
+          "Küçük parçacık",
+          "Yörünge izi",
+          "Göz alışması",
+          "Termos",
+          "Şafak öncesi",
+          "Fotoğraf tripodu",
+          "Gözlem raporu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:20:16.281443+00:00",
+      "rationale": "Kelime zorluğu: Gece göğünde çoklu ışık izleri tanınır; gök cismi ve gözlem düzeni hard. Hintability: HIGH: gece, kamp, kuyruklu yıldız, yörünge ve gözlem. İpucu ilişkileri:\neasy/Gece: çoklu gece ışık izleri ve izleme\neasy/Gökyüzü: çoklu gece ışık izleri ve izleme\neasy/Kayan yıldız: çoklu gece ışık izleri ve izleme\neasy/Parıltı: çoklu gece ışık izleri ve izleme\neasy/Dilek: çoklu gece ışık izleri ve izleme\neasy/Kamp: çoklu gece ışık izleri ve izleme\neasy/Battaniye: çoklu gece ışık izleri ve izleme\neasy/Gözlem: çoklu gece ışık izleri ve izleme\neasy/Yaz: çoklu gece ışık izleri ve izleme\nmedium/Atmosfer: kaynak, dönem ve gözlem koşulu\nmedium/Kuyruklu yıldız: kaynak, dönem ve gözlem koşulu\nmedium/Uzun iz: kaynak, dönem ve gözlem koşulu\nmedium/Açık alan: kaynak, dönem ve gözlem koşulu\nmedium/Işık kirliliği: kaynak, dönem ve gözlem koşulu\nmedium/Saatlerce beklemek: kaynak, dönem ve gözlem koşulu\nmedium/Ağustos: kaynak, dönem ve gözlem koşulu\nmedium/Takvim: kaynak, dönem ve gözlem koşulu\nmedium/Bulutsuzluk: kaynak, dönem ve gözlem koşulu\nhard/Perseid: gök bilimi terimi ve uzun bekleme\nhard/Radyant: Meteor yağmurundaki izler gökte belirli bir noktadan yayılıyormuş gibi görünür; bu görünür çıkış noktasına radyant denir.\nhard/Küçük parçacık: gök bilimi terimi ve uzun bekleme\nhard/Yörünge izi: gök bilimi terimi ve uzun bekleme\nhard/Göz alışması: gök bilimi terimi ve uzun bekleme\nhard/Termos: gök bilimi terimi ve uzun bekleme\nhard/Şafak öncesi: gök bilimi terimi ve uzun bekleme\nhard/Fotoğraf tripodu: gök bilimi terimi ve uzun bekleme\nhard/Gözlem raporu: gök bilimi terimi ve uzun bekleme"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5e63a9903b43c3a427702907047a6f857d64bdd380973df9c87e3aba5ff97537",
+    "batch_id": "c-659a9fdfcebf-hard-b0006",
+    "runtime": {
+      "word": "Karbon döngüsü",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Hava",
+          "Yaprak",
+          "Toprak",
+          "Okyanus",
+          "Yakıt",
+          "Duman",
+          "Bitki",
+          "Canlı"
+        ],
+        "medium": [
+          "Kireçtaşı",
+          "Fotosentez",
+          "Solunum",
+          "Çürüme",
+          "Egzoz",
+          "Orman yangını",
+          "Deniz canlısı",
+          "Sera gazı",
+          "Solucan"
+        ],
+        "hard": [
+          "Volkanik gaz",
+          "Odun kömürü",
+          "Mantar",
+          "Kabuklu canlı",
+          "Bakteri",
+          "Emisyon",
+          "Yosun",
+          "Organik madde",
+          "Okyanus asitlenmesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:20:16.281443+00:00",
+      "rationale": "Kelime zorluğu: Genel kültürde adı duyulan doğal madde dolaşımı; canlı, hava ve toprak bağları hard. Hintability: HIGH: bitki, solunum, toprak, okyanus, yakıt ve iklim. İpucu ilişkileri:\neasy/Ağaç: canlı, hava ve yer arasındaki madde hareketi\neasy/Hava: canlı, hava ve yer arasındaki madde hareketi\neasy/Yaprak: canlı, hava ve yer arasındaki madde hareketi\neasy/Toprak: canlı, hava ve yer arasındaki madde hareketi\neasy/Okyanus: canlı, hava ve yer arasındaki madde hareketi\neasy/Yakıt: canlı, hava ve yer arasındaki madde hareketi\neasy/Duman: canlı, hava ve yer arasındaki madde hareketi\neasy/Bitki: canlı, hava ve yer arasındaki madde hareketi\neasy/Canlı: canlı, hava ve yer arasındaki madde hareketi\nmedium/Kireçtaşı: Karbonun uzun süre tutulduğu kayaç türü\nmedium/Fotosentez: alım, salım ve depolanma\nmedium/Solunum: alım, salım ve depolanma\nmedium/Çürüme: alım, salım ve depolanma\nmedium/Egzoz: Yakıt yanmasıyla gazın atmosfere verilme yolu\nmedium/Orman yangını: alım, salım ve depolanma\nmedium/Deniz canlısı: alım, salım ve depolanma\nmedium/Sera gazı: alım, salım ve depolanma\nmedium/Solucan: Topraktaki organik kalıntıları parçalayarak madde dolaşımına katılan canlı\nhard/Volkanik gaz: uzun dönem birikim ve ekolojik süreç\nhard/Odun kömürü: uzun dönem birikim ve ekolojik süreç\nhard/Mantar: uzun dönem birikim ve ekolojik süreç\nhard/Kabuklu canlı: uzun dönem birikim ve ekolojik süreç\nhard/Bakteri: uzun dönem birikim ve ekolojik süreç\nhard/Emisyon: uzun dönem birikim ve ekolojik süreç\nhard/Yosun: uzun dönem birikim ve ekolojik süreç\nhard/Organik madde: uzun dönem birikim ve ekolojik süreç\nhard/Okyanus asitlenmesi: Atmosferden alınan gazın deniz suyunda oluşturduğu kimyasal sonuç"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fedc92f3fcd13cab3dc3b7240bd747b9cb20b902eb7790d13eee72390ce74116",
+    "batch_id": "c-659a9fdfcebf-hard-b0006",
+    "runtime": {
+      "word": "Kamp etiği",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Çöp",
+          "Orman",
+          "Ateş",
+          "Sessizlik",
+          "Saygı",
+          "Kural",
+          "Temizlik",
+          "Hayvan",
+          "Patika"
+        ],
+        "medium": [
+          "İz bırakmamak",
+          "Atığı taşımak",
+          "Biyobozunur sabun",
+          "İzin almak",
+          "Suyu korumak",
+          "Yabani hayvanı beslememek",
+          "Yangın yasağı",
+          "Komşu çadır",
+          "Alan sınırı"
+        ],
+        "hard": [
+          "Önceden kullanılmış alan",
+          "Çukur kapatma",
+          "Patika dışına çıkmamak",
+          "Kül toplama",
+          "Bitkiyi ezmemek",
+          "Tuvalet mesafesi",
+          "Küçük grup",
+          "Taşları yerinde bırakmak",
+          "Kullanılmış pil"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:20:16.281443+00:00",
+      "rationale": "Kelime zorluğu: Açık havada başkalarına ve çevreye saygılı davranma fikri bilinir; kararları hard. Hintability: HIGH: çöp, ateş, sessizlik, yaban hayatı, izin ve iz bırakma. İpucu ilişkileri:\neasy/Çöp: açık havada sorumlu davranış\neasy/Orman: açık havada sorumlu davranış\neasy/Ateş: açık havada sorumlu davranış\neasy/Sessizlik: açık havada sorumlu davranış\neasy/Saygı: açık havada sorumlu davranış\neasy/Kural: açık havada sorumlu davranış\neasy/Temizlik: açık havada sorumlu davranış\neasy/Hayvan: açık havada sorumlu davranış\neasy/Patika: açık havada sorumlu davranış\nmedium/İz bırakmamak: diğer kullanıcı, canlı ve güvenlik\nmedium/Atığı taşımak: diğer kullanıcı, canlı ve güvenlik\nmedium/Biyobozunur sabun: Doğal suyu daha az etkilemek için seçilen temizlik malzemesi\nmedium/İzin almak: diğer kullanıcı, canlı ve güvenlik\nmedium/Suyu korumak: diğer kullanıcı, canlı ve güvenlik\nmedium/Yabani hayvanı beslememek: diğer kullanıcı, canlı ve güvenlik\nmedium/Yangın yasağı: diğer kullanıcı, canlı ve güvenlik\nmedium/Komşu çadır: diğer kullanıcı, canlı ve güvenlik\nmedium/Alan sınırı: diğer kullanıcı, canlı ve güvenlik\nhard/Önceden kullanılmış alan: iz azaltma ve ayrılış denetimi\nhard/Çukur kapatma: iz azaltma ve ayrılış denetimi\nhard/Patika dışına çıkmamak: iz azaltma ve ayrılış denetimi\nhard/Kül toplama: iz azaltma ve ayrılış denetimi\nhard/Bitkiyi ezmemek: iz azaltma ve ayrılış denetimi\nhard/Tuvalet mesafesi: iz azaltma ve ayrılış denetimi\nhard/Küçük grup: iz azaltma ve ayrılış denetimi\nhard/Taşları yerinde bırakmak: Doğal alanın görünümünü ve küçük canlıların barınağını bozmama kuralı\nhard/Kullanılmış pil: Çevreye bırakılmaması ve ayrı toplanması gereken atık"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

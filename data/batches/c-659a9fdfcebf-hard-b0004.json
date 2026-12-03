@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "2cee178db8ea57d3aa9927304362a410b7e6bbeacc4afac44b362f3efcfac13d",
+    "batch_id": "c-659a9fdfcebf-hard-b0004",
+    "runtime": {
+      "word": "Mercan resifi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Dalış",
+          "Şnorkel",
+          "Tropik deniz",
+          "Renkli balık",
+          "Deniz anemonu",
+          "Deniz kaplumbağası",
+          "Sualtı",
+          "Polip",
+          "Balık sürüsü"
+        ],
+        "medium": [
+          "Habitat",
+          "Palet",
+          "Akıntı",
+          "Beyazlama",
+          "Kireçli yapı",
+          "Deniz biyoloğu",
+          "Fotoğraf",
+          "Ada",
+          "Balık yuvası"
+        ],
+        "hard": [
+          "Çapa",
+          "Su sıcaklığı",
+          "Kalsiyum karbonat",
+          "Dalga kırılması",
+          "Gelgit",
+          "Cam tabanlı tekne",
+          "Tuzluluk",
+          "Yumurta bırakma",
+          "Deniz koruma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "native joint agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent-joint-production",
+      "created_at": "2026-11-26T12:55:17.198364+00:00",
+      "rationale": "Kelime zorluğu: Deniz yaşamının karmaşık habitatını anlatmak genel kültür ve dolaylı bağlantı kurma gerektirir. Hintability HIGH: Deniz canlıları, yapı, dalış, koruma ve çevresel etkiler ayrışır.\nİpucu ilişkileri:\neasy/Dalış: Sualtı yaşamını görme etkinliği\neasy/Şnorkel: Yüzeyden sualtını gözleme aracı\neasy/Tropik deniz: Sıcak kıyı habitatı\neasy/Renkli balık: Bu habitatta görülen canlı\neasy/Deniz anemonu: Birlikte yaşayan farklı canlı\neasy/Deniz kaplumbağası: Bu ortamı kullanan canlı\neasy/Sualtı: Bulunduğu ortam\neasy/Polip: Yapıyı oluşturan canlı birim\neasy/Balık sürüsü: Arasında barınabilen topluluk\nmedium/Habitat: Canlılar için yaşam alanı\nmedium/Palet: Çevresinde yüzenlerin kullandığı araç\nmedium/Akıntı: Canlıların besin taşınmasına etki\nmedium/Beyazlama: Isı stresinin görünür sonucu\nmedium/Kireçli yapı: Sert iskeletin malzemesi\nmedium/Deniz biyoloğu: Bu yaşamı inceleyen kişi\nmedium/Fotoğraf: Dalışta kaydedilen görüntü\nmedium/Ada: Yakınında bulunabilen kara\nmedium/Balık yuvası: Yavrulara barınma sağlayan oyuk\nhard/Çapa: Teknenin bırakmasıyla fiziksel zarar\nhard/Su sıcaklığı: Canlı sağlığını etkileyen etken\nhard/Kalsiyum karbonat: Sert iskeletin kimyasal maddesi\nhard/Dalga kırılması: Kıyıyı koruyan fiziksel etki\nhard/Gelgit: Suyun yüksekliğini değiştiren döngü\nhard/Cam tabanlı tekne: Islanmadan gözlem yapma aracı\nhard/Tuzluluk: Canlı dağılımını etkileyen özellik\nhard/Yumurta bırakma: Balıkların kullandığı üreme ortamı\nhard/Deniz koruma: Hassas alanı saklama çabası"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ba2563f0760fcd5c557fe9398693d94dce74d98c8a5379b925fd593c9aecc00b",
+    "batch_id": "c-659a9fdfcebf-hard-b0004",
+    "runtime": {
+      "word": "Savana",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Afrika",
+          "Aslan",
+          "Zebra",
+          "Ot",
+          "Akasya",
+          "Fil",
+          "Antilop",
+          "Sıcaklık",
+          "Açıklık"
+        ],
+        "medium": [
+          "Safari",
+          "Su çukuru",
+          "Kurak mevsim",
+          "Yağmur mevsimi",
+          "Çita",
+          "Termit yuvası",
+          "Otobur",
+          "Yırtıcı",
+          "Göç"
+        ],
+        "hard": [
+          "Serengeti",
+          "Masai",
+          "Yangın",
+          "Toprak çatlağı",
+          "Sırtlan",
+          "Nehir geçişi",
+          "Uzun ot",
+          "Akbaba",
+          "Baobab"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "native joint agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent-joint-production",
+      "created_at": "2026-11-26T12:55:17.198364+00:00",
+      "rationale": "Kelime zorluğu: Tropik otlak biyomu tanınır; iklim, hayvanlar ve insan deneyimini birleştirmek hard anlatım gerektirir. Hintability HIGH: Açık alan, mevsimler, farklı canlılar, safari ve yangın ilişkileri geniştir.\nİpucu ilişkileri:\neasy/Afrika: Geniş yayılım bölgesi\neasy/Aslan: Açık otlakta yaşayan yırtıcı\neasy/Zebra: Açık otlakta yaşayan otobur\neasy/Ot: Baskın bitki örtüsü\neasy/Akasya: Seyrek görülen ağaç\neasy/Fil: Bu çevrede yaşayan büyük memeli\neasy/Antilop: Açık alanda koşan otobur\neasy/Sıcaklık: İklimin hissedilen özelliği\neasy/Açıklık: Seyrek ağaçlı manzara\nmedium/Safari: Canlıları izleme yolculuğu\nmedium/Su çukuru: Kurak dönemde canlı buluşma yeri\nmedium/Kurak mevsim: Yılın yağışsız bölümü\nmedium/Yağmur mevsimi: Yılın ıslak bölümü\nmedium/Çita: Hızlı avcı canlı\nmedium/Termit yuvası: Böceklerin yükselttiği yapı\nmedium/Otobur: Otlardan beslenen canlı sınıfı\nmedium/Yırtıcı: Avlayan canlı sınıfı\nmedium/Göç: Sürülerin mevsimlik hareketi\nhard/Serengeti: Bilinen geniş otlak bölgesi\nhard/Masai: Doğu Afrika'daki topluluk\nhard/Yangın: Bitki örtüsünü yenileyebilen olay\nhard/Toprak çatlağı: Kuraklığın zemindeki belirtisi\nhard/Sırtlan: Bu biyomdaki leşçi ve avcı\nhard/Nehir geçişi: Göç eden sürülerin engeli\nhard/Uzun ot: Yırtıcıları gizleyebilen örtü\nhard/Akbaba: Açık alanda leş arayan kuş\nhard/Baobab: Afrika savanasında yetişen ayırt edici ağaç"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3959d67b14b33e432b350a12a672aff0fbeaf6d36bf97ef48a315998d992f4f8",
+    "batch_id": "c-659a9fdfcebf-hard-b0004",
+    "runtime": {
+      "word": "Vaha",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Çöl",
+          "Su",
+          "Palmiye",
+          "Gölge",
+          "Yolcu",
+          "Kuyu",
+          "Yeşillik",
+          "Dinlenme",
+          "Serinlik"
+        ],
+        "medium": [
+          "Kervan",
+          "Hurma",
+          "Kaynak",
+          "Kum tepesi",
+          "Deve",
+          "Harita",
+          "Ticaret yolu",
+          "Tarım",
+          "Küçük köy"
+        ],
+        "hard": [
+          "Yeraltı suyu",
+          "Kum fırtınası",
+          "Serap",
+          "Kuş konaklaması",
+          "Gölcük",
+          "Tuzlu toprak",
+          "Toprak nemi",
+          "Sulama kanalı",
+          "Uzun yol"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "native joint agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent-joint-production",
+      "created_at": "2026-11-26T12:55:17.198364+00:00",
+      "rationale": "Kelime zorluğu: Çöldeki yaşam odağı bilinir; su, yolculuk ve yerleşim bağlantıları hard anlatım gerektirir. Hintability MEDIUM: Çöl, su, bitki, yolculuk ve kültür bağları vardır; medium kelime sınırında olabilir.\nİpucu ilişkileri:\neasy/Çöl: Çevresindeki kurak alan\neasy/Su: Yaşamı mümkün kılan kaynak\neasy/Palmiye: Su yakınında büyüyen ağaç\neasy/Gölge: Ağaçların sağladığı serin yer\neasy/Yolcu: Burada dinlenen kişi\neasy/Kuyu: Suyun çıkarıldığı yapı\neasy/Yeşillik: Kuru çevreden ayrılan görünüm\neasy/Dinlenme: Yolculukta sağladığı fırsat\neasy/Serinlik: Suyun ve gölgenin deneyimi\nmedium/Kervan: Yolculukta burada durabilen grup\nmedium/Hurma: Palmiyeden toplanan meyve\nmedium/Kaynak: Suyun doğal çıkış yeri\nmedium/Kum tepesi: Çevredeki arazi biçimi\nmedium/Deve: Kurak bölgede kullanılan hayvan\nmedium/Harita: Rotada yerini gösteren araç\nmedium/Ticaret yolu: Uğrak olabildiği güzergâh\nmedium/Tarım: Suyun mümkün kıldığı etkinlik\nmedium/Küçük köy: Çevresinde doğabilen yerleşim\nhard/Yeraltı suyu: Görünür suyu besleyebilen kaynak\nhard/Kum fırtınası: Sığınmayı değerli kılan olay\nhard/Serap: Gerçek suyla karşıt yanılsama\nhard/Kuş konaklaması: Kurak bölgede canlı mola yeri\nhard/Gölcük: Çöl içindeki doğal su çıkışının oluşturabildiği küçük su yüzeyi\nhard/Tuzlu toprak: Bazı sulanan kurak yerlerdeki sorun\nhard/Toprak nemi: Bitki büyümesini sağlayan özellik\nhard/Sulama kanalı: Suyu tarlaya taşıyan yapı\nhard/Uzun yol: Durmayı önemli kılan yolculuk"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e7109611df9c2234786585c74133f21a62f795e162aeeda7c5e20c52c0c01227",
+    "batch_id": "c-659a9fdfcebf-hard-b0004",
+    "runtime": {
+      "word": "Yağmur ormanı",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Tropik",
+          "Sık ağaç",
+          "Nem",
+          "Maymun",
+          "Papağan",
+          "Yaprak",
+          "Yeşil",
+          "Liana",
+          "Gölgelik"
+        ],
+        "medium": [
+          "Amazon",
+          "Kongo",
+          "Katman",
+          "Böcek",
+          "Kurbağa",
+          "Karınca kolonisi",
+          "Nehir",
+          "Çamur",
+          "Şelale"
+        ],
+        "hard": [
+          "Besin ağı",
+          "İlaç bitkileri",
+          "Şempanze",
+          "Karbon yutağı",
+          "Ağaç tepesi",
+          "Sis bulutu",
+          "Yerli topluluk",
+          "Toprak döngüsü",
+          "Biyoçeşitlilik"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "native joint agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent-joint-production",
+      "created_at": "2026-11-26T12:55:17.198364+00:00",
+      "rationale": "Kelime zorluğu: Tropik biyom bilinir; katmanlı yaşam ve ekolojik işlevler hard anlatımı destekler. Hintability HIGH: Canlılar, katmanlar, iklim, kültür ve koruma ilişkileri çeşitlidir.\nİpucu ilişkileri:\neasy/Tropik: Sıcak ve nemli iklim kuşağı\neasy/Sık ağaç: Yoğun gövdeli örtü\neasy/Nem: Havadaki yüksek su miktarı\neasy/Maymun: Ağaçlarda yaşayan canlı\neasy/Papağan: Renkli kuş örneği\neasy/Yaprak: Geniş bitki yüzeyi\neasy/Yeşil: Baskın görünüm rengi\neasy/Liana: Ağaçlara tutunan sarmaşık\neasy/Gölgelik: Yoğun üst örtünün etkisi\nmedium/Amazon: Büyük örnek bölge\nmedium/Kongo: Başka kıtadaki örnek bölge\nmedium/Katman: Bitki örtüsünün dikey düzeni\nmedium/Böcek: Çok çeşitli küçük canlı\nmedium/Kurbağa: Nemli çevrede yaşayan canlı\nmedium/Karınca kolonisi: Küçük canlıların topluluğu\nmedium/Nehir: İçinden geçen su yolu\nmedium/Çamur: Islak zeminin deneyimi\nmedium/Şelale: Bölgedeki akarsu düşüşü\nhard/Besin ağı: Canlılar arası bağlantı\nhard/İlaç bitkileri: Bazı türlerin kullanım alanı\nhard/Şempanze: Afrika örneğindeki memeli\nhard/Karbon yutağı: Bitkilerin karbon tutma etkisi\nhard/Ağaç tepesi: Üstteki canlı yaşam bölümü\nhard/Sis bulutu: Nemli havanın görünümü\nhard/Yerli topluluk: Bölgede yaşayan insan grubu\nhard/Toprak döngüsü: Döküntünün ayrışma süreci\nhard/Biyoçeşitlilik: Çok sayıda türün birlikte bulunması"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2210122a1c1f25feceae89683930c3af7affa52d1b1ed0c745938cc2a8ca8827",
+    "batch_id": "c-659a9fdfcebf-hard-b0004",
+    "runtime": {
+      "word": "Deniz akıntısı",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Okyanus",
+          "Yön",
+          "Sürüklenme",
+          "Kıyı",
+          "Yüzücü",
+          "Gemi",
+          "Rüzgâr",
+          "Yelkenli",
+          "Yüzme yasağı"
+        ],
+        "medium": [
+          "Su sıcaklığı",
+          "Pusula",
+          "Balık sürüsü",
+          "Harita",
+          "Yüzen çöp",
+          "Rotadan sapma",
+          "Açık su",
+          "Can simidi",
+          "Körfez"
+        ],
+        "hard": [
+          "Tuzluluk",
+          "Yoğunluk farkı",
+          "Derin su",
+          "Plankton",
+          "İklim",
+          "Girdap",
+          "Mercan larvası",
+          "Kutuplar",
+          "Sahil güvenlik"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "native joint agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent-joint-production",
+      "created_at": "2026-11-26T12:55:17.198364+00:00",
+      "rationale": "Kelime zorluğu: Okyanustaki yönlü su hareketi bilinir; iklim ve canlı yayılımıyla hard konuşma gerektirir. Hintability HIGH: Yolculuk, fiziksel etken, iklim, canlılar ve kıyı etkileri ayrışır.\nİpucu ilişkileri:\neasy/Okyanus: Geniş hareket alanı\neasy/Yön: Suyun izlediği doğrultu\neasy/Sürüklenme: Cisimleri taşıma etkisi\neasy/Kıyı: Etkisinin görülebildiği kara sınırı\neasy/Yüzücü: Hareketin etkilediği kişi\neasy/Gemi: Rotasını ayarlayan araç\neasy/Rüzgâr: Yüzey hareketini sürükleyen kuvvet\neasy/Yelkenli: Hareketten yararlanabilen araç\neasy/Yüzme yasağı: Kıyı akıntısı tehlikesine karşı konan güvenlik uyarısı\nmedium/Su sıcaklığı: Taşınan su kütlesinin özelliği\nmedium/Pusula: Yolculukta yönü izleme aracı\nmedium/Balık sürüsü: Hareketle yer değiştirebilen canlılar\nmedium/Harita: Hareket yollarını gösteren çizim\nmedium/Yüzen çöp: Taşınabilen yabancı madde\nmedium/Rotadan sapma: Araçları etkileme sonucu\nmedium/Açık su: Kıyıdan uzaktaki ortam\nmedium/Can simidi: Sürüklenebilen güvenlik aracı\nmedium/Körfez: Yerel dolaşımın görüldüğü kıyı biçimi\nhard/Tuzluluk: Su yoğunluğunu etkileyen özellik\nhard/Yoğunluk farkı: Derin dolaşımı etkileyen etken\nhard/Derin su: Yüzey dışındaki hareket alanı\nhard/Plankton: Hareketle taşınan küçük canlı\nhard/İklim: Isı taşınmasının uzak sonucu\nhard/Girdap: Dönel hareket biçimi\nhard/Mercan larvası: Uzağa yayılabilen küçük canlı\nhard/Kutuplar: Soğuk su oluşum bölgesi\nhard/Sahil güvenlik: Tehlikeli sürüklenmede yardım kurumu"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "40cc163d5ae5f2161748b4eda28e9b7b0674e2aeae30d1b5c12ac2414924cf13",
+    "batch_id": "c-659a9fdfcebf-hard-b0004",
+    "runtime": {
+      "word": "Kutup keşfi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kar",
+          "Soğuk",
+          "Kızak",
+          "Eldiven",
+          "Gemi",
+          "Çadır",
+          "Harita",
+          "Pusula",
+          "Ayı"
+        ],
+        "medium": [
+          "Kuzey",
+          "Güney",
+          "Buzkıran",
+          "Köpek",
+          "Penguen",
+          "Rota",
+          "Erzak",
+          "Telsiz",
+          "Donma"
+        ],
+        "hard": [
+          "Amundsen",
+          "Scott",
+          "Antarktika",
+          "Arktik",
+          "Manyetik sapma",
+          "Gece yarısı güneşi",
+          "Araştırma istasyonu",
+          "Uçak pisti",
+          "Uydu telefonu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "native joint agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent-joint-production",
+      "created_at": "2026-11-26T12:55:17.198364+00:00",
+      "rationale": "Kelime zorluğu: Soğuk bölgelerdeki araştırma yolculuğu genel kültürce bilinir; hazırlık ve çevre bağları hard anlatım sağlar. Hintability HIGH: Ulaşım, ekipman, tarih, coğrafya ve hayatta kalma ilişkileri geniştir.\nİpucu ilişkileri:\neasy/Kar: Gidilen alanın örtüsü\neasy/Soğuk: Ortamın temel güçlüğü\neasy/Kızak: Yük taşıma aracı\neasy/Eldiven: Eli koruyan giysi\neasy/Gemi: Deniz yolculuğu aracı\neasy/Çadır: Geçici barınak\neasy/Harita: Rota planlama aracı\neasy/Pusula: Yön bulma aracı\neasy/Ayı: Kuzeyde karşılaşılabilen canlı\nmedium/Kuzey: Bir hedef yön ve bölge\nmedium/Güney: Öbür hedef yön ve bölge\nmedium/Buzkıran: Donmuş denizde ilerleyen gemi\nmedium/Köpek: Kızak çekebilen hayvan\nmedium/Penguen: Güneyde görülen kuş\nmedium/Rota: Gidilecek yol planı\nmedium/Erzak: Uzun yolculuğun yiyeceği\nmedium/Telsiz: Ekip iletişim aracı\nmedium/Donma: Soğuğun bedendeki tehlikesi\nhard/Amundsen: Tarihsel araştırmacı\nhard/Scott: Başka tarihsel araştırmacı\nhard/Antarktika: Güneydeki kıta\nhard/Arktik: Kuzeydeki bölge\nhard/Manyetik sapma: Yön bulmada hesaplanan fark\nhard/Gece yarısı güneşi: Yazın uzun aydınlık olayı\nhard/Araştırma istasyonu: Bilim ekibinin üssü\nhard/Uçak pisti: Uzak bölgeye ulaşım yapısı\nhard/Uydu telefonu: İletişim için kullanılan aygıt"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0c770f73b958da874b6d1636e708541da7eab3497eec5f294fa534eb1cbf40d5",
+    "batch_id": "c-659a9fdfcebf-hard-b0004",
+    "runtime": {
+      "word": "Yıldız haritası",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Gece",
+          "Gökyüzü",
+          "Teleskop",
+          "Pusula",
+          "Kuzey",
+          "Çizim",
+          "Nokta",
+          "Takımyıldız",
+          "Yön bulma"
+        ],
+        "medium": [
+          "Mevsim",
+          "Ufuk",
+          "Işık kirliliği",
+          "Kamp",
+          "Rota",
+          "Gözlem",
+          "Enlem",
+          "Meridyen",
+          "Gök kubbe"
+        ],
+        "hard": [
+          "Büyükayı",
+          "Orion",
+          "Samanyolu",
+          "Gök kutbu",
+          "Açısal uzaklık",
+          "Kırmızı fener",
+          "Döner disk",
+          "Antik denizci",
+          "Güneş batışı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "native joint agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent-joint-production",
+      "created_at": "2026-11-26T12:55:17.198364+00:00",
+      "rationale": "Kelime zorluğu: Gece göğünü yön ve konum için okuma aracı bilinir; gök gözlemiyle hard bağlantılar kurulur. Hintability HIGH: Kamp yön bulma, gök cisimleri, gözlem araçları, denizcilik ve zaman bağları vardır.\nİpucu ilişkileri:\neasy/Gece: Kullanıldığı zaman\neasy/Gökyüzü: Okunan alan\neasy/Teleskop: Gözlem aracı\neasy/Pusula: Yön bulma aracı\neasy/Kuzey: Aranan yönlerden biri\neasy/Çizim: Gösterim biçimi\neasy/Nokta: Gök cisimlerinin işareti\neasy/Takımyıldız: Haritada konumları işaretlenen yıldız desenleri\neasy/Yön bulma: Kampta kullanım amacı\nmedium/Mevsim: Göğün görünümü zamanla değişir\nmedium/Ufuk: Konumları ölçmede alt sınır\nmedium/Işık kirliliği: Görüşü zorlaştıran etken\nmedium/Kamp: Açık havada kullanım ortamı\nmedium/Rota: Göksel yönle planlanan yol\nmedium/Gözlem: Kullanırken yapılan eylem\nmedium/Enlem: Görünen gök alanını etkileyen konum\nmedium/Meridyen: Göksel konum çizgisi\nmedium/Gök kubbe: Çizimde temsil edilen görünüm\nhard/Büyükayı: Konumu gösterilen gök şekli\nhard/Orion: Başka gök şekli\nhard/Samanyolu: Gece görülen geniş ışık bandı\nhard/Gök kutbu: Göksel koordinatların ve döner yıldız görünümünün dayanak noktası\nhard/Açısal uzaklık: İşaretler arası ölçü\nhard/Kırmızı fener: Karanlığa uyumu koruyan ışık\nhard/Döner disk: Mevsimsel görünümü ayarlayan araç\nhard/Antik denizci: Göksel yönlerden yararlanan kişi\nhard/Güneş batışı: Gözlemin başladığı zaman sınırı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0312cb0fae62f5fb3071e44cfe0b3888d42f8a60b71f3d4bd513d26468a95da7",
+    "batch_id": "c-659a9fdfcebf-hard-b0004",
+    "runtime": {
+      "word": "Buzdağı",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Soğuk",
+          "Deniz",
+          "Beyaz",
+          "Titanik",
+          "Gemi",
+          "Erime",
+          "Kutup",
+          "Yüzen kütle",
+          "Buzul"
+        ],
+        "medium": [
+          "Tatlı su",
+          "Mavi renk",
+          "Sis",
+          "Çarpışma",
+          "Kopma",
+          "Okyanus",
+          "Sürüklenme",
+          "Su hattı",
+          "Gemici"
+        ],
+        "hard": [
+          "Dokuzda bir",
+          "Radar",
+          "Kuzey Atlantik",
+          "Antarktika",
+          "Akıntı",
+          "Derinlik",
+          "Kırılma sesi",
+          "Kütle dengesi",
+          "Telsiz anonsu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "native joint agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent-joint-production",
+      "created_at": "2026-11-26T12:55:17.198364+00:00",
+      "rationale": "Kelime zorluğu: Yüzen büyük donmuş kütle genel kültürde bilinir; görünmeyen bölüm, yolculuk ve iklim bağları hard anlatılır. Hintability HIGH: Gemi, deniz, erime, fiziksel görünüm ve iklim ilişkileri çeşitlidir.\nİpucu ilişkileri:\neasy/Soğuk: Oluşum koşulu\neasy/Deniz: Yüzdüğü tuzlu ortam\neasy/Beyaz: Sık görülen rengi\neasy/Titanik: Çarpışmayla bilinen gemi\neasy/Gemi: Çarpışma riski yaşayan araç\neasy/Erime: Sıcaklıkla küçülme süreci\neasy/Kutup: Sık karşılaşılan bölge\neasy/Yüzen kütle: Suda durma biçimi\neasy/Buzul: Denize koparak yüzen buz kütlesini oluşturan kaynak\nmedium/Tatlı su: Tuzsuz donmuş kaynak\nmedium/Mavi renk: Sıkışmış yapının görünümü\nmedium/Sis: Gemilerin görüşünü azaltan hava\nmedium/Çarpışma: Gemi için tehlike\nmedium/Kopma: Büyük donmuş kütleden ayrılma\nmedium/Okyanus: Sürüklenme alanı\nmedium/Sürüklenme: Su hareketiyle yer değiştirme\nmedium/Su hattı: Görünen bölümün sınırı\nmedium/Gemici: Tehlikeyi izleyen kişi\nhard/Dokuzda bir: Üstte görünen küçük bölüm oranı\nhard/Radar: Geminin uzaktan saptama aracı\nhard/Kuzey Atlantik: Tarihsel risk bölgesi\nhard/Antarktika: Başka oluşum bölgesi\nhard/Akıntı: Yolunu değiştiren su hareketi\nhard/Derinlik: Gizli alt bölümün uzanımı\nhard/Kırılma sesi: Parçalanırken duyulabilen etki\nhard/Kütle dengesi: Erime ve kopmanın hesabı\nhard/Telsiz anonsu: Denizde görülen tehlikenin diğer gemilere bildirilme yolu"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0e36c5973f57d258d50e80cd6a8fb4d1e9f95356f37a6ec80e37a11f04a52d88",
+    "batch_id": "c-659a9fdfcebf-hard-b0004",
+    "runtime": {
+      "word": "Sıradağ",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Zirve",
+          "Vadi",
+          "Kar",
+          "Kaya",
+          "Ufuk",
+          "Yükseklik",
+          "Yürüyüş",
+          "Tırmanış",
+          "Harita"
+        ],
+        "medium": [
+          "Alpler",
+          "Himalaya",
+          "Andlar",
+          "Patika",
+          "Geçit",
+          "Buzul",
+          "Orman sınırı",
+          "Hava değişimi",
+          "Su kaynağı"
+        ],
+        "hard": [
+          "Levha çarpışması",
+          "Erozyon",
+          "Havza",
+          "Sırt",
+          "Kar çizgisi",
+          "Kartal",
+          "Yayla",
+          "Deprem",
+          "Yağmur gölgesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "native joint agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent-joint-production",
+      "created_at": "2026-11-26T12:55:17.198364+00:00",
+      "rationale": "Kelime zorluğu: Birbirini izleyen yükseltiler bilinir; jeoloji, iklim ve geçiş deneyimi hard konuşma sağlar. Hintability HIGH: Zirveler, coğrafi biçim, yürüyüş, hava, akarsu ve canlılar farklı alanlardır.\nİpucu ilişkileri:\neasy/Zirve: Yükseltilerin üst noktası\neasy/Vadi: Yükseltiler arasındaki alçaklık\neasy/Kar: Yüksekte görülen örtü\neasy/Kaya: Yapı malzemesi\neasy/Ufuk: Uzaktan çizilen görünüm\neasy/Yükseklik: Arazi özelliği\neasy/Yürüyüş: Üzerinde yapılan etkinlik\neasy/Tırmanış: Dik yükselti etkinliği\neasy/Harita: Birden çok yükseltiyi gösteren araç\nmedium/Alpler: Bilinen Avrupa örneği\nmedium/Himalaya: Bilinen Asya örneği\nmedium/Andlar: Bilinen Güney Amerika örneği\nmedium/Patika: Geçişte izlenen yol\nmedium/Geçit: Yükseltiler arasında aşma noktası\nmedium/Buzul: Yüksek soğuk alan oluşumu\nmedium/Orman sınırı: Yükseklikle bitki örtüsü değişimi\nmedium/Hava değişimi: İrtifaya bağlı deneyim\nmedium/Su kaynağı: Yüksek alanlardan doğan su\nhard/Levha çarpışması: Oluşumu açıklayabilen jeolojik süreç\nhard/Erozyon: Biçimini değiştiren süreç\nhard/Havza: Yükseltilerin ayırdığı su alanı\nhard/Sırt: Uzun yüksek çizgi\nhard/Kar çizgisi: Kalıcı örtünün yükseklik sınırı\nhard/Kartal: Yüksek kayalıkta yaşayan kuş\nhard/Yayla: Yüksek çevredeki yazlık yer\nhard/Deprem: Jeolojik hareketle bağlantı\nhard/Yağmur gölgesi: Dağ dizisinin rüzgâr altı tarafında yağışı azaltan coğrafi etki"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e9eab4e3eba7c10a16fae23a566bd2345ecedafadcbbf6f7b2804df2f84443db",
+    "batch_id": "c-659a9fdfcebf-hard-b0004",
+    "runtime": {
+      "word": "Mağara keşfi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Fener",
+          "Karanlık",
+          "Kask",
+          "Halat",
+          "Yarasa",
+          "Sarkıt",
+          "Giriş",
+          "Rehber",
+          "Çamur"
+        ],
+        "medium": [
+          "Yeraltı",
+          "Dar geçit",
+          "Yankı",
+          "İp işareti",
+          "Grup",
+          "Su damlası",
+          "Kayalık",
+          "Güvenlik",
+          "Harita"
+        ],
+        "hard": [
+          "Oksijen",
+          "Islak zemin",
+          "Kazı",
+          "Fosil",
+          "Diz çökmek",
+          "Fotoğraf",
+          "Yedek pil",
+          "Sessizlik",
+          "El izi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "native joint agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent-joint-production",
+      "created_at": "2026-11-26T12:55:17.198364+00:00",
+      "rationale": "Kelime zorluğu: Yeraltı ortamında ilerleme etkinliği tanınır; güvenlik, gözlem ve ekipman ilişkileri hard anlatım sağlar. Hintability HIGH: Araç, ortam, canlı, jeoloji, güvenlik ve deneyim bağları çeşitlidir; medium sınırı ayrıca QA konusudur.\nİpucu ilişkileri:\neasy/Fener: Karanlıkta ışık aracı\neasy/Karanlık: Gidilen ortamın özelliği\neasy/Kask: Başı koruyan ekipman\neasy/Halat: İniş ve güvenlik aracı\neasy/Yarasa: İçeride görülebilen canlı\neasy/Sarkıt: Tavandan uzanan oluşum\neasy/Giriş: İçeri girilen açıklık\neasy/Rehber: Yolu bilen kişi\neasy/Çamur: Zemindeki olası engel\nmedium/Yeraltı: İlerleme ortamı\nmedium/Dar geçit: Sıkışık bölüm\nmedium/Yankı: Sesin geri dönmesi\nmedium/İp işareti: Geri dönüş yolunu belirleme\nmedium/Grup: Güvenlik için birlikte ilerleyenler\nmedium/Su damlası: Nemli yerde duyulan ses\nmedium/Kayalık: Elde ve ayakta hissedilen yüzey\nmedium/Güvenlik: Ekipman ve planın amacı\nmedium/Harita: Geçitleri izleme aracı\nhard/Oksijen: Derinde hava koşulunu değerlendirme\nhard/Islak zemin: Kayma riski\nhard/Kazı: Tarihsel bulgu arama etkinliği\nhard/Fosil: Karşılaşılabilen eski canlı kalıntısı\nhard/Diz çökmek: Alçak geçitte beden hareketi\nhard/Fotoğraf: Bulunan yapıyı kaydetme\nhard/Yedek pil: Yeraltında fenerin sönmesine karşı taşınan güvenlik malzemesi\nhard/Sessizlik: İçeride hissedilen deneyim\nhard/El izi: Duvarlarda görülebilen tarihsel iz"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

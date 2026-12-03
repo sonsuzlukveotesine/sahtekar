@@ -1,0 +1,603 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "a2120bf9a646e6359dbfaeb5112aa9f9e1d733ccc089b67d97e6b12e7b231d65",
+    "batch_id": "c-659a9fdfcebf-medium-b0007",
+    "runtime": {
+      "word": "Hayvan izi",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Pati",
+          "Çamur",
+          "Kar",
+          "Orman",
+          "Toprak",
+          "Takip",
+          "Geyik",
+          "Tilki",
+          "Patika"
+        ],
+        "medium": [
+          "Toynak",
+          "Dışkı",
+          "Kırık dal",
+          "Kabuk çizikleri",
+          "Fotokapan",
+          "Sincap",
+          "Yırtıcı",
+          "Kum",
+          "Kurt"
+        ],
+        "hard": [
+          "Adım aralığı",
+          "Yön tayini",
+          "Gece geçişi",
+          "Sürü sayısı",
+          "Yağmurla silinme",
+          "Sürüklenen kuyruk",
+          "Çit altı geçişi",
+          "Karda sıçrama",
+          "Hareket hızı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "medium-b0007 recovery native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:31:55.840865+00:00",
+      "rationale": "Kelime zorluğu: Hayvanın bıraktığı belirti bilinir, tür ve hareketi yorumlamak orta çaba ister. Hintability: HIGH: beden izi, zemin, tür, gözlem ve hareket alanları geniştir. İpucu ilişkileri:\neasy/Pati: görünür hayvan belirtisi veya ortamı\neasy/Çamur: görünür hayvan belirtisi veya ortamı\neasy/Kar: görünür hayvan belirtisi veya ortamı\neasy/Orman: görünür hayvan belirtisi veya ortamı\neasy/Toprak: görünür hayvan belirtisi veya ortamı\neasy/Takip: Toprakta veya karda bırakılan işaretleri takip ederek hayvanın gittiği yön anlaşılabilir.\neasy/Geyik: görünür hayvan belirtisi veya ortamı\neasy/Tilki: görünür hayvan belirtisi veya ortamı\neasy/Patika: görünür hayvan belirtisi veya ortamı\nmedium/Toynak: tür, yüzey ve başka doğal işaret\nmedium/Dışkı: tür, yüzey ve başka doğal işaret\nmedium/Kırık dal: tür, yüzey ve başka doğal işaret\nmedium/Kabuk çizikleri: tür, yüzey ve başka doğal işaret\nmedium/Fotokapan: tür, yüzey ve başka doğal işaret\nmedium/Sincap: tür, yüzey ve başka doğal işaret\nmedium/Yırtıcı: tür, yüzey ve başka doğal işaret\nmedium/Kum: tür, yüzey ve başka doğal işaret\nmedium/Kurt: tür, yüzey ve başka doğal işaret\nhard/Adım aralığı: hareket, zaman ve iz yorumlama\nhard/Yön tayini: hareket, zaman ve iz yorumlama\nhard/Gece geçişi: hareket, zaman ve iz yorumlama\nhard/Sürü sayısı: hareket, zaman ve iz yorumlama\nhard/Yağmurla silinme: hareket, zaman ve iz yorumlama\nhard/Sürüklenen kuyruk: hareket, zaman ve iz yorumlama\nhard/Çit altı geçişi: hareket, zaman ve iz yorumlama\nhard/Karda sıçrama: hareket, zaman ve iz yorumlama\nhard/Hareket hızı: hareket, zaman ve iz yorumlama"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3c3f5da00652d7d13479eaef21f0e351d2a0f08d33f1c2bc6ea9f4c85c2be198",
+    "batch_id": "c-659a9fdfcebf-medium-b0007",
+    "runtime": {
+      "word": "Lodos",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Rüzgâr",
+          "Güney",
+          "Sıcak hava",
+          "Deniz",
+          "Dalga",
+          "Nem",
+          "Bulut",
+          "Uçan şapka",
+          "Fırtına"
+        ],
+        "medium": [
+          "Baş ağrısı",
+          "Sert poyrazın tersi",
+          "Feribot iptali",
+          "Liman uyarısı",
+          "Baca çekişi",
+          "Toz taşınması",
+          "Hava değişimi",
+          "Kıyı köpüğü",
+          "Isınan gece"
+        ],
+        "hard": [
+          "Afrika havası",
+          "Deniz trafiği",
+          "Balıkçı barınağı",
+          "Kırılan dal",
+          "Yelken ayarı",
+          "Kıyı yürüyüşü",
+          "Kapı çarpması",
+          "Basınç değişimi",
+          "Pencereden uğultu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:26:23.860135+00:00",
+      "rationale": "Kelime zorluğu: Türkiye’de bilinen sıcak güney rüzgârıdır; etkileri orta düzeyde düşünme ister. Hintability: HIGH: yön, hava, deniz, baş ağrısı ve dalga. İpucu ilişkileri:\neasy/Rüzgâr: Lodos ile doğrudan görünüm ve kullanım bağlantısı; Rüzgâr ayrı bir çağrışımdır.\neasy/Güney: Lodos ile doğrudan görünüm ve kullanım bağlantısı; Güney ayrı bir çağrışımdır.\neasy/Sıcak hava: Lodos ile doğrudan görünüm ve kullanım bağlantısı; Sıcak hava ayrı bir çağrışımdır.\neasy/Deniz: Lodos ile doğrudan görünüm ve kullanım bağlantısı; Deniz ayrı bir çağrışımdır.\neasy/Dalga: Lodos ile doğrudan görünüm ve kullanım bağlantısı; Dalga ayrı bir çağrışımdır.\neasy/Nem: Lodos ile doğrudan görünüm ve kullanım bağlantısı; Nem ayrı bir çağrışımdır.\neasy/Bulut: Lodos ile doğrudan görünüm ve kullanım bağlantısı; Bulut ayrı bir çağrışımdır.\neasy/Uçan şapka: Güçlü rüzgârın açıkta taşınan eşyayı savurması\neasy/Fırtına: Lodos ile doğrudan görünüm ve kullanım bağlantısı; Fırtına ayrı bir çağrışımdır.\nmedium/Baş ağrısı: Lodos ile ortam, işlev ve etkiler bağlantısı; Baş ağrısı ayrı bir çağrışımdır.\nmedium/Sert poyrazın tersi: Lodos ile ortam, işlev ve etkiler bağlantısı; Sert poyrazın tersi ayrı bir çağrışımdır.\nmedium/Feribot iptali: Lodos ile ortam, işlev ve etkiler bağlantısı; Feribot iptali ayrı bir çağrışımdır.\nmedium/Liman uyarısı: Güneybatı yönlü sert rüzgârda teknelere yapılan güvenlik bildirimi\nmedium/Baca çekişi: Lodos ile ortam, işlev ve etkiler bağlantısı; Baca çekişi ayrı bir çağrışımdır.\nmedium/Toz taşınması: Lodos ile ortam, işlev ve etkiler bağlantısı; Toz taşınması ayrı bir çağrışımdır.\nmedium/Hava değişimi: Lodos ile ortam, işlev ve etkiler bağlantısı; Hava değişimi ayrı bir çağrışımdır.\nmedium/Kıyı köpüğü: Lodos ile ortam, işlev ve etkiler bağlantısı; Kıyı köpüğü ayrı bir çağrışımdır.\nmedium/Isınan gece: Lodos ile ortam, işlev ve etkiler bağlantısı; Isınan gece ayrı bir çağrışımdır.\nhard/Afrika havası: Lodos ile dolaylı sonuç ve özgül deneyim bağlantısı; Afrika havası ayrı bir çağrışımdır.\nhard/Deniz trafiği: Lodos ile dolaylı sonuç ve özgül deneyim bağlantısı; Deniz trafiği ayrı bir çağrışımdır.\nhard/Balıkçı barınağı: Lodos ile dolaylı sonuç ve özgül deneyim bağlantısı; Balıkçı barınağı ayrı bir çağrışımdır.\nhard/Kırılan dal: Lodos ile dolaylı sonuç ve özgül deneyim bağlantısı; Kırılan dal ayrı bir çağrışımdır.\nhard/Yelken ayarı: Lodos ile dolaylı sonuç ve özgül deneyim bağlantısı; Yelken ayarı ayrı bir çağrışımdır.\nhard/Kıyı yürüyüşü: Lodos ile dolaylı sonuç ve özgül deneyim bağlantısı; Kıyı yürüyüşü ayrı bir çağrışımdır.\nhard/Kapı çarpması: Lodos ile dolaylı sonuç ve özgül deneyim bağlantısı; Kapı çarpması ayrı bir çağrışımdır.\nhard/Basınç değişimi: Lodos ile dolaylı sonuç ve özgül deneyim bağlantısı; Basınç değişimi ayrı bir çağrışımdır.\nhard/Pencereden uğultu: Lodos ile dolaylı sonuç ve özgül deneyim bağlantısı; Pencereden uğultu ayrı bir çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "59911fea7a91a85882a22e4189f03fbdc45f687ad6529fadf2b3cc2d51bea96b",
+    "batch_id": "c-659a9fdfcebf-medium-b0007",
+    "runtime": {
+      "word": "Dolu",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Buz tanesi",
+          "Bulut",
+          "Yağış",
+          "Çatı",
+          "Araba",
+          "Soğuk",
+          "Şemsiye",
+          "Fırtına",
+          "Tıkırtı"
+        ],
+        "medium": [
+          "Cam kırılması",
+          "Ekin zararı",
+          "Zeminde sekme",
+          "Aniden başlama",
+          "Yaz günü",
+          "Sağanak",
+          "Kaportadaki ezik",
+          "Sığınmak",
+          "Bahçe"
+        ],
+        "hard": [
+          "Bulutta yükselme",
+          "Sigorta hasarı",
+          "Meyve bahçesi",
+          "Radar uyarısı",
+          "Koruyucu ağ",
+          "Ceviz büyüklüğü",
+          "Kırık güneş paneli",
+          "Damlaya buz katmanı",
+          "Çatıda birikme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:26:23.860135+00:00",
+      "rationale": "Kelime zorluğu: Buz taneli yağış tanınır; oluşum ve zararları orta çaba ister. Hintability: HIGH: yağış, buz, araç, tarım ve fırtına. İpucu ilişkileri:\neasy/Buz tanesi: Dolu ile doğrudan görünüm ve kullanım bağlantısı; Buz tanesi ayrı bir çağrışımdır.\neasy/Bulut: Dolu ile doğrudan görünüm ve kullanım bağlantısı; Bulut ayrı bir çağrışımdır.\neasy/Yağış: Dolu ile doğrudan görünüm ve kullanım bağlantısı; Yağış ayrı bir çağrışımdır.\neasy/Çatı: Dolu ile doğrudan görünüm ve kullanım bağlantısı; Çatı ayrı bir çağrışımdır.\neasy/Araba: Dolu ile doğrudan görünüm ve kullanım bağlantısı; Araba ayrı bir çağrışımdır.\neasy/Soğuk: Dolu ile doğrudan görünüm ve kullanım bağlantısı; Soğuk ayrı bir çağrışımdır.\neasy/Şemsiye: Dolu ile doğrudan görünüm ve kullanım bağlantısı; Şemsiye ayrı bir çağrışımdır.\neasy/Fırtına: Dolu ile doğrudan görünüm ve kullanım bağlantısı; Fırtına ayrı bir çağrışımdır.\neasy/Tıkırtı: Dolu ile doğrudan görünüm ve kullanım bağlantısı; Tıkırtı ayrı bir çağrışımdır.\nmedium/Cam kırılması: Dolu ile ortam, işlev ve etkiler bağlantısı; Cam kırılması ayrı bir çağrışımdır.\nmedium/Ekin zararı: Dolu ile ortam, işlev ve etkiler bağlantısı; Ekin zararı ayrı bir çağrışımdır.\nmedium/Zeminde sekme: Sert buz parçalarının yere çarparak sıçraması\nmedium/Aniden başlama: Dolu ile ortam, işlev ve etkiler bağlantısı; Aniden başlama ayrı bir çağrışımdır.\nmedium/Yaz günü: Dolu ile ortam, işlev ve etkiler bağlantısı; Yaz günü ayrı bir çağrışımdır.\nmedium/Sağanak: Dolu ile ortam, işlev ve etkiler bağlantısı; Sağanak ayrı bir çağrışımdır.\nmedium/Kaportadaki ezik: Dolu ile ortam, işlev ve etkiler bağlantısı; Kaportadaki ezik ayrı bir çağrışımdır.\nmedium/Sığınmak: Dolu ile ortam, işlev ve etkiler bağlantısı; Sığınmak ayrı bir çağrışımdır.\nmedium/Bahçe: Dolu ile ortam, işlev ve etkiler bağlantısı; Bahçe ayrı bir çağrışımdır.\nhard/Bulutta yükselme: Dolu ile dolaylı sonuç ve özgül deneyim bağlantısı; Bulutta yükselme ayrı bir çağrışımdır.\nhard/Sigorta hasarı: Dolu ile dolaylı sonuç ve özgül deneyim bağlantısı; Sigorta hasarı ayrı bir çağrışımdır.\nhard/Meyve bahçesi: Dolu ile dolaylı sonuç ve özgül deneyim bağlantısı; Meyve bahçesi ayrı bir çağrışımdır.\nhard/Radar uyarısı: Dolu ile dolaylı sonuç ve özgül deneyim bağlantısı; Radar uyarısı ayrı bir çağrışımdır.\nhard/Koruyucu ağ: Dolu ile dolaylı sonuç ve özgül deneyim bağlantısı; Koruyucu ağ ayrı bir çağrışımdır.\nhard/Ceviz büyüklüğü: Dolu ile dolaylı sonuç ve özgül deneyim bağlantısı; Ceviz büyüklüğü ayrı bir çağrışımdır.\nhard/Kırık güneş paneli: Sert buz parçalarının dışarıdaki cam yüzeye verebildiği hasar\nhard/Damlaya buz katmanı: Dolu ile dolaylı sonuç ve özgül deneyim bağlantısı; Damlaya buz katmanı ayrı bir çağrışımdır.\nhard/Çatıda birikme: Yoğun yağışta buz parçalarının çatı üzerinde toplanması"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "665caa1280ddc314e3a71ecbde8464551166fe67274bb99515a1adace1368af9",
+    "batch_id": "c-659a9fdfcebf-medium-b0007",
+    "runtime": {
+      "word": "Buzlanma",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kaygan yol",
+          "Kış",
+          "Soğuk",
+          "Araba",
+          "Fren",
+          "Don",
+          "Kaldırım",
+          "Düşmek",
+          "Gece"
+        ],
+        "medium": [
+          "Tuzlama",
+          "Köprü üstü",
+          "Siyah buz",
+          "Kış lastiği",
+          "Sabah trafiği",
+          "Yavaş sürüş",
+          "Merdiven",
+          "Ayakkabı tabanı",
+          "Gölge alan"
+        ],
+        "hard": [
+          "Kar zinciri",
+          "Köprü erken donar",
+          "Viraj kayması",
+          "Yaya uyarısı",
+          "Gece sıfır altı",
+          "Güneşte çözülme",
+          "Eldivenli sürücü",
+          "Çatıda sarkıt",
+          "İlk adımda dikkat"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:26:23.860135+00:00",
+      "rationale": "Kelime zorluğu: Zemin üzerindeki ince buz günlük hayatta bilinir; oluşum ve güvenlik bağları orta çaba ister. Hintability: HIGH: yol, kış, araç, yürüyüş ve tuz. İpucu ilişkileri:\neasy/Kaygan yol: Buzlanma ile doğrudan görünüm ve kullanım bağlantısı; Kaygan yol ayrı bir çağrışımdır.\neasy/Kış: Buzlanma ile doğrudan görünüm ve kullanım bağlantısı; Kış ayrı bir çağrışımdır.\neasy/Soğuk: Buzlanma ile doğrudan görünüm ve kullanım bağlantısı; Soğuk ayrı bir çağrışımdır.\neasy/Araba: Buzlanma ile doğrudan görünüm ve kullanım bağlantısı; Araba ayrı bir çağrışımdır.\neasy/Fren: Buzlanma ile doğrudan görünüm ve kullanım bağlantısı; Fren ayrı bir çağrışımdır.\neasy/Don: Buzlanma ile doğrudan görünüm ve kullanım bağlantısı; Don ayrı bir çağrışımdır.\neasy/Kaldırım: Buzlanma ile doğrudan görünüm ve kullanım bağlantısı; Kaldırım ayrı bir çağrışımdır.\neasy/Düşmek: Buzlanma ile doğrudan görünüm ve kullanım bağlantısı; Düşmek ayrı bir çağrışımdır.\neasy/Gece: Buzlanma ile doğrudan görünüm ve kullanım bağlantısı; Gece ayrı bir çağrışımdır.\nmedium/Tuzlama: Buzlanma ile ortam, işlev ve etkiler bağlantısı; Tuzlama ayrı bir çağrışımdır.\nmedium/Köprü üstü: Buzlanma ile ortam, işlev ve etkiler bağlantısı; Köprü üstü ayrı bir çağrışımdır.\nmedium/Siyah buz: Buzlanma ile ortam, işlev ve etkiler bağlantısı; Siyah buz ayrı bir çağrışımdır.\nmedium/Kış lastiği: Buzlanma ile ortam, işlev ve etkiler bağlantısı; Kış lastiği ayrı bir çağrışımdır.\nmedium/Sabah trafiği: Buzlanma ile ortam, işlev ve etkiler bağlantısı; Sabah trafiği ayrı bir çağrışımdır.\nmedium/Yavaş sürüş: Buzlanma ile ortam, işlev ve etkiler bağlantısı; Yavaş sürüş ayrı bir çağrışımdır.\nmedium/Merdiven: Buzlanma ile ortam, işlev ve etkiler bağlantısı; Merdiven ayrı bir çağrışımdır.\nmedium/Ayakkabı tabanı: Buzlanma ile ortam, işlev ve etkiler bağlantısı; Ayakkabı tabanı ayrı bir çağrışımdır.\nmedium/Gölge alan: Buzlanma ile ortam, işlev ve etkiler bağlantısı; Gölge alan ayrı bir çağrışımdır.\nhard/Kar zinciri: Kaygan kış yolunda tutunmayı artırmak için kullanılan araç donanımı\nhard/Köprü erken donar: Buzlanma ile dolaylı sonuç ve özgül deneyim bağlantısı; Köprü erken donar ayrı bir çağrışımdır.\nhard/Viraj kayması: Buzlanma ile dolaylı sonuç ve özgül deneyim bağlantısı; Viraj kayması ayrı bir çağrışımdır.\nhard/Yaya uyarısı: Buzlanma ile dolaylı sonuç ve özgül deneyim bağlantısı; Yaya uyarısı ayrı bir çağrışımdır.\nhard/Gece sıfır altı: Buzlanma ile dolaylı sonuç ve özgül deneyim bağlantısı; Gece sıfır altı ayrı bir çağrışımdır.\nhard/Güneşte çözülme: Buzlanma ile dolaylı sonuç ve özgül deneyim bağlantısı; Güneşte çözülme ayrı bir çağrışımdır.\nhard/Eldivenli sürücü: Buzlanma ile dolaylı sonuç ve özgül deneyim bağlantısı; Eldivenli sürücü ayrı bir çağrışımdır.\nhard/Çatıda sarkıt: Buzlanma ile dolaylı sonuç ve özgül deneyim bağlantısı; Çatıda sarkıt ayrı bir çağrışımdır.\nhard/İlk adımda dikkat: Buzlanma ile dolaylı sonuç ve özgül deneyim bağlantısı; İlk adımda dikkat ayrı bir çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "12343e87bee97a9c277de58dc413dfe6bb4d604499605d6439d38f0fee6c87ca",
+    "batch_id": "c-659a9fdfcebf-medium-b0007",
+    "runtime": {
+      "word": "Reçine",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Çam",
+          "Yapışkan",
+          "Koku",
+          "Gövde",
+          "Sarı",
+          "Damla",
+          "Orman",
+          "Kabuk"
+        ],
+        "medium": [
+          "Kehribar",
+          "Böcek tuzağı",
+          "Sakız",
+          "Yara kapatma",
+          "Çizik gövde",
+          "Parlak yüzey",
+          "Odun kokusu",
+          "Terebentin",
+          "El temizleme"
+        ],
+        "hard": [
+          "Tütsü",
+          "Vernik yapımı",
+          "Ağaç savunması",
+          "Bıçakla kazıma",
+          "Arı kovanı kaplaması",
+          "Sıcaklıkla yumuşama",
+          "Keman yayı",
+          "Ayakkabıya yapışma",
+          "Çıtırdayan odun"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:26:23.860135+00:00",
+      "rationale": "Kelime zorluğu: Ağaçtan çıkan yapışkan madde bilinir; kullanım ve oluşum bağları orta düzeydedir. Hintability: HIGH: ağaç, koku, kabuk, böcek ve ürün. İpucu ilişkileri:\neasy/Ağaç: Reçine ile doğrudan görünüm ve kullanım bağlantısı; Ağaç ayrı bir çağrışımdır.\neasy/Çam: Reçine ile doğrudan görünüm ve kullanım bağlantısı; Çam ayrı bir çağrışımdır.\neasy/Yapışkan: Reçine ile doğrudan görünüm ve kullanım bağlantısı; Yapışkan ayrı bir çağrışımdır.\neasy/Koku: Reçine ile doğrudan görünüm ve kullanım bağlantısı; Koku ayrı bir çağrışımdır.\neasy/Gövde: Reçine ile doğrudan görünüm ve kullanım bağlantısı; Gövde ayrı bir çağrışımdır.\neasy/Sarı: Reçine ile doğrudan görünüm ve kullanım bağlantısı; Sarı ayrı bir çağrışımdır.\neasy/Damla: Reçine ile doğrudan görünüm ve kullanım bağlantısı; Damla ayrı bir çağrışımdır.\neasy/Orman: Reçine ile doğrudan görünüm ve kullanım bağlantısı; Orman ayrı bir çağrışımdır.\neasy/Kabuk: Reçine ile doğrudan görünüm ve kullanım bağlantısı; Kabuk ayrı bir çağrışımdır.\nmedium/Kehribar: Reçine ile ortam, işlev ve etkiler bağlantısı; Kehribar ayrı bir çağrışımdır.\nmedium/Böcek tuzağı: Reçine ile ortam, işlev ve etkiler bağlantısı; Böcek tuzağı ayrı bir çağrışımdır.\nmedium/Sakız: Reçine ile ortam, işlev ve etkiler bağlantısı; Sakız ayrı bir çağrışımdır.\nmedium/Yara kapatma: Reçine ile ortam, işlev ve etkiler bağlantısı; Yara kapatma ayrı bir çağrışımdır.\nmedium/Çizik gövde: Reçine ile ortam, işlev ve etkiler bağlantısı; Çizik gövde ayrı bir çağrışımdır.\nmedium/Parlak yüzey: Reçine ile ortam, işlev ve etkiler bağlantısı; Parlak yüzey ayrı bir çağrışımdır.\nmedium/Odun kokusu: Reçine ile ortam, işlev ve etkiler bağlantısı; Odun kokusu ayrı bir çağrışımdır.\nmedium/Terebentin: Çam salgısından elde edilen çözücü madde\nmedium/El temizleme: Reçine ile ortam, işlev ve etkiler bağlantısı; El temizleme ayrı bir çağrışımdır.\nhard/Tütsü: Aromatik ağaç salgısının yakılarak kullanılma biçimi\nhard/Vernik yapımı: Reçine ile dolaylı sonuç ve özgül deneyim bağlantısı; Vernik yapımı ayrı bir çağrışımdır.\nhard/Ağaç savunması: Reçine ile dolaylı sonuç ve özgül deneyim bağlantısı; Ağaç savunması ayrı bir çağrışımdır.\nhard/Bıçakla kazıma: Reçine ile dolaylı sonuç ve özgül deneyim bağlantısı; Bıçakla kazıma ayrı bir çağrışımdır.\nhard/Arı kovanı kaplaması: Reçine ile dolaylı sonuç ve özgül deneyim bağlantısı; Arı kovanı kaplaması ayrı bir çağrışımdır.\nhard/Sıcaklıkla yumuşama: Reçine ile dolaylı sonuç ve özgül deneyim bağlantısı; Sıcaklıkla yumuşama ayrı bir çağrışımdır.\nhard/Keman yayı: Yaya sürtünme kazandırmak için sürülen katı çam kökenli madde\nhard/Ayakkabıya yapışma: Reçine ile dolaylı sonuç ve özgül deneyim bağlantısı; Ayakkabıya yapışma ayrı bir çağrışımdır.\nhard/Çıtırdayan odun: Salgı bakımından zengin odunun yanarken çıkarabildiği ses"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0a5f794d6774376238b3a75c25d264dfbedc1819a4539fc520f973b5180783a2",
+    "batch_id": "c-659a9fdfcebf-medium-b0007",
+    "runtime": {
+      "word": "Ardıç",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Yeşil",
+          "Kozalak",
+          "Dağ",
+          "Yaprak",
+          "Kuş",
+          "Odun",
+          "Çalı",
+          "Kış"
+        ],
+        "medium": [
+          "İğne yaprak",
+          "Mor taneler",
+          "Koku",
+          "Kurak yamaç",
+          "Kuş yemi",
+          "Dayanıklı odun",
+          "Orman sınırı",
+          "Tepelik alan",
+          "Yavaş büyüme"
+        ],
+        "hard": [
+          "Cin aroması",
+          "Tohum yayılması",
+          "Toprak tutma",
+          "Kaya arası",
+          "Et baharatı",
+          "Kuş dışkısıyla yayılma",
+          "Eski ahşap sandık",
+          "Tütsü dumanı",
+          "Soğuk iklime dayanma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:26:23.860135+00:00",
+      "rationale": "Kelime zorluğu: Dağlık alanlarda yetişen tanınır ağaç/çalı; tür özellikleri orta güçlükte. Hintability: HIGH: iğne yaprak, kozalak, kuş, koku ve arazi. İpucu ilişkileri:\neasy/Ağaç: Ardıç ile doğrudan görünüm ve kullanım bağlantısı; Ağaç ayrı bir çağrışımdır.\neasy/Yeşil: Ardıç ile doğrudan görünüm ve kullanım bağlantısı; Yeşil ayrı bir çağrışımdır.\neasy/Kozalak: Ardıç ile doğrudan görünüm ve kullanım bağlantısı; Kozalak ayrı bir çağrışımdır.\neasy/Dağ: Ardıç ile doğrudan görünüm ve kullanım bağlantısı; Dağ ayrı bir çağrışımdır.\neasy/Yaprak: Ardıç ile doğrudan görünüm ve kullanım bağlantısı; Yaprak ayrı bir çağrışımdır.\neasy/Kuş: Ardıç ile doğrudan görünüm ve kullanım bağlantısı; Kuş ayrı bir çağrışımdır.\neasy/Odun: Ardıç ile doğrudan görünüm ve kullanım bağlantısı; Odun ayrı bir çağrışımdır.\neasy/Çalı: Ardıç ile doğrudan görünüm ve kullanım bağlantısı; Çalı ayrı bir çağrışımdır.\neasy/Kış: Ardıç ile doğrudan görünüm ve kullanım bağlantısı; Kış ayrı bir çağrışımdır.\nmedium/İğne yaprak: Ardıç ile ortam, işlev ve etkiler bağlantısı; İğne yaprak ayrı bir çağrışımdır.\nmedium/Mor taneler: Ardıç ile ortam, işlev ve etkiler bağlantısı; Mor taneler ayrı bir çağrışımdır.\nmedium/Koku: Ardıç ile ortam, işlev ve etkiler bağlantısı; Koku ayrı bir çağrışımdır.\nmedium/Kurak yamaç: Ardıç ile ortam, işlev ve etkiler bağlantısı; Kurak yamaç ayrı bir çağrışımdır.\nmedium/Kuş yemi: Ardıç ile ortam, işlev ve etkiler bağlantısı; Kuş yemi ayrı bir çağrışımdır.\nmedium/Dayanıklı odun: Ardıç ile ortam, işlev ve etkiler bağlantısı; Dayanıklı odun ayrı bir çağrışımdır.\nmedium/Orman sınırı: Ardıç ile ortam, işlev ve etkiler bağlantısı; Orman sınırı ayrı bir çağrışımdır.\nmedium/Tepelik alan: Ardıç ile ortam, işlev ve etkiler bağlantısı; Tepelik alan ayrı bir çağrışımdır.\nmedium/Yavaş büyüme: Ardıç ile ortam, işlev ve etkiler bağlantısı; Yavaş büyüme ayrı bir çağrışımdır.\nhard/Cin aroması: Ardıç ile dolaylı sonuç ve özgül deneyim bağlantısı; Cin aroması ayrı bir çağrışımdır.\nhard/Tohum yayılması: Ardıç ile dolaylı sonuç ve özgül deneyim bağlantısı; Tohum yayılması ayrı bir çağrışımdır.\nhard/Toprak tutma: Ardıç ile dolaylı sonuç ve özgül deneyim bağlantısı; Toprak tutma ayrı bir çağrışımdır.\nhard/Kaya arası: Ardıç ile dolaylı sonuç ve özgül deneyim bağlantısı; Kaya arası ayrı bir çağrışımdır.\nhard/Et baharatı: Aromatik kozalaklarının bazı yemeklerde çeşni olması\nhard/Kuş dışkısıyla yayılma: Ardıç ile dolaylı sonuç ve özgül deneyim bağlantısı; Kuş dışkısıyla yayılma ayrı bir çağrışımdır.\nhard/Eski ahşap sandık: Ardıç ile dolaylı sonuç ve özgül deneyim bağlantısı; Eski ahşap sandık ayrı bir çağrışımdır.\nhard/Tütsü dumanı: Aromatik dallarının yakılarak koku vermesi\nhard/Soğuk iklime dayanma: Ardıç ile dolaylı sonuç ve özgül deneyim bağlantısı; Soğuk iklime dayanma ayrı bir çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "359d827c77940a5771cba654e7e7dda800ba67b38cdc6a9ac7daeec8f589c241",
+    "batch_id": "c-659a9fdfcebf-medium-b0007",
+    "runtime": {
+      "word": "Kum zambağı",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Beyaz",
+          "Çiçek",
+          "Sahil",
+          "Kıyı",
+          "Yaz",
+          "Yaprak",
+          "Soğan",
+          "Deniz",
+          "Koku"
+        ],
+        "medium": [
+          "Kumul",
+          "Gece kokusu",
+          "Korunan bitki",
+          "Tuzlu rüzgâr",
+          "Uzun sap",
+          "Koruma tabelası",
+          "Böcek",
+          "Güneş",
+          "Ayak izi"
+        ],
+        "hard": [
+          "Yaz sonunda açma",
+          "Kökü sökmeme",
+          "Sahil temizliği",
+          "İlk filiz",
+          "Arı ziyareti",
+          "Yıldız biçimi",
+          "Kıyıda erozyon",
+          "Geceleri tozlaşma",
+          "Tel koruma çiti"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:26:23.860135+00:00",
+      "rationale": "Kelime zorluğu: Kıyıda açan beyaz çiçek genel kültürde bilinir; korunma ve yaşam alanı orta düzeyde. Hintability: MEDIUM: sahil, beyaz çiçek, soğan, koku ve koruma; 27 ilişkide dikkat gerekli. İpucu ilişkileri:\neasy/Beyaz: Kum zambağı ile doğrudan görünüm ve kullanım bağlantısı; Beyaz ayrı bir çağrışımdır.\neasy/Çiçek: Kum zambağı ile doğrudan görünüm ve kullanım bağlantısı; Çiçek ayrı bir çağrışımdır.\neasy/Sahil: Kum zambağı ile doğrudan görünüm ve kullanım bağlantısı; Sahil ayrı bir çağrışımdır.\neasy/Kıyı: Kum zambağı ile doğrudan görünüm ve kullanım bağlantısı; Kıyı ayrı bir çağrışımdır.\neasy/Yaz: Kum zambağı ile doğrudan görünüm ve kullanım bağlantısı; Yaz ayrı bir çağrışımdır.\neasy/Yaprak: Kum zambağı ile doğrudan görünüm ve kullanım bağlantısı; Yaprak ayrı bir çağrışımdır.\neasy/Soğan: Kum zambağı ile doğrudan görünüm ve kullanım bağlantısı; Soğan ayrı bir çağrışımdır.\neasy/Deniz: Kum zambağı ile doğrudan görünüm ve kullanım bağlantısı; Deniz ayrı bir çağrışımdır.\neasy/Koku: Kum zambağı ile doğrudan görünüm ve kullanım bağlantısı; Koku ayrı bir çağrışımdır.\nmedium/Kumul: Kum zambağı ile ortam, işlev ve etkiler bağlantısı; Kumul ayrı bir çağrışımdır.\nmedium/Gece kokusu: Kum zambağı ile ortam, işlev ve etkiler bağlantısı; Gece kokusu ayrı bir çağrışımdır.\nmedium/Korunan bitki: Kum zambağı ile ortam, işlev ve etkiler bağlantısı; Korunan bitki ayrı bir çağrışımdır.\nmedium/Tuzlu rüzgâr: Kum zambağı ile ortam, işlev ve etkiler bağlantısı; Tuzlu rüzgâr ayrı bir çağrışımdır.\nmedium/Uzun sap: Kum zambağı ile ortam, işlev ve etkiler bağlantısı; Uzun sap ayrı bir çağrışımdır.\nmedium/Koruma tabelası: Kıyıda yetişen bu korunan çiçeğin koparılmaması için yapılan uyarı\nmedium/Böcek: Kum zambağı ile ortam, işlev ve etkiler bağlantısı; Böcek ayrı bir çağrışımdır.\nmedium/Güneş: Kum zambağı ile ortam, işlev ve etkiler bağlantısı; Güneş ayrı bir çağrışımdır.\nmedium/Ayak izi: Kum zambağı ile ortam, işlev ve etkiler bağlantısı; Ayak izi ayrı bir çağrışımdır.\nhard/Yaz sonunda açma: Kum zambağı ile dolaylı sonuç ve özgül deneyim bağlantısı; Yaz sonunda açma ayrı bir çağrışımdır.\nhard/Kökü sökmeme: Kum zambağı ile dolaylı sonuç ve özgül deneyim bağlantısı; Kökü sökmeme ayrı bir çağrışımdır.\nhard/Sahil temizliği: Kum zambağı ile dolaylı sonuç ve özgül deneyim bağlantısı; Sahil temizliği ayrı bir çağrışımdır.\nhard/İlk filiz: Kum altında yaşayan organın büyüme dönemindeki görünür başlangıcı\nhard/Arı ziyareti: Kum zambağı ile dolaylı sonuç ve özgül deneyim bağlantısı; Arı ziyareti ayrı bir çağrışımdır.\nhard/Yıldız biçimi: Kum zambağı ile dolaylı sonuç ve özgül deneyim bağlantısı; Yıldız biçimi ayrı bir çağrışımdır.\nhard/Kıyıda erozyon: Kum zambağı ile dolaylı sonuç ve özgül deneyim bağlantısı; Kıyıda erozyon ayrı bir çağrışımdır.\nhard/Geceleri tozlaşma: Kum zambağı ile dolaylı sonuç ve özgül deneyim bağlantısı; Geceleri tozlaşma ayrı bir çağrışımdır.\nhard/Tel koruma çiti: Kum zambağı ile dolaylı sonuç ve özgül deneyim bağlantısı; Tel koruma çiti ayrı bir çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f72a61740ec86114b180888550fd5c60a9c7eca3886d9d945c6e998690201ba6",
+    "batch_id": "c-659a9fdfcebf-medium-b0007",
+    "runtime": {
+      "word": "Oba",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Çadır",
+          "Göçebe",
+          "Aile",
+          "Yayla",
+          "Hayvan",
+          "Kamp",
+          "Konaklama",
+          "Yaz",
+          "Topluluk"
+        ],
+        "medium": [
+          "Yörük",
+          "Sürü",
+          "Ateş",
+          "Mevsimlik yer",
+          "Yük hayvanı",
+          "Ortak sofra",
+          "Keçi sütü",
+          "Yol hazırlığı",
+          "Dağ eteği"
+        ],
+        "hard": [
+          "Göç rotası",
+          "Sürü çanı",
+          "Yün dokuma",
+          "Sürü köpeği",
+          "Gece nöbeti",
+          "Su başı",
+          "Çadır ipi",
+          "Misafir ağırlama",
+          "Yaylaya çıkış"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:26:23.860135+00:00",
+      "rationale": "Kelime zorluğu: Yörüklerin geçici yerleşimi kültürel olarak bilinir; işleyişi orta çaba ister. Hintability: HIGH: çadır, göç, sürü, yayla ve topluluk. İpucu ilişkileri:\neasy/Çadır: Oba ile doğrudan görünüm ve kullanım bağlantısı; Çadır ayrı bir çağrışımdır.\neasy/Göçebe: Oba ile doğrudan görünüm ve kullanım bağlantısı; Göçebe ayrı bir çağrışımdır.\neasy/Aile: Oba ile doğrudan görünüm ve kullanım bağlantısı; Aile ayrı bir çağrışımdır.\neasy/Yayla: Oba ile doğrudan görünüm ve kullanım bağlantısı; Yayla ayrı bir çağrışımdır.\neasy/Hayvan: Oba ile doğrudan görünüm ve kullanım bağlantısı; Hayvan ayrı bir çağrışımdır.\neasy/Kamp: Oba ile doğrudan görünüm ve kullanım bağlantısı; Kamp ayrı bir çağrışımdır.\neasy/Konaklama: Oba ile doğrudan görünüm ve kullanım bağlantısı; Konaklama ayrı bir çağrışımdır.\neasy/Yaz: Oba ile doğrudan görünüm ve kullanım bağlantısı; Yaz ayrı bir çağrışımdır.\neasy/Topluluk: Oba ile doğrudan görünüm ve kullanım bağlantısı; Topluluk ayrı bir çağrışımdır.\nmedium/Yörük: Oba ile ortam, işlev ve etkiler bağlantısı; Yörük ayrı bir çağrışımdır.\nmedium/Sürü: Oba ile ortam, işlev ve etkiler bağlantısı; Sürü ayrı bir çağrışımdır.\nmedium/Ateş: Oba ile ortam, işlev ve etkiler bağlantısı; Ateş ayrı bir çağrışımdır.\nmedium/Mevsimlik yer: Oba ile ortam, işlev ve etkiler bağlantısı; Mevsimlik yer ayrı bir çağrışımdır.\nmedium/Yük hayvanı: Oba ile ortam, işlev ve etkiler bağlantısı; Yük hayvanı ayrı bir çağrışımdır.\nmedium/Ortak sofra: Oba ile ortam, işlev ve etkiler bağlantısı; Ortak sofra ayrı bir çağrışımdır.\nmedium/Keçi sütü: Oba ile ortam, işlev ve etkiler bağlantısı; Keçi sütü ayrı bir çağrışımdır.\nmedium/Yol hazırlığı: Oba ile ortam, işlev ve etkiler bağlantısı; Yol hazırlığı ayrı bir çağrışımdır.\nmedium/Dağ eteği: Oba ile ortam, işlev ve etkiler bağlantısı; Dağ eteği ayrı bir çağrışımdır.\nhard/Göç rotası: Oba ile dolaylı sonuç ve özgül deneyim bağlantısı; Göç rotası ayrı bir çağrışımdır.\nhard/Sürü çanı: Oba ile dolaylı sonuç ve özgül deneyim bağlantısı; Sürü çanı ayrı bir çağrışımdır.\nhard/Yün dokuma: Oba ile dolaylı sonuç ve özgül deneyim bağlantısı; Yün dokuma ayrı bir çağrışımdır.\nhard/Sürü köpeği: Göçer topluluğun hayvanlarını kollayan canlı\nhard/Gece nöbeti: Göçer topluluğun sürüsünü dış tehlikelerden koruma işi\nhard/Su başı: Oba ile dolaylı sonuç ve özgül deneyim bağlantısı; Su başı ayrı bir çağrışımdır.\nhard/Çadır ipi: Oba ile dolaylı sonuç ve özgül deneyim bağlantısı; Çadır ipi ayrı bir çağrışımdır.\nhard/Misafir ağırlama: Oba ile dolaylı sonuç ve özgül deneyim bağlantısı; Misafir ağırlama ayrı bir çağrışımdır.\nhard/Yaylaya çıkış: Oba ile dolaylı sonuç ve özgül deneyim bağlantısı; Yaylaya çıkış ayrı bir çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d12dfc5df72c266472c861fc274629b48503be211b51b365d6a4f2dc9af35c4f",
+    "batch_id": "c-659a9fdfcebf-medium-b0007",
+    "runtime": {
+      "word": "Çoban kulübesi",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sürü",
+          "Koyun",
+          "Barınak",
+          "Tepe",
+          "Gece",
+          "Taş yapı",
+          "Çatı",
+          "Yağmur",
+          "Yalnızlık"
+        ],
+        "medium": [
+          "Yayla",
+          "Keçi",
+          "Su bidonu",
+          "Odun sobası",
+          "Uzak patika",
+          "Nöbet",
+          "Kapı",
+          "Yatak",
+          "Çan sesi"
+        ],
+        "hard": [
+          "Sürüyü gözlemek",
+          "Değnek",
+          "Dumanlı baca",
+          "Yün battaniye",
+          "Yayla dönüşü",
+          "Yem torbası",
+          "Köpek nöbeti",
+          "Güneş doğmadan uyanma",
+          "Rüzgâra karşı duvar"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:26:23.860135+00:00",
+      "rationale": "Kelime zorluğu: Sürü gözetiminde kullanılan küçük barınak bilinir; işlev ve ortamı orta çaba ister. Hintability: HIGH: sürü, yapı, gece, hava ve erzak. İpucu ilişkileri:\neasy/Sürü: Çoban kulübesi ile doğrudan görünüm ve kullanım bağlantısı; Sürü ayrı bir çağrışımdır.\neasy/Koyun: Çoban kulübesi ile doğrudan görünüm ve kullanım bağlantısı; Koyun ayrı bir çağrışımdır.\neasy/Barınak: Çoban kulübesi ile doğrudan görünüm ve kullanım bağlantısı; Barınak ayrı bir çağrışımdır.\neasy/Tepe: Çoban kulübesi ile doğrudan görünüm ve kullanım bağlantısı; Tepe ayrı bir çağrışımdır.\neasy/Gece: Çoban kulübesi ile doğrudan görünüm ve kullanım bağlantısı; Gece ayrı bir çağrışımdır.\neasy/Taş yapı: Çoban kulübesi ile doğrudan görünüm ve kullanım bağlantısı; Taş yapı ayrı bir çağrışımdır.\neasy/Çatı: Çoban kulübesi ile doğrudan görünüm ve kullanım bağlantısı; Çatı ayrı bir çağrışımdır.\neasy/Yağmur: Çoban kulübesi ile doğrudan görünüm ve kullanım bağlantısı; Yağmur ayrı bir çağrışımdır.\neasy/Yalnızlık: Çoban kulübesi ile doğrudan görünüm ve kullanım bağlantısı; Yalnızlık ayrı bir çağrışımdır.\nmedium/Yayla: Çoban kulübesi ile ortam, işlev ve etkiler bağlantısı; Yayla ayrı bir çağrışımdır.\nmedium/Keçi: Çoban kulübesi ile ortam, işlev ve etkiler bağlantısı; Keçi ayrı bir çağrışımdır.\nmedium/Su bidonu: Çoban kulübesi ile ortam, işlev ve etkiler bağlantısı; Su bidonu ayrı bir çağrışımdır.\nmedium/Odun sobası: Çoban kulübesi ile ortam, işlev ve etkiler bağlantısı; Odun sobası ayrı bir çağrışımdır.\nmedium/Uzak patika: Çoban kulübesi ile ortam, işlev ve etkiler bağlantısı; Uzak patika ayrı bir çağrışımdır.\nmedium/Nöbet: Çoban kulübesi ile ortam, işlev ve etkiler bağlantısı; Nöbet ayrı bir çağrışımdır.\nmedium/Kapı: Çoban kulübesi ile ortam, işlev ve etkiler bağlantısı; Kapı ayrı bir çağrışımdır.\nmedium/Yatak: Çoban kulübesi ile ortam, işlev ve etkiler bağlantısı; Yatak ayrı bir çağrışımdır.\nmedium/Çan sesi: Çoban kulübesi ile ortam, işlev ve etkiler bağlantısı; Çan sesi ayrı bir çağrışımdır.\nhard/Sürüyü gözlemek: Çoban kulübesi ile dolaylı sonuç ve özgül deneyim bağlantısı; Sürüyü gözlemek ayrı bir çağrışımdır.\nhard/Değnek: Çobanın kullandığı aracın barınakta tutulabilmesi\nhard/Dumanlı baca: Çoban kulübesi ile dolaylı sonuç ve özgül deneyim bağlantısı; Dumanlı baca ayrı bir çağrışımdır.\nhard/Yün battaniye: Çoban kulübesi ile dolaylı sonuç ve özgül deneyim bağlantısı; Yün battaniye ayrı bir çağrışımdır.\nhard/Yayla dönüşü: Yüksek otlaktan mevsim sonunda ayrılırken barınağın boşalması\nhard/Yem torbası: Çoban kulübesi ile dolaylı sonuç ve özgül deneyim bağlantısı; Yem torbası ayrı bir çağrışımdır.\nhard/Köpek nöbeti: Çoban kulübesi ile dolaylı sonuç ve özgül deneyim bağlantısı; Köpek nöbeti ayrı bir çağrışımdır.\nhard/Güneş doğmadan uyanma: Çoban kulübesi ile dolaylı sonuç ve özgül deneyim bağlantısı; Güneş doğmadan uyanma ayrı bir çağrışımdır.\nhard/Rüzgâra karşı duvar: Çoban kulübesi ile dolaylı sonuç ve özgül deneyim bağlantısı; Rüzgâra karşı duvar ayrı bir çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c3ffa1608ce419689bf238a1029e2987da4172fafcb80168300c04ed1223ce77",
+    "batch_id": "c-659a9fdfcebf-medium-b0007",
+    "runtime": {
+      "word": "Doğa günlüğü",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Defter",
+          "Yazmak",
+          "Tarih",
+          "Gözlem",
+          "Yürüyüş",
+          "Kalem",
+          "Çizim",
+          "Bitki",
+          "Kuş"
+        ],
+        "medium": [
+          "Yaprak çizimi",
+          "Hava notu",
+          "Rota krokisi",
+          "Tür listesi",
+          "Fotoğraf",
+          "Saat yazmak",
+          "Kamp anısı",
+          "Sayfa",
+          "Kuş sesi kaydı"
+        ],
+        "hard": [
+          "Mevsim karşılaştırması",
+          "Bulut türü",
+          "İlk çiçek tarihi",
+          "Koordinat",
+          "Hava sıcaklığı",
+          "Kurumuş yaprak",
+          "İz çizimi",
+          "Gözlem yeri",
+          "Sabah kaydı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0007 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-27T06:26:23.860135+00:00",
+      "rationale": "Kelime zorluğu: Açık hava gözlemlerini kaydetme fikri bilinir; düzenli uygulaması orta çaba ister. Hintability: HIGH: defter, gözlem, çizim, bitki ve hava. İpucu ilişkileri:\neasy/Defter: Doğa günlüğü ile doğrudan görünüm ve kullanım bağlantısı; Defter ayrı bir çağrışımdır.\neasy/Yazmak: Doğa günlüğü ile doğrudan görünüm ve kullanım bağlantısı; Yazmak ayrı bir çağrışımdır.\neasy/Tarih: Doğa günlüğü ile doğrudan görünüm ve kullanım bağlantısı; Tarih ayrı bir çağrışımdır.\neasy/Gözlem: Doğa günlüğü ile doğrudan görünüm ve kullanım bağlantısı; Gözlem ayrı bir çağrışımdır.\neasy/Yürüyüş: Doğa günlüğü ile doğrudan görünüm ve kullanım bağlantısı; Yürüyüş ayrı bir çağrışımdır.\neasy/Kalem: Doğa günlüğü ile doğrudan görünüm ve kullanım bağlantısı; Kalem ayrı bir çağrışımdır.\neasy/Çizim: Doğa günlüğü ile doğrudan görünüm ve kullanım bağlantısı; Çizim ayrı bir çağrışımdır.\neasy/Bitki: Doğa günlüğü ile doğrudan görünüm ve kullanım bağlantısı; Bitki ayrı bir çağrışımdır.\neasy/Kuş: Doğa günlüğü ile doğrudan görünüm ve kullanım bağlantısı; Kuş ayrı bir çağrışımdır.\nmedium/Yaprak çizimi: Doğa günlüğü ile ortam, işlev ve etkiler bağlantısı; Yaprak çizimi ayrı bir çağrışımdır.\nmedium/Hava notu: Doğa günlüğü ile ortam, işlev ve etkiler bağlantısı; Hava notu ayrı bir çağrışımdır.\nmedium/Rota krokisi: Doğa günlüğü ile ortam, işlev ve etkiler bağlantısı; Rota krokisi ayrı bir çağrışımdır.\nmedium/Tür listesi: Doğa günlüğü ile ortam, işlev ve etkiler bağlantısı; Tür listesi ayrı bir çağrışımdır.\nmedium/Fotoğraf: Doğa günlüğü ile ortam, işlev ve etkiler bağlantısı; Fotoğraf ayrı bir çağrışımdır.\nmedium/Saat yazmak: Doğa günlüğü ile ortam, işlev ve etkiler bağlantısı; Saat yazmak ayrı bir çağrışımdır.\nmedium/Kamp anısı: Doğa günlüğü ile ortam, işlev ve etkiler bağlantısı; Kamp anısı ayrı bir çağrışımdır.\nmedium/Sayfa: Doğa günlüğü ile ortam, işlev ve etkiler bağlantısı; Sayfa ayrı bir çağrışımdır.\nmedium/Kuş sesi kaydı: Doğa günlüğü ile ortam, işlev ve etkiler bağlantısı; Kuş sesi kaydı ayrı bir çağrışımdır.\nhard/Mevsim karşılaştırması: Doğa günlüğü ile dolaylı sonuç ve özgül deneyim bağlantısı; Mevsim karşılaştırması ayrı bir çağrışımdır.\nhard/Bulut türü: Doğa günlüğü ile dolaylı sonuç ve özgül deneyim bağlantısı; Bulut türü ayrı bir çağrışımdır.\nhard/İlk çiçek tarihi: Doğa günlüğü ile dolaylı sonuç ve özgül deneyim bağlantısı; İlk çiçek tarihi ayrı bir çağrışımdır.\nhard/Koordinat: Doğa günlüğü ile dolaylı sonuç ve özgül deneyim bağlantısı; Koordinat ayrı bir çağrışımdır.\nhard/Hava sıcaklığı: Doğa günlüğü ile dolaylı sonuç ve özgül deneyim bağlantısı; Hava sıcaklığı ayrı bir çağrışımdır.\nhard/Kurumuş yaprak: Doğa günlüğü ile dolaylı sonuç ve özgül deneyim bağlantısı; Kurumuş yaprak ayrı bir çağrışımdır.\nhard/İz çizimi: Doğa günlüğü ile dolaylı sonuç ve özgül deneyim bağlantısı; İz çizimi ayrı bir çağrışımdır.\nhard/Gözlem yeri: Doğa günlüğü ile dolaylı sonuç ve özgül deneyim bağlantısı; Gözlem yeri ayrı bir çağrışımdır.\nhard/Sabah kaydı: Doğa günlüğü ile dolaylı sonuç ve özgül deneyim bağlantısı; Sabah kaydı ayrı bir çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

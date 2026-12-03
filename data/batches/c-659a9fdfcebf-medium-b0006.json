@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "6739ee31c8186d6b7967e95d23592fa14d7001425453b5a9d816ca5e0482cf94",
+    "batch_id": "c-659a9fdfcebf-medium-b0006",
+    "runtime": {
+      "word": "Gök gürültüsü",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Şimşek",
+          "Fırtına",
+          "Bulut",
+          "Ses",
+          "Yağmur",
+          "Gökyüzü",
+          "Korku",
+          "Patlama sesi",
+          "Elektrik"
+        ],
+        "medium": [
+          "Yankı",
+          "Kulak tıkama",
+          "Pencere titreşimi",
+          "Köpek havlaması",
+          "Gece",
+          "Geciken yürüyüş",
+          "Saniye saymak",
+          "Yıldırım",
+          "Sağanak"
+        ],
+        "hard": [
+          "Isınan hava",
+          "Basınç dalgası",
+          "Çatı altında beklemek",
+          "Dağ yankısı",
+          "Göğüste titreşim",
+          "Uzaklaşan yağış",
+          "Meteoroloji uyarısı",
+          "Işıkla ses arası",
+          "Açık arazide risk"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:11:00.492926+00:00",
+      "rationale": "Kelime zorluğu: Fırtınada duyulan ses tanınır; oluşumu ve uzaklık yorumunu anlatmak medium çaba ister. Hintability: HIGH: ses, ışık, hava, güvenlik ve mesafe. İpucu ilişkileri:\neasy/Şimşek: fırtınanın duyulan belirtisi\neasy/Fırtına: fırtınanın duyulan belirtisi\neasy/Bulut: fırtınanın duyulan belirtisi\neasy/Ses: fırtınanın duyulan belirtisi\neasy/Yağmur: fırtınanın duyulan belirtisi\neasy/Gökyüzü: fırtınanın duyulan belirtisi\neasy/Korku: fırtınanın duyulan belirtisi\neasy/Patlama sesi: fırtınanın duyulan belirtisi\neasy/Elektrik: fırtınanın duyulan belirtisi\nmedium/Yankı: mesafe, ev ve korunma\nmedium/Kulak tıkama: mesafe, ev ve korunma\nmedium/Pencere titreşimi: mesafe, ev ve korunma\nmedium/Köpek havlaması: Bazı köpekler gök gürültüsüne havlayarak tepki verir.\nmedium/Gece: mesafe, ev ve korunma\nmedium/Geciken yürüyüş: Gök gürültülü hava açık hava yürüyüşünü erteletebilir.\nmedium/Saniye saymak: mesafe, ev ve korunma\nmedium/Yıldırım: mesafe, ev ve korunma\nmedium/Sağanak: mesafe, ev ve korunma\nhard/Isınan hava: sesin oluşumu ve açık arazi güvenliği\nhard/Basınç dalgası: sesin oluşumu ve açık arazi güvenliği\nhard/Çatı altında beklemek: sesin oluşumu ve açık arazi güvenliği\nhard/Dağ yankısı: sesin oluşumu ve açık arazi güvenliği\nhard/Göğüste titreşim: Çok güçlü gök gürültüsü düşük frekanslı titreşim olarak hissedilebilir.\nhard/Uzaklaşan yağış: sesin oluşumu ve açık arazi güvenliği\nhard/Meteoroloji uyarısı: Gök gürültülü fırtına beklenirken meteoroloji açık hava etkinlikleri için uyarı yayımlayabilir.\nhard/Işıkla ses arası: sesin oluşumu ve açık arazi güvenliği\nhard/Açık arazide risk: sesin oluşumu ve açık arazi güvenliği"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ba342ef63c821307b8049cd57d722dbedac700ed51671ce2e73a9cb181b72a79",
+    "batch_id": "c-659a9fdfcebf-medium-b0006",
+    "runtime": {
+      "word": "Kuşburnu",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kırmızı",
+          "Meyve",
+          "Çay",
+          "Çalı",
+          "Diken",
+          "Sonbahar",
+          "Orman",
+          "Küçük",
+          "Reçel"
+        ],
+        "medium": [
+          "Gül",
+          "C vitamini",
+          "Kurutmak",
+          "Çekirdek",
+          "Kış",
+          "Toplamak",
+          "Sıcak içecek",
+          "Yabani bitki",
+          "Sepet"
+        ],
+        "hard": [
+          "Canlı çit",
+          "Çiçekten sonra",
+          "Kuş yemi",
+          "Budama makası",
+          "Ekşi tat",
+          "Şurup",
+          "Don sonrası hasat",
+          "İnce tüy",
+          "Yol kenarı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:11:00.492926+00:00",
+      "rationale": "Kelime zorluğu: Yaygın kırmızı yabani meyve tanınır; bitki ve kullanım ayrıntıları medium. Hintability: HIGH: çalı, çay, meyve, toplama ve mevsim. İpucu ilişkileri:\neasy/Kırmızı: yabani meyvenin görünüşü ve kullanımı\neasy/Meyve: yabani meyvenin görünüşü ve kullanımı\neasy/Çay: yabani meyvenin görünüşü ve kullanımı\neasy/Çalı: yabani meyvenin görünüşü ve kullanımı\neasy/Diken: yabani meyvenin görünüşü ve kullanımı\neasy/Sonbahar: yabani meyvenin görünüşü ve kullanımı\neasy/Orman: yabani meyvenin görünüşü ve kullanımı\neasy/Küçük: yabani meyvenin görünüşü ve kullanımı\neasy/Reçel: yabani meyvenin görünüşü ve kullanımı\nmedium/Gül: bitki ailesi, besin ve hazırlama\nmedium/C vitamini: bitki ailesi, besin ve hazırlama\nmedium/Kurutmak: bitki ailesi, besin ve hazırlama\nmedium/Çekirdek: bitki ailesi, besin ve hazırlama\nmedium/Kış: bitki ailesi, besin ve hazırlama\nmedium/Toplamak: bitki ailesi, besin ve hazırlama\nmedium/Sıcak içecek: bitki ailesi, besin ve hazırlama\nmedium/Yabani bitki: bitki ailesi, besin ve hazırlama\nmedium/Sepet: bitki ailesi, besin ve hazırlama\nhard/Canlı çit: Dikenli kuşburnu çalısı bahçe sınırında canlı çit olarak yetiştirilebilir.\nhard/Çiçekten sonra: Kuşburnu, gül çiçeğinin ardından gelişen meyvedir.\nhard/Kuş yemi: toplama, çay ve canlı ilişkisi\nhard/Budama makası: toplama, çay ve canlı ilişkisi\nhard/Ekşi tat: toplama, çay ve canlı ilişkisi\nhard/Şurup: toplama, çay ve canlı ilişkisi\nhard/Don sonrası hasat: toplama, çay ve canlı ilişkisi\nhard/İnce tüy: toplama, çay ve canlı ilişkisi\nhard/Yol kenarı: toplama, çay ve canlı ilişkisi"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f9be4281fc742e0589748f210daf0e96f73aa745f329680c3460dac172ea9470",
+    "batch_id": "c-659a9fdfcebf-medium-b0006",
+    "runtime": {
+      "word": "Kırlangıç",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kuş",
+          "Uçmak",
+          "Kanat",
+          "Yuva",
+          "İlkbahar",
+          "Gökyüzü",
+          "Küçük",
+          "Cıvıltı",
+          "Çatı"
+        ],
+        "medium": [
+          "Çatallı kuyruk",
+          "Çamurdan yuva",
+          "Sinek",
+          "Göç",
+          "Sürü",
+          "Ahır",
+          "Hızlı dönüş",
+          "Açık pencere",
+          "Yavru"
+        ],
+        "hard": [
+          "Havada böcek avı",
+          "Alçak uçuş",
+          "Eski yuva",
+          "Saçak altı",
+          "Yaz akşamı",
+          "Süratli süzülüş",
+          "Halkalama",
+          "Köy evi",
+          "Gün uzunluğu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:11:00.492926+00:00",
+      "rationale": "Kelime zorluğu: Çatıda yuva yapan göçmen kuş bilinir; davranış bağları medium. Hintability: HIGH: uçuş, yuva, böcek, göç ve bahar. İpucu ilişkileri:\neasy/Kuş: tanınan göçmen kuş görünüşü\neasy/Uçmak: tanınan göçmen kuş görünüşü\neasy/Kanat: tanınan göçmen kuş görünüşü\neasy/Yuva: tanınan göçmen kuş görünüşü\neasy/İlkbahar: tanınan göçmen kuş görünüşü\neasy/Gökyüzü: tanınan göçmen kuş görünüşü\neasy/Küçük: tanınan göçmen kuş görünüşü\neasy/Cıvıltı: tanınan göçmen kuş görünüşü\neasy/Çatı: tanınan göçmen kuş görünüşü\nmedium/Çatallı kuyruk: yuva, beslenme ve hareket\nmedium/Çamurdan yuva: yuva, beslenme ve hareket\nmedium/Sinek: yuva, beslenme ve hareket\nmedium/Göç: yuva, beslenme ve hareket\nmedium/Sürü: yuva, beslenme ve hareket\nmedium/Ahır: yuva, beslenme ve hareket\nmedium/Hızlı dönüş: yuva, beslenme ve hareket\nmedium/Açık pencere: yuva, beslenme ve hareket\nmedium/Yavru: yuva, beslenme ve hareket\nhard/Havada böcek avı: havada avlanma ve mevsimsel geri dönüş\nhard/Alçak uçuş: havada avlanma ve mevsimsel geri dönüş\nhard/Eski yuva: havada avlanma ve mevsimsel geri dönüş\nhard/Saçak altı: havada avlanma ve mevsimsel geri dönüş\nhard/Yaz akşamı: havada avlanma ve mevsimsel geri dönüş\nhard/Süratli süzülüş: havada avlanma ve mevsimsel geri dönüş\nhard/Halkalama: havada avlanma ve mevsimsel geri dönüş\nhard/Köy evi: havada avlanma ve mevsimsel geri dönüş\nhard/Gün uzunluğu: havada avlanma ve mevsimsel geri dönüş"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a463d7984767a9bc1f8e76a9a92757d81362a136348e7e1c0a6cbaa1df88d0d4",
+    "batch_id": "c-659a9fdfcebf-medium-b0006",
+    "runtime": {
+      "word": "Yol ayrımı",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "İki yön",
+          "Patika",
+          "Seçmek",
+          "Tabela",
+          "Harita",
+          "Yürüyüş",
+          "Sağ",
+          "Sol",
+          "Durmak"
+        ],
+        "medium": [
+          "Ok işareti",
+          "Pusula",
+          "Ayrılan grup",
+          "Kaybolmak",
+          "Grup beklemek",
+          "Rota",
+          "Dağ patikası",
+          "İşaret taşı",
+          "Geri dönmek"
+        ],
+        "hard": [
+          "Renkli parkur",
+          "Eski iz",
+          "Uzayan yol",
+          "Yokuş seçimi",
+          "İzci işareti",
+          "Yanlış dönüş",
+          "Kilometre hesabı",
+          "Görüş kısıtı",
+          "Rota notu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:11:00.492926+00:00",
+      "rationale": "Kelime zorluğu: Yürüyüşte iki rota arasında karar noktası bilinir; yön seçimi medium. Hintability: HIGH: patika, işaret, harita, seçim ve kaybolma. İpucu ilişkileri:\neasy/İki yön: iki rotadan birini seçme\neasy/Patika: iki rotadan birini seçme\neasy/Seçmek: iki rotadan birini seçme\neasy/Tabela: iki rotadan birini seçme\neasy/Harita: iki rotadan birini seçme\neasy/Yürüyüş: iki rotadan birini seçme\neasy/Sağ: iki rotadan birini seçme\neasy/Sol: iki rotadan birini seçme\neasy/Durmak: Yürüyüşçü yol ayrımında yön seçmek için durabilir.\nmedium/Ok işareti: işaret ve yön bulma\nmedium/Pusula: işaret ve yön bulma\nmedium/Ayrılan grup: Bir grup yol ayrımında farklı rotalara dağılabilir.\nmedium/Kaybolmak: işaret ve yön bulma\nmedium/Grup beklemek: işaret ve yön bulma\nmedium/Rota: işaret ve yön bulma\nmedium/Dağ patikası: işaret ve yön bulma\nmedium/İşaret taşı: işaret ve yön bulma\nmedium/Geri dönmek: işaret ve yön bulma\nhard/Renkli parkur: yanlış seçim ve harita yorumu\nhard/Eski iz: yanlış seçim ve harita yorumu\nhard/Uzayan yol: Yanlış kol seçilirse yürüyüş yolu uzayabilir.\nhard/Yokuş seçimi: yanlış seçim ve harita yorumu\nhard/İzci işareti: yanlış seçim ve harita yorumu\nhard/Yanlış dönüş: yanlış seçim ve harita yorumu\nhard/Kilometre hesabı: yanlış seçim ve harita yorumu\nhard/Görüş kısıtı: yanlış seçim ve harita yorumu\nhard/Rota notu: yanlış seçim ve harita yorumu"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0303ce5f33013a2968d9031cde2710f3e9911baee11b0d986cdd19161d438139",
+    "batch_id": "c-659a9fdfcebf-medium-b0006",
+    "runtime": {
+      "word": "Ateş çukuru",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Odun",
+          "Köz",
+          "Duman",
+          "Taş halka",
+          "Kül",
+          "Kamp",
+          "Alev",
+          "Isı",
+          "Pişirmek"
+        ],
+        "medium": [
+          "Kürek",
+          "Toprak",
+          "Rüzgâr siperi",
+          "Su kovası",
+          "Yakacak",
+          "Tencere",
+          "Derinlik",
+          "Kıvılcım",
+          "Gece sohbeti"
+        ],
+        "hard": [
+          "Közleri söndürmek",
+          "Yanmaz zemin",
+          "Taşların ısınması",
+          "Çevrede kuru ot",
+          "Kontrollü yanma",
+          "Kara zemin",
+          "Güvenli mesafe",
+          "Köz üstü ızgara",
+          "Kül temizliği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:11:00.492926+00:00",
+      "rationale": "Kelime zorluğu: Kamp ateşinin güvenli kurulacağı yer bilinir; işlev ayrıntıları medium. Hintability: HIGH: taş, odun, köz, pişirme, güvenlik ve temizlik. İpucu ilişkileri:\neasy/Odun: kamp yerindeki yanma ve pişirme\neasy/Köz: kamp yerindeki yanma ve pişirme\neasy/Duman: kamp yerindeki yanma ve pişirme\neasy/Taş halka: kamp yerindeki yanma ve pişirme\neasy/Kül: kamp yerindeki yanma ve pişirme\neasy/Kamp: kamp yerindeki yanma ve pişirme\neasy/Alev: kamp yerindeki yanma ve pişirme\neasy/Isı: kamp yerindeki yanma ve pişirme\neasy/Pişirmek: kamp yerindeki yanma ve pişirme\nmedium/Kürek: kurulum ve güvenlik malzemesi\nmedium/Toprak: kurulum ve güvenlik malzemesi\nmedium/Rüzgâr siperi: kurulum ve güvenlik malzemesi\nmedium/Su kovası: kurulum ve güvenlik malzemesi\nmedium/Yakacak: kurulum ve güvenlik malzemesi\nmedium/Tencere: kurulum ve güvenlik malzemesi\nmedium/Derinlik: kurulum ve güvenlik malzemesi\nmedium/Kıvılcım: kurulum ve güvenlik malzemesi\nmedium/Gece sohbeti: kurulum ve güvenlik malzemesi\nhard/Közleri söndürmek: söndürme ve çevre güvenliği\nhard/Yanmaz zemin: söndürme ve çevre güvenliği\nhard/Taşların ısınması: söndürme ve çevre güvenliği\nhard/Çevrede kuru ot: söndürme ve çevre güvenliği\nhard/Kontrollü yanma: söndürme ve çevre güvenliği\nhard/Kara zemin: söndürme ve çevre güvenliği\nhard/Güvenli mesafe: söndürme ve çevre güvenliği\nhard/Köz üstü ızgara: söndürme ve çevre güvenliği\nhard/Kül temizliği: söndürme ve çevre güvenliği"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "41cab451ca264427d789d68c39b6b716b8b4b64e666eb3eb6f360e55f77baa69",
+    "batch_id": "c-659a9fdfcebf-medium-b0006",
+    "runtime": {
+      "word": "Dalgakıran",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Deniz",
+          "Liman",
+          "Kıyı",
+          "Tekne",
+          "Taş",
+          "Fırtına",
+          "Duvar",
+          "Koruma",
+          "Köpük"
+        ],
+        "medium": [
+          "Beton blok",
+          "İskele",
+          "Sakin su",
+          "Balıkçı",
+          "Liman ışığı",
+          "Kıyı yürüyüşü",
+          "Rüzgâr",
+          "Sıçrayan su",
+          "Gemi girişi"
+        ],
+        "hard": [
+          "Kıyı aşınması",
+          "Kıyı seti",
+          "Liman ağzı",
+          "Taş arası yosun",
+          "Kaygan taş",
+          "Martı tüneği",
+          "Fener direği",
+          "Tekne barınağı",
+          "Fırtına sonrası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:11:00.492926+00:00",
+      "rationale": "Kelime zorluğu: Limanı yüksek dalgadan koruyan kıyı yapısı bilinir; etkileri medium. Hintability: HIGH: deniz, liman, taş, tekne, fırtına ve kıyı. İpucu ilişkileri:\neasy/Deniz: limanı koruyan kıyı yapısı\neasy/Liman: limanı koruyan kıyı yapısı\neasy/Kıyı: limanı koruyan kıyı yapısı\neasy/Tekne: limanı koruyan kıyı yapısı\neasy/Taş: limanı koruyan kıyı yapısı\neasy/Fırtına: limanı koruyan kıyı yapısı\neasy/Duvar: limanı koruyan kıyı yapısı\neasy/Koruma: limanı koruyan kıyı yapısı\neasy/Köpük: limanı koruyan kıyı yapısı\nmedium/Beton blok: malzeme, gemi ve sığ su\nmedium/İskele: malzeme, gemi ve sığ su\nmedium/Sakin su: malzeme, gemi ve sığ su\nmedium/Balıkçı: malzeme, gemi ve sığ su\nmedium/Liman ışığı: malzeme, gemi ve sığ su\nmedium/Kıyı yürüyüşü: malzeme, gemi ve sığ su\nmedium/Rüzgâr: malzeme, gemi ve sığ su\nmedium/Sıçrayan su: malzeme, gemi ve sığ su\nmedium/Gemi girişi: malzeme, gemi ve sığ su\nhard/Kıyı aşınması: aşınma, dalga etkisi ve gözlem\nhard/Kıyı seti: aşınma, dalga etkisi ve gözlem\nhard/Liman ağzı: aşınma, dalga etkisi ve gözlem\nhard/Taş arası yosun: aşınma, dalga etkisi ve gözlem\nhard/Kaygan taş: aşınma, dalga etkisi ve gözlem\nhard/Martı tüneği: aşınma, dalga etkisi ve gözlem\nhard/Fener direği: aşınma, dalga etkisi ve gözlem\nhard/Tekne barınağı: aşınma, dalga etkisi ve gözlem\nhard/Fırtına sonrası: aşınma, dalga etkisi ve gözlem"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "83ce66131ba6b9f70a93790addeda00b13732d711e8e955c238bdfdc2940d944",
+    "batch_id": "c-659a9fdfcebf-medium-b0006",
+    "runtime": {
+      "word": "Orman yolu",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Patika",
+          "Yürümek",
+          "Gölge",
+          "Toprak",
+          "Kuş",
+          "Sessizlik",
+          "Kıvrım",
+          "Çamur"
+        ],
+        "medium": [
+          "Yaprak örtüsü",
+          "Geyik izi",
+          "Sırt çantası",
+          "Harita",
+          "Tekerlek izi",
+          "Rota işareti",
+          "Kök engeli",
+          "Yosun",
+          "Yağmur sonrası"
+        ],
+        "hard": [
+          "Rüzgâr uğultusu",
+          "Güneş sızması",
+          "Yangın şeridi",
+          "Çakıl sesi",
+          "Kestirme arayışı",
+          "Sabah sisi",
+          "Düşen dal",
+          "Yön şaşırmak",
+          "Çalı tüneli"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:11:00.492926+00:00",
+      "rationale": "Kelime zorluğu: Ağaçlar arasından geçen yürüyüş veya araç güzergâhı bilinir; medium. Hintability: HIGH: ağaç, gölge, yürüyüş, hayvan ve yön. İpucu ilişkileri:\neasy/Ağaç: ağaçlık alandaki geçiş deneyimi\neasy/Patika: ağaçlık alandaki geçiş deneyimi\neasy/Yürümek: ağaçlık alandaki geçiş deneyimi\neasy/Gölge: ağaçlık alandaki geçiş deneyimi\neasy/Toprak: ağaçlık alandaki geçiş deneyimi\neasy/Kuş: ağaçlık alandaki geçiş deneyimi\neasy/Sessizlik: ağaçlık alandaki geçiş deneyimi\neasy/Kıvrım: ağaçlık alandaki geçiş deneyimi\neasy/Çamur: ağaçlık alandaki geçiş deneyimi\nmedium/Yaprak örtüsü: zemin, işaret ve canlı izi\nmedium/Geyik izi: zemin, işaret ve canlı izi\nmedium/Sırt çantası: zemin, işaret ve canlı izi\nmedium/Harita: zemin, işaret ve canlı izi\nmedium/Tekerlek izi: zemin, işaret ve canlı izi\nmedium/Rota işareti: zemin, işaret ve canlı izi\nmedium/Kök engeli: zemin, işaret ve canlı izi\nmedium/Yosun: zemin, işaret ve canlı izi\nmedium/Yağmur sonrası: zemin, işaret ve canlı izi\nhard/Rüzgâr uğultusu: duyusal iz ve yön bulma\nhard/Güneş sızması: duyusal iz ve yön bulma\nhard/Yangın şeridi: duyusal iz ve yön bulma\nhard/Çakıl sesi: duyusal iz ve yön bulma\nhard/Kestirme arayışı: duyusal iz ve yön bulma\nhard/Sabah sisi: duyusal iz ve yön bulma\nhard/Düşen dal: Düşen dal orman yolunda geçişi engelleyebilir.\nhard/Yön şaşırmak: duyusal iz ve yön bulma\nhard/Çalı tüneli: duyusal iz ve yön bulma"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5b48000414dd3630eff996972298a18fdca8c0ede6aa3ae1766416de5a16e459",
+    "batch_id": "c-659a9fdfcebf-medium-b0006",
+    "runtime": {
+      "word": "Sığınak",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Yağmur",
+          "Korunmak",
+          "Çatı",
+          "Güvenlik",
+          "Saklanmak",
+          "Rüzgâr",
+          "Kapı",
+          "Kuru kalmak",
+          "Kaya altı"
+        ],
+        "medium": [
+          "Dağ yürüyüşü",
+          "Fırtına",
+          "Gece",
+          "Battaniye",
+          "Su şişesi",
+          "Yer seçimi",
+          "Isı kaybı",
+          "Duvar",
+          "Su deposu"
+        ],
+        "hard": [
+          "Acil konaklama",
+          "İşaret levhası",
+          "Karlı geçit",
+          "Yedek yiyecek",
+          "Havanın açması",
+          "İlk yardım",
+          "Acil durum çantası",
+          "Islak giysi kurutma",
+          "Rota değişikliği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:11:00.492926+00:00",
+      "rationale": "Kelime zorluğu: Doğada kötü havadan korunulan barınma yeri tanınır; kullanım koşulları medium. Hintability: HIGH: yağmur, rüzgâr, barınma, güvenlik ve malzeme. İpucu ilişkileri:\neasy/Yağmur: doğada korunma işlevi\neasy/Korunmak: doğada korunma işlevi\neasy/Çatı: doğada korunma işlevi\neasy/Güvenlik: doğada korunma işlevi\neasy/Saklanmak: doğada korunma işlevi\neasy/Rüzgâr: doğada korunma işlevi\neasy/Kapı: doğada korunma işlevi\neasy/Kuru kalmak: doğada korunma işlevi\neasy/Kaya altı: doğada korunma işlevi\nmedium/Dağ yürüyüşü: içerik, konum ve hava\nmedium/Fırtına: içerik, konum ve hava\nmedium/Gece: içerik, konum ve hava\nmedium/Battaniye: içerik, konum ve hava\nmedium/Su şişesi: içerik, konum ve hava\nmedium/Yer seçimi: içerik, konum ve hava\nmedium/Isı kaybı: içerik, konum ve hava\nmedium/Duvar: içerik, konum ve hava\nmedium/Su deposu: içerik, konum ve hava\nhard/Acil konaklama: acil konaklama ve yol planı\nhard/İşaret levhası: acil konaklama ve yol planı\nhard/Karlı geçit: acil konaklama ve yol planı\nhard/Yedek yiyecek: acil konaklama ve yol planı\nhard/Havanın açması: acil konaklama ve yol planı\nhard/İlk yardım: acil konaklama ve yol planı\nhard/Acil durum çantası: Sığınakta acil ihtiyaçlar için çanta bulunabilir.\nhard/Islak giysi kurutma: Açık havadan gelen kişi sığınakta ıslak giysisini kurutabilir.\nhard/Rota değişikliği: acil konaklama ve yol planı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f3969e32c9825939c6b5662e5f5171a9588d789d2a853ec9e3678f881cc00e3f",
+    "batch_id": "c-659a9fdfcebf-medium-b0006",
+    "runtime": {
+      "word": "Tahta köprü",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Dere",
+          "Geçmek",
+          "Ahşap",
+          "Yürümek",
+          "Su",
+          "Korkuluk",
+          "Ayak sesi",
+          "Kıyı",
+          "Karşı taraf"
+        ],
+        "medium": [
+          "Kalın kalas",
+          "Çivi",
+          "Kaygan yüzey",
+          "Orman patikası",
+          "Bakıma ihtiyaç",
+          "Kütük",
+          "Boşluk",
+          "Taşıyıcı kiriş",
+          "Akıntı"
+        ],
+        "hard": [
+          "Gıcırdama",
+          "Çatlayan kereste",
+          "Yük sınırı",
+          "Sel sonrası",
+          "Temel kazığı",
+          "Altından geçen balık",
+          "Esneyen basamak",
+          "Kıyı temeli",
+          "Bakım ekibi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:11:00.492926+00:00",
+      "rationale": "Kelime zorluğu: Akarsu üzerindeki ahşap geçiş yapısı tanınır; yapı ve güvenlik ilişkileri medium. Hintability: HIGH: akarsu, yürüyüş, ahşap, geçiş ve bakım. İpucu ilişkileri:\neasy/Dere: ahşapla su üstünden geçme\neasy/Geçmek: ahşapla su üstünden geçme\neasy/Ahşap: ahşapla su üstünden geçme\neasy/Yürümek: ahşapla su üstünden geçme\neasy/Su: ahşapla su üstünden geçme\neasy/Korkuluk: ahşapla su üstünden geçme\neasy/Ayak sesi: ahşapla su üstünden geçme\neasy/Kıyı: ahşapla su üstünden geçme\neasy/Karşı taraf: ahşapla su üstünden geçme\nmedium/Kalın kalas: malzeme ve zemin güvenliği\nmedium/Çivi: malzeme ve zemin güvenliği\nmedium/Kaygan yüzey: malzeme ve zemin güvenliği\nmedium/Orman patikası: malzeme ve zemin güvenliği\nmedium/Bakıma ihtiyaç: malzeme ve zemin güvenliği\nmedium/Kütük: malzeme ve zemin güvenliği\nmedium/Boşluk: malzeme ve zemin güvenliği\nmedium/Taşıyıcı kiriş: Ahşap köprüde tablayı taşıyan kirişler bulunur.\nmedium/Akıntı: malzeme ve zemin güvenliği\nhard/Gıcırdama: bakım, ses ve taşıma sınırı\nhard/Çatlayan kereste: Ahşap köprünün kerestesi hava koşullarında çatlayabilir.\nhard/Yük sınırı: bakım, ses ve taşıma sınırı\nhard/Sel sonrası: bakım, ses ve taşıma sınırı\nhard/Temel kazığı: bakım, ses ve taşıma sınırı\nhard/Altından geçen balık: Su üstündeki köprünün altından balık geçebilir.\nhard/Esneyen basamak: bakım, ses ve taşıma sınırı\nhard/Kıyı temeli: bakım, ses ve taşıma sınırı\nhard/Bakım ekibi: bakım, ses ve taşıma sınırı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9344683a237090aff83322ac64277e697157aa28636f2972c79bdfa7608bccf2",
+    "batch_id": "c-659a9fdfcebf-medium-b0006",
+    "runtime": {
+      "word": "Kamp mutfağı",
+      "category": "Doğa ve kamp",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tencere",
+          "Ocak",
+          "Yemek",
+          "Açık hava",
+          "Su",
+          "Tabak",
+          "Pişirmek",
+          "Çadır",
+          "Sofra"
+        ],
+        "medium": [
+          "Gaz tüpü",
+          "Doğrama",
+          "Baharat",
+          "Bulaşık",
+          "Saklama kabı",
+          "Masa",
+          "Çöp torbası",
+          "Kuru gıda",
+          "Paylaşmak"
+        ],
+        "hard": [
+          "Rüzgâr siperi",
+          "Su kaynatmak",
+          "Gıda güvenliği",
+          "Ocak altlığı",
+          "Isı eldiveni",
+          "Malzeme listesi",
+          "Kokuyu uzak tutmak",
+          "Ateş yasağı",
+          "Sabah kahvesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-medium-b0006 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:11:00.492926+00:00",
+      "rationale": "Kelime zorluğu: Açık havada öğün hazırlama düzeni tanınır; düzenleme ve güvenlik medium. Hintability: HIGH: ocak, yiyecek, su, ekipman, paylaşım ve temizlik. İpucu ilişkileri:\neasy/Tencere: açık havada öğün hazırlama\neasy/Ocak: açık havada öğün hazırlama\neasy/Yemek: açık havada öğün hazırlama\neasy/Açık hava: açık havada öğün hazırlama\neasy/Su: açık havada öğün hazırlama\neasy/Tabak: açık havada öğün hazırlama\neasy/Pişirmek: açık havada öğün hazırlama\neasy/Çadır: açık havada öğün hazırlama\neasy/Sofra: açık havada öğün hazırlama\nmedium/Gaz tüpü: araç, düzen ve temizlik\nmedium/Doğrama: araç, düzen ve temizlik\nmedium/Baharat: araç, düzen ve temizlik\nmedium/Bulaşık: araç, düzen ve temizlik\nmedium/Saklama kabı: araç, düzen ve temizlik\nmedium/Masa: araç, düzen ve temizlik\nmedium/Çöp torbası: araç, düzen ve temizlik\nmedium/Kuru gıda: araç, düzen ve temizlik\nmedium/Paylaşmak: araç, düzen ve temizlik\nhard/Rüzgâr siperi: yakıt, gıda güvenliği ve lojistik\nhard/Su kaynatmak: yakıt, gıda güvenliği ve lojistik\nhard/Gıda güvenliği: yakıt, gıda güvenliği ve lojistik\nhard/Ocak altlığı: yakıt, gıda güvenliği ve lojistik\nhard/Isı eldiveni: yakıt, gıda güvenliği ve lojistik\nhard/Malzeme listesi: yakıt, gıda güvenliği ve lojistik\nhard/Kokuyu uzak tutmak: yakıt, gıda güvenliği ve lojistik\nhard/Ateş yasağı: yakıt, gıda güvenliği ve lojistik\nhard/Sabah kahvesi: yakıt, gıda güvenliği ve lojistik"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

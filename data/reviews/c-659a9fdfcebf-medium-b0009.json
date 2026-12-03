@@ -1,0 +1,1773 @@
+{
+  "batch_id": "c-659a9fdfcebf-medium-b0009",
+  "checkpoint_sha256": "114b163fc07dbb42c2551484f47a88077adba6f91e2268cddbb102430f3a143d",
+  "reviewer": "native-independent-quality-agent-medium-b0009-final-pass",
+  "decision": "PASS",
+  "records": [
+    {
+      "record_id": "a94208cad0b7a153040bd37b60f2e83bca11818987e860e0856972227081b0fe",
+      "record_sha256": "2ba5bb23127782bdfb9cd0b2f32239a5c324830af92d9399593751298c66f7c3",
+      "decision": "PASS",
+      "word": "Akbaba",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Akbaba, Doğa ve kamp ile doğrudan bağı olan, tanınabilir ve medium düzeyinde konuşma/ayırt etme gerektiren bir kavramdır. İpucu üretilebilirliği nitel olarak yeterlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kuş",
+          "decision": "PASS",
+          "reason": "Akbaba için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kanat",
+          "decision": "PASS",
+          "reason": "Akbaba için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gökyüzü",
+          "decision": "PASS",
+          "reason": "Akbaba için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dağ",
+          "decision": "PASS",
+          "reason": "Akbaba için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Büyük",
+          "decision": "PASS",
+          "reason": "Akbaba için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gaga",
+          "decision": "PASS",
+          "reason": "Akbaba için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Uçmak",
+          "decision": "PASS",
+          "reason": "Akbaba için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Leş",
+          "decision": "PASS",
+          "reason": "Akbaba için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yırtıcı",
+          "decision": "PASS",
+          "reason": "Akbaba için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Süzülme",
+          "decision": "PASS",
+          "reason": "Akbaba için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uzun boyun",
+          "decision": "PASS",
+          "reason": "Akbaba için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaya yuvası",
+          "decision": "PASS",
+          "reason": "Akbaba için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çıplak baş",
+          "decision": "PASS",
+          "reason": "Akbaba için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güneşlenme",
+          "decision": "PASS",
+          "reason": "Akbabaların tüylerini kurutmak ve ısınmak için açıkta güneşe dönmesi. Bu davranış kanat nesnesinin yinelenmesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yüksek uçuş",
+          "decision": "PASS",
+          "reason": "Akbaba için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Öğle uçuşu",
+          "decision": "PASS",
+          "reason": "Akbaba için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sürü",
+          "decision": "PASS",
+          "reason": "Akbaba için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uçuş gölgesi",
+          "decision": "PASS",
+          "reason": "Akbaba için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Termik",
+          "decision": "PASS",
+          "reason": "Akbaba için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yol kenarı",
+          "decision": "PASS",
+          "reason": "Akbaba için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geniş daire",
+          "decision": "PASS",
+          "reason": "Akbaba için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Doğal temizlik",
+          "decision": "PASS",
+          "reason": "Akbaba için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Keskin görüş",
+          "decision": "PASS",
+          "reason": "Akbaba için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uçurum",
+          "decision": "PASS",
+          "reason": "Akbaba için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zehirli yem",
+          "decision": "PASS",
+          "reason": "Akbaba için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Elektrik direği",
+          "decision": "PASS",
+          "reason": "Akbaba için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kırmızı liste",
+          "decision": "PASS",
+          "reason": "Bazı akbaba türlerinin tehdit altında olması koruma sınıflamasına bağlanır."
+        }
+      ]
+    },
+    {
+      "record_id": "4fb0af51ebe547c94c1f5879b3333cdac9fffe860aaa97971713a9a0dbdf3a79",
+      "record_sha256": "4ee22a7d0ec6697ea123f6f74be3d7a905c8c11ee343cf406ca6c358c7af3f2d",
+      "decision": "PASS",
+      "word": "Yusufçuk",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yusufçuk, Doğa ve kamp ile doğrudan bağı olan, tanınabilir ve medium düzeyinde konuşma/ayırt etme gerektiren bir kavramdır. İpucu üretilebilirliği nitel olarak yeterlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Böcek",
+          "decision": "PASS",
+          "reason": "Yusufçuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kanat",
+          "decision": "PASS",
+          "reason": "Yusufçuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Göl",
+          "decision": "PASS",
+          "reason": "Yusufçuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Yusufçuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Uçmak",
+          "decision": "PASS",
+          "reason": "Yusufçuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mavi",
+          "decision": "PASS",
+          "reason": "Yusufçuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İnce",
+          "decision": "PASS",
+          "reason": "Yusufçuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yaz",
+          "decision": "PASS",
+          "reason": "Yusufçuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sazlık",
+          "decision": "PASS",
+          "reason": "Yusufçuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yumurta",
+          "decision": "PASS",
+          "reason": "Yusufçuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Larva",
+          "decision": "PASS",
+          "reason": "Yusufçuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sivrisinek",
+          "decision": "PASS",
+          "reason": "Yusufçuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Büyük göz",
+          "decision": "PASS",
+          "reason": "Yusufçuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hızlı dönüş",
+          "decision": "PASS",
+          "reason": "Yusufçuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Islak kıyı",
+          "decision": "PASS",
+          "reason": "Yusufçuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Av",
+          "decision": "PASS",
+          "reason": "Yusufçuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İnce bacak",
+          "decision": "PASS",
+          "reason": "Yusufçuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kamış",
+          "decision": "PASS",
+          "reason": "Yusufçuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geri uçuş",
+          "decision": "PASS",
+          "reason": "Yusufçuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Durgun su",
+          "decision": "PASS",
+          "reason": "Yusufçuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çubuk üstünde",
+          "decision": "PASS",
+          "reason": "Yusufçuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sudan çıkış",
+          "decision": "PASS",
+          "reason": "Suda gelişen genç evre, erginleşirken sudan ayrılır; yaşam döngüsünün geçişidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Renkli gövde",
+          "decision": "PASS",
+          "reason": "Yusufçuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kanat damarı",
+          "decision": "PASS",
+          "reason": "Saydam kanatlarında görülen ince damar ağı."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Deri değiştirme",
+          "decision": "PASS",
+          "reason": "Yusufçuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çiftleşme uçuşu",
+          "decision": "PASS",
+          "reason": "Yusufçuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ani hamle",
+          "decision": "PASS",
+          "reason": "Yusufçuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        }
+      ]
+    },
+    {
+      "record_id": "e42287b57461d9fc12c9ac5710001957bca3c883548938ea065f438599f18fe3",
+      "record_sha256": "a0a0674cd47c162932f385b535928f35e8eab85f2adeb3081eca5eb942ae84c0",
+      "decision": "PASS",
+      "word": "Eğrelti otu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Eğrelti otu, Doğa ve kamp ile doğrudan bağı olan, tanınabilir ve medium düzeyinde konuşma/ayırt etme gerektiren bir kavramdır. İpucu üretilebilirliği nitel olarak yeterlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yeşil",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yaprak",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Orman",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gölge",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Nem",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bitki",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Toprak",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Serin",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yelpaze",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Spor",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kıvrık filiz",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dere kenarı",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taş arası",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yağmur",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Alt yüzey",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İnce sap",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ağaç dibi",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saksı",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çiçeksizlik",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kök sap",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nemli kaya",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eski çağ bitkisi",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sarmal açılma",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İnce damar",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Teraryum",
+          "decision": "PASS",
+          "reason": "Nemli gölgeli ortam isteyen bitki kapalı cam bitki düzeninde yetiştirilebilir; doğru Türkçe yazım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Asılı sepet",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rüzgârla saçılma",
+          "decision": "PASS",
+          "reason": "Eğrelti otu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        }
+      ]
+    },
+    {
+      "record_id": "a9e8dc54640ce1fcf516416d20b8ab1532030717f242dbf1f326ef0cccbc863e",
+      "record_sha256": "4a984470c08c427a054e032e864f4d0b57a581305d16034721d816742dbd17eb",
+      "decision": "PASS",
+      "word": "Kekik",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kekik, Doğa ve kamp ile doğrudan bağı olan, tanınabilir ve medium düzeyinde konuşma/ayırt etme gerektiren bir kavramdır. İpucu üretilebilirliği nitel olarak yeterlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Koku",
+          "decision": "PASS",
+          "reason": "Kekik için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Baharat",
+          "decision": "PASS",
+          "reason": "Kekik için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bitki",
+          "decision": "PASS",
+          "reason": "Kekik için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çay",
+          "decision": "PASS",
+          "reason": "Kekik için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dağ",
+          "decision": "PASS",
+          "reason": "Kekik için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yeşil",
+          "decision": "PASS",
+          "reason": "Kekik için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kurutmak",
+          "decision": "PASS",
+          "reason": "Kekik için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yemek",
+          "decision": "PASS",
+          "reason": "Kekik için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mor çiçek",
+          "decision": "PASS",
+          "reason": "Kekik için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Arı",
+          "decision": "PASS",
+          "reason": "Kekik için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taşlık yamaç",
+          "decision": "PASS",
+          "reason": "Kekik için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Küçük yaprak",
+          "decision": "PASS",
+          "reason": "Kekik için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuzu eti",
+          "decision": "PASS",
+          "reason": "Kekik için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fırın patates",
+          "decision": "PASS",
+          "reason": "Kekik için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güneş",
+          "decision": "PASS",
+          "reason": "Kekik için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Akdeniz",
+          "decision": "PASS",
+          "reason": "Kekik için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çalı",
+          "decision": "PASS",
+          "reason": "Kekik için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toplamak",
+          "decision": "PASS",
+          "reason": "Kekik için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uçucu yağ",
+          "decision": "PASS",
+          "reason": "Kekik için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Avuçta ezme",
+          "decision": "PASS",
+          "reason": "Kekik için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kaya çatlağı",
+          "decision": "PASS",
+          "reason": "Kekik için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yaz kuraklığı",
+          "decision": "PASS",
+          "reason": "Kekik için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nektar",
+          "decision": "PASS",
+          "reason": "Kekik için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Et marine",
+          "decision": "PASS",
+          "reason": "Kekik için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tuzlu peynir",
+          "decision": "PASS",
+          "reason": "Kekik için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yol kenarı",
+          "decision": "PASS",
+          "reason": "Kekik için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pazar tezgâhı",
+          "decision": "PASS",
+          "reason": "Kekik için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        }
+      ]
+    },
+    {
+      "record_id": "955ed66184593e04a3da14d494b4694f547d2e6dc1bcb23442010f2a9df3b534",
+      "record_sha256": "a0a8ea4062e02f7c040d7844482374c050c320f67155355dcf84e3bd31a8b8a3",
+      "decision": "PASS",
+      "word": "Ağaç kabuğu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Ağaç kabuğu, Doğa ve kamp ile doğrudan bağı olan, tanınabilir ve medium düzeyinde konuşma/ayırt etme gerektiren bir kavramdır. İpucu üretilebilirliği nitel olarak yeterlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Gövde",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sert",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dış",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kahverengi",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dokunmak",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çatlak",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Orman",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Odun",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koruma",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pürüzlü yüzey",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Soyulma",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Böcek izi",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nem",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Reçine",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Liken",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kalınlık",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuruma",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yara",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kambiyum",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Isı yalıtımı",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yangın izi",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geyik sürtmesi",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mantar bulaşması",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kuş gagası",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tırmanma tutuşu",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mantar tıpası",
+          "decision": "PASS",
+          "reason": "Mantar meşesinin dış gövde örtüsünden üretilen tıpa."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yıldırım izi",
+          "decision": "PASS",
+          "reason": "Ağaç kabuğu için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        }
+      ]
+    },
+    {
+      "record_id": "66f4b2e793d63f06b64be6491739359aca1c4e7ba226170b7687f88aab59af9a",
+      "record_sha256": "4460658cd51045d530e7a816cfd9e1ff078b4705ebc786af20705aa3a45a0a58",
+      "decision": "PASS",
+      "word": "Çadır kazığı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Çadır kazığı, Doğa ve kamp ile doğrudan bağı olan, tanınabilir ve medium düzeyinde konuşma/ayırt etme gerektiren bir kavramdır. İpucu üretilebilirliği nitel olarak yeterlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Metal",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Toprak",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çekiç",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kamp",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sabitlemek",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İp",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Köşe",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saplamak",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uç kanca",
+          "decision": "PASS",
+          "reason": "Bazı modellerde ipin çıkmasını önleyen kıvrık başlık biçimi bulunur."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ayakla bastırma",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaya zemini",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eğik çakma",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çekip çıkarma",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Plastik başlık",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çamur",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gergin kumaş",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Küçük torba",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kök engeli",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eğilen uç",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gevşek zemin",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İp açısı",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çekme kuvveti",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ayağa takılma",
+          "decision": "PASS",
+          "reason": "Yerden çıkıntı yapan sabitleme parçasına yürürken ayağın takılması."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pas izi",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Soğukta çıkarma",
+          "decision": "PASS",
+          "reason": "Çadır kazığı için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fırtına sonrası kontrol",
+          "decision": "PASS",
+          "reason": "Sert rüzgârdan sonra kazığın gevşeyip gevşemediği denetlenir."
+        }
+      ]
+    },
+    {
+      "record_id": "4a97393fdb511c1e7e2a38e00a3961fcb1bb4047366c23b95d6ae1f51d5d0fb5",
+      "record_sha256": "86674d1d0fa2d3f41dbb7de672b3a75ca31fb4a571d46ae917ba2bfb13d6c0a8",
+      "decision": "PASS",
+      "word": "Ateş böceği",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Ateş böceği, Doğa ve kamp ile doğrudan bağı olan, tanınabilir ve medium düzeyinde konuşma/ayırt etme gerektiren bir kavramdır. İpucu üretilebilirliği nitel olarak yeterlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Işık",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gece",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Fener",
+          "decision": "PASS",
+          "reason": "Karanlıkta ışık veren taşınabilir nesneyle kurulan güçlü görsel çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yaz",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Uçmak",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çayır",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Orman",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Küçük",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yeşil",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çalı",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eş arama",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Larva",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nemli toprak",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bahçe",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yaprak altı",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıcak akşam",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kanat",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Anten",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Biyolüminesans",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Aralıklı sinyal",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kimyasal tepkime",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Işık kirliliği",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Salyangoz",
+          "decision": "PASS",
+          "reason": "Larvalarının avlayabildiği yumuşakçayla kurulan beslenme ilişkisi. Larva ve av farklı kavramlardır; medium/Larva ipucunun eş anlamlısı değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yumurta",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Avcı uyarısı",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Parlak karın",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yavaş uçuş",
+          "decision": "PASS",
+          "reason": "Ateş böceği ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        }
+      ]
+    },
+    {
+      "record_id": "f668ae6271f44a62142d4aece26d71bbdf181795578a3d0e7e3d3f1820be2c4a",
+      "record_sha256": "e5fef3f033b34a95f7f627fa4a4153905fa4b3a530352e26c679d938aa3787f0",
+      "decision": "PASS",
+      "word": "Sedir ağacı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Sedir ağacı, Doğa ve kamp ile doğrudan bağı olan, tanınabilir ve medium düzeyinde konuşma/ayırt etme gerektiren bir kavramdır. İpucu üretilebilirliği nitel olarak yeterlidir. Çam ağacından ayrı türdür; yakın akrabalık tekrar değildir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Geniş taç",
+          "decision": "PASS",
+          "reason": "Olgun sedirin genişleyen üst dallarının görünümü."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dağ",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İğne yaprak",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kozalak",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yeşil",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Odun",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Orman",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gölge",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Uzun ömür",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile görünüm ve temel ortam açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Reçine",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kış",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kalın gövde",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toroslar",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tohum",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuş yuvası",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kokulu tahta",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mobilya",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yamaç",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile davranış, yapı veya kullanım açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yüksek rakım",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Lübnan bayrağı",
+          "decision": "PASS",
+          "reason": "Bayrağın ortasındaki sedir simgesi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kereste",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Karlı dal",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Toprak tutma",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uçucu yağ",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yaprak dökmeme",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sarı polen",
+          "decision": "PASS",
+          "reason": "İğne yapraklı türün üreme döneminde saçtığı polen."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rüzgâr kırma",
+          "decision": "PASS",
+          "reason": "Sedir ağacı ile dolaylı süreç, deneyim veya ekoloji açısından açıklanabilir ayrı çağrışım."
+        }
+      ]
+    },
+    {
+      "record_id": "1c1e777daf6b3673cb0004a454f6d3913e9639726bc05f68711708aeee6bb211",
+      "record_sha256": "1d9b1c732e7b431006ee27ea53735d1cae9964fc0d663b1292f8c391c05e6bdc",
+      "decision": "PASS",
+      "word": "Kuş yemliği",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kuş yemliği, Doğa ve kamp ile doğrudan bağı olan, tanınabilir ve medium düzeyinde konuşma/ayırt etme gerektiren bir kavramdır. İpucu üretilebilirliği nitel olarak yeterlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Tohum",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bahçe",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Asmak",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dal",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kış",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Cıvıltı",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Konmak",
+          "decision": "PASS",
+          "reason": "Kuşların düzeneğin kenarına inip durması."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Balkon",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kanat",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İspinoz",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Serçe",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Askı ipi",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ahşap",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dar giriş",
+          "decision": "PASS",
+          "reason": "Küçük kuşların ulaşabildiği, iri canlıları sınırlayan besleme açıklığıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dökülen tane",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kedi",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pencere",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dolum",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kabuk kalıntısı",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sabah kalabalığı",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sincap baskını",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hastalık riski",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gaga izi",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Farklı türler",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fare izi",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yağmur kapağı",
+          "decision": "PASS",
+          "reason": "Yemlerin ıslanmaması için üst örtü veya kapak kullanılır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Düzenli temizlik",
+          "decision": "PASS",
+          "reason": "Kuş yemliği için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        }
+      ]
+    },
+    {
+      "record_id": "2279185fe6a407cf199759c0998272fd930a3ffa09da479859879fc21c6ddbbd",
+      "record_sha256": "caad4d6a62aaf7c52017d0bfa573c7734cc9ee397a170fea9903a4d67017590a",
+      "decision": "PASS",
+      "word": "Porsuk",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Porsuk, Doğa ve kamp ile doğrudan bağı olan, tanınabilir ve medium düzeyinde konuşma/ayırt etme gerektiren bir kavramdır. İpucu üretilebilirliği nitel olarak yeterlidir. Hayvanlar kategorisine de girebilmesi, yabani orman ortamı bağını tek başına geçersiz kılmaz."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Hayvan",
+          "decision": "PASS",
+          "reason": "Porsuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Orman",
+          "decision": "PASS",
+          "reason": "Porsuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gece",
+          "decision": "PASS",
+          "reason": "Porsuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Siyah beyaz",
+          "decision": "PASS",
+          "reason": "Porsuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Toprak",
+          "decision": "PASS",
+          "reason": "Porsuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kazmak",
+          "decision": "PASS",
+          "reason": "Porsuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Burun",
+          "decision": "PASS",
+          "reason": "Porsuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tüy",
+          "decision": "PASS",
+          "reason": "Porsuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yuva",
+          "decision": "PASS",
+          "reason": "Porsuk için görünüm, ortam veya doğrudan kullanım çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güçlü çene",
+          "decision": "PASS",
+          "reason": "Porsuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Solucan",
+          "decision": "PASS",
+          "reason": "Porsuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Böcek",
+          "decision": "PASS",
+          "reason": "Porsuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kısa bacak",
+          "decision": "PASS",
+          "reason": "Porsuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pençe",
+          "decision": "PASS",
+          "reason": "Porsuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kök",
+          "decision": "PASS",
+          "reason": "Porsuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çalı",
+          "decision": "PASS",
+          "reason": "Porsuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yol kenarı",
+          "decision": "PASS",
+          "reason": "Porsuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Meyve",
+          "decision": "PASS",
+          "reason": "Porsuk için ayrı davranış, yapı, işlev veya çevre çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yeraltı tüneli",
+          "decision": "PASS",
+          "reason": "Porsuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Alacakaranlık",
+          "decision": "PASS",
+          "reason": "Porsuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Arka ayak izi",
+          "decision": "PASS",
+          "reason": "Porsuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Koku izi",
+          "decision": "PASS",
+          "reason": "Porsuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Böğürtlen",
+          "decision": "PASS",
+          "reason": "Yabani porsukların mevsiminde yiyebildiği orman meyvesi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çürük kütük",
+          "decision": "PASS",
+          "reason": "Porsuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Toprak yığını",
+          "decision": "PASS",
+          "reason": "Porsuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kışın az hareket",
+          "decision": "PASS",
+          "reason": "Porsuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gece kamerası",
+          "decision": "PASS",
+          "reason": "Porsuk için dolaylı sonuç, özel deneyim veya ekolojik ilişki çağrışımıdır."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpoint için 10 medium kelime ve 270 ipucunun bağımsız tam semantik incelemesi; yapısal kontrol ve normalize kelime tekrarı ayrı yapıldı, oyuncu testi değildir."
+  },
+  "hesitations": [
+    {
+      "word": "Akbaba",
+      "reason": "Yeni ipucu önceki tekrar kararına karşı bağımsız tartıldı: Güneşlenme davranış, Salyangoz av nesnesi; açıklanabilir ayrı çağrışım."
+    },
+    {
+      "word": "Ateş böceği",
+      "reason": "Yeni ipucu önceki tekrar kararına karşı bağımsız tartıldı: Güneşlenme davranış, Salyangoz av nesnesi; açıklanabilir ayrı çağrışım."
+    }
+  ]
+}

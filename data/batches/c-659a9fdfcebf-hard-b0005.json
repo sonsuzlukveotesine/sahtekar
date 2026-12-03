@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "a2cd6fbf1138f21a9aaa0a7a84dcc59968c5b5dc457a4cc2c4db8bd321cb2527",
+    "batch_id": "c-659a9fdfcebf-hard-b0005",
+    "runtime": {
+      "word": "İklim değişikliği",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Sıcaklık artışı",
+          "Kuraklık",
+          "Eriyen buz",
+          "Kutup",
+          "Fırtına",
+          "Orman",
+          "Deniz",
+          "Sera gazı",
+          "Dünya"
+        ],
+        "medium": [
+          "Karbon",
+          "Fosil yakıt",
+          "Yağış düzeni",
+          "Kıyı taşkını",
+          "Aşırı sıcak",
+          "Yangın mevsimi",
+          "Göç eden türler",
+          "Yenilenebilir enerji",
+          "Buzul"
+        ],
+        "hard": [
+          "Hasat takvimi",
+          "Karbon ayak izi",
+          "Mercan beyazlaması",
+          "Kırılan rekorlar",
+          "Donmuş toprak",
+          "Uyum planı",
+          "Gıda üretimi",
+          "Okyanus ısısı",
+          "Ağaç çiçeklenmesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:00:02.192079+00:00",
+      "rationale": "Kelime zorluğu: Tanıdık küresel çevre konusu; tek hava olayından uzun dönemli örüntüye geçmek konuşmayı zorlaştırır. Hintability: HIGH: sıcaklık, yağış, canlılar, enerji, kıyılar ve önlemler. İpucu ilişkileri:\neasy/Sıcaklık artışı: dünyada görülen temel çevre etkisi\neasy/Kuraklık: dünyada görülen temel çevre etkisi\neasy/Eriyen buz: dünyada görülen temel çevre etkisi\neasy/Kutup: dünyada görülen temel çevre etkisi\neasy/Fırtına: dünyada görülen temel çevre etkisi\neasy/Orman: dünyada görülen temel çevre etkisi\neasy/Deniz: dünyada görülen temel çevre etkisi\neasy/Sera gazı: dünyada görülen temel çevre etkisi\neasy/Dünya: dünyada görülen temel çevre etkisi\nmedium/Karbon: neden, sonuç ve önlem\nmedium/Fosil yakıt: neden, sonuç ve önlem\nmedium/Yağış düzeni: neden, sonuç ve önlem\nmedium/Kıyı taşkını: neden, sonuç ve önlem\nmedium/Aşırı sıcak: neden, sonuç ve önlem\nmedium/Yangın mevsimi: neden, sonuç ve önlem\nmedium/Göç eden türler: neden, sonuç ve önlem\nmedium/Yenilenebilir enerji: neden, sonuç ve önlem\nmedium/Buzul: neden, sonuç ve önlem\nhard/Hasat takvimi: Değişen mevsim ve sıcaklık düzeninin tarımsal zamanlamayı kaydırması\nhard/Karbon ayak izi: uzun dönem ölçüm ve ekolojik etki\nhard/Mercan beyazlaması: uzun dönem ölçüm ve ekolojik etki\nhard/Kırılan rekorlar: uzun dönem ölçüm ve ekolojik etki\nhard/Donmuş toprak: uzun dönem ölçüm ve ekolojik etki\nhard/Uyum planı: uzun dönem ölçüm ve ekolojik etki\nhard/Gıda üretimi: uzun dönem ölçüm ve ekolojik etki\nhard/Okyanus ısısı: uzun dönem ölçüm ve ekolojik etki\nhard/Ağaç çiçeklenmesi: uzun dönem ölçüm ve ekolojik etki"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6f00c4e4687c80f393a88798e39f53519a6da8bd75212f4127bef2956ae375e3",
+    "batch_id": "c-659a9fdfcebf-hard-b0005",
+    "runtime": {
+      "word": "Deniz seviyesi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kıyı",
+          "Sığ su",
+          "Dalga",
+          "Yükselme",
+          "Liman",
+          "Ada",
+          "Gelgit",
+          "Su",
+          "Taşkın"
+        ],
+        "medium": [
+          "Kıyı çizgisi",
+          "Buzul erimesi",
+          "Metre",
+          "Harita",
+          "İskele",
+          "Kıyı yolu",
+          "Kıyı kenti",
+          "Kumsal",
+          "Ölçüm istasyonu"
+        ],
+        "hard": [
+          "Sıfır rakım",
+          "Gelgit cetveli",
+          "Kıyı erozyonu",
+          "Taşkın haritası",
+          "Isınan okyanus",
+          "Mercan adası",
+          "Tuzlanan tarla",
+          "Kıyı seti",
+          "Tuzlu su baskısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:00:02.192079+00:00",
+      "rationale": "Kelime zorluğu: Herkesin duyduğu fakat referans, ölçüm ve kıyı etkileriyle anlatılması zor coğrafi kavram. Hintability: HIGH: kıyı, gelgit, harita, taşkın, ada ve ölçüm. İpucu ilişkileri:\neasy/Kıyı: karayla suyun kesişimi ve yükseliş\neasy/Sığ su: karayla suyun kesişimi ve yükseliş\neasy/Dalga: karayla suyun kesişimi ve yükseliş\neasy/Yükselme: karayla suyun kesişimi ve yükseliş\neasy/Liman: karayla suyun kesişimi ve yükseliş\neasy/Ada: karayla suyun kesişimi ve yükseliş\neasy/Gelgit: karayla suyun kesişimi ve yükseliş\neasy/Su: karayla suyun kesişimi ve yükseliş\neasy/Taşkın: karayla suyun kesişimi ve yükseliş\nmedium/Kıyı çizgisi: ölçüm ve kıyı yaşamı\nmedium/Buzul erimesi: ölçüm ve kıyı yaşamı\nmedium/Metre: ölçüm ve kıyı yaşamı\nmedium/Harita: ölçüm ve kıyı yaşamı\nmedium/İskele: ölçüm ve kıyı yaşamı\nmedium/Kıyı yolu: ölçüm ve kıyı yaşamı\nmedium/Kıyı kenti: ölçüm ve kıyı yaşamı\nmedium/Kumsal: ölçüm ve kıyı yaşamı\nmedium/Ölçüm istasyonu: ölçüm ve kıyı yaşamı\nhard/Sıfır rakım: harita referansı ve uzun vadeli etki\nhard/Gelgit cetveli: harita referansı ve uzun vadeli etki\nhard/Kıyı erozyonu: harita referansı ve uzun vadeli etki\nhard/Taşkın haritası: harita referansı ve uzun vadeli etki\nhard/Isınan okyanus: harita referansı ve uzun vadeli etki\nhard/Mercan adası: harita referansı ve uzun vadeli etki\nhard/Tuzlanan tarla: Yükselen tuzlu suyun kıyı toprağına girerek tarımı etkilemesi\nhard/Kıyı seti: harita referansı ve uzun vadeli etki\nhard/Tuzlu su baskısı: harita referansı ve uzun vadeli etki"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b00a678c2ee399418f37251f84e10324f133b02c0bb0aee263c4a1c0e5bf86cc",
+    "batch_id": "c-659a9fdfcebf-hard-b0005",
+    "runtime": {
+      "word": "Volkanik ada",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Yanardağ",
+          "Okyanus",
+          "Patlama",
+          "Kül",
+          "Krater",
+          "Kıyı",
+          "Sıcak kaya",
+          "Kara parçası",
+          "Duman"
+        ],
+        "medium": [
+          "Magma",
+          "Deniz tabanı",
+          "Bazalt",
+          "Yeni toprak",
+          "Dalgalar",
+          "Lav soğuması",
+          "Kükürt kokusu",
+          "Siyah kum",
+          "Mercan"
+        ],
+        "hard": [
+          "Yükselen koni",
+          "Denizaltı bacası",
+          "Buhar bulutu",
+          "Kuş kolonisi",
+          "Kıyıda çatlak",
+          "Yeryüzü kabuğu",
+          "Obsidyen",
+          "Jeotermal ısı",
+          "İlk bitkiler"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:00:02.192079+00:00",
+      "rationale": "Kelime zorluğu: Okyanusta yanardağla oluşan kara genel kültürde tanınır; oluşum süreci hard konuşma ister. Hintability: HIGH: magma, deniz, kaya, canlı yerleşimi ve zaman. İpucu ilişkileri:\neasy/Yanardağ: denizdeki yanardağ oluşumu\neasy/Okyanus: denizdeki yanardağ oluşumu\neasy/Patlama: denizdeki yanardağ oluşumu\neasy/Kül: denizdeki yanardağ oluşumu\neasy/Krater: denizdeki yanardağ oluşumu\neasy/Kıyı: denizdeki yanardağ oluşumu\neasy/Sıcak kaya: denizdeki yanardağ oluşumu\neasy/Kara parçası: denizdeki yanardağ oluşumu\neasy/Duman: denizdeki yanardağ oluşumu\nmedium/Magma: soğuyan kaya ve yüzey\nmedium/Deniz tabanı: soğuyan kaya ve yüzey\nmedium/Bazalt: soğuyan kaya ve yüzey\nmedium/Yeni toprak: soğuyan kaya ve yüzey\nmedium/Dalgalar: soğuyan kaya ve yüzey\nmedium/Lav soğuması: soğuyan kaya ve yüzey\nmedium/Kükürt kokusu: soğuyan kaya ve yüzey\nmedium/Siyah kum: soğuyan kaya ve yüzey\nmedium/Mercan: soğuyan kaya ve yüzey\nhard/Yükselen koni: zamanla oluşan ekosistem ve yer şekli\nhard/Denizaltı bacası: zamanla oluşan ekosistem ve yer şekli\nhard/Buhar bulutu: zamanla oluşan ekosistem ve yer şekli\nhard/Kuş kolonisi: zamanla oluşan ekosistem ve yer şekli\nhard/Kıyıda çatlak: zamanla oluşan ekosistem ve yer şekli\nhard/Yeryüzü kabuğu: zamanla oluşan ekosistem ve yer şekli\nhard/Obsidyen: Hızla soğuyan volkanik malzemenin oluşturabildiği siyah cam\nhard/Jeotermal ısı: zamanla oluşan ekosistem ve yer şekli\nhard/İlk bitkiler: zamanla oluşan ekosistem ve yer şekli"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "158e65f1ab5682360d6b2c98f93e1e2ed7f8140d60ddb1b5234fde37d9968563",
+    "batch_id": "c-659a9fdfcebf-hard-b0005",
+    "runtime": {
+      "word": "Kaya düşmesi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Uçurum",
+          "Taş",
+          "Yamaç",
+          "Yol",
+          "Tehlike",
+          "Kask",
+          "Dağ",
+          "Kopma",
+          "Çarpma"
+        ],
+        "medium": [
+          "Eğim",
+          "Yağmur",
+          "Donma çözülme",
+          "Uyarı levhası",
+          "Patika",
+          "Kırık yüzey",
+          "Yol kapanması",
+          "Şerit çekilmesi",
+          "Yol işçisi"
+        ],
+        "hard": [
+          "Kök çatlağı",
+          "Tel ağ",
+          "Titreşim",
+          "Koruyucu bariyer",
+          "Araba tavanı",
+          "Taze moloz",
+          "Yamaç eteği",
+          "Toz bulutu",
+          "Güvenli mesafe"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:00:02.192079+00:00",
+      "rationale": "Kelime zorluğu: Dağ yolunda bilinen tehlike; oluşum, uyarı ve arazi bağlantıları hard düzeyde konuşulur. Hintability: HIGH: yamaç, don, yol, güvenlik ve iz. İpucu ilişkileri:\neasy/Uçurum: dik arazide kopan sert parçanın tehlikesi\neasy/Taş: dik arazide kopan sert parçanın tehlikesi\neasy/Yamaç: dik arazide kopan sert parçanın tehlikesi\neasy/Yol: dik arazide kopan sert parçanın tehlikesi\neasy/Tehlike: dik arazide kopan sert parçanın tehlikesi\neasy/Kask: dik arazide kopan sert parçanın tehlikesi\neasy/Dağ: dik arazide kopan sert parçanın tehlikesi\neasy/Kopma: dik arazide kopan sert parçanın tehlikesi\neasy/Çarpma: dik arazide kopan sert parçanın tehlikesi\nmedium/Eğim: neden ve yol güvenliği\nmedium/Yağmur: neden ve yol güvenliği\nmedium/Donma çözülme: neden ve yol güvenliği\nmedium/Uyarı levhası: neden ve yol güvenliği\nmedium/Patika: neden ve yol güvenliği\nmedium/Kırık yüzey: neden ve yol güvenliği\nmedium/Yol kapanması: neden ve yol güvenliği\nmedium/Şerit çekilmesi: neden ve yol güvenliği\nmedium/Yol işçisi: neden ve yol güvenliği\nhard/Kök çatlağı: arazi izi, koruma ve sonuç\nhard/Tel ağ: arazi izi, koruma ve sonuç\nhard/Titreşim: arazi izi, koruma ve sonuç\nhard/Koruyucu bariyer: arazi izi, koruma ve sonuç\nhard/Araba tavanı: arazi izi, koruma ve sonuç\nhard/Taze moloz: arazi izi, koruma ve sonuç\nhard/Yamaç eteği: arazi izi, koruma ve sonuç\nhard/Toz bulutu: Kayaların zemine çarpıp ufalanırken havaya kaldırdığı parçacıklar\nhard/Güvenli mesafe: arazi izi, koruma ve sonuç"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4da74c4000fb743345d797c80a7f7e8d4746a625f1a4a210aa176405e93b6274",
+    "batch_id": "c-659a9fdfcebf-hard-b0005",
+    "runtime": {
+      "word": "Sel baskını",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Yağmur",
+          "Taşkın",
+          "Ev",
+          "Sokak",
+          "Nehir",
+          "Çamur",
+          "Kurtarma",
+          "Acil durum",
+          "Su"
+        ],
+        "medium": [
+          "Bodrum",
+          "Köprü",
+          "Tahliye",
+          "Baraj",
+          "Drenaj",
+          "Araba",
+          "Dere yatağı",
+          "Kum torbası",
+          "Elektrik kesintisi"
+        ],
+        "hard": [
+          "Yağış haritası",
+          "Taşan kanal",
+          "Yüksek zemin",
+          "Kirli içme suyu",
+          "Islanan eşya",
+          "Alarm sireni",
+          "Çöken yol",
+          "Akıntı gücü",
+          "Temizlik ekibi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:00:02.192079+00:00",
+      "rationale": "Kelime zorluğu: Aşırı yağışla yerleşimi su altında bırakma bilinir; neden-sonuç ağı hard. Hintability: HIGH: yağmur, dere, ev, tahliye, altyapı ve toparlanma. İpucu ilişkileri:\neasy/Yağmur: yerleşimi etkileyen taşkın\neasy/Taşkın: yerleşimi etkileyen taşkın\neasy/Ev: yerleşimi etkileyen taşkın\neasy/Sokak: yerleşimi etkileyen taşkın\neasy/Nehir: yerleşimi etkileyen taşkın\neasy/Çamur: yerleşimi etkileyen taşkın\neasy/Kurtarma: yerleşimi etkileyen taşkın\neasy/Acil durum: yerleşimi etkileyen taşkın\neasy/Su: yerleşimi etkileyen taşkın\nmedium/Bodrum: altyapı ve tahliye\nmedium/Köprü: altyapı ve tahliye\nmedium/Tahliye: altyapı ve tahliye\nmedium/Baraj: altyapı ve tahliye\nmedium/Drenaj: altyapı ve tahliye\nmedium/Araba: altyapı ve tahliye\nmedium/Dere yatağı: altyapı ve tahliye\nmedium/Kum torbası: altyapı ve tahliye\nmedium/Elektrik kesintisi: altyapı ve tahliye\nhard/Yağış haritası: uyarı, zarar ve toparlanma\nhard/Taşan kanal: uyarı, zarar ve toparlanma\nhard/Yüksek zemin: uyarı, zarar ve toparlanma\nhard/Kirli içme suyu: uyarı, zarar ve toparlanma\nhard/Islanan eşya: uyarı, zarar ve toparlanma\nhard/Alarm sireni: uyarı, zarar ve toparlanma\nhard/Çöken yol: uyarı, zarar ve toparlanma\nhard/Akıntı gücü: uyarı, zarar ve toparlanma\nhard/Temizlik ekibi: uyarı, zarar ve toparlanma"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5d9955bed80da0b4fbc07c51004f026597608dd3f7604d2d3f88bccaa28e0849",
+    "batch_id": "c-659a9fdfcebf-hard-b0005",
+    "runtime": {
+      "word": "Meteoroloji",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Hava tahmini",
+          "Yağmur",
+          "Rüzgâr",
+          "Bulut",
+          "Termometre",
+          "İstasyon",
+          "Harita",
+          "Güneş",
+          "Fırtına"
+        ],
+        "medium": [
+          "Basınç",
+          "Uydu görüntüsü",
+          "Radar",
+          "Sıcaklık",
+          "Nem",
+          "Tahmin modeli",
+          "Dolu uyarısı",
+          "Anemometre",
+          "Günlük rapor"
+        ],
+        "hard": [
+          "İzobar",
+          "Yağış olasılığı",
+          "Ölçüm balonu",
+          "Kıyı fırtınası",
+          "Veri kaydı",
+          "Yağmur ölçer",
+          "Cephe geçişi",
+          "Yağış istatistiği",
+          "Gözlem ağı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:00:02.192079+00:00",
+      "rationale": "Kelime zorluğu: Hava olaylarını inceleyen alan bilinir; gözlem araçları ve öngörü ilişkileri hard. Hintability: HIGH: hava, ölçüm, tahmin, uydu ve güvenlik. İpucu ilişkileri:\neasy/Hava tahmini: hava olaylarının izlenmesi\neasy/Yağmur: hava olaylarının izlenmesi\neasy/Rüzgâr: hava olaylarının izlenmesi\neasy/Bulut: hava olaylarının izlenmesi\neasy/Termometre: hava olaylarının izlenmesi\neasy/İstasyon: hava olaylarının izlenmesi\neasy/Harita: hava olaylarının izlenmesi\neasy/Güneş: hava olaylarının izlenmesi\neasy/Fırtına: hava olaylarının izlenmesi\nmedium/Basınç: ölçüm ve tahmin aracı\nmedium/Uydu görüntüsü: ölçüm ve tahmin aracı\nmedium/Radar: ölçüm ve tahmin aracı\nmedium/Sıcaklık: ölçüm ve tahmin aracı\nmedium/Nem: ölçüm ve tahmin aracı\nmedium/Tahmin modeli: ölçüm ve tahmin aracı\nmedium/Dolu uyarısı: ölçüm ve tahmin aracı\nmedium/Anemometre: ölçüm ve tahmin aracı\nmedium/Günlük rapor: ölçüm ve tahmin aracı\nhard/İzobar: veri, model ve güvenlik uyarısı\nhard/Yağış olasılığı: veri, model ve güvenlik uyarısı\nhard/Ölçüm balonu: veri, model ve güvenlik uyarısı\nhard/Kıyı fırtınası: veri, model ve güvenlik uyarısı\nhard/Veri kaydı: veri, model ve güvenlik uyarısı\nhard/Yağmur ölçer: veri, model ve güvenlik uyarısı\nhard/Cephe geçişi: veri, model ve güvenlik uyarısı\nhard/Yağış istatistiği: veri, model ve güvenlik uyarısı\nhard/Gözlem ağı: veri, model ve güvenlik uyarısı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7887a2af30849d15837a3138fbc56554cf6f791599a7bb36bf79acb6d9aef23f",
+    "batch_id": "c-659a9fdfcebf-hard-b0005",
+    "runtime": {
+      "word": "Kış kampı",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Çadır",
+          "Kar",
+          "Soğuk",
+          "Ateş",
+          "Uyku tulumu",
+          "Bot",
+          "Eldiven",
+          "Gece",
+          "Termos"
+        ],
+        "medium": [
+          "Isı yalıtımı",
+          "Kuru kıyafet",
+          "Ocak",
+          "Buzlu zemin",
+          "Su eritmek",
+          "Rüzgâr siperi",
+          "Yedek çorap",
+          "Kısa gündüz",
+          "Fermuar"
+        ],
+        "hard": [
+          "Kar yükü",
+          "Nefes buharı",
+          "Gece donu",
+          "Çadır havalandırması",
+          "Kuru yakacak",
+          "Yalıtım matı",
+          "Acil rota",
+          "Çadır kazığı",
+          "Sabah ayazı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:00:02.192079+00:00",
+      "rationale": "Kelime zorluğu: Tanınan açık hava etkinliğinin don, ekipman ve güvenlik gereksinimleri konuşmayı hard yapar. Hintability: HIGH: barınak, ısınma, su, rota, kar ve gece. İpucu ilişkileri:\neasy/Çadır: soğukta dışarıda kalma ve ekipman\neasy/Kar: soğukta dışarıda kalma ve ekipman\neasy/Soğuk: soğukta dışarıda kalma ve ekipman\neasy/Ateş: soğukta dışarıda kalma ve ekipman\neasy/Uyku tulumu: soğukta dışarıda kalma ve ekipman\neasy/Bot: soğukta dışarıda kalma ve ekipman\neasy/Eldiven: soğukta dışarıda kalma ve ekipman\neasy/Gece: soğukta dışarıda kalma ve ekipman\neasy/Termos: soğukta dışarıda kalma ve ekipman\nmedium/Isı yalıtımı: ısı, su ve giyim yönetimi\nmedium/Kuru kıyafet: ısı, su ve giyim yönetimi\nmedium/Ocak: ısı, su ve giyim yönetimi\nmedium/Buzlu zemin: ısı, su ve giyim yönetimi\nmedium/Su eritmek: ısı, su ve giyim yönetimi\nmedium/Rüzgâr siperi: ısı, su ve giyim yönetimi\nmedium/Yedek çorap: ısı, su ve giyim yönetimi\nmedium/Kısa gündüz: ısı, su ve giyim yönetimi\nmedium/Fermuar: ısı, su ve giyim yönetimi\nhard/Kar yükü: gece güvenliği ve barınak ayrıntısı\nhard/Nefes buharı: gece güvenliği ve barınak ayrıntısı\nhard/Gece donu: gece güvenliği ve barınak ayrıntısı\nhard/Çadır havalandırması: gece güvenliği ve barınak ayrıntısı\nhard/Kuru yakacak: gece güvenliği ve barınak ayrıntısı\nhard/Yalıtım matı: gece güvenliği ve barınak ayrıntısı\nhard/Acil rota: gece güvenliği ve barınak ayrıntısı\nhard/Çadır kazığı: gece güvenliği ve barınak ayrıntısı\nhard/Sabah ayazı: gece güvenliği ve barınak ayrıntısı"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9fc6fd25e38beed83a3d5b779f94e064152d8c939684e0f3fc2d7b2ac3b7058e",
+    "batch_id": "c-659a9fdfcebf-hard-b0005",
+    "runtime": {
+      "word": "Lav akıntısı",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Yanardağ",
+          "Kırmızı",
+          "Erimiş kaya",
+          "Sıcaklık",
+          "Patlama",
+          "Kül",
+          "Duman",
+          "Yavaş ilerleme",
+          "Dağ"
+        ],
+        "medium": [
+          "Magma",
+          "Bazalt",
+          "Siyah kabuk",
+          "Yol kapanması",
+          "Köy tahliyesi",
+          "Çatlak",
+          "Gaz kabarcıkları",
+          "Soğuma",
+          "Yeni zemin"
+        ],
+        "hard": [
+          "Buhar",
+          "Zehirli gaz",
+          "Yanan bitki",
+          "Katılaşma",
+          "Eğim",
+          "Gece parıltısı",
+          "Denize dökülme",
+          "Kızgın yüzey",
+          "Ada oluşumu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:00:02.192079+00:00",
+      "rationale": "Kelime zorluğu: Yanardağdan çıkan erimiş kayanın hareketi tanınır; oluşum ve etki ilişkileri hard. Hintability: HIGH: patlama, sıcak kaya, yerleşim, soğuma ve yeni arazi. İpucu ilişkileri:\neasy/Yanardağ: erimiş kayanın hareketi\neasy/Kırmızı: erimiş kayanın hareketi\neasy/Erimiş kaya: erimiş kayanın hareketi\neasy/Sıcaklık: erimiş kayanın hareketi\neasy/Patlama: erimiş kayanın hareketi\neasy/Kül: erimiş kayanın hareketi\neasy/Duman: erimiş kayanın hareketi\neasy/Yavaş ilerleme: erimiş kayanın hareketi\neasy/Dağ: erimiş kayanın hareketi\nmedium/Magma: soğuma ve yerleşime etki\nmedium/Bazalt: soğuma ve yerleşime etki\nmedium/Siyah kabuk: soğuma ve yerleşime etki\nmedium/Yol kapanması: soğuma ve yerleşime etki\nmedium/Köy tahliyesi: soğuma ve yerleşime etki\nmedium/Çatlak: soğuma ve yerleşime etki\nmedium/Gaz kabarcıkları: Erimiş kayanın içinden çıkan gazın yüzeyde oluşturduğu boşluklar\nmedium/Soğuma: soğuma ve yerleşime etki\nmedium/Yeni zemin: soğuma ve yerleşime etki\nhard/Buhar: arazi ve duyusal sonuç\nhard/Zehirli gaz: arazi ve duyusal sonuç\nhard/Yanan bitki: arazi ve duyusal sonuç\nhard/Katılaşma: arazi ve duyusal sonuç\nhard/Eğim: arazi ve duyusal sonuç\nhard/Gece parıltısı: arazi ve duyusal sonuç\nhard/Denize dökülme: Akışın kıyıya ulaşıp suyla karşılaştığı olay\nhard/Kızgın yüzey: arazi ve duyusal sonuç\nhard/Ada oluşumu: arazi ve duyusal sonuç"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9e09d4eef4c3c027c8023da71f6e45edf13b36ea6270fbc1b438d61f660aa30b",
+    "batch_id": "c-659a9fdfcebf-hard-b0005",
+    "runtime": {
+      "word": "Kar çizgisi",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Dağ",
+          "Beyaz",
+          "Zirve",
+          "Yükseklik",
+          "Erime",
+          "Yaz",
+          "Kış",
+          "Buzul",
+          "Sınır"
+        ],
+        "medium": [
+          "İrtifa ölçer",
+          "Yamaç",
+          "Sıcaklık",
+          "Güneş",
+          "Harita",
+          "Mevsim",
+          "Gölge tarafı",
+          "Dağcılık",
+          "Orman sınırı"
+        ],
+        "hard": [
+          "Yağış miktarı",
+          "Kalıcı örtü",
+          "Kuru iklim",
+          "Mevsimsel yükselme",
+          "Çıplak kaya",
+          "Isı artışı",
+          "Buzul beslenmesi",
+          "Rüzgâr savrulması",
+          "Fotoğraf karşılaştırması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:00:02.192079+00:00",
+      "rationale": "Kelime zorluğu: Dağda kalıcı beyaz örtünün başladığı sınır bilinir ama mevsim ve rakım ilişkileri hard. Hintability: HIGH: dağ, yükseklik, erime, iklim, gözlem ve harita. İpucu ilişkileri:\neasy/Dağ: yüksek dağdaki görünen sınır\neasy/Beyaz: yüksek dağdaki görünen sınır\neasy/Zirve: yüksek dağdaki görünen sınır\neasy/Yükseklik: yüksek dağdaki görünen sınır\neasy/Erime: yüksek dağdaki görünen sınır\neasy/Yaz: yüksek dağdaki görünen sınır\neasy/Kış: yüksek dağdaki görünen sınır\neasy/Buzul: yüksek dağdaki görünen sınır\neasy/Sınır: yüksek dağdaki görünen sınır\nmedium/İrtifa ölçer: rakım ve mevsimsel erime\nmedium/Yamaç: rakım ve mevsimsel erime\nmedium/Sıcaklık: rakım ve mevsimsel erime\nmedium/Güneş: rakım ve mevsimsel erime\nmedium/Harita: rakım ve mevsimsel erime\nmedium/Mevsim: rakım ve mevsimsel erime\nmedium/Gölge tarafı: rakım ve mevsimsel erime\nmedium/Dağcılık: rakım ve mevsimsel erime\nmedium/Orman sınırı: rakım ve mevsimsel erime\nhard/Yağış miktarı: iklim ve dağ yüzeyi ilişkisi\nhard/Kalıcı örtü: iklim ve dağ yüzeyi ilişkisi\nhard/Kuru iklim: iklim ve dağ yüzeyi ilişkisi\nhard/Mevsimsel yükselme: iklim ve dağ yüzeyi ilişkisi\nhard/Çıplak kaya: Örtünün aşağısında görünür kalan dağ yüzeyi\nhard/Isı artışı: iklim ve dağ yüzeyi ilişkisi\nhard/Buzul beslenmesi: iklim ve dağ yüzeyi ilişkisi\nhard/Rüzgâr savrulması: Karın dağ yamacında taşınıp sınırın görünümünü etkilemesi\nhard/Fotoğraf karşılaştırması: Farklı yılların dağ görüntüleriyle sınırın yer değiştirmesini izleme"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "1f0cb3e9931525815d9c5f69e20e044e6dde0570112d3086912c6055192d9b59",
+    "batch_id": "c-659a9fdfcebf-hard-b0005",
+    "runtime": {
+      "word": "Hava kirliliği",
+      "category": "Doğa ve kamp",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Duman",
+          "Egzoz",
+          "Şehir",
+          "Fabrika",
+          "Maske",
+          "Öksürük",
+          "Kötü koku",
+          "Toz",
+          "Trafik"
+        ],
+        "medium": [
+          "İnce parçacık",
+          "Astım",
+          "Baca",
+          "Rüzgârsız gün",
+          "Ölçüm cihazı",
+          "HEPA filtre",
+          "Kalabalık yol",
+          "Sanayi",
+          "Görüş azalması"
+        ],
+        "hard": [
+          "Solunum testi",
+          "Uyarı indeksi",
+          "Çocuk sağlığı",
+          "Kömür sobası",
+          "Boğaz yanması",
+          "Yüksek basınç",
+          "Şehir silueti",
+          "Ağaç yaprağı",
+          "Toplu taşıma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "scale-hard-b0005 native joint word/hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-11-26T20:00:02.192079+00:00",
+      "rationale": "Kelime zorluğu: Herkesin bildiği çevre sorunu; kaynak, parçacık ve sağlık bağları hard anlatım gerektirir. Hintability: HIGH: şehir, egzoz, duman, sağlık, hava ve önlem. İpucu ilişkileri:\neasy/Duman: kirli havanın kaynak ve etkileri\neasy/Egzoz: kirli havanın kaynak ve etkileri\neasy/Şehir: kirli havanın kaynak ve etkileri\neasy/Fabrika: kirli havanın kaynak ve etkileri\neasy/Maske: kirli havanın kaynak ve etkileri\neasy/Öksürük: kirli havanın kaynak ve etkileri\neasy/Kötü koku: Egzoz ve sanayi salımının çevrede hissedilebilen sonucu\neasy/Toz: kirli havanın kaynak ve etkileri\neasy/Trafik: kirli havanın kaynak ve etkileri\nmedium/İnce parçacık: solunum, ölçüm ve hava durumu\nmedium/Astım: solunum, ölçüm ve hava durumu\nmedium/Baca: solunum, ölçüm ve hava durumu\nmedium/Rüzgârsız gün: solunum, ölçüm ve hava durumu\nmedium/Ölçüm cihazı: solunum, ölçüm ve hava durumu\nmedium/HEPA filtre: İnce parçacıkları ortamdan ayırmakta kullanılan filtre türü\nmedium/Kalabalık yol: solunum, ölçüm ve hava durumu\nmedium/Sanayi: solunum, ölçüm ve hava durumu\nmedium/Görüş azalması: solunum, ölçüm ve hava durumu\nhard/Solunum testi: parçacık ve korunma yolları\nhard/Uyarı indeksi: parçacık ve korunma yolları\nhard/Çocuk sağlığı: parçacık ve korunma yolları\nhard/Kömür sobası: parçacık ve korunma yolları\nhard/Boğaz yanması: parçacık ve korunma yolları\nhard/Yüksek basınç: parçacık ve korunma yolları\nhard/Şehir silueti: parçacık ve korunma yolları\nhard/Ağaç yaprağı: parçacık ve korunma yolları\nhard/Toplu taşıma: parçacık ve korunma yolları"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]
