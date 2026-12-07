@@ -140,6 +140,25 @@ def write_batch(root, identifier, records, *, owner, target_state, expected_hash
             if target_state == 'HINTS_GENERATED':
                 require(all(len(runtime['hints'][level]) == 9 for level in LEVELS),
                         'HINTS_GENERATED için 9/9/9 ipucu gerekli')
+        if target_state == 'WORDS_GENERATED':
+            from word_index import entries
+            from pipeline_common import identity
+            existing = {}
+            for item in entries(root):
+                if item.get('batch_id') == identifier and item['source'] == 'active':
+                    continue
+                existing.setdefault(identity(item['word']), item)
+            for record in records:
+                key = identity(record['runtime']['word'])
+                require(key not in existing, f"{record['runtime']['word']}: global kelime tekrarı")
+        if target_state == 'HINTS_GENERATED':
+            # A direct hint write must still reject conflicts created by another active batch.
+            from word_index import entries
+            from pipeline_common import identity
+            existing = {identity(item['word']) for item in entries(root)
+                        if not (item.get('batch_id') == identifier and item['source'] == 'active')}
+            for record in records:
+                require(identity(record['runtime']['word']) not in existing, 'Global kelime tekrarı')
         if not batch_file.exists() or read_json(batch_file) != records:
             atomic_json(batch_file, records)
         manifest['current_records'] = len(records)
@@ -151,26 +170,9 @@ def write_batch(root, identifier, records, *, owner, target_state, expected_hash
         return manifest
 
 
-def review_is_approved(root, manifest):
-    path = review_path(root, manifest['batch_id'])
-    review = read_json(path)
-    require(isinstance(review, dict) and review.get('batch_id') == manifest['batch_id'],
-            f'{path}: review batch kimliği uyuşmuyor')
-    require(review.get('checkpoint_sha256') == manifest['checkpoint_sha256'],
-            f'{path}: kalite onayı eski checkpoint için')
-    require(isinstance(review.get('reviewer'), str) and review['reviewer'].strip(), 'Bağımsız reviewer gerekli')
-    require(review.get('decision') == 'PASS', f'{path}: PASS kalite kararı gerekli')
-    batch = read_json(batch_path(root, manifest['batch_id']))
-    decisions = review.get('records')
-    require(isinstance(decisions, list) and len(decisions) == len(batch), f'{path}: her kayıt için karar gerekli')
-    from pipeline_common import record_digest
-    by_id = {item.get('record_id'): item for item in decisions if isinstance(item, dict)}
-    require(len(by_id) == len(batch), f'{path}: tekrar/eksik kayıt kararı')
-    for record in batch:
-        item = by_id.get(record.get('record_id'))
-        require(item and item.get('decision') == 'PASS' and item.get('record_sha256') == record_digest(record),
-                f"{path}: {record.get('record_id')} inceleme/hash geçersiz")
-    return review
+def review_is_approved(root, manifest, *, require_v2=False):
+    from review_contract import validate_review
+    return validate_review(root, manifest, require_v2=require_v2)
 
 
 def advance(root, identifier, target_state, *, expected_hash=None):
@@ -212,7 +214,7 @@ def advance(root, identifier, target_state, *, expected_hash=None):
                     require(all(len(runtime['hints'][level]) == 9 for level in LEVELS),
                             'Tamamlanmış batch kaydı 9/9/9 ipucu içermeli')
         if target_state in ('APPROVED', 'VALIDATED', 'MERGED'):
-            review_is_approved(root, manifest)
+            review_is_approved(root, manifest, require_v2=manifest['status'] != 'MERGED')
         if target_state in ('VALIDATED', 'MERGED'):
             require(manifest['current_records'] == manifest['target_records'], 'Batch tamamlanmadı')
         manifest['status'] = target_state

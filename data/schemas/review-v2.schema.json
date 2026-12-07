@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sahtekar independent review v2",
+  "type": "object",
+  "required": ["schema_version", "batch_id", "checkpoint_sha256", "reviewer", "producer", "decision", "semantic_cross_record_check", "hint_positions", "records"],
+  "properties": {
+    "schema_version": {"const": "2"},
+    "batch_id": {"type": "string"},
+    "checkpoint_sha256": {"$ref": "#/$defs/hash"},
+    "reviewer": {"type": "string", "minLength": 1},
+    "producer": {"type": "string", "minLength": 1},
+    "decision": {"enum": ["PASS", "REVISE", "REJECT"]},
+    "semantic_cross_record_check": {"enum": ["PASS", "REVISE", "REJECT"]},
+    "changed_record_cross_check": {"enum": ["PASS", "REVISE", "REJECT"]},
+    "hint_positions": {
+      "type": "object", "required": ["easy", "medium", "hard"], "additionalProperties": false,
+      "properties": {
+        "easy": {"$ref": "#/$defs/positions"}, "medium": {"$ref": "#/$defs/positions"}, "hard": {"$ref": "#/$defs/positions"}
+      }
+    },
+    "previous_review": {
+      "type": "object", "required": ["path", "sha256"], "additionalProperties": false,
+      "properties": {"path": {"type": "string"}, "sha256": {"$ref": "#/$defs/hash"}}
+    },
+    "records": {"type": "array", "items": {"$ref": "#/$defs/record"}}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "positions": {"const": [0,1,2,3,4,5,6,7,8]},
+    "record": {
+      "type": "object", "required": ["record_id", "record_sha256", "decision", "word_decision", "coverage", "hint_issues"],
+      "properties": {
+        "record_id": {"$ref": "#/$defs/hash"}, "record_sha256": {"$ref": "#/$defs/hash"},
+        "decision": {"enum": ["PASS", "REVISE", "REJECT"]},
+        "word_decision": {"enum": ["PASS", "REVISE", "REJECT"]},
+        "coverage": {"const": "all_27_hints_reviewed"},
+        "hint_issues": {"type": "array", "items": {"type": "object", "required": ["difficulty", "index", "decision", "reason"], "additionalProperties": false,
+          "properties": {"difficulty": {"enum": ["easy", "medium", "hard"]}, "index": {"type": "integer", "minimum": 0, "maximum": 8},
+                         "decision": {"enum": ["REVISE", "REJECT"]}, "reason": {"type": "string", "minLength": 1}}}},
+        "carried_from": {"type": "object", "required": ["record_id", "record_sha256"], "additionalProperties": false,
+          "properties": {"record_id": {"$ref": "#/$defs/hash"}, "record_sha256": {"$ref": "#/$defs/hash"}}}
+      }, "additionalProperties": false
+    }
+  }
+}

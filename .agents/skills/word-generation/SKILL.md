@@ -10,13 +10,13 @@ description: Sahtekar için kategori ve batch bazında Türkçe oyun kelimesi ad
 Bir kategoriye yeni oyun kelimesi adayları gerektiğinde.
 
 ## Required Context
-Önce `AGENTS.md`, `REQUIREMENTS.md`, `ROADMAP.md` ve mevcut kelime havuzunu oku; açık kategori kararlarını kontrol et.
+Önce `AGENTS.md`, `REQUIREMENTS.md`, `ROADMAP.md` ve kompakt global kelime indeksini oku; açık kategori kararlarını kontrol et.
 
 ## Inputs
 Kategori, batch kimliği ve boyutu, mevcut kelimeler, varsa izinli harici kaynaklar.
 
 ## Workflow
-Nesne, olay, kişi, mekân, eylem ve soyut kavram çeşitliliğiyle aday üret. Türkçe kültürel aşinalığı değerlendir; aşırı nadir ve uzmanlık terimlerini ele. Mevcut havuzda kategori içi ve arası tekrarları, Unicode ve Türkçe harfleri gözeterek kontrol et. Yapay varyasyonlarla hedef doldurma. Kaynak kullanırsan künye ve lisansını kaydet. Geliştirme kayıtları için mevcut `data/schemas/development-record.schema.json` sözleşmesine uy; batch içeriğini yalnız `scripts/batch_manager.py` üzerinden yaz.
+Nesne, olay, kişi, mekân, eylem ve soyut kavram çeşitliliğiyle aday üret. Türkçe kültürel aşinalığı değerlendir; aşırı nadir ve uzmanlık terimlerini ele. İpucu üretiminden önce `scripts/word_index.py` ile legacy, kanonik, aktif ve eş zamanlı aday batchleri tarayıp normalize tam tekrarları ele; yakın yazım adaylarını semantik incelemeye gönder. Yapay varyasyonlarla hedef doldurma. Kaynak kullanırsan künye ve lisansını kaydet. Geliştirme kayıtları için mevcut `data/schemas/development-record.schema.json` sözleşmesine uy; batch içeriğini yalnız `scripts/batch_manager.py` üzerinden yaz.
 
 Her adayın **hintability** düzeyini HIGH, MEDIUM veya LOW olarak kısa gerekçeyle değerlendir. Bu, 27 farklı, kısa, doğal ve açıklanabilir ipucu üretmeye elverişlilik hakkında nitel bir karardır; kelime zorluğundan bağımsızdır ve ölçülmüş skor değildir. Fiziksel, çevresel, işlevsel, kültürel ve deneyimsel ilişki alanlarını düşün. LOW adayları doğrudan batch'e alma; aynı zorlukta, kategoriye uygun ve mevcut veriyle tekrarsız alternatifleri araştır. Sınırdaki adayları ipucu ön elemesine gönder.
 

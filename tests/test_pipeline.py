@@ -51,10 +51,13 @@ class PipelineTests(unittest.TestCase):
 
     def review(self, identifier, batch):
         path = common.batch_path(self.root, identifier)
-        return {'batch_id': identifier, 'checkpoint_sha256': common.digest_file(path),
-                'reviewer': 'independent-quality-agent', 'decision': 'PASS',
+        return {'schema_version': '2', 'batch_id': identifier, 'checkpoint_sha256': common.digest_file(path),
+                'reviewer': 'independent-quality-agent', 'producer': 'fixture-generator',
+                'decision': 'PASS', 'semantic_cross_record_check': 'PASS',
+                'hint_positions': {level: list(range(9)) for level in common.LEVELS},
                 'records': [{'record_id': x['record_id'], 'record_sha256': common.record_digest(x),
-                             'decision': 'PASS'} for x in batch]}
+                             'decision': 'PASS', 'word_decision': 'PASS',
+                             'coverage': 'all_27_hints_reviewed', 'hint_issues': []} for x in batch]}
 
     def prepared(self, word='Deneme', target=1):
         manifest = bm.create(self.root, self.names[0], 'easy', 1, target)
@@ -425,6 +428,141 @@ class PipelineTests(unittest.TestCase):
         result = dataset_status.status(self.root)
         self.assertEqual((result['words'], result['hints'], result['legacy_words']), (1, 6, 1))
 
+
+class ReviewV2Tests(unittest.TestCase):
+    setUp = PipelineTests.setUp
+    tearDown = PipelineTests.tearDown
+    runtime = PipelineTests.runtime
+    dev = PipelineTests.dev
+    review = PipelineTests.review
+    prepared = PipelineTests.prepared
+    def test_v2_coverage_hash_and_position_guards(self):
+        identifier, batch = self.prepared()
+        path = common.review_path(self.root, identifier)
+        original = common.read_json(path)
+        mutations = [
+            lambda r: r['records'][0].pop('coverage'),
+            lambda r: r['records'].append(deepcopy(r['records'][0])),
+            lambda r: r.__setitem__('checkpoint_sha256', '0'*64),
+            lambda r: r['records'][0].__setitem__('record_sha256', '0'*64),
+            lambda r: r['hint_positions']['easy'].pop(),
+            lambda r: r['records'][0]['hint_issues'].append({'difficulty': 'easy', 'index': 0,
+                                                               'decision': 'REVISE', 'reason': 'somut sorun'}),
+        ]
+        for mutate in mutations:
+            with self.subTest(mutate=mutate):
+                review = deepcopy(original)
+                mutate(review)
+                common.atomic_json(path, review)
+                with self.assertRaises(common.PipelineError):
+                    bm.review_is_approved(self.root, common.read_json(common.manifest_path(self.root, identifier)),
+                                          require_v2=True)
+
+    def test_v1_legacy_reader_and_new_gate(self):
+        identifier, batch = self.prepared()
+        review = self.review(identifier, batch)
+        review.pop('schema_version')
+        for field in ('producer', 'semantic_cross_record_check', 'hint_positions'):
+            review.pop(field)
+        for item in review['records']:
+            for field in ('coverage', 'word_decision', 'hint_issues'):
+                item.pop(field)
+        common.atomic_json(common.review_path(self.root, identifier), review)
+        manifest = common.read_json(common.manifest_path(self.root, identifier))
+        bm.review_is_approved(self.root, manifest)
+        with self.assertRaises(common.PipelineError):
+            bm.review_is_approved(self.root, manifest, require_v2=True)
+
+    def test_review_history_and_carried_pass(self):
+        from review_contract import publish_review
+        identifier, batch = self.prepared(target=2)
+        current = self.review(identifier, batch)
+        path = common.review_path(self.root, identifier)
+        old_bytes = path.read_bytes()
+        old_hash = common.digest_bytes(old_bytes)
+        manifest_path = common.manifest_path(self.root, identifier)
+        manifest = common.read_json(manifest_path)
+        manifest['status'] = 'REVISION_REQUIRED'
+        common.atomic_json(manifest_path, manifest)
+        changed = deepcopy(batch)
+        changed[0]['runtime']['hints']['easy'][0] = 'Yeni ipucu'
+        common.atomic_json(common.batch_path(self.root, identifier), changed)
+        manifest['checkpoint_sha256'] = common.digest_file(common.batch_path(self.root, identifier))
+        common.atomic_json(manifest_path, manifest)
+        new = self.review(identifier, changed)
+        new['previous_review'] = {'path': f'data/review_history/{identifier}/{old_hash}.json',
+                                  'sha256': old_hash}
+        new['changed_record_cross_check'] = 'PASS'
+        new['records'][1]['carried_from'] = {'record_id': changed[1]['record_id'],
+                                             'record_sha256': common.record_digest(changed[1])}
+        publish_review(self.root, identifier, new)
+        history = self.root / new['previous_review']['path']
+        self.assertEqual(history.read_bytes(), old_bytes)
+        bm.review_is_approved(self.root, common.read_json(manifest_path), require_v2=True)
+        bad = deepcopy(new)
+        bad['records'][0]['carried_from'] = {'record_id': changed[0]['record_id'],
+                                             'record_sha256': common.record_digest(changed[0])}
+        with self.assertRaises(common.PipelineError):
+            publish_review(self.root, identifier, bad)
+
+    def test_runtime_mutations_invalidate_pass(self):
+        identifier, batch = self.prepared()
+        original = common.read_json(common.batch_path(self.root, identifier))
+        manifest_path = common.manifest_path(self.root, identifier)
+        for field in ('word', 'category', 'difficulty', 'hint_order', 'hint_text'):
+            changed = deepcopy(original)
+            runtime = changed[0]['runtime']
+            if field == 'word':
+                runtime['word'] = 'Başka'
+            elif field == 'category':
+                runtime['category'] = self.names[1]
+            elif field == 'difficulty':
+                runtime['difficulty'] = 'hard'
+            elif field == 'hint_order':
+                runtime['hints']['easy'][0], runtime['hints']['easy'][1] = runtime['hints']['easy'][1], runtime['hints']['easy'][0]
+            else:
+                runtime['hints']['easy'][0] = 'Yeni ipucu'
+            common.atomic_json(common.batch_path(self.root, identifier), changed)
+            manifest = common.read_json(manifest_path)
+            manifest['checkpoint_sha256'] = common.digest_file(common.batch_path(self.root, identifier))
+            common.atomic_json(manifest_path, manifest)
+            with self.subTest(field=field), self.assertRaises(common.PipelineError):
+                bm.review_is_approved(self.root, manifest, require_v2=True)
+            common.atomic_json(common.batch_path(self.root, identifier), original)
+
+    def test_invalid_prior_source_rejected_without_review_replace(self):
+        from review_contract import publish_review
+        identifier, batch = self.prepared()
+        path = common.review_path(self.root, identifier)
+        before = path.read_bytes()
+        review = self.review(identifier, batch)
+        review['previous_review'] = {'path': 'data/review_history/missing.json', 'sha256': '0'*64}
+        with self.assertRaises(common.PipelineError):
+            publish_review(self.root, identifier, review)
+        self.assertEqual(path.read_bytes(), before)
+
+    def test_active_batch_duplicate_rejected(self):
+        first = bm.create(self.root, self.names[0], 'easy', 1, 1)['batch_id']
+        second = bm.create(self.root, self.names[0], 'easy', 2, 1)['batch_id']
+        for identifier in (first, second):
+            bm.claim(self.root, identifier, 'word-agent')
+        bm.write_batch(self.root, first, [self.dev(self.runtime('Çakışma'), first)],
+                       owner='word-agent', target_state='WORDS_GENERATED')
+        with self.assertRaisesRegex(common.PipelineError, 'global kelime tekrarı'):
+            bm.write_batch(self.root, second, [self.dev(self.runtime('çakışma'), second)],
+                           owner='word-agent', target_state='WORDS_GENERATED')
+        self.assertFalse(common.batch_path(self.root, second).exists())
+
+    def test_turkish_exact_and_spelling_near(self):
+        from word_index import screen
+        first = self.root / 'a.json'
+        second = self.root / 'b.json'
+        common.atomic_json(first, [{'word': 'IŞIK', 'category': self.names[0]}])
+        common.atomic_json(second, [{'word': 'ışık', 'category': self.names[1]},
+                                    {'word': 'ışık!', 'category': self.names[1]}])
+        report = screen(self.root, [first, second])
+        self.assertEqual(len(report['exact_duplicates']), 1)
+        self.assertGreaterEqual(len(report['near_review']), 1)
 
 if __name__ == '__main__':
     unittest.main()

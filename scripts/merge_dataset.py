@@ -20,7 +20,7 @@ def merge(root, identifier, *, dry_run=False):
     manifest = read_json(manifest_path(root, identifier))
     check_manifest(manifest, root)
     require(manifest['status'] == 'VALIDATED', f'{identifier}: VALIDATED manifest gerekli')
-    review = review_is_approved(root, manifest)
+    review = review_is_approved(root, manifest, require_v2=True)
     batch = read_json(batch_path(root, identifier))
     require(len(batch) == manifest['target_records'], 'Batch hedefi tamamlanmadı')
     category = manifest['category']

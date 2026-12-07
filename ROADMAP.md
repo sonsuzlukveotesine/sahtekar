@@ -19,3 +19,5 @@ Başlangıç durumu: **30 kategori, 450 oyun kelimesi, 3.348 ipucu**; yalnızca 
 | 13 | Production Build | Bekliyor | Test edilmiş veri ve koddan tek HTML üretilir; çevrimdışı ve mobil çalışma doğrulanır; önceki tüm kabul ölçütleri karşılanır. |
 
 `Ülkeler` gibi doğal olarak 300 özgün öğe sağlamayabilecek kategorilerin kapsamı bir ürün kararıdır. Kaliteyi düşürerek hedef doldurulmaz; kapsam değişikliği kullanıcı onayı gerektirir. Pilot kapsamı ve ölçüm yöntemi ilgili aşamadan önce belirlenir.
+
+Phase 2 token optimizasyonu: review-v2 kapısı, hash bağlı review geçmişi, hedefli PASS devri ve kompakt kelime indeksi uygulanıyor. Gerçek veri üretimi, Coğrafya b0002 revizyonu ve LLM benchmark'ı bu aşamanın dışındadır; token tasarrufu henüz ölçülmedi.

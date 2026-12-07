@@ -16,7 +16,7 @@ Yapısal kontrollerin kapsamadığı oyun kalitesini `REQUIREMENTS.md` ölçütl
 Kelime, kategori, zorluk, ipuçları, ilişki gerekçeleri ve kaynaklar.
 
 ## Workflow
-Kelime bilinirliği, kategori uygunluğu ve kelime zorluğunu değerlendir. İpuçlarında anlamsal ilişki, cevap tahmin edilebilirliği, başka kavramlara açıklık, seviye tutarlılığı, çeşitlilik, cevap sızıntısı ve anlamsal tekrarları ayrı incele. Her değerlendirmeye gerekçeli `PASS`, `REVISE` veya `REJECT` ver; retleri raporla.
+Kelime bilinirliği, kategori uygunluğu ve kelime zorluğunu değerlendir. İpuçlarında anlamsal ilişki, cevap tahmin edilebilirliği, başka kavramlara açıklık, seviye tutarlılığı, çeşitlilik, cevap sızıntısı ve anlamsal tekrarları ayrı incele. 27 ipucunun tamamını bağımsız incele. Review-v2 için kelime kararı, tam kapsam beyanı ve toplu PASS kaydet; yalnız REVISE/REJECT ipuçlarında konumlu somut açıklama ver.
 
 Kelime zorluğundan ayrı hintability kararını ve doğrudan üretilen 27 ipucunu incele; gerektiğinde kullanılan 36–45 adaylık havuzu da değerlendir. Aynı kavramın çekim, eş anlam ve yeniden ifadelerini tekrar say. Aynı ilişki türündeki farklı nesne, olay veya kavramları otomatik tekrar sayma; ilişkili iki ipucunu yalnız ilişkili oldukları için reddetme. Bir ipucunun birden fazla kavrama bağlanabilmesi oyunda olumlu olabilir. Zayıf ilişki, cevap sızıntısı, gerçek tekrar ve yapay ifade kararlarında somut gerekçe ver. Zorluk seviyeleri nitel olduğundan yalnız makul bir öznel fark için ret verme. Sorunlu ipuçlarını açıkça işaretle; geçerli olanların korunmasını sağla. Onay, üretimden ayrı native agent bağlamında ve güncel batch hash'ine bağlı olmalıdır. Ölçülmemiş hintability skoru verme.
 
