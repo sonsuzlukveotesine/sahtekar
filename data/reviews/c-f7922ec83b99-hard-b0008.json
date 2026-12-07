@@ -1,0 +1,1767 @@
+{
+  "batch_id": "c-f7922ec83b99-hard-b0008",
+  "checkpoint_sha256": "9ffed5f9dbd6df20d487a3cca61a8cf80c9e5960ff48c473b0c188bd35516cf4",
+  "reviewer": "native-independent-quality-sport-hard-b0008-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel 10 hard kelime ve 270 ipucunun bağımsız tam yeniden incelemesi; önceki yedi hedefli revizyon ve 263 korunmuş ipucu güncel batch bağlamında değerlendirildi. Birleşik deterministik validator 975 kelime/0 hata."
+  },
+  "hesitations": [
+    "Olimpiyat yemini/Sessizlik tek başına birçok törenle ilişkilendirilebilir; burada sessiz dinleme haliyle somut dolaylı bağ kurduğu, önceki etik kavramı yinelemediği için PASS.",
+    "Sıralama turu motorsporu ve atletizm örneklerini birlikte kapsar; aynı ilişki türü farklı koşullar otomatik tekrar sayılmadı."
+  ],
+  "records": [
+    {
+      "record_id": "6968683b37983b480e91c27a5b2277d7bc46b2457ae18c129e42ac1dac984a2d",
+      "record_sha256": "8af8cc818a9001d75d9a476f69503dc7bdaba594defc18c38db3aaa47b269c51",
+      "decision": "PASS",
+      "word": "Transfer yasağı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Transfer yasağı, Spor kategorisinde genel kültürce tanınabilir, nitel hard kavram; ipucu üretilebilirliği kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "FIFA",
+          "decision": "PASS",
+          "reason": "FIFA, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulüp",
+          "decision": "PASS",
+          "reason": "Kulüp, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ceza",
+          "decision": "PASS",
+          "reason": "Ceza, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbolcu",
+          "decision": "PASS",
+          "reason": "Futbolcu, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İmza",
+          "decision": "PASS",
+          "reason": "İmza, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Lisans",
+          "decision": "PASS",
+          "reason": "Lisans, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sezon",
+          "decision": "PASS",
+          "reason": "Sezon, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Disiplin",
+          "decision": "PASS",
+          "reason": "Disiplin, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tescil",
+          "decision": "PASS",
+          "reason": "Tescil, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Borç",
+          "decision": "PASS",
+          "reason": "Borç, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İtiraz",
+          "decision": "PASS",
+          "reason": "İtiraz, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sözleşme",
+          "decision": "PASS",
+          "reason": "Sözleşme, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ödenmeyen maaş",
+          "decision": "PASS",
+          "reason": "Ödenmeyen maaş, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dar kadro",
+          "decision": "PASS",
+          "reason": "Dar kadro, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uluslararası karar",
+          "decision": "PASS",
+          "reason": "Uluslararası karar, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Menajer",
+          "decision": "PASS",
+          "reason": "Menajer, kulübün oyuncu tescili kısıtlanırken görüşme ve sözleşme sürecindeki ayrı aktördür; serbest oyuncu istisnası ima etmez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dosya numarası",
+          "decision": "PASS",
+          "reason": "Dosya numarası, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bekleme süresi",
+          "decision": "PASS",
+          "reason": "Bekleme süresi, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ödeme dekontu",
+          "decision": "PASS",
+          "reason": "Ödeme dekontu, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tazminat",
+          "decision": "PASS",
+          "reason": "Tazminat, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geçici tedbir",
+          "decision": "PASS",
+          "reason": "Geçici tedbir, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Federasyon yazısı",
+          "decision": "PASS",
+          "reason": "Federasyon yazısı, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dava dosyası",
+          "decision": "PASS",
+          "reason": "Dava dosyası, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kış penceresi",
+          "decision": "PASS",
+          "reason": "Kış penceresi, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tahkim",
+          "decision": "PASS",
+          "reason": "Tahkim, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yetiştirme bedeli",
+          "decision": "PASS",
+          "reason": "Yetiştirme bedeli, Transfer yasağı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bonservis dosyası",
+          "decision": "PASS",
+          "reason": "Bonservis dosyası, transfer evrakının incelenmesiyle ilişkili somut belgedir; dava dosyasından farklı işlevdedir."
+        }
+      ]
+    },
+    {
+      "record_id": "27715c72bdad4590f2e64174a2573f2720d4e52aa3b0be1b382807b020c2bdd4",
+      "record_sha256": "3c3e27fcf827eca1290eddc14419650eeec8c08cdb00dac7fa15c9dce917ffee",
+      "decision": "PASS",
+      "word": "Lig fikstürü",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Lig fikstürü, Spor kategorisinde genel kültürce tanınabilir, nitel hard kavram; ipucu üretilebilirliği kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Eşleşmeler",
+          "decision": "PASS",
+          "reason": "Eşleşmeler, sezon takvimindeki hangi iki takımın oynayacağını belirleyen içeriktir; takvimin kendisiyle eşanlamlı değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Karşılaşma",
+          "decision": "PASS",
+          "reason": "Karşılaşma, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sezon",
+          "decision": "PASS",
+          "reason": "Sezon, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hafta",
+          "decision": "PASS",
+          "reason": "Hafta, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tarih",
+          "decision": "PASS",
+          "reason": "Tarih, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "Deplasman, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ev sahibi",
+          "decision": "PASS",
+          "reason": "Ev sahibi, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Açılış maçı",
+          "decision": "PASS",
+          "reason": "Açılış maçı, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kura",
+          "decision": "PASS",
+          "reason": "Kura, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Boş hafta",
+          "decision": "PASS",
+          "reason": "Boş hafta, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Derbi",
+          "decision": "PASS",
+          "reason": "Derbi, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Erteleme",
+          "decision": "PASS",
+          "reason": "Erteleme, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Televizyon",
+          "decision": "PASS",
+          "reason": "Televizyon, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yolculuk",
+          "decision": "PASS",
+          "reason": "Yolculuk, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bayram",
+          "decision": "PASS",
+          "reason": "Bayram, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saat",
+          "decision": "PASS",
+          "reason": "Saat, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Milli ara",
+          "decision": "PASS",
+          "reason": "Milli ara, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güvenlik toplantısı",
+          "decision": "PASS",
+          "reason": "Güvenlik toplantısı, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Stadyum kullanımı",
+          "decision": "PASS",
+          "reason": "Stadyum kullanımı, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hava durumu",
+          "decision": "PASS",
+          "reason": "Hava durumu, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çakışan etkinlik",
+          "decision": "PASS",
+          "reason": "Çakışan etkinlik, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dinlenme aralığı",
+          "decision": "PASS",
+          "reason": "Dinlenme aralığı, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hafta içi akşamı",
+          "decision": "PASS",
+          "reason": "Hafta içi akşamı, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ulaşım planı",
+          "decision": "PASS",
+          "reason": "Ulaşım planı, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yeniden düzenleme",
+          "decision": "PASS",
+          "reason": "Yeniden düzenleme, Lig fikstürü ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e0ec24265323c4b9f00ffa2273338454f34bd9d3c68882bd673198db8b5cec8a",
+      "record_sha256": "622d5c1230a83b9d62d11479f3606e4f449609fc0948c5236399641481aaf65a",
+      "decision": "PASS",
+      "word": "Olimpiyat yemini",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Olimpiyat yemini, Spor kategorisinde genel kültürce tanınabilir, nitel hard kavram; ipucu üretilebilirliği kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Açılış töreni",
+          "decision": "PASS",
+          "reason": "Açılış töreni, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bayrak",
+          "decision": "PASS",
+          "reason": "Bayrak, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mikrofon",
+          "decision": "PASS",
+          "reason": "Mikrofon, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "Tribün, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dürüstlük",
+          "decision": "PASS",
+          "reason": "Dürüstlük, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kürsü",
+          "decision": "PASS",
+          "reason": "Kürsü, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Protokol",
+          "decision": "PASS",
+          "reason": "Protokol, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ev sahibi ülke",
+          "decision": "PASS",
+          "reason": "Ev sahibi ülke, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Temsilci",
+          "decision": "PASS",
+          "reason": "Temsilci, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ezber",
+          "decision": "PASS",
+          "reason": "Ezber, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kurallara bağlılık",
+          "decision": "PASS",
+          "reason": "Kurallara bağlılık, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "El kaldırma",
+          "decision": "PASS",
+          "reason": "El kaldırma, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tercüme",
+          "decision": "PASS",
+          "reason": "Tercüme, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kafile",
+          "decision": "PASS",
+          "reason": "Kafile, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tören metni",
+          "decision": "PASS",
+          "reason": "Tören metni, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sahne",
+          "decision": "PASS",
+          "reason": "Sahne, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Organizatör",
+          "decision": "PASS",
+          "reason": "Organizatör, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sessizlik",
+          "decision": "PASS",
+          "reason": "Sessizlik, açılışta temsilcinin taahhüt metnini seslendirmesi sırasında tribünün dinleme durumunu anlatan dolaylı ortam çağrışımıdır; metin veya etik ilkenin tekrarı değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Doping",
+          "decision": "PASS",
+          "reason": "Doping, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "IOC",
+          "decision": "PASS",
+          "reason": "IOC, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Görevli",
+          "decision": "PASS",
+          "reason": "Görevli, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Anons",
+          "decision": "PASS",
+          "reason": "Anons, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kamera yakın planı",
+          "decision": "PASS",
+          "reason": "Kamera yakın planı, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Metin okuma",
+          "decision": "PASS",
+          "reason": "Metin okuma, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Açılış sırası",
+          "decision": "PASS",
+          "reason": "Açılış sırası, Olimpiyat yemini ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5e6a8294460c12b7272624f1fed0765a12e210620e95c851c21ce2a205d0b151",
+      "record_sha256": "beedee735cbed62e71910d437375112f5efc39e16dc731eee01da5e9c78e15da",
+      "decision": "PASS",
+      "word": "Maç ertelemesi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Maç ertelemesi, Spor kategorisinde genel kültürce tanınabilir, nitel hard kavram; ipucu üretilebilirliği kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yağmur",
+          "decision": "PASS",
+          "reason": "Yağmur, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kar",
+          "decision": "PASS",
+          "reason": "Kar, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Fırtına",
+          "decision": "PASS",
+          "reason": "Fırtına, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tarih",
+          "decision": "PASS",
+          "reason": "Tarih, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takvim",
+          "decision": "PASS",
+          "reason": "Takvim, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yeni gün",
+          "decision": "PASS",
+          "reason": "Yeni gün, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Duyuru",
+          "decision": "PASS",
+          "reason": "Duyuru, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saha zemini",
+          "decision": "PASS",
+          "reason": "Saha zemini, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Elektrik kesintisi",
+          "decision": "PASS",
+          "reason": "Elektrik kesintisi, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güvenlik",
+          "decision": "PASS",
+          "reason": "Güvenlik, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ulaşım aksaması",
+          "decision": "PASS",
+          "reason": "Ulaşım aksaması, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Seyirci bileti",
+          "decision": "PASS",
+          "reason": "Seyirci bileti, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Federasyon kararı",
+          "decision": "PASS",
+          "reason": "Federasyon kararı, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saha denetimi",
+          "decision": "PASS",
+          "reason": "Saha denetimi, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Televizyon akışı",
+          "decision": "PASS",
+          "reason": "Televizyon akışı, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilet değişimi",
+          "decision": "PASS",
+          "reason": "Bilet değişimi, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Drenaj",
+          "decision": "PASS",
+          "reason": "Drenaj, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hava tahmini",
+          "decision": "PASS",
+          "reason": "Hava tahmini, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Acil toplantı",
+          "decision": "PASS",
+          "reason": "Acil toplantı, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yol kapanması",
+          "decision": "PASS",
+          "reason": "Yol kapanması, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Konaklama uzaması",
+          "decision": "PASS",
+          "reason": "Konaklama uzaması, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çift maç haftası",
+          "decision": "PASS",
+          "reason": "Çift maç haftası, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Resmî tebligat",
+          "decision": "PASS",
+          "reason": "Resmî tebligat, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Müsait saha",
+          "decision": "PASS",
+          "reason": "Müsait saha, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Telafi haftası",
+          "decision": "PASS",
+          "reason": "Telafi haftası, Maç ertelemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "f3158a2a84dd5e8b72be961ccc8464fd3f5aecf3622ff10a390baaab43d43e60",
+      "record_sha256": "42dc940d62c33391e0b72ecf132cdafa167818f285d51886711501d1758e0b38",
+      "decision": "PASS",
+      "word": "Sıralama turu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Sıralama turu, Spor kategorisinde genel kültürce tanınabilir, nitel hard kavram; ipucu üretilebilirliği kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Derece",
+          "decision": "PASS",
+          "reason": "Derece, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kronometre",
+          "decision": "PASS",
+          "reason": "Kronometre, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Derece tablosu",
+          "decision": "PASS",
+          "reason": "Derece tablosu, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Zaman farkı",
+          "decision": "PASS",
+          "reason": "Zaman farkı, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Final",
+          "decision": "PASS",
+          "reason": "Final, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eleme",
+          "decision": "PASS",
+          "reason": "Eleme, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sektör süresi",
+          "decision": "PASS",
+          "reason": "Sektör süresi, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Seri başı",
+          "decision": "PASS",
+          "reason": "Seri başı, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Garaj çıkışı",
+          "decision": "PASS",
+          "reason": "Garaj çıkışı, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulvar",
+          "decision": "PASS",
+          "reason": "Kulvar, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tur zamanı",
+          "decision": "PASS",
+          "reason": "Tur zamanı, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Baraj",
+          "decision": "PASS",
+          "reason": "Baraj, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rekor",
+          "decision": "PASS",
+          "reason": "Rekor, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kırmızı bayrak",
+          "decision": "PASS",
+          "reason": "Kırmızı bayrak, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pist",
+          "decision": "PASS",
+          "reason": "Pist, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Isınma turu",
+          "decision": "PASS",
+          "reason": "Isınma turu, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Lastik ısısı",
+          "decision": "PASS",
+          "reason": "Lastik ısısı, motor sporlarında hızlı turun tutuşunu ve dereceyi etkileyen teknik koşuldur."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hava koşulu",
+          "decision": "PASS",
+          "reason": "Hava koşulu, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Başlangıç pozisyonu",
+          "decision": "PASS",
+          "reason": "Başlangıç pozisyonu, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sarı bayrak",
+          "decision": "PASS",
+          "reason": "Sarı bayrak, pistte tehlike nedeniyle hızlı turun yavaşlatılması veya etkilenmesiyle ilgili kural işaretidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "En hızlı tur",
+          "decision": "PASS",
+          "reason": "En hızlı tur, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Trafik",
+          "decision": "PASS",
+          "reason": "Trafik, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ölçüm sensörü",
+          "decision": "PASS",
+          "reason": "Ölçüm sensörü, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eşit süre",
+          "decision": "PASS",
+          "reason": "Eşit süre, Sıralama turu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b18b69d7fd53aa4c942543d6ae134296b39d57e2308b5eda669778d5c7ee88f5",
+      "record_sha256": "63cc99607da3a907d20467a8a1c0c9318942409af017d2950dd1e2c18e2d36cb",
+      "decision": "PASS",
+      "word": "Kadro rotasyonu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kadro rotasyonu, Spor kategorisinde genel kültürce tanınabilir, nitel hard kavram; ipucu üretilebilirliği kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Forma şansı",
+          "decision": "PASS",
+          "reason": "Forma şansı, dinlendirilen oyuncunun yerine az süre alan bir oyuncunun sahaya çıkma fırsatıdır; dinlenme eylemini yinelemez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yedek",
+          "decision": "PASS",
+          "reason": "Yedek, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenör",
+          "decision": "PASS",
+          "reason": "Antrenör, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dinlenme",
+          "decision": "PASS",
+          "reason": "Dinlenme, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yoğun takvim",
+          "decision": "PASS",
+          "reason": "Yoğun takvim, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İlk on bir",
+          "decision": "PASS",
+          "reason": "İlk on bir, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sakatlık",
+          "decision": "PASS",
+          "reason": "Sakatlık, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kupa maçı",
+          "decision": "PASS",
+          "reason": "Kupa maçı, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulübe",
+          "decision": "PASS",
+          "reason": "Kulübe, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yorgunluk",
+          "decision": "PASS",
+          "reason": "Yorgunluk, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Genç oyuncu",
+          "decision": "PASS",
+          "reason": "Genç oyuncu, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taktik",
+          "decision": "PASS",
+          "reason": "Taktik, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hafta içi",
+          "decision": "PASS",
+          "reason": "Hafta içi, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "Deplasman, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Süre yönetimi",
+          "decision": "PASS",
+          "reason": "Süre yönetimi, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Form durumu",
+          "decision": "PASS",
+          "reason": "Form durumu, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "As oyuncu",
+          "decision": "PASS",
+          "reason": "As oyuncu, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dakika sınırlaması",
+          "decision": "PASS",
+          "reason": "Dakika sınırlaması, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Üç günde bir",
+          "decision": "PASS",
+          "reason": "Üç günde bir, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Risk azaltma",
+          "decision": "PASS",
+          "reason": "Risk azaltma, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geniş havuz",
+          "decision": "PASS",
+          "reason": "Geniş havuz, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sonraki rakip",
+          "decision": "PASS",
+          "reason": "Sonraki rakip, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mevki denemesi",
+          "decision": "PASS",
+          "reason": "Mevki denemesi, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yük paylaşımı",
+          "decision": "PASS",
+          "reason": "Yük paylaşımı, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Oyuncu sağlığı",
+          "decision": "PASS",
+          "reason": "Oyuncu sağlığı, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hazırlık planı",
+          "decision": "PASS",
+          "reason": "Hazırlık planı, Kadro rotasyonu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "89a928b1e2476cbb0890eea2b7d34c12447794d24331d16acb0de69c90904f7c",
+      "record_sha256": "59a27cf9ea34709cfe24782bbc97effea72f7dd8b96f74218a366eca9283b0ef",
+      "decision": "PASS",
+      "word": "Sakatlık raporu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Sakatlık raporu, Spor kategorisinde genel kültürce tanınabilir, nitel hard kavram; ipucu üretilebilirliği kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Doktor",
+          "decision": "PASS",
+          "reason": "Doktor, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hastane",
+          "decision": "PASS",
+          "reason": "Hastane, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Muayene",
+          "decision": "PASS",
+          "reason": "Muayene, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tedavi",
+          "decision": "PASS",
+          "reason": "Tedavi, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dinlenme",
+          "decision": "PASS",
+          "reason": "Dinlenme, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kas",
+          "decision": "PASS",
+          "reason": "Kas, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ağrı",
+          "decision": "PASS",
+          "reason": "Ağrı, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "MR görüntüsü",
+          "decision": "PASS",
+          "reason": "MR görüntüsü, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fizyoterapi",
+          "decision": "PASS",
+          "reason": "Fizyoterapi, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Geri dönüş",
+          "decision": "PASS",
+          "reason": "Geri dönüş, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulüp açıklaması",
+          "decision": "PASS",
+          "reason": "Kulüp açıklaması, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Maç kadrosu",
+          "decision": "PASS",
+          "reason": "Maç kadrosu, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İyileşme süresi",
+          "decision": "PASS",
+          "reason": "İyileşme süresi, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Darbe",
+          "decision": "PASS",
+          "reason": "Darbe, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bandaj",
+          "decision": "PASS",
+          "reason": "Bandaj, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Diz",
+          "decision": "PASS",
+          "reason": "Diz, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sağlık kurulu",
+          "decision": "PASS",
+          "reason": "Sağlık kurulu, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kontrol muayenesi",
+          "decision": "PASS",
+          "reason": "Kontrol muayenesi, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ödem",
+          "decision": "PASS",
+          "reason": "Ödem, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rehabilitasyon",
+          "decision": "PASS",
+          "reason": "Rehabilitasyon, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yük testi",
+          "decision": "PASS",
+          "reason": "Yük testi, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Doku hasarı",
+          "decision": "PASS",
+          "reason": "Doku hasarı, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Doktor imzası",
+          "decision": "PASS",
+          "reason": "Doktor imzası, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Risk değerlendirmesi",
+          "decision": "PASS",
+          "reason": "Risk değerlendirmesi, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Takvim revizyonu",
+          "decision": "PASS",
+          "reason": "Takvim revizyonu, Sakatlık raporu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b6302328ff72a703befdc89dfa718440a7291201ad08241726314a07dd74b153",
+      "record_sha256": "b45aafd8654ae670b4b03d801f9ce7f6e016d75b35f0046c927046e21afa81e1",
+      "decision": "PASS",
+      "word": "Rekor denemesi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Rekor denemesi, Spor kategorisinde genel kültürce tanınabilir, nitel hard kavram; ipucu üretilebilirliği kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kronometre",
+          "decision": "PASS",
+          "reason": "Kronometre, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hedef",
+          "decision": "PASS",
+          "reason": "Hedef, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Atlet",
+          "decision": "PASS",
+          "reason": "Atlet, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mesafe",
+          "decision": "PASS",
+          "reason": "Mesafe, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ölçüm",
+          "decision": "PASS",
+          "reason": "Ölçüm, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alkış",
+          "decision": "PASS",
+          "reason": "Alkış, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rüzgâr sınırı",
+          "decision": "PASS",
+          "reason": "Rüzgâr sınırı, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Rüzgâr, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pist",
+          "decision": "PASS",
+          "reason": "Pist, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Önceki derece",
+          "decision": "PASS",
+          "reason": "Önceki derece, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antrenör",
+          "decision": "PASS",
+          "reason": "Antrenör, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hazırlık",
+          "decision": "PASS",
+          "reason": "Hazırlık, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İkinci atış",
+          "decision": "PASS",
+          "reason": "İkinci atış, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bitiş şeridi",
+          "decision": "PASS",
+          "reason": "Bitiş şeridi, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Foto finiş",
+          "decision": "PASS",
+          "reason": "Foto finiş, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Resmî onay",
+          "decision": "PASS",
+          "reason": "Resmî onay, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Doping testi",
+          "decision": "PASS",
+          "reason": "Doping testi, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rüzgâr ölçeri",
+          "decision": "PASS",
+          "reason": "Rüzgâr ölçeri, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tempo lideri",
+          "decision": "PASS",
+          "reason": "Tempo lideri, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son metre",
+          "decision": "PASS",
+          "reason": "Son metre, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zaman tabelası",
+          "decision": "PASS",
+          "reason": "Zaman tabelası, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dünya listesi",
+          "decision": "PASS",
+          "reason": "Dünya listesi, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gözlemci",
+          "decision": "PASS",
+          "reason": "Gözlemci, Rekor denemesi ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "ee83981e817579db460179274938b1a13ccb2c539b3550e043f5287658b8b8b5",
+      "record_sha256": "09668b5f4774e1c4f2d2746e6b398c500f09f9f0bad410c31a73af5d37c17e08",
+      "decision": "PASS",
+      "word": "Milli takım kadrosu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Milli takım kadrosu, Spor kategorisinde genel kültürce tanınabilir, nitel hard kavram; ipucu üretilebilirliği kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bayrak",
+          "decision": "PASS",
+          "reason": "Bayrak, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Teknik direktör",
+          "decision": "PASS",
+          "reason": "Teknik direktör, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ülke",
+          "decision": "PASS",
+          "reason": "Ülke, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Turnuva",
+          "decision": "PASS",
+          "reason": "Turnuva, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Aday listesi",
+          "decision": "PASS",
+          "reason": "Aday listesi, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sakatlık",
+          "decision": "PASS",
+          "reason": "Sakatlık, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kamp",
+          "decision": "PASS",
+          "reason": "Kamp, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çağrı",
+          "decision": "PASS",
+          "reason": "Çağrı, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yedek",
+          "decision": "PASS",
+          "reason": "Yedek, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaptan",
+          "decision": "PASS",
+          "reason": "Kaptan, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Elemeler",
+          "decision": "PASS",
+          "reason": "Elemeler, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulüp izni",
+          "decision": "PASS",
+          "reason": "Kulüp izni, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yolculuk",
+          "decision": "PASS",
+          "reason": "Yolculuk, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pasaport",
+          "decision": "PASS",
+          "reason": "Pasaport, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Federasyon",
+          "decision": "PASS",
+          "reason": "Federasyon, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hazırlık karşılaşması",
+          "decision": "PASS",
+          "reason": "Hazırlık karşılaşması, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nihai seçim",
+          "decision": "PASS",
+          "reason": "Nihai seçim, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Turnuva kotası",
+          "decision": "PASS",
+          "reason": "Turnuva kotası, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uyum sorunu",
+          "decision": "PASS",
+          "reason": "Uyum sorunu, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gurbetçi oyuncu",
+          "decision": "PASS",
+          "reason": "Gurbetçi oyuncu, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Basın toplantısı",
+          "decision": "PASS",
+          "reason": "Basın toplantısı, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mevki dengesi",
+          "decision": "PASS",
+          "reason": "Mevki dengesi, Milli takım kadrosu ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e992b5bba10dc5f2dabdfabaaf59aec19978826d20f7123a9aeab6321fcca6ba",
+      "record_sha256": "7256bf4783842dcd8b4b07c64fcca606230b0a938cbe375c74f4cad5828661aa",
+      "decision": "PASS",
+      "word": "Yayın hakkı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yayın hakkı, Spor kategorisinde genel kültürce tanınabilir, nitel hard kavram; ipucu üretilebilirliği kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Televizyon",
+          "decision": "PASS",
+          "reason": "Televizyon, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Canlı sinyal",
+          "decision": "PASS",
+          "reason": "Canlı sinyal, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kanal",
+          "decision": "PASS",
+          "reason": "Kanal, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İzleyici",
+          "decision": "PASS",
+          "reason": "İzleyici, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ekran",
+          "decision": "PASS",
+          "reason": "Ekran, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kamera",
+          "decision": "PASS",
+          "reason": "Kamera, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Canlı anlatım",
+          "decision": "PASS",
+          "reason": "Canlı anlatım, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Para",
+          "decision": "PASS",
+          "reason": "Para, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sözleşme",
+          "decision": "PASS",
+          "reason": "Sözleşme, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İhale",
+          "decision": "PASS",
+          "reason": "İhale, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulüp geliri",
+          "decision": "PASS",
+          "reason": "Kulüp geliri, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şifreli kanal",
+          "decision": "PASS",
+          "reason": "Şifreli kanal, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Reklam",
+          "decision": "PASS",
+          "reason": "Reklam, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Platform",
+          "decision": "PASS",
+          "reason": "Platform, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Özet paketleri",
+          "decision": "PASS",
+          "reason": "Özet paketleri, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tekrar gösterimi",
+          "decision": "PASS",
+          "reason": "Tekrar gösterimi, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bölge",
+          "decision": "PASS",
+          "reason": "Bölge, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Teklif dosyası",
+          "decision": "PASS",
+          "reason": "Teklif dosyası, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yabancı dil anlatımı",
+          "decision": "PASS",
+          "reason": "Yabancı dil anlatımı, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uydu bağlantısı",
+          "decision": "PASS",
+          "reason": "Uydu bağlantısı, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Reji",
+          "decision": "PASS",
+          "reason": "Reji, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Abone sayısı",
+          "decision": "PASS",
+          "reason": "Abone sayısı, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Paket satışı",
+          "decision": "PASS",
+          "reason": "Paket satışı, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uluslararası pazar",
+          "decision": "PASS",
+          "reason": "Uluslararası pazar, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gecikmeli gösterim",
+          "decision": "PASS",
+          "reason": "Gecikmeli gösterim, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gelir paylaşımı",
+          "decision": "PASS",
+          "reason": "Gelir paylaşımı, Yayın hakkı ile süreç, nesne, kural, kurum, aktör veya sonuç bakımından ayrı açıklanabilir çağrışım kuruyor; cevabı doğrudan tanımlamıyor."
+        }
+      ]
+    }
+  ]
+}

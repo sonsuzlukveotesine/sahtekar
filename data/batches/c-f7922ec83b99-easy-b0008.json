@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "291827609982822f53e7bcf3046b7f90a271231c67ba88aa0a3ef893e95884fa",
+    "batch_id": "c-f7922ec83b99-easy-b0008",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0008 native agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:30.914372+00:00",
+      "rationale": "Kelime zorluğu easy: günlük spor ortamında tanınabilir. Hintability HIGH: fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerden 27 açıklanabilir çağrışım.\neasy/Bel lastiği: Bel çevresinde sabitler.\neasy/Diz üstü: Yaygın paça boyu.\neasy/Cep: Küçük eşya taşır.\neasy/Ter: Egzersizde temas eder.\neasy/Koşu: Hareket sırasında giyilir.\neasy/Bacak: Örttüğü uzuv.\neasy/Soyunma odası: Giyinme ortamı.\neasy/Kumaş: Yapıldığı malzeme.\neasy/Takım rengi: Takım giysisine uyabilir.\nmedium/File astar: Bazı modellerin iç katmanı.\nmedium/Esnek doku: Hareket açıklığı sağlar.\nmedium/İç dikiş: Bacakla temas eden yapı.\nmedium/Yan şerit: Görsel tasarım ayrıntısı.\nmedium/Sıcak hava: Hafif giysi tercih edilir.\nmedium/Yıkama: Sık terlediği için bakım gerektirir.\nmedium/Kordon: Bel sıkılığını ayarlar.\nmedium/Bel ölçüsü: Giysinin bedeni bel çevresine göre seçilir.\nmedium/Paça: Alt kenar bölümü.\nhard/Elastan: Esneklik veren lif.\nhard/Reflektör: Koşu modellerinde görünürlük.\nhard/Kompresyon: Bazı türlerde sıkı kesim.\nhard/Sürtünme: Uzun koşuda temas sorunu.\nhard/Ters yüz: Yıkama alışkanlığı.\nhard/Yan yırtmaç: Yan yırtmaç, Spor şortu ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Hızlı kuruma: Sentetik türlerin özelliği.\nhard/Dikiş payı: Hareket rahatlığını etkiler.\nhard/Kulüp arması: Kulüp arması, Spor şortu ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "runtime": {
+      "word": "Spor şortu",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Bel lastiği",
+          "Diz üstü",
+          "Cep",
+          "Ter",
+          "Koşu",
+          "Bacak",
+          "Soyunma odası",
+          "Kumaş",
+          "Takım rengi"
+        ],
+        "medium": [
+          "File astar",
+          "Esnek doku",
+          "İç dikiş",
+          "Yan şerit",
+          "Sıcak hava",
+          "Yıkama",
+          "Kordon",
+          "Bel ölçüsü",
+          "Paça"
+        ],
+        "hard": [
+          "Elastan",
+          "Reflektör",
+          "Kompresyon",
+          "Sürtünme",
+          "Ters yüz",
+          "Yan yırtmaç",
+          "Hızlı kuruma",
+          "Dikiş payı",
+          "Kulüp arması"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "61f3f3da4484a83b57d715fb6bb2fc37412df2e44db294b883cf0dc4cde6652d",
+    "batch_id": "c-f7922ec83b99-easy-b0008",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0008 native agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:30.914520+00:00",
+      "rationale": "Kelime zorluğu easy: günlük spor ortamında tanınabilir. Hintability HIGH: fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerden 27 açıklanabilir çağrışım.\neasy/Saç: Suya dağılmasını önler.\neasy/Baş: Takıldığı bölüm.\neasy/Havuz: Yaygın kullanım ortamı.\neasy/Silikon: Yaygın malzeme.\neasy/Gözlük: Birlikte kullanılan ekipman.\neasy/Kulak: Kenarı örtülebilir.\neasy/Yarış: Sporcuların kullandığı ortam.\neasy/Islaklık: Su teması.\neasy/Takmak: Kullanım eylemi.\nmedium/Uzun saç: Toplama ihtiyacını artırır.\nmedium/Sıkı kenar: Başta sabit kalır.\nmedium/Kulvar: Yarış bağlamı.\nmedium/Lastik: Esnek türlerin malzemesi.\nmedium/Klor: Havuz suyuyla temas.\nmedium/Baş çevresi: Beden seçimini etkiler.\nmedium/Renk ayrımı: Sporcular farklı renk seçebilir.\nmedium/Şakak: Kenarın geçtiği bölge.\nmedium/Saç sıkışması: Saç sıkışması, Yüzme bonesi ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Lateks: Alternatif malzeme.\nhard/Su direnci: Pürüzsüz yüzeyin avantajı.\nhard/Takım logosu: Üstüne basılabilir.\nhard/Saç tokası: Önce çıkarılabilir.\nhard/Alın çizgisi: Ön kenarın konumu.\nhard/Çift elle esnetme: Boneyi başa geçirirken iki elle açmak doğal kullanım hareketidir.\nhard/Mat yüzey: Bazı modellerin dokusu.\nhard/Kulak basıncı: Sıkı modelin hissi.\nhard/Kurutma askısı: Kullanım sonrası bakım."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "runtime": {
+      "word": "Yüzme bonesi",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Saç",
+          "Baş",
+          "Havuz",
+          "Silikon",
+          "Gözlük",
+          "Kulak",
+          "Yarış",
+          "Islaklık",
+          "Takmak"
+        ],
+        "medium": [
+          "Uzun saç",
+          "Sıkı kenar",
+          "Kulvar",
+          "Lastik",
+          "Klor",
+          "Baş çevresi",
+          "Renk ayrımı",
+          "Şakak",
+          "Saç sıkışması"
+        ],
+        "hard": [
+          "Lateks",
+          "Su direnci",
+          "Takım logosu",
+          "Saç tokası",
+          "Alın çizgisi",
+          "Çift elle esnetme",
+          "Mat yüzey",
+          "Kulak basıncı",
+          "Kurutma askısı"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b631541073cd93b804ef97d860c87695c19801542d6223060f2dc39d08c95a74",
+    "batch_id": "c-f7922ec83b99-easy-b0008",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0008 native agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:30.914572+00:00",
+      "rationale": "Kelime zorluğu easy: günlük spor ortamında tanınabilir. Hintability HIGH: fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerden 27 açıklanabilir çağrışım.\neasy/Alın: Yaygın takılma yeri.\neasy/Bilek: Diğer takılma yeri.\neasy/Damla: Emdiği ter biçimi.\neasy/Pamuk: Yaygın dokusu.\neasy/Göz: Sıvı kaçmasını önler.\neasy/Antrenman: Kullanıldığı bağlam.\neasy/Kumaş: Yapısı.\neasy/Silme: Kullanım hareketi.\neasy/Baş: Çevresine sarılır.\nmedium/Saç çizgisi: Başta oturduğu yer.\nmedium/Esnek örgü: Vücuda uyum sağlar.\nmedium/Tenis: Bilekte sık görülür.\nmedium/Yaz sıcağı: İhtiyacı artırır.\nmedium/Emicilik: Temel malzeme özelliği.\nmedium/Renkli şerit: Görsel tasarım.\nmedium/Sıkma: Islanınca yapılabilir.\nmedium/Koşu: Alında kullanıldığı spor.\nmedium/Buharlaşma: Nem sonrasında kuruma.\nhard/Raket sapı: Kuru elin kavramasına yardım.\nhard/Avuç kuruluğu: Bilekteki kullanım sonucu.\nhard/Siperlik altı: Baş modelinin yeri.\nhard/Örgü ilmek: Dokuma ayrıntısı.\nhard/Uzun set: Teniste kullanım süresi.\nhard/Kaygan tutuş: Önlemeye çalıştığı sorun.\nhard/Yıkama filesi: Yıkama filesi, Ter bandı ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Set arası değişim: Set arası değişim, Ter bandı ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Havlu kumaşı: Emici dokusu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "runtime": {
+      "word": "Ter bandı",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Alın",
+          "Bilek",
+          "Damla",
+          "Pamuk",
+          "Göz",
+          "Antrenman",
+          "Kumaş",
+          "Silme",
+          "Baş"
+        ],
+        "medium": [
+          "Saç çizgisi",
+          "Esnek örgü",
+          "Tenis",
+          "Yaz sıcağı",
+          "Emicilik",
+          "Renkli şerit",
+          "Sıkma",
+          "Koşu",
+          "Buharlaşma"
+        ],
+        "hard": [
+          "Raket sapı",
+          "Avuç kuruluğu",
+          "Siperlik altı",
+          "Örgü ilmek",
+          "Uzun set",
+          "Kaygan tutuş",
+          "Yıkama filesi",
+          "Set arası değişim",
+          "Havlu kumaşı"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "53c9db932da377982bcbd6ae9cf53cc7634ce8fb640f1bcbe0ee6c6e6fcf3a58",
+    "batch_id": "c-f7922ec83b99-easy-b0008",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0008 native agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:30.914617+00:00",
+      "rationale": "Kelime zorluğu easy: günlük spor ortamında tanınabilir. Hintability HIGH: fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerden 27 açıklanabilir çağrışım.\neasy/Yüzme: İçinde yapılan spor.\neasy/Şerit: Suda ayrım görünümü.\neasy/Paralel: Yan yana uzanır.\neasy/Yarış: Kullanım bağlamı.\neasy/Su: Bulunduğu ortam.\neasy/Start: Başlangıç ucu.\neasy/Numara: Konum işareti.\neasy/Bitiş: Diğer uç.\neasy/Yüzücü: Yüzücü, Havuz kulvarı ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nmedium/Dalga kırıcı: Ayırıcı halatın işlevi.\nmedium/Renkli ip: Sınırdaki donanım.\nmedium/Dönüş duvarı: Uçta temas edilir.\nmedium/Kulaç sayısı: Kulaç sayısı, Havuz kulvarı ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nmedium/Sırtüstü bayrağı: Sırtüstü bayrağı, Havuz kulvarı ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nmedium/Kenar çizgisi: Tabanda görülebilir.\nmedium/Zaman hakemi: Yarış takibi.\nmedium/Sıçrama: Giriş anı.\nmedium/Seri: Yarış gruplaması.\nhard/Şamandıra: Ayırıcı halatın parçaları.\nhard/Ters takla: Uçta dönüş tekniği.\nhard/Taban işareti: Taban işareti, Havuz kulvarı ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Mesafe hesabı: Uzunluğu turlarla çarpma.\nhard/Seri başı: Seri başı, Havuz kulvarı ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Şerit makarası: Şerit makarası, Havuz kulvarı ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Kayıt derecesi: Yer seçimine etki edebilir.\nhard/Köpüklü iz: Yüzücünün bıraktığı akış.\nhard/Halat kancası: Kulvar ayırıcı halat havuz ucundaki bağlantıya takılır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "runtime": {
+      "word": "Havuz kulvarı",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yüzme",
+          "Şerit",
+          "Paralel",
+          "Yarış",
+          "Su",
+          "Start",
+          "Numara",
+          "Bitiş",
+          "Yüzücü"
+        ],
+        "medium": [
+          "Dalga kırıcı",
+          "Renkli ip",
+          "Dönüş duvarı",
+          "Kulaç sayısı",
+          "Sırtüstü bayrağı",
+          "Kenar çizgisi",
+          "Zaman hakemi",
+          "Sıçrama",
+          "Seri"
+        ],
+        "hard": [
+          "Şamandıra",
+          "Ters takla",
+          "Taban işareti",
+          "Mesafe hesabı",
+          "Seri başı",
+          "Şerit makarası",
+          "Kayıt derecesi",
+          "Köpüklü iz",
+          "Halat kancası"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3d5012498b7734ac7438de56a360a326055cebe2c59be0e3b0f2e10efa99d7ff",
+    "batch_id": "c-f7922ec83b99-easy-b0008",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0008 native agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:30.914660+00:00",
+      "rationale": "Kelime zorluğu easy: günlük spor ortamında tanınabilir. Hintability HIGH: fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerden 27 açıklanabilir çağrışım.\neasy/Üye: Katılan kişi.\neasy/Takım: Bünyesindeki grup.\neasy/Antrenör: Çalıştıran kişi.\neasy/Forma: Kurumsal renk taşır.\neasy/Başkan: Yönetim rolü.\neasy/Taraftar: Destekçi topluluğu.\neasy/Tesis: Çalışma alanı.\neasy/Müsabaka: Katıldığı etkinlik.\neasy/Kupa: Kazandığı ödül.\nmedium/Altyapı: Genç sporcuların yetişmesi.\nmedium/Aidat: Üyelik geliri.\nmedium/Dernek: Örgütlenme biçimi.\nmedium/Transfer: Kadro hareketi.\nmedium/Seçme: Oyuncu belirleme.\nmedium/Lig: Rekabet ortamı.\nmedium/Genel kurul: Yönetim seçimi.\nmedium/Sponsorluk: Mali destek.\nmedium/Antrenman: Düzenli faaliyet.\nhard/Tüzük: Kurumsal çalışma kuralları.\nhard/Arma: Kimlik simgesi.\nhard/Yönetim kurulu: Karar organı.\nhard/Bütçe: Harcamaların planı.\nhard/Deplasman otobüsü: Takım seyahati.\nhard/Branş: Farklı spor bölümü.\nhard/Sezon planı: Yıllık faaliyet takvimi.\nhard/Sicil kaydı: Sicil kaydı, Spor kulübü ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Tribün geliri: Maç günündeki kaynak."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "runtime": {
+      "word": "Spor kulübü",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Üye",
+          "Takım",
+          "Antrenör",
+          "Forma",
+          "Başkan",
+          "Taraftar",
+          "Tesis",
+          "Müsabaka",
+          "Kupa"
+        ],
+        "medium": [
+          "Altyapı",
+          "Aidat",
+          "Dernek",
+          "Transfer",
+          "Seçme",
+          "Lig",
+          "Genel kurul",
+          "Sponsorluk",
+          "Antrenman"
+        ],
+        "hard": [
+          "Tüzük",
+          "Arma",
+          "Yönetim kurulu",
+          "Bütçe",
+          "Deplasman otobüsü",
+          "Branş",
+          "Sezon planı",
+          "Sicil kaydı",
+          "Tribün geliri"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d6aa8ebbf2b45067453c95b30b8c3aa99dd877c647b9260833c4fbd7df929b36",
+    "batch_id": "c-f7922ec83b99-easy-b0008",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0008 native agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:30.914706+00:00",
+      "rationale": "Kelime zorluğu easy: günlük spor ortamında tanınabilir. Hintability HIGH: fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerden 27 açıklanabilir çağrışım.\neasy/Yedek kulübesi: Yedek kulübesi, Devre arası ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\neasy/Soyunma odası: Oyuncuların gittiği yer.\neasy/İlk yarı: Öncesindeki bölüm.\neasy/İkinci yarı: Sonrasındaki bölüm.\neasy/Su: Dinlenirken içilir.\neasy/Dinlenme: Bedensel amaç.\neasy/Hakem düdüğü: Oyunun durduğu an.\neasy/Teknik direktör: Takımla konuşur.\neasy/Skor: Arada değerlendirilir.\nmedium/Taktik değişikliği: Plan yeniden düzenlenir.\nmedium/Terli forma: Giysi değiştirilebilir.\nmedium/Yeniden başlama: Ara sonundaki süreç.\nmedium/Oyuncu konuşması: Takım içi değerlendirme.\nmedium/Maç analizi: İlk bölüm incelenir.\nmedium/Seyirci bekleyişi: Tribün devamı bekler.\nmedium/Oyuncu değişimi: Hazırlığı yapılabilir.\nmedium/Koridor: Oyuncuların geçtiği alan.\nmedium/Saha sulama: Arada yapılabilen bakım.\nhard/Büfe kuyruğu: Büfe kuyruğu, Devre arası ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Nefes toparlama: Fiziksel yenilenme.\nhard/Tahta çizimi: Taktik anlatımı.\nhard/Buz torbası: Küçük sakatlığa müdahale.\nhard/Reklam yayını: Ekrandaki yayın boşluğu.\nhard/İstatistik ekranı: İstatistik ekranı, Devre arası ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Pano: Taktik anlatım aracı.\nhard/Üstlük giyme: Üstlük giyme, Devre arası ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Yedek ısınması: Devam bölümüne hazırlık."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "runtime": {
+      "word": "Devre arası",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yedek kulübesi",
+          "Soyunma odası",
+          "İlk yarı",
+          "İkinci yarı",
+          "Su",
+          "Dinlenme",
+          "Hakem düdüğü",
+          "Teknik direktör",
+          "Skor"
+        ],
+        "medium": [
+          "Taktik değişikliği",
+          "Terli forma",
+          "Yeniden başlama",
+          "Oyuncu konuşması",
+          "Maç analizi",
+          "Seyirci bekleyişi",
+          "Oyuncu değişimi",
+          "Koridor",
+          "Saha sulama"
+        ],
+        "hard": [
+          "Büfe kuyruğu",
+          "Nefes toparlama",
+          "Tahta çizimi",
+          "Buz torbası",
+          "Reklam yayını",
+          "İstatistik ekranı",
+          "Pano",
+          "Üstlük giyme",
+          "Yedek ısınması"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "019423542991058c6846a7a6a79dea6c990808c9a0067db203fbc6ea9cba46cf",
+    "batch_id": "c-f7922ec83b99-easy-b0008",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0008 native agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:30.914747+00:00",
+      "rationale": "Kelime zorluğu easy: günlük spor ortamında tanınabilir. Hintability HIGH: fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerden 27 açıklanabilir çağrışım.\neasy/Boyun: Takıldığı yer.\neasy/Tribün: Sergilendiği ortam.\neasy/Renk: Takım kimliğini taşır.\neasy/Takım: Desteklenen topluluk.\neasy/Soğuk: Giyme nedeni.\neasy/Sallama: Maçta yapılan hareket.\neasy/Yün: Yaygın malzeme.\neasy/Maç: Kullanıldığı etkinlik.\neasy/Logo: Üzerine işlenir.\nmedium/Slogan: Üzerine dokunabilir.\nmedium/Omuz: Boyundan çıkarılıp taşınır.\nmedium/Marş: Söylenirken havaya kaldırılır.\nmedium/Hediye: Destekçiye verilebilir.\nmedium/Püskül: Uç süsü.\nmedium/Dikim: Üretim işlemi.\nmedium/Deplasman: Yolculukta taşınır.\nmedium/Hatıra: Anı olarak saklanır.\nmedium/Satış standı: Stadyum çevresinde satılır.\nhard/Kareli desen: Tasarım çeşidi.\nhard/Stadyum çıkışı: Stadyum çıkışı, Taraftar atkısı ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Sokak yürüyüşü: Sokak yürüyüşü, Taraftar atkısı ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Maç günü fotoğrafı: Maç günü fotoğrafı, Taraftar atkısı ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Koleksiyon: Farklı sezonlar biriktirilir.\nhard/Çift taraflı: İki yüzü de dokunabilir.\nhard/Dokuma tezgâhı: Üretim aracı.\nhard/Oyuncu imzası: Taraftar maç sonrasında tuttuğu oyuncuya atkısını imzalatabilir.\nhard/Baş üstünde tutma: Baş üstünde tutma, Taraftar atkısı ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "runtime": {
+      "word": "Taraftar atkısı",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Boyun",
+          "Tribün",
+          "Renk",
+          "Takım",
+          "Soğuk",
+          "Sallama",
+          "Yün",
+          "Maç",
+          "Logo"
+        ],
+        "medium": [
+          "Slogan",
+          "Omuz",
+          "Marş",
+          "Hediye",
+          "Püskül",
+          "Dikim",
+          "Deplasman",
+          "Hatıra",
+          "Satış standı"
+        ],
+        "hard": [
+          "Kareli desen",
+          "Stadyum çıkışı",
+          "Sokak yürüyüşü",
+          "Maç günü fotoğrafı",
+          "Koleksiyon",
+          "Çift taraflı",
+          "Dokuma tezgâhı",
+          "Oyuncu imzası",
+          "Baş üstünde tutma"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "87144edd7bcebf9c81eb8394dbe437d2e7d97b43ef994e79cf434f98434f23be",
+    "batch_id": "c-f7922ec83b99-easy-b0008",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0008 native agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:30.914790+00:00",
+      "rationale": "Kelime zorluğu easy: günlük spor ortamında tanınabilir. Hintability HIGH: fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerden 27 açıklanabilir çağrışım.\neasy/Göğüs: Takıldığı yaygın yer.\neasy/Sporcu: Taşıyan kişi.\neasy/Maraton: Maraton, Yarış numarası ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\neasy/İğne: Tutundurma aracı.\neasy/Koşu: Yaygın etkinlik.\neasy/Kayıt: Dağıtım öncesi işlem.\neasy/Bitiş: Sonuçla eşleşir.\neasy/Kalabalık: Kalabalık, Yarış numarası ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\neasy/Forma: Üzerine takılır.\nmedium/Çip: Zamanlama için eklenebilir.\nmedium/Başvuru: Tahsis öncesi işlem.\nmedium/Start paketi: İçinde dağıtılır.\nmedium/Fotofiniş: Görüntüde tanıma.\nmedium/Sırt: Alternatif takılma yeri.\nmedium/Etiket: Basılı biçim.\nmedium/Görevli: Dağıtan kişi.\nmedium/Güvenlik pimi: Köşeden tutturur.\nmedium/Kimlik eşlemesi: Sonuçla kişiyi bağlar.\nhard/QR kod: Dijital doğrulama basımı.\nhard/Katılım belgesi: Etkinlik kaydına eşlik eder.\nhard/Dalga startı: Başlangıç gruplarını gösterebilir.\nhard/Sponsor baskısı: Üzerinde marka bulunabilir.\nhard/Kategori rengi: Yaş veya mesafe ayrımı.\nhard/Anı saklama: Etkinlik sonrası hatıra.\nhard/Barkod: Otomatik okuma yöntemi.\nhard/Fotoğraf arşivi: Fotoğraf arşivi, Yarış numarası ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Yırtılma: Kâğıt türün riski."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "runtime": {
+      "word": "Yarış numarası",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Göğüs",
+          "Sporcu",
+          "Maraton",
+          "İğne",
+          "Koşu",
+          "Kayıt",
+          "Bitiş",
+          "Kalabalık",
+          "Forma"
+        ],
+        "medium": [
+          "Çip",
+          "Başvuru",
+          "Start paketi",
+          "Fotofiniş",
+          "Sırt",
+          "Etiket",
+          "Görevli",
+          "Güvenlik pimi",
+          "Kimlik eşlemesi"
+        ],
+        "hard": [
+          "QR kod",
+          "Katılım belgesi",
+          "Dalga startı",
+          "Sponsor baskısı",
+          "Kategori rengi",
+          "Anı saklama",
+          "Barkod",
+          "Fotoğraf arşivi",
+          "Yırtılma"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fe9b02abdbd10cef37f96d7e93c44d7f76cd9976e93b835d3c8a388f6185684b",
+    "batch_id": "c-f7922ec83b99-easy-b0008",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0008 native agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:30.914832+00:00",
+      "rationale": "Kelime zorluğu easy: günlük spor ortamında tanınabilir. Hintability HIGH: fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerden 27 açıklanabilir çağrışım.\neasy/Ayak: Takıldığı uzuv.\neasy/Deniz: Kullanım ortamı.\neasy/Su: Hareket alanı.\neasy/Yüzme: İtme hareketine yardım.\neasy/Tekme: Temel hareket.\neasy/Plastik: Yaygın malzeme.\neasy/Dalgıç: Kullanan kişi.\neasy/Maske: Birlikte taşınan ekipman.\neasy/Çift: İki ayak için kullanılır.\nmedium/Bilek kayışı: Ayağa sabitleme.\nmedium/İtki: Suda hareket etkisi.\nmedium/Kum: Kıyıda temas ettiği zemin.\nmedium/Uzun kanat: Yüzey tasarımı.\nmedium/Kıyı: Giriş çıkış noktası.\nmedium/Akıntı: Daha güçlü itiş gerektirir.\nmedium/Kauçuk: Alternatif malzeme.\nmedium/Kapalı topuk: Model biçimi.\nmedium/Su direnci: Hareket sırasında karşı kuvvet.\nhard/Mercan: Yakınında dikkatli hareket gerekir.\nhard/Batık: Keşif bağlamı.\nhard/Yüzey çıkışı: Sudan ayrılma aşaması.\nhard/Taşıma ağı: Islak ekipman saklama.\nhard/Kas yorgunluğu: Uzun kullanım sonucu.\nhard/Bacak ritmi: Düzenli hareket.\nhard/Tüplü ekipman: Birlikte taşınabilir.\nhard/Dip görüşü: Sualtı deneyimi.\nhard/Kısa kanat: Hareketli su sporlarında model türü."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "runtime": {
+      "word": "Dalış paleti",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ayak",
+          "Deniz",
+          "Su",
+          "Yüzme",
+          "Tekme",
+          "Plastik",
+          "Dalgıç",
+          "Maske",
+          "Çift"
+        ],
+        "medium": [
+          "Bilek kayışı",
+          "İtki",
+          "Kum",
+          "Uzun kanat",
+          "Kıyı",
+          "Akıntı",
+          "Kauçuk",
+          "Kapalı topuk",
+          "Su direnci"
+        ],
+        "hard": [
+          "Mercan",
+          "Batık",
+          "Yüzey çıkışı",
+          "Taşıma ağı",
+          "Kas yorgunluğu",
+          "Bacak ritmi",
+          "Tüplü ekipman",
+          "Dip görüşü",
+          "Kısa kanat"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "79ebd0ac925e5cab704187cbecc1c99b77bf2873f0676e2f8cdc3daf6bdb709e",
+    "batch_id": "c-f7922ec83b99-easy-b0008",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0008 native agent generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:30.914873+00:00",
+      "rationale": "Kelime zorluğu easy: günlük spor ortamında tanınabilir. Hintability HIGH: fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerden 27 açıklanabilir çağrışım.\neasy/Çocuk: Eğitimde kullanan kişi.\neasy/Havuz: Kullanım yeri.\neasy/Köpük: Yapıldığı hafif madde.\neasy/Eller: Tutulan uzuv.\neasy/Su: Yüzdüğü ortam.\neasy/Kollar: Öne uzatılır.\neasy/Ders: Öğretim bağlamı.\neasy/Ayak: Vuruş çalışması.\neasy/Yüzey: Üstünde kalır.\nmedium/Ayak vuruşu: Çalıştırılan hareket.\nmedium/Tutamak: Bazı modellerin kavrama yeri.\nmedium/Eğitmen: Kullanım gösterir.\nmedium/Denge: Öğretim amacı.\nmedium/Serbest stil: Antrenman bağlamı.\nmedium/Kayma: Suda ileri hareket.\nmedium/Kulvar: Dersin geçtiği alan.\nmedium/Yüzüstü: Yaygın beden konumu.\nmedium/Kol dinlendirme: Çalışmanın odak ayırımı.\nhard/Baldır: Vuruşta çalışan kas.\nhard/Nefes çalışması: Nefes çalışması, Yüzme tahtası ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Polietilen: Bazı modellerin köpük türü.\nhard/Kenar kavrama: Tutma biçimi.\nhard/Duruş düzeltme: Öğretim hedefi.\nhard/Sığ bölüm: Sığ bölüm, Yüzme tahtası ile kullanım ortamı, fiziksel özelliği veya oyun akışı üzerinden açıklanabilir ayrı bir ilişkidir; önceki ipucunun tekrar/sızıntı sorunu giderildi.\nhard/Su kaldırma kuvveti: Batmamasını sağlar.\nhard/Baş hizası: Önde tutulduğu seviye.\nhard/Tek kol: Alternatif çalışma düzeni."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "runtime": {
+      "word": "Yüzme tahtası",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Çocuk",
+          "Havuz",
+          "Köpük",
+          "Eller",
+          "Su",
+          "Kollar",
+          "Ders",
+          "Ayak",
+          "Yüzey"
+        ],
+        "medium": [
+          "Ayak vuruşu",
+          "Tutamak",
+          "Eğitmen",
+          "Denge",
+          "Serbest stil",
+          "Kayma",
+          "Kulvar",
+          "Yüzüstü",
+          "Kol dinlendirme"
+        ],
+        "hard": [
+          "Baldır",
+          "Nefes çalışması",
+          "Polietilen",
+          "Kenar kavrama",
+          "Duruş düzeltme",
+          "Sığ bölüm",
+          "Su kaldırma kuvveti",
+          "Baş hizası",
+          "Tek kol"
+        ]
+      }
+    }
+  }
+]

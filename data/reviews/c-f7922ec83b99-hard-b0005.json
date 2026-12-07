@@ -1,0 +1,1767 @@
+{
+  "batch_id": "c-f7922ec83b99-hard-b0005",
+  "checkpoint_sha256": "8fb48d44153c3aa9e8f5447e0e5404ca65e73980dbe80de149fca365397ba20b",
+  "reviewer": "native-independent-quality-sport-hard-b0005-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpointte 10 hard kelime ve 270 ipucunun bağımsız tam yeniden incelemesi; Ceza sahası yeni, diğer 269 ipucu önceki PASS kayıtlarıyla karşılaştırılıp güncel bağlamda incelendi. Birleşik deterministik validator 885 kelime/0 hata."
+  },
+  "hesitations": [
+    "Avantaj kuralı/Ceza sahası, ceza alanında avantajın uygulandığı özel bir koşuldur; tek başına kural tanımı değildir. Penaltıya dönüş ipucuyla aynı olay değil, farklı olası sonuçtur.",
+    "Avantaj kuralı hintability MEDIUM; ipuçlarının fiziksel nesne, hakem davranışı, farklı spor ve oyun sonucu ilişkileri ayrıdır."
+  ],
+  "records": [
+    {
+      "record_id": "9166b71466ac5591c62734a15f3ed22537a118a6338325196625f9456471cabe",
+      "record_sha256": "ae58a7cfba7d74d9f41b001b680c21aed82962bd5054a3f2bf9b4b15da6bb8c2",
+      "decision": "PASS",
+      "word": "Avantaj kuralı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Avantaj kuralı Spor kategorisinde tanınabilir hard kavramdır; 27 ipucu güncel bağlamda farklı nesne, kişi, kural, koşul veya sonuç çağrışımları kurar. Hintability MEDIUM nitel değerlendirmedir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Faul",
+          "decision": "PASS",
+          "reason": "Faul, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Devam işareti",
+          "decision": "PASS",
+          "reason": "Devam işareti, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Düdük",
+          "decision": "PASS",
+          "reason": "Düdük, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hücum",
+          "decision": "PASS",
+          "reason": "Hücum, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İhlal",
+          "decision": "PASS",
+          "reason": "İhlal, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyun akışı",
+          "decision": "PASS",
+          "reason": "Oyun akışı, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pozisyon",
+          "decision": "PASS",
+          "reason": "Pozisyon, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ayakta kalan forvet",
+          "decision": "PASS",
+          "reason": "Ayakta kalan forvet, Avantaj kuralı ile ihlale karşın oyunu sürdürme ve hakem kararı bağlamında somut ve diğer ipuçlarından ayrı bir ilişki kuruyor; cevap sızıntısı değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Geciken karar",
+          "decision": "PASS",
+          "reason": "Geciken karar, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hentbol",
+          "decision": "PASS",
+          "reason": "Hentbol, Avantaj kuralı ile ihlale rağmen oyunu sürdürme ve hakem kararı yönünden somut ve açıklanabilir ayrı bir bağ kurar; cevap kökünü veya eş anlamlı yeniden ifadesini vermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Takım yararı",
+          "decision": "PASS",
+          "reason": "Takım yararı, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sonradan kart",
+          "decision": "PASS",
+          "reason": "Sonradan kart, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Temas",
+          "decision": "PASS",
+          "reason": "Temas, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pas zinciri",
+          "decision": "PASS",
+          "reason": "Pas zinciri, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem takdiri",
+          "decision": "PASS",
+          "reason": "Hakem takdiri, Avantaj kuralı ile ihlale karşın oyunu sürdürme ve hakem kararı bağlamında somut ve diğer ipuçlarından ayrı bir ilişki kuruyor; cevap sızıntısı değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ceza sahası",
+          "decision": "PASS",
+          "reason": "Ceza alanında savunma ihlaline rağmen açık gol olanağı sürüyorsa hakem oyunu kesmeyebilir; bu bir mekân/koşul bağıdır, Penaltıya dönüş ipucundaki gecikmiş yaptırımın yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rugby",
+          "decision": "PASS",
+          "reason": "Rugby, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geri çağırma",
+          "decision": "PASS",
+          "reason": "Geri çağırma, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Önceki nokta",
+          "decision": "PASS",
+          "reason": "Önceki nokta, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kaleciyle karşı karşıya",
+          "decision": "PASS",
+          "reason": "Kaleciyle karşı karşıya, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yerde kalan oyuncu",
+          "decision": "PASS",
+          "reason": "Yerde kalan oyuncu, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Penaltıya dönüş",
+          "decision": "PASS",
+          "reason": "Penaltıya dönüş, hakemin ihlale rağmen hücum sürsün diye oyunu kesmemesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Temasa rağmen şut",
+          "decision": "PASS",
+          "reason": "Temasa rağmen şut, Avantaj kuralı ile ihlale karşın oyunun sürdürülmesi ve hakem takdiri yönünden somut bir ilişki kuruyor; cevap adının doğrudan yeniden ifadesi veya aynı kaydın başka ipucunun eş anlamlısı değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Topa sahip olma",
+          "decision": "PASS",
+          "reason": "Topa sahip olma, Avantaj kuralı ile ihlale rağmen oyunu sürdürme ve hakem kararı yönünden somut ve açıklanabilir ayrı bir bağ kurar; cevap kökünü veya eş anlamlı yeniden ifadesini vermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Boş kaleye ilerleme",
+          "decision": "PASS",
+          "reason": "Boş kaleye ilerleme, Avantaj kuralı ile ihlale rağmen oyunu sürdürme ve hakem kararı yönünden somut ve açıklanabilir ayrı bir bağ kurar; cevap kökünü veya eş anlamlı yeniden ifadesini vermez."
+        }
+      ]
+    },
+    {
+      "record_id": "2c7b572c3b119e2d4212dc8309f21371f36ece00b789d384ddde2d5f4b4d21bc",
+      "record_sha256": "6644bfbc4d4080e9fbba2af7c87fe4cc34a74179bd4f6cf50d78e081f5362cc2",
+      "decision": "PASS",
+      "word": "Çekiç atma",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Çekiç atma Spor kategorisinde tanınabilir hard kavramdır; 27 ipucu güncel bağlamda farklı nesne, kişi, kural, koşul veya sonuç çağrışımları kurar. Hintability HIGH nitel değerlendirmedir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Atletizm",
+          "decision": "PASS",
+          "reason": "Atletizm, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Daire",
+          "decision": "PASS",
+          "reason": "Daire, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tel kafes",
+          "decision": "PASS",
+          "reason": "Tel kafes, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Metal top",
+          "decision": "PASS",
+          "reason": "Metal top, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Savurma",
+          "decision": "PASS",
+          "reason": "Savurma, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ölçüm",
+          "decision": "PASS",
+          "reason": "Ölçüm, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mesafe",
+          "decision": "PASS",
+          "reason": "Mesafe, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dönüş",
+          "decision": "PASS",
+          "reason": "Dönüş, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çelik tel",
+          "decision": "PASS",
+          "reason": "Çelik tel, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sap",
+          "decision": "PASS",
+          "reason": "Sap, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eldiven",
+          "decision": "PASS",
+          "reason": "Eldiven, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Parmak kenetlenmesi",
+          "decision": "PASS",
+          "reason": "Parmak kenetlenmesi, Çekiç atma ile atletizm atış ekipmanı, dönüşü ve ölçüm kuralı yönünden somut bir ilişki kuruyor; cevap adının doğrudan yeniden ifadesi veya aynı kaydın başka ipucunun eş anlamlısı değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İniş izi",
+          "decision": "PASS",
+          "reason": "İniş izi, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sektör",
+          "decision": "PASS",
+          "reason": "Sektör, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem bayrağı",
+          "decision": "PASS",
+          "reason": "Hakem bayrağı, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Denge, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hızlanma",
+          "decision": "PASS",
+          "reason": "Hızlanma, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dört tur",
+          "decision": "PASS",
+          "reason": "Dört tur, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Omuz ekseni",
+          "decision": "PASS",
+          "reason": "Omuz ekseni, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kafes kapısı",
+          "decision": "PASS",
+          "reason": "Kafes kapısı, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uçuş açısı",
+          "decision": "PASS",
+          "reason": "Uçuş açısı, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Atış sırası",
+          "decision": "PASS",
+          "reason": "Atış sırası, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bırakış hızı",
+          "decision": "PASS",
+          "reason": "Bırakış hızı, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çizgi ihlali",
+          "decision": "PASS",
+          "reason": "Çizgi ihlali, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ağırlık merkezi",
+          "decision": "PASS",
+          "reason": "Ağırlık merkezi, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Daire çıkışı",
+          "decision": "PASS",
+          "reason": "Daire çıkışı, atletin tel saplı ağır nesneyi dönerek uzağa göndermesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "1fedf52d6afb8c1475723d9a414ce93b9045883864b925898046d99d88f194b6",
+      "record_sha256": "a315ada4513c2ee481b3d703dfb3ce94747a29d215a4d22a02bbf02fd43a66b7",
+      "decision": "PASS",
+      "word": "Seyirci yasağı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Seyirci yasağı Spor kategorisinde tanınabilir hard kavramdır; 27 ipucu güncel bağlamda farklı nesne, kişi, kural, koşul veya sonuç çağrışımları kurar. Hintability HIGH nitel değerlendirmedir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Boş tribün",
+          "decision": "PASS",
+          "reason": "Boş tribün, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ceza",
+          "decision": "PASS",
+          "reason": "Ceza, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Güvenlik",
+          "decision": "PASS",
+          "reason": "Güvenlik, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulüp",
+          "decision": "PASS",
+          "reason": "Kulüp, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bilet",
+          "decision": "PASS",
+          "reason": "Bilet, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sessizlik",
+          "decision": "PASS",
+          "reason": "Sessizlik, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kapalı kapılar",
+          "decision": "PASS",
+          "reason": "Kapalı kapılar, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Disiplin kurulu",
+          "decision": "PASS",
+          "reason": "Disiplin kurulu, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ev sahibi",
+          "decision": "PASS",
+          "reason": "Ev sahibi, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saha olayı",
+          "decision": "PASS",
+          "reason": "Saha olayı, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "Deplasman, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İtiraz dilekçesi",
+          "decision": "PASS",
+          "reason": "İtiraz dilekçesi, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gelir kaybı",
+          "decision": "PASS",
+          "reason": "Gelir kaybı, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Giriş turnikesi",
+          "decision": "PASS",
+          "reason": "Giriş turnikesi, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yayın sesi",
+          "decision": "PASS",
+          "reason": "Yayın sesi, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tek maçlık ceza",
+          "decision": "PASS",
+          "reason": "Tek maçlık ceza, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Antrenör talimatı",
+          "decision": "PASS",
+          "reason": "Antrenör talimatı, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Satılamayan loca",
+          "decision": "PASS",
+          "reason": "Satılamayan loca, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bilet iadesi",
+          "decision": "PASS",
+          "reason": "Bilet iadesi, Seyirci yasağı ile tribüne girişin engellenmesi ve kulüp sonuçları yönünden somut bir ilişki kuruyor; cevap adının doğrudan yeniden ifadesi veya aynı kaydın başka ipucunun eş anlamlısı değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güvenlik raporu",
+          "decision": "PASS",
+          "reason": "Güvenlik raporu, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Basın akreditasyonu",
+          "decision": "PASS",
+          "reason": "Basın akreditasyonu, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ev sahibi dezavantajı",
+          "decision": "PASS",
+          "reason": "Ev sahibi dezavantajı, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Federasyon tebligatı",
+          "decision": "PASS",
+          "reason": "Federasyon tebligatı, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tribün olayları",
+          "decision": "PASS",
+          "reason": "Tribün olayları, disiplin kararıyla tribünlere taraftar alınmaması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "ba8c2a1205562632015032d85d542ec92e4805a707a99511eae4e8829fca963a",
+      "record_sha256": "3553515a6b29f807bc22e5bbb6558080cf4d16c2dab4f82fd3eb2f8a0c632e80",
+      "decision": "PASS",
+      "word": "Federasyon",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Federasyon Spor kategorisinde tanınabilir hard kavramdır; 27 ipucu güncel bağlamda farklı nesne, kişi, kural, koşul veya sonuç çağrışımları kurar. Hintability HIGH nitel değerlendirmedir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Branş",
+          "decision": "PASS",
+          "reason": "Branş, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kurul",
+          "decision": "PASS",
+          "reason": "Kurul, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yönetim",
+          "decision": "PASS",
+          "reason": "Yönetim, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Lisans",
+          "decision": "PASS",
+          "reason": "Lisans, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Milli takım",
+          "decision": "PASS",
+          "reason": "Milli takım, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarışma",
+          "decision": "PASS",
+          "reason": "Yarışma, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Başkan",
+          "decision": "PASS",
+          "reason": "Başkan, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kural",
+          "decision": "PASS",
+          "reason": "Kural, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Takvim",
+          "decision": "PASS",
+          "reason": "Takvim, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem ataması",
+          "decision": "PASS",
+          "reason": "Hakem ataması, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Disiplin",
+          "decision": "PASS",
+          "reason": "Disiplin, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Üyelik",
+          "decision": "PASS",
+          "reason": "Üyelik, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tescil",
+          "decision": "PASS",
+          "reason": "Tescil, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eğitim",
+          "decision": "PASS",
+          "reason": "Eğitim, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Olimpiyat kotası",
+          "decision": "PASS",
+          "reason": "Olimpiyat kotası, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulüpler",
+          "decision": "PASS",
+          "reason": "Kulüpler, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şampiyona",
+          "decision": "PASS",
+          "reason": "Şampiyona, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uluslararası çatı",
+          "decision": "PASS",
+          "reason": "Uluslararası çatı, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Genel kurul",
+          "decision": "PASS",
+          "reason": "Genel kurul, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Delege",
+          "decision": "PASS",
+          "reason": "Delege, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bütçe denetimi",
+          "decision": "PASS",
+          "reason": "Bütçe denetimi, Federasyon ile spor branşının kurumsal yönetimi bağlamında somut ve diğer ipuçlarından ayrı bir ilişki kuruyor; cevap sızıntısı değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Akreditasyon",
+          "decision": "PASS",
+          "reason": "Akreditasyon, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Statü",
+          "decision": "PASS",
+          "reason": "Statü, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Temsil hakkı",
+          "decision": "PASS",
+          "reason": "Temsil hakkı, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Seçim sandığı",
+          "decision": "PASS",
+          "reason": "Seçim sandığı, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İdari talimat",
+          "decision": "PASS",
+          "reason": "İdari talimat, spor dalının kurallarını ve ulusal örgütlenmesini yöneten kurum bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "e31f4f476a87f2a8733e773521baebff85698b880423b5911d8023a85b0c493c",
+      "record_sha256": "332cc73a20af10ec1124526957795dc7fa008dbd0100b05da15d723ee382f44b",
+      "decision": "PASS",
+      "word": "Sakatlık molası",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Sakatlık molası Spor kategorisinde tanınabilir hard kavramdır; 27 ipucu güncel bağlamda farklı nesne, kişi, kural, koşul veya sonuç çağrışımları kurar. Hintability HIGH nitel değerlendirmedir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Doktor",
+          "decision": "PASS",
+          "reason": "Doktor, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tedavi",
+          "decision": "PASS",
+          "reason": "Tedavi, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyun durur",
+          "decision": "PASS",
+          "reason": "Oyun durur, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ağrı",
+          "decision": "PASS",
+          "reason": "Ağrı, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sedye",
+          "decision": "PASS",
+          "reason": "Sedye, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha kenarı",
+          "decision": "PASS",
+          "reason": "Saha kenarı, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Zaman",
+          "decision": "PASS",
+          "reason": "Zaman, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sağlık ekibi",
+          "decision": "PASS",
+          "reason": "Sağlık ekibi, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Buz torbası",
+          "decision": "PASS",
+          "reason": "Buz torbası, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kontrol",
+          "decision": "PASS",
+          "reason": "Kontrol, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kanama",
+          "decision": "PASS",
+          "reason": "Kanama, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Oyuncu değişikliği",
+          "decision": "PASS",
+          "reason": "Oyuncu değişikliği, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Düdük",
+          "decision": "PASS",
+          "reason": "Düdük, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Süre eklenmesi",
+          "decision": "PASS",
+          "reason": "Süre eklenmesi, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tribün bekleyişi",
+          "decision": "PASS",
+          "reason": "Tribün bekleyişi, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Geri dönüş",
+          "decision": "PASS",
+          "reason": "Geri dönüş, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İlk yardım çantası",
+          "decision": "PASS",
+          "reason": "İlk yardım çantası, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kronometre",
+          "decision": "PASS",
+          "reason": "Kronometre, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hakem çağrısı",
+          "decision": "PASS",
+          "reason": "Hakem çağrısı, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sargı bezi",
+          "decision": "PASS",
+          "reason": "Sargı bezi, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sağlık protokolü",
+          "decision": "PASS",
+          "reason": "Sağlık protokolü, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rakip bekler",
+          "decision": "PASS",
+          "reason": "Rakip bekler, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güvenlik önceliği",
+          "decision": "PASS",
+          "reason": "Güvenlik önceliği, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sarsıntı testi",
+          "decision": "PASS",
+          "reason": "Sarsıntı testi, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Teşhis",
+          "decision": "PASS",
+          "reason": "Teşhis, oyuncunun sağlık durumu nedeniyle oyunun geçici durması bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "aaf55e4e35fc1e26117d173e1b831d3fc4f851096654c917bde19a72de3658e2",
+      "record_sha256": "5b514562f91698939b2582a57cfecfb4df66b4f86ea7eb73f9432845ef1dbe82",
+      "decision": "PASS",
+      "word": "Karting",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Karting Spor kategorisinde tanınabilir hard kavramdır; 27 ipucu güncel bağlamda farklı nesne, kişi, kural, koşul veya sonuç çağrışımları kurar. Hintability HIGH nitel değerlendirmedir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Küçük araç",
+          "decision": "PASS",
+          "reason": "Küçük araç, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pist",
+          "decision": "PASS",
+          "reason": "Pist, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kask",
+          "decision": "PASS",
+          "reason": "Kask, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Direksiyon",
+          "decision": "PASS",
+          "reason": "Direksiyon, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Lastik",
+          "decision": "PASS",
+          "reason": "Lastik, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Motor",
+          "decision": "PASS",
+          "reason": "Motor, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Viraj",
+          "decision": "PASS",
+          "reason": "Viraj, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şasi",
+          "decision": "PASS",
+          "reason": "Şasi, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tulum",
+          "decision": "PASS",
+          "reason": "Tulum, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tur zamanı",
+          "decision": "PASS",
+          "reason": "Tur zamanı, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Start çizgisi",
+          "decision": "PASS",
+          "reason": "Start çizgisi, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fren pedalı",
+          "decision": "PASS",
+          "reason": "Fren pedalı, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güvenlik bariyeri",
+          "decision": "PASS",
+          "reason": "Güvenlik bariyeri, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Düşük oturuş",
+          "decision": "PASS",
+          "reason": "Düşük oturuş, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yakıt deposu",
+          "decision": "PASS",
+          "reason": "Yakıt deposu, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Egzoz",
+          "decision": "PASS",
+          "reason": "Egzoz, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Açık teker",
+          "decision": "PASS",
+          "reason": "Açık teker, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zincir aktarımı",
+          "decision": "PASS",
+          "reason": "Zincir aktarımı, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şikan",
+          "decision": "PASS",
+          "reason": "Şikan, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Apeks",
+          "decision": "PASS",
+          "reason": "Apeks, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Benzin kokusu",
+          "decision": "PASS",
+          "reason": "Benzin kokusu, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ağırlık sınıfı",
+          "decision": "PASS",
+          "reason": "Ağırlık sınıfı, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Genç sürücü",
+          "decision": "PASS",
+          "reason": "Genç sürücü, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kırmızı bayrak",
+          "decision": "PASS",
+          "reason": "Kırmızı bayrak, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Isınma turu",
+          "decision": "PASS",
+          "reason": "Isınma turu, küçük motorlu araçlarla pistte yapılan yarış bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "8cba6fd38ff7a0f860b06c62c35eeb970ac7deda639fcec6819a8d443f01f7a0",
+      "record_sha256": "36f678dcf1a390e7575cd07f187b3fbe1829aad66f0632564e63dcd1e2d58e22",
+      "decision": "PASS",
+      "word": "Kulüp başkanı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kulüp başkanı Spor kategorisinde tanınabilir hard kavramdır; 27 ipucu güncel bağlamda farklı nesne, kişi, kural, koşul veya sonuç çağrışımları kurar. Hintability HIGH nitel değerlendirmedir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yönetici",
+          "decision": "PASS",
+          "reason": "Yönetici, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Seçim",
+          "decision": "PASS",
+          "reason": "Seçim, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Basın toplantısı",
+          "decision": "PASS",
+          "reason": "Basın toplantısı, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Transfer",
+          "decision": "PASS",
+          "reason": "Transfer, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yönetim kurulu",
+          "decision": "PASS",
+          "reason": "Yönetim kurulu, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bütçe",
+          "decision": "PASS",
+          "reason": "Bütçe, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Genel kurul",
+          "decision": "PASS",
+          "reason": "Genel kurul, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İmza",
+          "decision": "PASS",
+          "reason": "İmza, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sponsorluk",
+          "decision": "PASS",
+          "reason": "Sponsorluk, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Teknik direktör",
+          "decision": "PASS",
+          "reason": "Teknik direktör, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Oy pusulası",
+          "decision": "PASS",
+          "reason": "Oy pusulası, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mali tablo",
+          "decision": "PASS",
+          "reason": "Mali tablo, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Forma tanıtımı",
+          "decision": "PASS",
+          "reason": "Forma tanıtımı, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulüp binası",
+          "decision": "PASS",
+          "reason": "Kulüp binası, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Açıklama",
+          "decision": "PASS",
+          "reason": "Açıklama, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Delege",
+          "decision": "PASS",
+          "reason": "Delege, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yönetim listesi",
+          "decision": "PASS",
+          "reason": "Yönetim listesi, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İbra",
+          "decision": "PASS",
+          "reason": "İbra, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tüzük",
+          "decision": "PASS",
+          "reason": "Tüzük, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Divan kurulu",
+          "decision": "PASS",
+          "reason": "Divan kurulu, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Aidat",
+          "decision": "PASS",
+          "reason": "Aidat, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Borç anlaşması",
+          "decision": "PASS",
+          "reason": "Borç anlaşması, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Devir teslim",
+          "decision": "PASS",
+          "reason": "Devir teslim, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İstifa",
+          "decision": "PASS",
+          "reason": "İstifa, spor kulübünün seçilmiş yönetim başındaki kişi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "de20d2ff1293458297bd7d59410b9dad561c71d244ba728467aecb8752107155",
+      "record_sha256": "3556246515451cdefd675b2e4dcf4f173286d50e40fd18b158bf060491851ff8",
+      "decision": "PASS",
+      "word": "Puan silme",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Puan silme Spor kategorisinde tanınabilir hard kavramdır; 27 ipucu güncel bağlamda farklı nesne, kişi, kural, koşul veya sonuç çağrışımları kurar. Hintability HIGH nitel değerlendirmedir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Ceza",
+          "decision": "PASS",
+          "reason": "Ceza, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Lig tablosu",
+          "decision": "PASS",
+          "reason": "Lig tablosu, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulüp",
+          "decision": "PASS",
+          "reason": "Kulüp, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıralama",
+          "decision": "PASS",
+          "reason": "Sıralama, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İhlal",
+          "decision": "PASS",
+          "reason": "İhlal, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Disiplin",
+          "decision": "PASS",
+          "reason": "Disiplin, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Karar",
+          "decision": "PASS",
+          "reason": "Karar, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eksi bakiye",
+          "decision": "PASS",
+          "reason": "Eksi bakiye, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alt sıra",
+          "decision": "PASS",
+          "reason": "Alt sıra, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Geçersiz oyuncu",
+          "decision": "PASS",
+          "reason": "Geçersiz oyuncu, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İtiraz",
+          "decision": "PASS",
+          "reason": "İtiraz, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sezon",
+          "decision": "PASS",
+          "reason": "Sezon, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Farkın açılması",
+          "decision": "PASS",
+          "reason": "Farkın açılması, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lisans sorunu",
+          "decision": "PASS",
+          "reason": "Lisans sorunu, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Maç sonucu",
+          "decision": "PASS",
+          "reason": "Maç sonucu, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rakip avantajı",
+          "decision": "PASS",
+          "reason": "Rakip avantajı, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Temyiz",
+          "decision": "PASS",
+          "reason": "Temyiz, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tablo değişimi",
+          "decision": "PASS",
+          "reason": "Tablo değişimi, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İptal edilen galibiyet",
+          "decision": "PASS",
+          "reason": "İptal edilen galibiyet, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mali yükümlülük",
+          "decision": "PASS",
+          "reason": "Mali yükümlülük, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Karar kurulu",
+          "decision": "PASS",
+          "reason": "Karar kurulu, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Küme hattı",
+          "decision": "PASS",
+          "reason": "Küme hattı, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geri alınan derece",
+          "decision": "PASS",
+          "reason": "Geri alınan derece, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yönetmelik",
+          "decision": "PASS",
+          "reason": "Yönetmelik, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mahkeme",
+          "decision": "PASS",
+          "reason": "Mahkeme, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İtiraz süresi",
+          "decision": "PASS",
+          "reason": "İtiraz süresi, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İdari yaptırım",
+          "decision": "PASS",
+          "reason": "İdari yaptırım, disiplin kararıyla lig sıralamasından puan eksilmesi bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "c6b15b64a2729b5f41f2ea1fadbecea6c7ab6b6321cdd867b0176643ed0df1f1",
+      "record_sha256": "928cac72b270213bfd26fce3b207a534f0412b9f8f976504567a3526ba432df2",
+      "decision": "PASS",
+      "word": "Gol çizgisi teknolojisi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Gol çizgisi teknolojisi Spor kategorisinde tanınabilir hard kavramdır; 27 ipucu güncel bağlamda farklı nesne, kişi, kural, koşul veya sonuç çağrışımları kurar. Hintability HIGH nitel değerlendirmedir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kale",
+          "decision": "PASS",
+          "reason": "Kale, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem saati",
+          "decision": "PASS",
+          "reason": "Hakem saati, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sensör",
+          "decision": "PASS",
+          "reason": "Sensör, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kamera",
+          "decision": "PASS",
+          "reason": "Kamera, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Karar",
+          "decision": "PASS",
+          "reason": "Karar, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ağ",
+          "decision": "PASS",
+          "reason": "Ağ, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şüpheli vuruş",
+          "decision": "PASS",
+          "reason": "Şüpheli vuruş, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tartışmalı kurtarış",
+          "decision": "PASS",
+          "reason": "Tartışmalı kurtarış, Gol çizgisi teknolojisi ile topun kale çizgisini geçişini belirleyen sistem bağlamında somut ve diğer ipuçlarından ayrı bir ilişki kuruyor; cevap sızıntısı değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Anlık uyarı",
+          "decision": "PASS",
+          "reason": "Anlık uyarı, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Milimetre",
+          "decision": "PASS",
+          "reason": "Milimetre, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Görüntü işleme",
+          "decision": "PASS",
+          "reason": "Görüntü işleme, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Titreşim",
+          "decision": "PASS",
+          "reason": "Titreşim, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tam geçiş",
+          "decision": "PASS",
+          "reason": "Tam geçiş, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gizlenen top",
+          "decision": "PASS",
+          "reason": "Gizlenen top, Gol çizgisi teknolojisi ile topun kale çizgisini geçişini belirleyen sistem bağlamında somut ve diğer ipuçlarından ayrı bir ilişki kuruyor; cevap sızıntısı değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Stadyum sistemi",
+          "decision": "PASS",
+          "reason": "Stadyum sistemi, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Optik takip",
+          "decision": "PASS",
+          "reason": "Optik takip, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hawk-Eye",
+          "decision": "PASS",
+          "reason": "Hawk-Eye, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Manyetik alan",
+          "decision": "PASS",
+          "reason": "Manyetik alan, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Farklı açılar",
+          "decision": "PASS",
+          "reason": "Farklı açılar, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saat sinyali",
+          "decision": "PASS",
+          "reason": "Saat sinyali, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Perspektif",
+          "decision": "PASS",
+          "reason": "Perspektif, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kale önü karambolü",
+          "decision": "PASS",
+          "reason": "Kale önü karambolü, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dünya Kupası",
+          "decision": "PASS",
+          "reason": "Dünya Kupası, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kamera kalibrasyonu",
+          "decision": "PASS",
+          "reason": "Kamera kalibrasyonu, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gecikmesiz karar",
+          "decision": "PASS",
+          "reason": "Gecikmesiz karar, topun kale çizgisini bütünüyle geçip geçmediğini belirleyen sistem bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "a1f3f72ea469a7d25bc945c488e328f3339bf47009d90ccf7d9765551952c434",
+      "record_sha256": "14f4bc1f9a13db2be3deda1f4cc009d496e326ec56115dad4cb2972e8319c734",
+      "decision": "PASS",
+      "word": "Olimpiyat açılışı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Olimpiyat açılışı Spor kategorisinde tanınabilir hard kavramdır; 27 ipucu güncel bağlamda farklı nesne, kişi, kural, koşul veya sonuç çağrışımları kurar. Hintability HIGH nitel değerlendirmedir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Bayraklar",
+          "decision": "PASS",
+          "reason": "Bayraklar, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcular",
+          "decision": "PASS",
+          "reason": "Sporcular, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Meşale",
+          "decision": "PASS",
+          "reason": "Meşale, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Geçit",
+          "decision": "PASS",
+          "reason": "Geçit, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ülkeler",
+          "decision": "PASS",
+          "reason": "Ülkeler, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tören",
+          "decision": "PASS",
+          "reason": "Tören, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alev",
+          "decision": "PASS",
+          "reason": "Alev, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Seyirci",
+          "decision": "PASS",
+          "reason": "Seyirci, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ulusal kafile",
+          "decision": "PASS",
+          "reason": "Ulusal kafile, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ev sahibi",
+          "decision": "PASS",
+          "reason": "Ev sahibi, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Konuşma",
+          "decision": "PASS",
+          "reason": "Konuşma, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Marş",
+          "decision": "PASS",
+          "reason": "Marş, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Işık gösterisi",
+          "decision": "PASS",
+          "reason": "Işık gösterisi, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kostüm",
+          "decision": "PASS",
+          "reason": "Kostüm, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "Tribün, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sahne",
+          "decision": "PASS",
+          "reason": "Sahne, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Televizyon",
+          "decision": "PASS",
+          "reason": "Televizyon, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Alfabetik sıra",
+          "decision": "PASS",
+          "reason": "Alfabetik sıra, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sporcu yemini",
+          "decision": "PASS",
+          "reason": "Sporcu yemini, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Protokol",
+          "decision": "PASS",
+          "reason": "Protokol, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ateşleme anı",
+          "decision": "PASS",
+          "reason": "Ateşleme anı, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sanatsal tema",
+          "decision": "PASS",
+          "reason": "Sanatsal tema, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ev sahibi kültürü",
+          "decision": "PASS",
+          "reason": "Ev sahibi kültürü, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dron gösterisi",
+          "decision": "PASS",
+          "reason": "Dron gösterisi, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yunanistan kafilesi",
+          "decision": "PASS",
+          "reason": "Yunanistan kafilesi, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Stadyum koreografisi",
+          "decision": "PASS",
+          "reason": "Stadyum koreografisi, olimpiyatların resmî başlangıç töreni bağlamında açıklanabilir ve aynı kelimedeki başka ipucunun eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "76dbdddb03336ef2d7738b8024cf5912eaafef2eeb2784e82ff25b91c2bfddbe",
+    "batch_id": "c-f7922ec83b99-medium-b0005",
+    "runtime": {
+      "word": "Kura çekimi",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Torba",
+          "Takımlar",
+          "Eşleşme",
+          "Rastgele",
+          "Numara",
+          "Rakip",
+          "Kâğıt",
+          "Sıralama",
+          "Turnuva"
+        ],
+        "medium": [
+          "Grup",
+          "Seribaşı",
+          "Olasılık",
+          "Kapalı zarf",
+          "Şeffaf küre",
+          "Tören",
+          "Fikstür",
+          "Ön eleme",
+          "Çapraz tablo"
+        ],
+        "hard": [
+          "Karıştırma",
+          "Canlı yayın",
+          "Aynı ülke",
+          "Kısıtlama",
+          "Eşleşme ağacı",
+          "Top seçimi",
+          "Ev sahibi",
+          "Sunucu",
+          "İsim etiketi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0005 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:06.274466+00:00",
+      "rationale": "Kura çekimi: Spor medium; kavram tanınır ancak tekniği ve yarışma bağlamı biraz düşünmeyi gerektirir. Hintability HIGH: ekipman, hareket, ortam, kural ve deneyimden 27 ayrı çağrışım üretilebilir.\neasy/Torba: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Torba bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Takımlar: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Takımlar bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Eşleşme: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Eşleşme bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Rastgele: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Rastgele bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Numara: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Numara bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Rakip: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Rakip bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Kâğıt: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Kâğıt bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Sıralama: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Sıralama bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Turnuva: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Turnuva bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Grup: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Grup bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Seribaşı: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Seribaşı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Olasılık: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Olasılık bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Kapalı zarf: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Kapalı zarf bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Şeffaf küre: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Şeffaf küre bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Tören: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Tören bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Fikstür: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Fikstür bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Ön eleme: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Ön eleme bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Çapraz tablo: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Çapraz tablo bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Noter: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Noter bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Canlı yayın: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Canlı yayın bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Aynı ülke: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Aynı ülke bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Kısıtlama: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Kısıtlama bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Eşleşme ağacı: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Eşleşme ağacı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Top seçimi: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Top seçimi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Ev sahibi: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Ev sahibi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Salon sessizliği: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; Salon sessizliği bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/İhtimal hesabı: turnuva eşleşmelerini belirleyen araç, tören ve olasılık bağlamı; İhtimal hesabı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nHedefli revizyon hard/Karıştırma: İsimlerin rastgele seçilmesi için kullanılan karıştırma işlemi.\nHedefli revizyon hard/Sunucu: Törende çekilen eşleşmeleri duyuran görevli.\nHedefli revizyon hard/İsim etiketi: Seçim kabındaki takım adını görünür kılan etiket."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7e0ced1aa3c18f438a8c454a9b92f7f5986cc77e30bbaeadb45032dcfd05a671",
+    "batch_id": "c-f7922ec83b99-medium-b0005",
+    "runtime": {
+      "word": "Çim hokeyi",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sopa",
+          "Top",
+          "Kaleci",
+          "Kale",
+          "Saha",
+          "Gol",
+          "Takım",
+          "Pas",
+          "Maç"
+        ],
+        "medium": [
+          "Ağızlık",
+          "Sopa tutuşu",
+          "Kısa köşe",
+          "Ceza alanı",
+          "Sentetik zemin",
+          "Hakem",
+          "Devre",
+          "Daire çizgisi",
+          "Tekmelik"
+        ],
+        "hard": [
+          "Düşük vuruş",
+          "Köşe savunması",
+          "Kaleci maskesi",
+          "Top kontrolü",
+          "Penaltı vuruşu",
+          "Ters tutuş",
+          "Sürükleme",
+          "Olimpiyat",
+          "Açık hava"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0005 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:06.274466+00:00",
+      "rationale": "Çim hokeyi: Spor medium; kavram tanınır ancak tekniği ve yarışma bağlamı biraz düşünmeyi gerektirir. Hintability HIGH: ekipman, hareket, ortam, kural ve deneyimden 27 ayrı çağrışım üretilebilir.\neasy/Sopa: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Sopa bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Top: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Top bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Kaleci: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Kaleci bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Kale: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Kale bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Saha: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Saha bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Gol: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Gol bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Takım: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Takım bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Pas: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Pas bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Maç: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Maç bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Ağızlık: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Ağızlık bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Düz yüzey: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Düz yüzey bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Kısa köşe: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Kısa köşe bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Ceza alanı: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Ceza alanı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Sentetik zemin: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Sentetik zemin bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Hakem: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Hakem bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Devre: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Devre bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Daire çizgisi: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Daire çizgisi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Koruyucu: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Koruyucu bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Düşük vuruş: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Düşük vuruş bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Köşe savunması: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Köşe savunması bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Kaleci maskesi: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Kaleci maskesi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Top kontrolü: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Top kontrolü bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Hücum çemberi: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Hücum çemberi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Çubuk eğimi: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Çubuk eğimi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Sürükleme: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Sürükleme bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Olimpiyat: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Olimpiyat bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Açık hava: açık alanda sopayla oynanan takım oyununun ekipman, kural ve oyun alanı bağlamı; Açık hava bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nHedefli revizyon medium/Sopa tutuşu: Oyuncunun sopayı kontrollü kullanma tekniği.\nHedefli revizyon hard/Penaltı vuruşu: Ceza durumunda kaleye yönelen ayrı bir vuruş.\nHedefli revizyon hard/Ters tutuş: Topa sopanın ters yönünden müdahale eden teknik.\nHedefli revizyon medium/Tekmelik: Sahada oyuncunun alt bacağını sopa veya topla temasa karşı koruyan somut ekipman."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a781ab5798a079c0e26c9a463584963dd36a7e50fbd5bd2d810952e195975aa0",
+    "batch_id": "c-f7922ec83b99-medium-b0005",
+    "runtime": {
+      "word": "Ritmik jimnastik",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kurdele",
+          "Top",
+          "Çember",
+          "Müzik",
+          "Esneklik",
+          "Salon",
+          "Kostüm",
+          "Yarışma",
+          "Dönüş"
+        ],
+        "medium": [
+          "Labut",
+          "İp",
+          "Puan",
+          "Hakem",
+          "Zıplama",
+          "Denge",
+          "Koreografi",
+          "Minder",
+          "Atış"
+        ],
+        "hard": [
+          "Cihaz değişimi",
+          "Müzik süresi",
+          "Sanatsal puan",
+          "Vücut hareketi",
+          "Yuvarlama",
+          "Yakalama",
+          "Alan sınırı",
+          "Olimpiyat",
+          "Senkron"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0005 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:06.274466+00:00",
+      "rationale": "Ritmik jimnastik: Spor medium; kavram tanınır ancak tekniği ve yarışma bağlamı biraz düşünmeyi gerektirir. Hintability HIGH: ekipman, hareket, ortam, kural ve deneyimden 27 ayrı çağrışım üretilebilir.\neasy/Kurdele: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Kurdele bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Top: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Top bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Çember: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Çember bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Müzik: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Müzik bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Esneklik: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Esneklik bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Salon: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Salon bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Kostüm: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Kostüm bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Yarışma: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Yarışma bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Dönüş: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Dönüş bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Labut: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Labut bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/İp: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; İp bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Puan: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Puan bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Hakem: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Hakem bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Zıplama: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Zıplama bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Denge: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Denge bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Koreografi: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Koreografi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Minder: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Minder bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Atış: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Atış bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Cihaz değişimi: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Cihaz değişimi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Müzik süresi: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Müzik süresi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Sanatsal puan: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Sanatsal puan bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Vücut hareketi: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Vücut hareketi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Yuvarlama: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Yuvarlama bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Yakalama: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Yakalama bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Sahne çizgisi: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Sahne çizgisi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Olimpiyat: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Olimpiyat bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Senkron: müzik eşliğinde aletlerle yapılan yarışmanın hareket, puan ve gösteri bağlamı; Senkron bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nHedefli revizyon hard/Alan sınırı: Yarışmacının minder üzerinde kalması gereken sınır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f4d9d3b531abfd67cc67a396a60936fdd17eaa55f36de5fee14c582fd5185192",
+    "batch_id": "c-f7922ec83b99-medium-b0005",
+    "runtime": {
+      "word": "Buz tırmanışı",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kazma",
+          "Krampon",
+          "Don",
+          "Dikey yüzey",
+          "İp",
+          "Kask",
+          "Kış",
+          "Dağ",
+          "Şelale"
+        ],
+        "medium": [
+          "İp düğümü",
+          "Çatlak",
+          "Ankraj",
+          "Emniyet",
+          "Eldiven",
+          "Yamaç",
+          "Soğuk",
+          "Çelik uç",
+          "Tutuş"
+        ],
+        "hard": [
+          "Ön kol",
+          "Sivri diş",
+          "Karabina",
+          "Çelik vida",
+          "Donma riski",
+          "Nefes buharı",
+          "Sarkıt",
+          "Sabitleme",
+          "İniş rotası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0005 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:06.274466+00:00",
+      "rationale": "Buz tırmanışı: Spor medium; kavram tanınır ancak tekniği ve yarışma bağlamı biraz düşünmeyi gerektirir. Hintability HIGH: ekipman, hareket, ortam, kural ve deneyimden 27 ayrı çağrışım üretilebilir.\neasy/Kazma: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Kazma bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Krampon: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Krampon bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Don: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Don bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Dikey yüzey: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Dikey yüzey bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/İp: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; İp bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Kask: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Kask bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Kış: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Kış bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Dağ: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Dağ bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Şelale: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Şelale bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Donmuş su: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Donmuş su bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Çatlak: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Çatlak bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Ankraj: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Ankraj bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Emniyet: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Emniyet bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Eldiven: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Eldiven bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Yamaç: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Yamaç bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Soğuk: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Soğuk bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Çelik uç: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Çelik uç bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Tutuş: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Tutuş bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Ön kol: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Ön kol bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Sivri diş: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Sivri diş bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Karabina: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Karabina bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Çelik vida: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Çelik vida bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Donma riski: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Donma riski bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Nefes buharı: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Nefes buharı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Çığ: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Çığ bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Sabitleme: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; Sabitleme bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/İniş rotası: donmuş dik yüzeyde emniyet donanımı ve beden gücüyle ilerleme bağlamı; İniş rotası bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nHedefli revizyon hard/Sarkıt: Donmuş şelalede sarkan ve rota seçimini etkileyen oluşum.\nHedefli revizyon medium/İp düğümü: Ekipmanın emniyet bağlantısını sağlayan ayrı tırmanış tekniği."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ffe17e2b3e54443458a0d675b3b9ec2ac3557bf7f4f7afd7c99f1d457e3fad05",
+    "batch_id": "c-f7922ec83b99-medium-b0005",
+    "runtime": {
+      "word": "Serbest stil yüzme",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Havuz",
+          "Kulvar",
+          "Su",
+          "Kulaç",
+          "Yarış",
+          "Nefes",
+          "Gözlük",
+          "Bone",
+          "Hız"
+        ],
+        "medium": [
+          "Kol dönüşü",
+          "Ayak çırpma",
+          "Ters dönüş",
+          "Çıkış takozu",
+          "Duvar itişi",
+          "Antrenman",
+          "Mesafe",
+          "Tempo",
+          "Saniye"
+        ],
+        "hard": [
+          "İki yana nefes",
+          "Su altı fazı",
+          "Çıkış açısı",
+          "50 metre",
+          "Açık su",
+          "Omuz rotasyonu",
+          "Finiş teması",
+          "Kulvar ipi",
+          "Dokunma paneli"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0005 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:06.274466+00:00",
+      "rationale": "Serbest stil yüzme: Spor medium; kavram tanınır ancak tekniği ve yarışma bağlamı biraz düşünmeyi gerektirir. Hintability HIGH: ekipman, hareket, ortam, kural ve deneyimden 27 ayrı çağrışım üretilebilir.\neasy/Havuz: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Havuz bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Kulvar: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Kulvar bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Su: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Su bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Kulaç: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Kulaç bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Yarış: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Yarış bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Nefes: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Nefes bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Gözlük: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Gözlük bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Bone: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Bone bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Hız: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Hız bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Kol dönüşü: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Kol dönüşü bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Ayak çırpma: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Ayak çırpma bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Ters dönüş: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Ters dönüş bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Başlangıç taşı: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Başlangıç taşı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Duvar itişi: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Duvar itişi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Antrenman: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Antrenman bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Mesafe: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Mesafe bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Tempo: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Tempo bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Saniye: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Saniye bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/İki yana nefes: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; İki yana nefes bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Su altı fazı: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Su altı fazı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Çıkış açısı: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Çıkış açısı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/50 metre: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; 50 metre bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Açık su: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Açık su bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Omuz rotasyonu: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Omuz rotasyonu bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Finiş teması: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Finiş teması bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Akıntı: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Akıntı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Dokunma paneli: havuzda hızlı kulaç atılan yarışmanın hareket, mesafe ve zaman bağlamı; Dokunma paneli bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nHedefli revizyon medium/Çıkış takozu: Yarışmacının havuza atlayarak başladığı platformun yerleşik adı.\nHedefli revizyon hard/Kulvar ipi: Komşu yüzücülerden ayıran ve havuz dalgasını azaltan şerit."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "bbdbe80e32a580d4ed4edf35d82bc3c2c8082be03de857800fd565cff6fe693d",
+    "batch_id": "c-f7922ec83b99-medium-b0005",
+    "runtime": {
+      "word": "Tüplü dalış",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Deniz",
+          "Maske",
+          "Palet",
+          "Nefes",
+          "Derinlik",
+          "Mercan",
+          "Balık",
+          "Su",
+          "Tekne"
+        ],
+        "medium": [
+          "Regülatör",
+          "Basınç",
+          "Yelek",
+          "İşaret",
+          "Denge",
+          "Görüş",
+          "Hava",
+          "İniş",
+          "Rehber"
+        ],
+        "hard": [
+          "Vurgun",
+          "Emniyet durağı",
+          "Dekompresyon",
+          "Manometre",
+          "Yedek ağızlık",
+          "Yükselme hızı",
+          "Nötr batıcılık",
+          "Dip zamanı",
+          "Kabarcık"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0005 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:06.274466+00:00",
+      "rationale": "Tüplü dalış: Spor medium; kavram tanınır ancak tekniği ve yarışma bağlamı biraz düşünmeyi gerektirir. Hintability HIGH: ekipman, hareket, ortam, kural ve deneyimden 27 ayrı çağrışım üretilebilir.\neasy/Deniz: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Deniz bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Maske: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Maske bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Palet: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Palet bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Nefes: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Nefes bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Derinlik: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Derinlik bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Mercan: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Mercan bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Balık: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Balık bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Su: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Su bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Tekne: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Tekne bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Regülatör: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Regülatör bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Basınç: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Basınç bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Yelek: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Yelek bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/İşaret: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; İşaret bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Denge: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Denge bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Görüş: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Görüş bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Hava: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Hava bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/İniş: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; İniş bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Rehber: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Rehber bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Vurgun: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Vurgun bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Emniyet durağı: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Emniyet durağı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Dekompresyon: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Dekompresyon bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Manometre: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Manometre bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Yedek ağızlık: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Yedek ağızlık bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Yükselme hızı: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Yükselme hızı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Nötr batıcılık: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Nötr batıcılık bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Dip zamanı: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Dip zamanı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Kabarcık: su altında basınçlı hava ve güvenlik ekipmanıyla kalma bağlamı; Kabarcık bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "315c0b92b815edb1ea859fababe5e1b3aeee10a060683e8f7e758867277dcda0",
+    "batch_id": "c-f7922ec83b99-medium-b0005",
+    "runtime": {
+      "word": "Bisiklet turu",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Yol",
+          "Pedal",
+          "Tekerlek",
+          "Kask",
+          "Takım forması",
+          "Etap",
+          "Yarış",
+          "Yokuş",
+          "Finiş"
+        ],
+        "medium": [
+          "Peloton",
+          "Sprint",
+          "Lider",
+          "Sarı mayo",
+          "Yarış telsizi",
+          "İniş",
+          "Viraj",
+          "Destek aracı",
+          "Mesafe"
+        ],
+        "hard": [
+          "Domestik",
+          "Kaçış grubu",
+          "Zamana karşı",
+          "Dağ etabı",
+          "Beslenme noktası",
+          "Rüzgâr kırma",
+          "Sele ayarı",
+          "Su matarası",
+          "Yarış komiseri"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0005 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:06.274466+00:00",
+      "rationale": "Bisiklet turu: Spor medium; kavram tanınır ancak tekniği ve yarışma bağlamı biraz düşünmeyi gerektirir. Hintability HIGH: ekipman, hareket, ortam, kural ve deneyimden 27 ayrı çağrışım üretilebilir.\neasy/Yol: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Yol bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Pedal: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Pedal bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Tekerlek: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Tekerlek bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Kask: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Kask bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Grup: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Grup bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Etap: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Etap bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Yarış: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Yarış bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Yokuş: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Yokuş bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Finiş: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Finiş bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Peloton: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Peloton bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Sprint: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Sprint bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Lider: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Lider bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Sarı mayo: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Sarı mayo bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Mola: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Mola bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/İniş: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; İniş bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Viraj: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Viraj bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Destek aracı: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Destek aracı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Mesafe: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Mesafe bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Domestik: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Domestik bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Kaçış grubu: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Kaçış grubu bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Zamana karşı: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Zamana karşı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Dağ etabı: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Dağ etabı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Beslenme noktası: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Beslenme noktası bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Rüzgâr kırma: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Rüzgâr kırma bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Sele ayarı: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Sele ayarı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Su matarası: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Su matarası bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Yarış komiseri: çok etaplı yol yarışının grup, taktik ve ekipman bağlamı; Yarış komiseri bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nHedefli revizyon easy/Takım forması: Yol yarışındaki takım aidiyetini gösteren giysi.\nHedefli revizyon medium/Yarış telsizi: Etap sırasında sürücüyle takım aracı arasındaki iletişim aracı."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ffdcca04f465832a62a017ad8ef164f3631a1d53bfab857d6537744279b0dc46",
+    "batch_id": "c-f7922ec83b99-medium-b0005",
+    "runtime": {
+      "word": "Parkur",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Engel",
+          "Koşmak",
+          "Zıplamak",
+          "Duvar",
+          "Denge",
+          "Tırmanma",
+          "Hız",
+          "Şehir",
+          "Hareket"
+        ],
+        "medium": [
+          "Akrobasi",
+          "Korkuluk",
+          "Merdiven",
+          "Bank",
+          "Güvenli iniş",
+          "Akış",
+          "Ayak basışı",
+          "Beton",
+          "Antrenman"
+        ],
+        "hard": [
+          "Vault",
+          "Traceur",
+          "Kong",
+          "Yuvarlanma",
+          "El yerleştirme",
+          "Hat seçimi",
+          "Tutunma",
+          "Beden kontrolü",
+          "Engel dizisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0005 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:06.274466+00:00",
+      "rationale": "Parkur: Spor medium; kavram tanınır ancak tekniği ve yarışma bağlamı biraz düşünmeyi gerektirir. Hintability HIGH: ekipman, hareket, ortam, kural ve deneyimden 27 ayrı çağrışım üretilebilir.\neasy/Engel: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Engel bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Koşmak: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Koşmak bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Zıplamak: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Zıplamak bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Duvar: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Duvar bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Denge: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Denge bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Atlama: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Atlama bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Hız: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Hız bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Şehir: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Şehir bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Hareket: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Hareket bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Akrobasi: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Akrobasi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Korkuluk: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Korkuluk bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Merdiven: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Merdiven bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Çatı: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Çatı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Güvenli iniş: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Güvenli iniş bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Akış: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Akış bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Ayak basışı: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Ayak basışı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Beton: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Beton bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Antrenman: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Antrenman bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Vault: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Vault bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Traceur: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Traceur bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Kong: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Kong bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Yuvarlanma: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Yuvarlanma bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Düşüş emme: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Düşüş emme bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Hat seçimi: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Hat seçimi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Tutunma: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Tutunma bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Beden kontrolü: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Beden kontrolü bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Engel dizisi: şehir engellerini akıcı beden hareketiyle aşma bağlamı; Engel dizisi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nHedefli revizyon easy/Tırmanma: Engelin üstüne çıkarak geçilen ayrı beden hareketi.\nHedefli revizyon medium/Bank: Kentte sıçrama veya denge hareketine uygun alçak engel.\nHedefli revizyon hard/El yerleştirme: Engel üzerinden geçişte avuç konumunun hareketi yönlendirmesi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7586842585ca689fe32bf2b3575fa7578576dafe106ef34464a234ad9572a781",
+    "batch_id": "c-f7922ec83b99-medium-b0005",
+    "runtime": {
+      "word": "Bayrak yarışı",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Takım",
+          "Koşucu",
+          "El",
+          "Değişim",
+          "Kulvar",
+          "Sıra",
+          "Finiş",
+          "Pist",
+          "Kronometre"
+        ],
+        "medium": [
+          "Baton",
+          "El uzatma",
+          "Hızlanma",
+          "Önceki sporcu",
+          "Başlangıç çizgisi",
+          "Dört kişi",
+          "Kol hizası",
+          "Temas",
+          "Bekleme"
+        ],
+        "hard": [
+          "Geçiş alanı",
+          "Kör teslim",
+          "Tempo uyumu",
+          "Düşen çubuk",
+          "Takım diskalifiyesi",
+          "Son ayak",
+          "Hız kesmeden",
+          "Ters el",
+          "Kulvar ihlali"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0005 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:06.274466+00:00",
+      "rationale": "Bayrak yarışı: Spor medium; kavram tanınır ancak tekniği ve yarışma bağlamı biraz düşünmeyi gerektirir. Hintability HIGH: ekipman, hareket, ortam, kural ve deneyimden 27 ayrı çağrışım üretilebilir.\neasy/Takım: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Takım bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Koşucu: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Koşucu bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/El: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; El bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Değişim: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Değişim bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Kulvar: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Kulvar bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Sıra: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Sıra bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Finiş: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Finiş bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Pist: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Pist bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Kronometre: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Kronometre bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Baton: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Baton bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Devir: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Devir bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Hızlanma: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Hızlanma bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Önceki sporcu: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Önceki sporcu bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Başlangıç çizgisi: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Başlangıç çizgisi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Dört kişi: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Dört kişi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Çizgi dışı: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Çizgi dışı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Temas: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Temas bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Bekleme: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Bekleme bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Geçiş alanı: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Geçiş alanı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Kör teslim: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Kör teslim bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Tempo uyumu: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Tempo uyumu bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Düşen çubuk: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Düşen çubuk bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Takım diskalifiyesi: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Takım diskalifiyesi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Son ayak: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Son ayak bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Hız kesmeden: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Hız kesmeden bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Ters el: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Ters el bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Kulvar ihlali: koşucuların çubuğu birbirine aktardığı takım yarışının geçiş ve hız bağlamı; Kulvar ihlali bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nHedefli revizyon medium/El uzatma: Çubuğu alan koşucunun görünen el hareketi.\nHedefli revizyon medium/Kol hizası: Çubuk aktarımında iki koşucunun ellerini buluşturma konumu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "00de70d3edabb152d0ec73a628e5de315497386d12aba4e8b5361ae33ed220f5",
+    "batch_id": "c-f7922ec83b99-medium-b0005",
+    "runtime": {
+      "word": "Dripling",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Top",
+          "Ayak",
+          "Koşu",
+          "Top sektirme",
+          "Rakip",
+          "Yön",
+          "Futbol",
+          "Basketbol",
+          "Hız"
+        ],
+        "medium": [
+          "Bilek",
+          "Ritim değişimi",
+          "Diz hizası",
+          "Savunma",
+          "Baskı",
+          "El değişimi",
+          "Omuz",
+          "Gövde yönü",
+          "Rakiple aralık"
+        ],
+        "hard": [
+          "Topa bakmama",
+          "Crossover",
+          "Düşük merkez",
+          "Açık alan",
+          "Vücut aldatması",
+          "Yön kırma",
+          "Yakın markaj",
+          "Top kaybı",
+          "Top saklama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0005 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:06.274466+00:00",
+      "rationale": "Dripling: Spor medium; kavram tanınır ancak tekniği ve yarışma bağlamı biraz düşünmeyi gerektirir. Hintability HIGH: ekipman, hareket, ortam, kural ve deneyimden 27 ayrı çağrışım üretilebilir.\neasy/Top: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Top bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Ayak: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Ayak bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Koşu: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Koşu bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Çalım: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Çalım bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Rakip: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Rakip bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Yön: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Yön bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Futbol: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Futbol bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Basketbol: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Basketbol bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\neasy/Hız: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Hız bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Bilek: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Bilek bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Anlık duraklama: Topu süren oyuncu savunmacıyı yanıltmak için hareketini bir an kesip yeniden hızlanabilir.\nmedium/Alçak kontrol: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Alçak kontrol bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Savunma: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Savunma bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Hareket: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Hareket bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/El değişimi: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; El değişimi bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Omuz: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Omuz bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Geçiş: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Geçiş bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nmedium/Mesafe: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Mesafe bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Çift temas: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Çift temas bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Crossover: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Crossover bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Düşük merkez: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Düşük merkez bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Açık alan: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Açık alan bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Vücut aldatması: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Vücut aldatması bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Yön kırma: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Yön kırma bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Yakın markaj: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Yakın markaj bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Top kaybı: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Top kaybı bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nhard/Karşı hamle: topu hareket hâlinde denetleyerek savunmayı geçme bağlamı; Karşı hamle bu bağlamdaki ayrı nesne, hareket, kural veya deneyim çağrışımıdır.\nHedefli revizyon easy/Top sektirme: Basketbolda hareket sürerken topu yere vurma eylemi.\nHedefli revizyon medium/Baskı: Topu sürerken savunmacının yarattığı engelleme.\nHedefli revizyon medium/Gövde yönü: Topu sürerken bedenin döneceği taraf.\nHedefli revizyon medium/Rakiple aralık: Savunmacıya göre topu sürme boşluğu.\nHedefli revizyon hard/Topa bakmama: Deneyimli oyuncunun sürüş sırasında başını kaldırabilmesi.\nHedefli revizyon hard/Top saklama: Savunmacının erişimine karşı topu bedenle koruma.\nHedefli revizyon medium/Ritim değişimi: Savunmacıyı geçmek için top sürme temposunun kontrollü biçimde değişmesi.\nHedefli revizyon medium/Diz hizası: Basketbolda topun diz çevresinde alçaktan sektirilme yüksekliğini somutlaştırır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

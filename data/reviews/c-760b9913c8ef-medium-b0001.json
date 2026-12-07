@@ -1,0 +1,1763 @@
+{
+  "batch_id": "c-760b9913c8ef-medium-b0001",
+  "checkpoint_sha256": "5923f1340ef9a6749c0dfc0f7a502f97c24ed3ef540a340364415cdbd81d9bf8",
+  "reviewer": "native-independent-geo-medium-b0001-final-qa",
+  "decision": "PASS",
+  "records": [
+    {
+      "record_id": "52be632be8084dad1ed04ab6c3907062f60065e0c91a40679ac0e648a613907c",
+      "record_sha256": "6d34f7b197cbe1e61bce1033b75adb8fb3414ac042ccd6da23bae32bf1526590",
+      "decision": "PASS",
+      "word": "Haliç",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Türkçede hem nehir ağzı biçimi hem İstanbul’daki özel yer olarak tanınır; ipuçlarında iki okuma bulunması başlı başına ret nedeni değil. Medium bilinirlik makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Nehir ağzı",
+          "decision": "PASS",
+          "reason": "Nehir ağzı, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Deniz",
+          "decision": "PASS",
+          "reason": "Deniz, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kıyı",
+          "decision": "PASS",
+          "reason": "Kıyı, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İstanbul",
+          "decision": "PASS",
+          "reason": "İstanbul, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Köprü",
+          "decision": "PASS",
+          "reason": "Köprü, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Liman",
+          "decision": "PASS",
+          "reason": "Liman, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gemi",
+          "decision": "PASS",
+          "reason": "Gemi, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koy",
+          "decision": "PASS",
+          "reason": "Koy, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İki yaka",
+          "decision": "PASS",
+          "reason": "İki yaka, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gelgit",
+          "decision": "PASS",
+          "reason": "Gelgit, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çamur",
+          "decision": "PASS",
+          "reason": "Çamur, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İskele",
+          "decision": "PASS",
+          "reason": "İskele, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Vapur",
+          "decision": "PASS",
+          "reason": "Vapur, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tersane",
+          "decision": "PASS",
+          "reason": "Tersane, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Balıkçı",
+          "decision": "PASS",
+          "reason": "Balıkçı, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sahil yolu",
+          "decision": "PASS",
+          "reason": "Sahil yolu, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tatlı su",
+          "decision": "PASS",
+          "reason": "Tatlı su, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tuzlu su",
+          "decision": "PASS",
+          "reason": "Tuzlu su, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tortu birikimi",
+          "decision": "PASS",
+          "reason": "Tortu birikimi, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sazlık",
+          "decision": "PASS",
+          "reason": "Nehir ağzındaki yavaş ve sığ su çevresinde görülebilen bitki örtüsü; kıyı yapılarından ayrı doğal alan."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su yolu",
+          "decision": "PASS",
+          "reason": "Su yolu, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kürek",
+          "decision": "PASS",
+          "reason": "Kürek, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kıyı dolgusu",
+          "decision": "PASS",
+          "reason": "Kıyı dolgusu, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Acı su",
+          "decision": "PASS",
+          "reason": "Tatlı nehir suyu ile tuzlu deniz suyunun karışımının niteliği; iki su kaynağını aynen tekrar etmiyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yalı",
+          "decision": "PASS",
+          "reason": "Yalı, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su kuşları",
+          "decision": "PASS",
+          "reason": "Su kuşları, nehir ağzındaki kıyı girintisi ve İstanbul’daki özel Haliç yerleşimi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Taşkın",
+          "decision": "PASS",
+          "reason": "Nehir ağzı çevresindeki su seviyesi yükselmesinin kıyıya etkisi; akıntı terslenmesi iddiasından farklı, doğal olay."
+        }
+      ]
+    },
+    {
+      "record_id": "e668f96c17c93d77b018c4cddfcdf02b92814a3ef61513ae4848777cb4e2f04f",
+      "record_sha256": "94674dd458a568c60d6a3454ecb3dce78a913987f9dbd2e3077622af2e695399",
+      "decision": "PASS",
+      "word": "Karasal iklim",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Genel İklim sözcüğünün belirli denizden uzak alt türüdür; ayrı kavram ve medium sınıfı makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yaz sıcağı",
+          "decision": "PASS",
+          "reason": "Yaz sıcağı, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kış soğuğu",
+          "decision": "PASS",
+          "reason": "Kış soğuğu, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İç bölge",
+          "decision": "PASS",
+          "reason": "İç bölge, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıcaklık farkı",
+          "decision": "PASS",
+          "reason": "Sıcaklık farkı, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kar",
+          "decision": "PASS",
+          "reason": "Kar, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bozkır",
+          "decision": "PASS",
+          "reason": "Bozkır, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Az yağış",
+          "decision": "PASS",
+          "reason": "Az yağış, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Anadolu",
+          "decision": "PASS",
+          "reason": "Anadolu, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Don",
+          "decision": "PASS",
+          "reason": "Don, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Denizden uzaklık",
+          "decision": "PASS",
+          "reason": "Denizden uzaklık, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Günlük fark",
+          "decision": "PASS",
+          "reason": "Günlük fark, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuru hava",
+          "decision": "PASS",
+          "reason": "Kuru hava, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tahıl",
+          "decision": "PASS",
+          "reason": "Tahıl, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Isınma",
+          "decision": "PASS",
+          "reason": "Isınma, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yayla",
+          "decision": "PASS",
+          "reason": "Yayla, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İlkbahar yağmuru",
+          "decision": "PASS",
+          "reason": "İlkbahar yağmuru, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mevsim geçişi",
+          "decision": "PASS",
+          "reason": "Mevsim geçişi, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bitki örtüsü",
+          "decision": "PASS",
+          "reason": "Bitki örtüsü, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Denizellik",
+          "decision": "PASS",
+          "reason": "Denizellik, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kurak tarım",
+          "decision": "PASS",
+          "reason": "Az yağışlı iç kesimlerde uygulanan üretim yöntemi; Tahıl ürününden ve Az yağış koşulundan ayrı insan etkinliği."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Toprak nemi",
+          "decision": "PASS",
+          "reason": "Toprak nemi, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geç don",
+          "decision": "PASS",
+          "reason": "Geç don, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Isı kapasitesi",
+          "decision": "PASS",
+          "reason": "Isı kapasitesi, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İç platolar",
+          "decision": "PASS",
+          "reason": "İç platolar, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Buharlaşma",
+          "decision": "PASS",
+          "reason": "Buharlaşma, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sert ayaz",
+          "decision": "PASS",
+          "reason": "Sert ayaz, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ekim takvimi",
+          "decision": "PASS",
+          "reason": "Ekim takvimi, deniz etkisinden uzak bölgelerde mevsimsel sıcaklık ve yağış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "76dd0218524f191f4a3b36b193cfde2b25095f2db6f74cabbba69251f194d1bf",
+      "record_sha256": "a9be25c5499dba54f070ef64f91422c957cffdb95c3861f06bc648d709e12c55",
+      "decision": "PASS",
+      "word": "Okyanus akıntısı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Genel su hareketi kavramıdır; belirli Atlantik sıcak akımı olan Körfez Akıntısı ile aynı kayıt değildir. Medium sınıfı makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Su hareketi",
+          "decision": "PASS",
+          "reason": "Su hareketi, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Deniz",
+          "decision": "PASS",
+          "reason": "Deniz, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yön",
+          "decision": "PASS",
+          "reason": "Yön, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıcaklık",
+          "decision": "PASS",
+          "reason": "Sıcaklık, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Rüzgâr, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gemi",
+          "decision": "PASS",
+          "reason": "Gemi, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Harita, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Balık sürüsü",
+          "decision": "PASS",
+          "reason": "Akıntının besin ve yaşam alanını etkileyebildiği canlı topluluğu; Balıkçılık insan etkinliğinden ayrı."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kıyı",
+          "decision": "PASS",
+          "reason": "Kıyı, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gulf Stream",
+          "decision": "PASS",
+          "reason": "Gulf Stream, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Soğuk su",
+          "decision": "PASS",
+          "reason": "Soğuk su, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıcak su",
+          "decision": "PASS",
+          "reason": "Sıcak su, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Balıkçılık",
+          "decision": "PASS",
+          "reason": "Balıkçılık, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İklim",
+          "decision": "PASS",
+          "reason": "İklim, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tuzluluk",
+          "decision": "PASS",
+          "reason": "Tuzluluk, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Derinlik",
+          "decision": "PASS",
+          "reason": "Derinlik, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dönüş",
+          "decision": "PASS",
+          "reason": "Dönüş, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yüzer cisim",
+          "decision": "PASS",
+          "reason": "Yüzer cisim, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Coriolis",
+          "decision": "PASS",
+          "reason": "Coriolis, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Küresel dolaşım",
+          "decision": "PASS",
+          "reason": "Küresel dolaşım, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Derinden yükselme",
+          "decision": "PASS",
+          "reason": "Derinden yükselme, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Deniz yüzeyi",
+          "decision": "PASS",
+          "reason": "Deniz yüzeyi, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kuzey Atlantik",
+          "decision": "PASS",
+          "reason": "Kuzey Atlantik, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sürüklenme rotası",
+          "decision": "PASS",
+          "reason": "Sürüklenme rotası, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Besin taşınımı",
+          "decision": "PASS",
+          "reason": "Besin taşınımı, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su yoğunluğu",
+          "decision": "PASS",
+          "reason": "Su yoğunluğu, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kıyı sisleri",
+          "decision": "PASS",
+          "reason": "Kıyı sisleri, okyanus suyunun yönlü hareketi, sıcaklık taşıması ve deniz ekosistemi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "8429ca2ee648e36f71369f54d22083d532699e9d00b04083734df39a2d256c11",
+      "record_sha256": "d64e1e9db965bca81e462750a948f95fc16c0442e92b30b9bc5ac089b0702d2d",
+      "decision": "PASS",
+      "word": "Kum fırtınası",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Tanıdık kurak bölge hava olayı; medium sınıfı ve ipucu üretilebilirliği uygun."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Çöl",
+          "decision": "PASS",
+          "reason": "Çöl, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Rüzgâr, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Toz",
+          "decision": "PASS",
+          "reason": "Toz, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Görüş",
+          "decision": "PASS",
+          "reason": "Görüş, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gözlük",
+          "decision": "PASS",
+          "reason": "Gözlük, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yüz örtüsü",
+          "decision": "PASS",
+          "reason": "Yüz örtüsü, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Savrulma",
+          "decision": "PASS",
+          "reason": "Savrulma, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kuraklık",
+          "decision": "PASS",
+          "reason": "Kuraklık, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gökyüzü",
+          "decision": "PASS",
+          "reason": "Gökyüzü, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ufuk kaybı",
+          "decision": "PASS",
+          "reason": "Ufuk kaybı, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Solunum",
+          "decision": "PASS",
+          "reason": "Solunum, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çadır",
+          "decision": "PASS",
+          "reason": "Çadır, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Araç farı",
+          "decision": "PASS",
+          "reason": "Araç farı, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toprak yüzeyi",
+          "decision": "PASS",
+          "reason": "Toprak yüzeyi, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tane boyu",
+          "decision": "PASS",
+          "reason": "Tane boyu, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıcak hava",
+          "decision": "PASS",
+          "reason": "Sıcak hava, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hava tahmini",
+          "decision": "PASS",
+          "reason": "Hava tahmini, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pencere",
+          "decision": "PASS",
+          "reason": "Pencere, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Aşınma",
+          "decision": "PASS",
+          "reason": "Aşınma, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çökelme",
+          "decision": "PASS",
+          "reason": "Çökelme, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Turuncu perde",
+          "decision": "PASS",
+          "reason": "Turuncu perde, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uçuş iptali",
+          "decision": "PASS",
+          "reason": "Uçuş iptali, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Filtre tıkanması",
+          "decision": "PASS",
+          "reason": "Filtre tıkanması, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Elektriklenme",
+          "decision": "PASS",
+          "reason": "Elektriklenme, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kuru yatak",
+          "decision": "PASS",
+          "reason": "Kuru yatak, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hava kalitesi",
+          "decision": "PASS",
+          "reason": "Hava kalitesi, kurak arazide rüzgârın kum ve tozu havaya kaldırdığı olay bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yol kapanması",
+          "decision": "PASS",
+          "reason": "Görüş kaybı ve kum birikiminin kara ulaşımına etkisi; Uçuş iptali hava ulaşımından ayrı."
+        }
+      ]
+    },
+    {
+      "record_id": "e207f0f9420da86dd7ffebd8153f7154a4b85b8f2807d08a77dab75a37099c92",
+      "record_sha256": "5e9df0eb61943c2939a8e8d71db2d0b4c86b4ac0b79a74abf122c0fa41f15635",
+      "decision": "PASS",
+      "word": "Akarsu havzası",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Nehir ağının su topladığı alan; tanınabilir coğrafya kavramı, medium sınıfı makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Nehir",
+          "decision": "PASS",
+          "reason": "Nehir, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dere",
+          "decision": "PASS",
+          "reason": "Dere, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yağmur",
+          "decision": "PASS",
+          "reason": "Yağmur, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dağ",
+          "decision": "PASS",
+          "reason": "Dağ, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Göl",
+          "decision": "PASS",
+          "reason": "Göl, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Vadi",
+          "decision": "PASS",
+          "reason": "Vadi, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su toplama",
+          "decision": "PASS",
+          "reason": "Su toplama, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Harita, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kaynak",
+          "decision": "PASS",
+          "reason": "Kaynak, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kollar",
+          "decision": "PASS",
+          "reason": "Kollar, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Su bölümü",
+          "decision": "PASS",
+          "reason": "Su bölümü, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ağız",
+          "decision": "PASS",
+          "reason": "Ağız, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taşkın",
+          "decision": "PASS",
+          "reason": "Taşkın, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Baraj",
+          "decision": "PASS",
+          "reason": "Baraj, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toprak",
+          "decision": "PASS",
+          "reason": "Toprak, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eğim",
+          "decision": "PASS",
+          "reason": "Eğim, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yeraltı suyu",
+          "decision": "PASS",
+          "reason": "Yeraltı suyu, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İçme suyu",
+          "decision": "PASS",
+          "reason": "İçme suyu, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Drenaj ağı",
+          "decision": "PASS",
+          "reason": "Drenaj ağı, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su dengesi",
+          "decision": "PASS",
+          "reason": "Su dengesi, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sırt çizgisi",
+          "decision": "PASS",
+          "reason": "Sırt çizgisi, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sediman",
+          "decision": "PASS",
+          "reason": "Sediman, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Debi",
+          "decision": "PASS",
+          "reason": "Debi, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hidrolojik döngü",
+          "decision": "PASS",
+          "reason": "Hidrolojik döngü, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yukarı çığır",
+          "decision": "PASS",
+          "reason": "Yukarı çığır, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Aşağı çığır",
+          "decision": "PASS",
+          "reason": "Aşağı çığır, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ortak çıkış",
+          "decision": "PASS",
+          "reason": "Ortak çıkış, akarsu kollarının su topladığı coğrafi alan ve çıkış düzeni bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "8408500825023f71797371ff30cb0c758aebbe390f5ed1b63b1a84c7d2864740",
+      "record_sha256": "38595bde6cbf1fea474fc345f1d73b27efcb13d961d2b53e319d52eb48ba194c",
+      "decision": "PASS",
+      "word": "İç deniz",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kara içine uzanan deniz türü; Marmara somut örnektir ve medium sınıfı makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kara",
+          "decision": "PASS",
+          "reason": "Kara, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tuzlu su",
+          "decision": "PASS",
+          "reason": "Tuzlu su, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kıyı",
+          "decision": "PASS",
+          "reason": "Kıyı, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gemi",
+          "decision": "PASS",
+          "reason": "Gemi, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Balık",
+          "decision": "PASS",
+          "reason": "Balık, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Harita, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Boğaz",
+          "decision": "PASS",
+          "reason": "Boğaz, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ada",
+          "decision": "PASS",
+          "reason": "Ada, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Marmara",
+          "decision": "PASS",
+          "reason": "Marmara, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kıyı turizmi",
+          "decision": "PASS",
+          "reason": "İç denizin kıyısında gerçekleşebilen insan etkinliği; kıyı kenti yerleşiminden ayrı."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kıyı kentleri",
+          "decision": "PASS",
+          "reason": "Kıyı kentleri, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tuzluluk",
+          "decision": "PASS",
+          "reason": "Tuzluluk, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Derinlik",
+          "decision": "PASS",
+          "reason": "Derinlik, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Liman",
+          "decision": "PASS",
+          "reason": "Liman, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sahil yolu",
+          "decision": "PASS",
+          "reason": "Sahil yolu, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Akıntı",
+          "decision": "PASS",
+          "reason": "Akıntı, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Balıkçılık",
+          "decision": "PASS",
+          "reason": "Balıkçılık, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çevre ülkeler",
+          "decision": "PASS",
+          "reason": "Çevre ülkeler, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su alışverişi",
+          "decision": "PASS",
+          "reason": "Su alışverişi, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Buharlaşma",
+          "decision": "PASS",
+          "reason": "Suyun atmosferle alışveriş süreci; su seviyesi sonucundan ayrı ilişki."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kıta arası",
+          "decision": "PASS",
+          "reason": "Kıta arası, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çökelti",
+          "decision": "PASS",
+          "reason": "Çökelti, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kıyı çizgisi",
+          "decision": "PASS",
+          "reason": "Kıyı çizgisi, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gemi yükü",
+          "decision": "PASS",
+          "reason": "Gemi yükü, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su seviyesi",
+          "decision": "PASS",
+          "reason": "Su seviyesi, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dip suyu",
+          "decision": "PASS",
+          "reason": "Dip suyu, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geçiş bölgesi",
+          "decision": "PASS",
+          "reason": "Geçiş bölgesi, karayla çevrili, boğazlarla bağlanabilen deniz alanı bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "da49f648b3023c41f3d7401307ba9c0267c512fc65595253c827ce8b0180c1a5",
+      "record_sha256": "e56fbacac98c754344e702bedee6a33c38163cfbc4d260480c71b9dbd51a46ec",
+      "decision": "PASS",
+      "word": "Takımada",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Birden çok adanın mekânsal bütünü; ada tekil kavramından ayrı ve medium sınıfı makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kara parçaları",
+          "decision": "PASS",
+          "reason": "Kara parçaları, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Deniz",
+          "decision": "PASS",
+          "reason": "Deniz, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tekne",
+          "decision": "PASS",
+          "reason": "Tekne, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Harita, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kıyı",
+          "decision": "PASS",
+          "reason": "Kıyı, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Vapur",
+          "decision": "PASS",
+          "reason": "Vapur, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yerleşim",
+          "decision": "PASS",
+          "reason": "Yerleşim, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Deniz feneri",
+          "decision": "PASS",
+          "reason": "Adalar arasındaki seyirde kullanılan kıyı yapısı; limandan ayrı işlevsel nesne."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Liman",
+          "decision": "PASS",
+          "reason": "Liman, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kümelenme",
+          "decision": "PASS",
+          "reason": "Kümelenme, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Volkanik köken",
+          "decision": "PASS",
+          "reason": "Volkanik köken, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mercan",
+          "decision": "PASS",
+          "reason": "Mercan, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Boğazlar",
+          "decision": "PASS",
+          "reason": "Boğazlar, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ulaşım ağı",
+          "decision": "PASS",
+          "reason": "Ulaşım ağı, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uçak",
+          "decision": "PASS",
+          "reason": "Ayrı adalar arasında veya uzak takımadaya erişimde kullanılan hava ulaşımı; vapurdan ayrı araç."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yalıtılmış türler",
+          "decision": "PASS",
+          "reason": "Yalıtılmış türler, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İskele",
+          "decision": "PASS",
+          "reason": "Adalar arası tekne ve vapurların yolcu indirip bindirdiği somut kıyı yapısıdır. Liman daha geniş barınma/işletme alanı, Vapur taşıtın kendisi, İskele ise yanaşma noktasıdır; aynı kavramın yeniden ifadesi değildir. İlişki doğal ve cevap sızdırmıyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Balıkçı tekneleri",
+          "decision": "PASS",
+          "reason": "Balıkçı tekneleri, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Galapagos",
+          "decision": "PASS",
+          "reason": "Galapagos, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ege",
+          "decision": "PASS",
+          "reason": "Ege, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pasifik",
+          "decision": "PASS",
+          "reason": "Pasifik, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Endemik canlı",
+          "decision": "PASS",
+          "reason": "Endemik canlı, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Deniz mesafesi",
+          "decision": "PASS",
+          "reason": "Deniz mesafesi, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dağılmış yerleşim",
+          "decision": "PASS",
+          "reason": "Dağılmış yerleşim, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Deniz kuşları",
+          "decision": "PASS",
+          "reason": "Adaların kıyı ve yuvalama ortamıyla bağlantılı canlı grubu; endemik canlıdan ayrı genel ekolojik ilişki."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Jeolojik dizi",
+          "decision": "PASS",
+          "reason": "Jeolojik dizi, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Göç yolu",
+          "decision": "PASS",
+          "reason": "Göç yolu, bir bölgede birlikte bulunan ayrı adalar ve aralarındaki yaşam/ulaşım bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "de8256f5cf7a098ae1e64d5f2fb4ec9ceff34a61d011d828c1728fb1408df4c6",
+      "record_sha256": "e6faf4c8b53339a192ecd22eacb92481cdb5e61cff3df4baeb09de41f83a87fa",
+      "decision": "PASS",
+      "word": "Fay hattı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yer kabuğunda kırık ve deprem ilişkisiyle tanınır; Tektonik levha adlı büyük kabuk parçasından ayrı yapı. Medium makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Deprem",
+          "decision": "PASS",
+          "reason": "Deprem, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yer kabuğu",
+          "decision": "PASS",
+          "reason": "Yer kabuğu, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çatlak",
+          "decision": "PASS",
+          "reason": "Çatlak, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kırılma",
+          "decision": "PASS",
+          "reason": "Kırılma, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bina",
+          "decision": "PASS",
+          "reason": "Bina, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Harita, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Zemin",
+          "decision": "PASS",
+          "reason": "Zemin, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Afet",
+          "decision": "PASS",
+          "reason": "Afet, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Levha",
+          "decision": "PASS",
+          "reason": "Levha, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gerilim",
+          "decision": "PASS",
+          "reason": "Gerilim, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kayma",
+          "decision": "PASS",
+          "reason": "Kayma, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Artçı",
+          "decision": "PASS",
+          "reason": "Artçı, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kayaç",
+          "decision": "PASS",
+          "reason": "Kayaç, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sismolog",
+          "decision": "PASS",
+          "reason": "Sismolog, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yüzey izi",
+          "decision": "PASS",
+          "reason": "Yüzey izi, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Risk bölgesi",
+          "decision": "PASS",
+          "reason": "Risk bölgesi, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Derinlik",
+          "decision": "PASS",
+          "reason": "Derinlik, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ölçüm istasyonu",
+          "decision": "PASS",
+          "reason": "Ölçüm istasyonu, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yatay atım",
+          "decision": "PASS",
+          "reason": "Yatay atım, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Düşey atım",
+          "decision": "PASS",
+          "reason": "Düşey atım, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sismik boşluk",
+          "decision": "PASS",
+          "reason": "Sismik boşluk, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Doğrusal vadi",
+          "decision": "PASS",
+          "reason": "Fay boyunca gelişebilen çizgisel topoğrafya; kırılma eylemi ve yüzey izinden farklı yer şekli."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eski deprem izi",
+          "decision": "PASS",
+          "reason": "Eski deprem izi, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "GPS ölçümü",
+          "decision": "PASS",
+          "reason": "GPS ölçümü, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Anadolu levhası",
+          "decision": "PASS",
+          "reason": "Anadolu levhası, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çöküntü ovası",
+          "decision": "PASS",
+          "reason": "Çöküntü ovası, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Enerji boşalımı",
+          "decision": "PASS",
+          "reason": "Enerji boşalımı, yer kabuğunda deprem oluşturabilen hareketli kırık bölgesi bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "d5e241025e443e7106e319ffe8cab09b6ff2016a8416dd78cc3d7b4bafcec628",
+      "record_sha256": "1b8cfee17ae98a76c65be501b42cf347e692e738a24aaa42e9c85e4808c41338",
+      "decision": "PASS",
+      "word": "Krater gölü",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Volkanik çukurdaki göl biçimi; temel gölden daha özel ama tanınabilir medium kavram."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Su, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çukur",
+          "decision": "PASS",
+          "reason": "Çukur, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dağ",
+          "decision": "PASS",
+          "reason": "Dağ, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yanardağ",
+          "decision": "PASS",
+          "reason": "Yanardağ, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Manzara",
+          "decision": "PASS",
+          "reason": "Manzara, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kıyı",
+          "decision": "PASS",
+          "reason": "Kıyı, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Harita",
+          "decision": "PASS",
+          "reason": "Harita, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Doğa yürüyüşü",
+          "decision": "PASS",
+          "reason": "Doğa yürüyüşü, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Derinlik",
+          "decision": "PASS",
+          "reason": "Derinlik, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Patlama",
+          "decision": "PASS",
+          "reason": "Patlama, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yağmur",
+          "decision": "PASS",
+          "reason": "Yağmur, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kar erimesi",
+          "decision": "PASS",
+          "reason": "Kar erimesi, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dairesel kıyı",
+          "decision": "PASS",
+          "reason": "Dairesel kıyı, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yüksek rakım",
+          "decision": "PASS",
+          "reason": "Yüksek rakım, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Volkan konisi",
+          "decision": "PASS",
+          "reason": "Volkan konisi, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mineral",
+          "decision": "PASS",
+          "reason": "Mineral, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İç yamaç",
+          "decision": "PASS",
+          "reason": "Volkanik çukurun içe eğimli kenarı; dairesel kıyının geometrisinden ayrı fiziksel parça."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dip çamuru",
+          "decision": "PASS",
+          "reason": "Dip çamuru, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Maar",
+          "decision": "PASS",
+          "reason": "Maar, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kaldera",
+          "decision": "PASS",
+          "reason": "Kaldera, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nemrut",
+          "decision": "PASS",
+          "reason": "Nemrut, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gaz çıkışı",
+          "decision": "PASS",
+          "reason": "Gaz çıkışı, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kapalı drenaj",
+          "decision": "PASS",
+          "reason": "Kapalı drenaj, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Buharlaşma",
+          "decision": "PASS",
+          "reason": "Buharlaşma, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kül tabakası",
+          "decision": "PASS",
+          "reason": "Kül tabakası, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çökme",
+          "decision": "PASS",
+          "reason": "Bazı volkanik çukurların oluşum mekanizması; patlamadan farklı süreç."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Asidik su",
+          "decision": "PASS",
+          "reason": "Asidik su, volkanik çukurda su birikmesiyle oluşan göl bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "0329b8b7128744443190b88a5a50cc1055be01ab5caba02eada6597ccb0fbf84",
+      "record_sha256": "8e76c0244f05fe766b9470ba5736853b6eb875c39a52d09b617a2a450cfa0c17",
+      "decision": "PASS",
+      "word": "Tropikal yağmur ormanı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Belirli sıcak ve bol yağışlı orman türü; genel ormandan ayrı ve medium sınıfı makul."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Ağaç",
+          "decision": "PASS",
+          "reason": "Ağaç, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yağış",
+          "decision": "PASS",
+          "reason": "Yağış, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıcak",
+          "decision": "PASS",
+          "reason": "Sıcak, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Nem",
+          "decision": "PASS",
+          "reason": "Nem, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yeşil",
+          "decision": "PASS",
+          "reason": "Yeşil, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maymun",
+          "decision": "PASS",
+          "reason": "Maymun, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Papağan",
+          "decision": "PASS",
+          "reason": "Papağan, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Amazon",
+          "decision": "PASS",
+          "reason": "Amazon, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yaprak",
+          "decision": "PASS",
+          "reason": "Yaprak, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Orkide",
+          "decision": "PASS",
+          "reason": "Orkide, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Böcek çeşitliliği",
+          "decision": "PASS",
+          "reason": "Böcek çeşitliliği, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gölgelik",
+          "decision": "PASS",
+          "reason": "Gölgelik, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Alacakaranlık",
+          "decision": "PASS",
+          "reason": "Alacakaranlık, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nehir kolu",
+          "decision": "PASS",
+          "reason": "Nehir kolu, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toprak nemi",
+          "decision": "PASS",
+          "reason": "Toprak nemi, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Biyoçeşitlilik",
+          "decision": "PASS",
+          "reason": "Biyoçeşitlilik, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kurbağa sesi",
+          "decision": "PASS",
+          "reason": "Nemli ormandaki amfibi yaşamının işitsel çağrışımı; diğer hayvan ipuçlarından ayrı canlı grubu."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sarmaşık",
+          "decision": "PASS",
+          "reason": "Sarmaşık, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ekvator kuşağı",
+          "decision": "PASS",
+          "reason": "Ekvator kuşağı, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Terleme",
+          "decision": "PASS",
+          "reason": "Terleme, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Katmanlı örtü",
+          "decision": "PASS",
+          "reason": "Katmanlı örtü, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Epifit",
+          "decision": "PASS",
+          "reason": "Epifit, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Karbon deposu",
+          "decision": "PASS",
+          "reason": "Karbon deposu, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ağaç kesimi",
+          "decision": "PASS",
+          "reason": "Ağaç kesimi, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yüzey akışı",
+          "decision": "PASS",
+          "reason": "Yüzey akışı, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kök rekabeti",
+          "decision": "PASS",
+          "reason": "Kök rekabeti, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çürüme hızı",
+          "decision": "PASS",
+          "reason": "Çürüme hızı, sıcak ve yağışlı kuşaktaki yoğun, katmanlı orman bağlamında doğal ve açıklanabilir ayrı bir ilişki kuruyor; diğer ipuçlarının eş anlamlı yeniden ifadesi veya cevap sızıntısı değil."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Yeni hash için 10 medium kelime ve 270 ipucunun tamamı yeniden incelendi. Yeni Takımada/İskele ipucu Liman ve Vapur dahil 269 korunmuş ipucuyla birlikte değerlendirildi. Şema, 9/9/9, Unicode identity, global kelime tekrarı ve checkpoint hash doğrulandı."
+  }
+}

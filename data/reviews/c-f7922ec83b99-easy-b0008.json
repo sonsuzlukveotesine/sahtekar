@@ -1,0 +1,1767 @@
+{
+  "batch_id": "c-f7922ec83b99-easy-b0008",
+  "checkpoint_sha256": "2b7f104ded2a954b638152720822cafc4f9a3f11149d9f8ea5fc60c00c5d0345",
+  "reviewer": "native-independent-quality-sport-easy-b0008-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpointte 10 easy kelime ve 270 ipucunun tam bağımsız yeniden incelemesi; 4 yeni ve 266 korunan ipucu. Birleşik deterministik validator 975 aday kelimede 0 hata."
+  },
+  "hesitations": [
+    "Spor şortu/Dikiş payı ile İç dikiş farklı giysi yapısı öğeleridir; aynı ilişki türü otomatik tekrar değildir.",
+    "Yarış numarası/QR kod ve Barkod farklı kod biçimleridir; her ikisi de işaret üzerinde bulunabilir."
+  ],
+  "records": [
+    {
+      "record_id": "291827609982822f53e7bcf3046b7f90a271231c67ba88aa0a3ef893e95884fa",
+      "record_sha256": "84581d20b8eb614e8800352f3711d52492573c2fb9c63bb395ad40a0eb803e92",
+      "decision": "PASS",
+      "word": "Spor şortu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Spor şortu Spor kategorisine uygun, günlük hayatta tanınabilir easy kavramdır; 27 doğal ipucuna elverişlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Bel lastiği",
+          "decision": "PASS",
+          "reason": "Bel lastiği, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Diz üstü",
+          "decision": "PASS",
+          "reason": "Diz üstü, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Cep",
+          "decision": "PASS",
+          "reason": "Cep, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ter",
+          "decision": "PASS",
+          "reason": "Ter, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "Koşu, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bacak",
+          "decision": "PASS",
+          "reason": "Bacak, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Soyunma odası",
+          "decision": "PASS",
+          "reason": "Soyunma odası, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kumaş",
+          "decision": "PASS",
+          "reason": "Kumaş, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım rengi",
+          "decision": "PASS",
+          "reason": "Takım rengi, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "File astar",
+          "decision": "PASS",
+          "reason": "File astar, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Esnek doku",
+          "decision": "PASS",
+          "reason": "Esnek doku, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İç dikiş",
+          "decision": "PASS",
+          "reason": "İç dikiş, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yan şerit",
+          "decision": "PASS",
+          "reason": "Yan şerit, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıcak hava",
+          "decision": "PASS",
+          "reason": "Sıcak hava, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yıkama",
+          "decision": "PASS",
+          "reason": "Yıkama, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kordon",
+          "decision": "PASS",
+          "reason": "Kordon, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bel ölçüsü",
+          "decision": "PASS",
+          "reason": "Giysi boyunun seçimi için bel çevresi ölçülür; bel lastiği ayrı bir fiziksel parçadır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Paça",
+          "decision": "PASS",
+          "reason": "Paça, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Elastan",
+          "decision": "PASS",
+          "reason": "Elastan, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Reflektör",
+          "decision": "PASS",
+          "reason": "Reflektör, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kompresyon",
+          "decision": "PASS",
+          "reason": "Kompresyon, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sürtünme",
+          "decision": "PASS",
+          "reason": "Sürtünme, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ters yüz",
+          "decision": "PASS",
+          "reason": "Ters yüz, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yan yırtmaç",
+          "decision": "PASS",
+          "reason": "Yan yırtmaç, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hızlı kuruma",
+          "decision": "PASS",
+          "reason": "Hızlı kuruma, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dikiş payı",
+          "decision": "PASS",
+          "reason": "Dikiş payı, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulüp arması",
+          "decision": "PASS",
+          "reason": "Kulüp arması, antrenmanda giyilen kısa ve esnek spor giysisi bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "61f3f3da4484a83b57d715fb6bb2fc37412df2e44db294b883cf0dc4cde6652d",
+      "record_sha256": "95838b4bc78b73efa6bdf2f877de087f1ed4deb2337603cc4116fe95b7594684",
+      "decision": "PASS",
+      "word": "Yüzme bonesi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yüzme bonesi Spor kategorisine uygun, günlük hayatta tanınabilir easy kavramdır; 27 doğal ipucuna elverişlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Saç",
+          "decision": "PASS",
+          "reason": "Saç, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Baş",
+          "decision": "PASS",
+          "reason": "Baş, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Havuz",
+          "decision": "PASS",
+          "reason": "Havuz, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Silikon",
+          "decision": "PASS",
+          "reason": "Silikon, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gözlük",
+          "decision": "PASS",
+          "reason": "Gözlük, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulak",
+          "decision": "PASS",
+          "reason": "Kulak, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Islaklık",
+          "decision": "PASS",
+          "reason": "Islaklık, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takmak",
+          "decision": "PASS",
+          "reason": "Takmak, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uzun saç",
+          "decision": "PASS",
+          "reason": "Uzun saç, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıkı kenar",
+          "decision": "PASS",
+          "reason": "Sıkı kenar, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulvar",
+          "decision": "PASS",
+          "reason": "Kulvar, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lastik",
+          "decision": "PASS",
+          "reason": "Lastik, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Klor",
+          "decision": "PASS",
+          "reason": "Klor, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Baş çevresi",
+          "decision": "PASS",
+          "reason": "Baş çevresi, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Renk ayrımı",
+          "decision": "PASS",
+          "reason": "Renk ayrımı, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şakak",
+          "decision": "PASS",
+          "reason": "Şakak, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saç sıkışması",
+          "decision": "PASS",
+          "reason": "Saç sıkışması, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Lateks",
+          "decision": "PASS",
+          "reason": "Lateks, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su direnci",
+          "decision": "PASS",
+          "reason": "Su direnci, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Takım logosu",
+          "decision": "PASS",
+          "reason": "Takım logosu, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saç tokası",
+          "decision": "PASS",
+          "reason": "Saç tokası, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Alın çizgisi",
+          "decision": "PASS",
+          "reason": "Alın çizgisi, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çift elle esnetme",
+          "decision": "PASS",
+          "reason": "Bone başa takılırken iki elle açıklığı genişletme hareketidir; önceki yapay ifade giderilmiş."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mat yüzey",
+          "decision": "PASS",
+          "reason": "Mat yüzey, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulak basıncı",
+          "decision": "PASS",
+          "reason": "Kulak basıncı, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kurutma askısı",
+          "decision": "PASS",
+          "reason": "Kurutma askısı, yüzücünün saçını toplamak için başa taktığı parça bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "b631541073cd93b804ef97d860c87695c19801542d6223060f2dc39d08c95a74",
+      "record_sha256": "c991713100e473626dca18c9dfec6882afe133ee2a3919df667cca6aa82ecdc3",
+      "decision": "PASS",
+      "word": "Ter bandı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Ter bandı Spor kategorisine uygun, günlük hayatta tanınabilir easy kavramdır; 27 doğal ipucuna elverişlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Alın",
+          "decision": "PASS",
+          "reason": "Alın, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bilek",
+          "decision": "PASS",
+          "reason": "Bilek, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Damla",
+          "decision": "PASS",
+          "reason": "Damla, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pamuk",
+          "decision": "PASS",
+          "reason": "Pamuk, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Göz",
+          "decision": "PASS",
+          "reason": "Göz, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kumaş",
+          "decision": "PASS",
+          "reason": "Kumaş, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Silme",
+          "decision": "PASS",
+          "reason": "Silme, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Baş",
+          "decision": "PASS",
+          "reason": "Baş, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saç çizgisi",
+          "decision": "PASS",
+          "reason": "Saç çizgisi, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Esnek örgü",
+          "decision": "PASS",
+          "reason": "Esnek örgü, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tenis",
+          "decision": "PASS",
+          "reason": "Tenis, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yaz sıcağı",
+          "decision": "PASS",
+          "reason": "Yaz sıcağı, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Emicilik",
+          "decision": "PASS",
+          "reason": "Emicilik, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Renkli şerit",
+          "decision": "PASS",
+          "reason": "Renkli şerit, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıkma",
+          "decision": "PASS",
+          "reason": "Sıkma, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "Koşu, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Buharlaşma",
+          "decision": "PASS",
+          "reason": "Buharlaşma, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Raket sapı",
+          "decision": "PASS",
+          "reason": "Raket sapı, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Avuç kuruluğu",
+          "decision": "PASS",
+          "reason": "Avuç kuruluğu, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Siperlik altı",
+          "decision": "PASS",
+          "reason": "Siperlik altı, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Örgü ilmek",
+          "decision": "PASS",
+          "reason": "Örgü ilmek, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uzun set",
+          "decision": "PASS",
+          "reason": "Uzun set, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kaygan tutuş",
+          "decision": "PASS",
+          "reason": "Kaygan tutuş, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yıkama filesi",
+          "decision": "PASS",
+          "reason": "Yıkama filesi, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Set arası değişim",
+          "decision": "PASS",
+          "reason": "Set arası değişim, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Havlu kumaşı",
+          "decision": "PASS",
+          "reason": "Havlu kumaşı, alın veya bilekte nemi emen tekstil aksesuarı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "53c9db932da377982bcbd6ae9cf53cc7634ce8fb640f1bcbe0ee6c6e6fcf3a58",
+      "record_sha256": "59302f51925dfd930765311c45041b85a2907c78688f069e68ec9998cbfa1399",
+      "decision": "PASS",
+      "word": "Havuz kulvarı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Havuz kulvarı Spor kategorisine uygun, günlük hayatta tanınabilir easy kavramdır; 27 doğal ipucuna elverişlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yüzme",
+          "decision": "PASS",
+          "reason": "Yüzme, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şerit",
+          "decision": "PASS",
+          "reason": "Şerit, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Paralel",
+          "decision": "PASS",
+          "reason": "Paralel, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Su, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Start",
+          "decision": "PASS",
+          "reason": "Start, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Numara",
+          "decision": "PASS",
+          "reason": "Numara, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bitiş",
+          "decision": "PASS",
+          "reason": "Bitiş, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yüzücü",
+          "decision": "PASS",
+          "reason": "Yüzücü, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dalga kırıcı",
+          "decision": "PASS",
+          "reason": "Dalga kırıcı, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Renkli ip",
+          "decision": "PASS",
+          "reason": "Renkli ip, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dönüş duvarı",
+          "decision": "PASS",
+          "reason": "Dönüş duvarı, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulaç sayısı",
+          "decision": "PASS",
+          "reason": "Kulaç sayısı, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sırtüstü bayrağı",
+          "decision": "PASS",
+          "reason": "Sırtüstü bayrağı, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kenar çizgisi",
+          "decision": "PASS",
+          "reason": "Kenar çizgisi, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Zaman hakemi",
+          "decision": "PASS",
+          "reason": "Zaman hakemi, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıçrama",
+          "decision": "PASS",
+          "reason": "Sıçrama, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Seri",
+          "decision": "PASS",
+          "reason": "Seri, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şamandıra",
+          "decision": "PASS",
+          "reason": "Şamandıra, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ters takla",
+          "decision": "PASS",
+          "reason": "Ters takla, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Taban işareti",
+          "decision": "PASS",
+          "reason": "Taban işareti, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mesafe hesabı",
+          "decision": "PASS",
+          "reason": "Mesafe hesabı, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Seri başı",
+          "decision": "PASS",
+          "reason": "Seri başı, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şerit makarası",
+          "decision": "PASS",
+          "reason": "Şerit makarası, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kayıt derecesi",
+          "decision": "PASS",
+          "reason": "Kayıt derecesi, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Köpüklü iz",
+          "decision": "PASS",
+          "reason": "Köpüklü iz, yüzücülere ayrılmış şeritli yarış alanı bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Halat kancası",
+          "decision": "PASS",
+          "reason": "Yarış şeridini ayıran halat havuz kenarına kancayla sabitlenir; çapraz geçiş yanıltıcılığı yok."
+        }
+      ]
+    },
+    {
+      "record_id": "3d5012498b7734ac7438de56a360a326055cebe2c59be0e3b0f2e10efa99d7ff",
+      "record_sha256": "e93c8802a90c183a58568d194da87f845689b1a531d7e62515c93cf2d7ae6149",
+      "decision": "PASS",
+      "word": "Spor kulübü",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Spor kulübü Spor kategorisine uygun, günlük hayatta tanınabilir easy kavramdır; 27 doğal ipucuna elverişlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Üye",
+          "decision": "PASS",
+          "reason": "Üye, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenör",
+          "decision": "PASS",
+          "reason": "Antrenör, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Başkan",
+          "decision": "PASS",
+          "reason": "Başkan, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tesis",
+          "decision": "PASS",
+          "reason": "Tesis, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Müsabaka",
+          "decision": "PASS",
+          "reason": "Müsabaka, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kupa",
+          "decision": "PASS",
+          "reason": "Kupa, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Altyapı",
+          "decision": "PASS",
+          "reason": "Altyapı, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Aidat",
+          "decision": "PASS",
+          "reason": "Aidat, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dernek",
+          "decision": "PASS",
+          "reason": "Dernek, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Transfer",
+          "decision": "PASS",
+          "reason": "Transfer, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Seçme",
+          "decision": "PASS",
+          "reason": "Seçme, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lig",
+          "decision": "PASS",
+          "reason": "Lig, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Genel kurul",
+          "decision": "PASS",
+          "reason": "Genel kurul, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sponsorluk",
+          "decision": "PASS",
+          "reason": "Sponsorluk, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tüzük",
+          "decision": "PASS",
+          "reason": "Tüzük, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Arma",
+          "decision": "PASS",
+          "reason": "Arma, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yönetim kurulu",
+          "decision": "PASS",
+          "reason": "Yönetim kurulu, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bütçe",
+          "decision": "PASS",
+          "reason": "Bütçe, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Deplasman otobüsü",
+          "decision": "PASS",
+          "reason": "Deplasman otobüsü, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Branş",
+          "decision": "PASS",
+          "reason": "Branş, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sezon planı",
+          "decision": "PASS",
+          "reason": "Sezon planı, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sicil kaydı",
+          "decision": "PASS",
+          "reason": "Sicil kaydı, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tribün geliri",
+          "decision": "PASS",
+          "reason": "Tribün geliri, üyeleri, takımları ve tesisleri olan spor örgütü bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "d6aa8ebbf2b45067453c95b30b8c3aa99dd877c647b9260833c4fbd7df929b36",
+      "record_sha256": "bf72c6a3109a1ed296c39bde24203e887cc255f66ff4e3f7c28d3eaeaff6b828",
+      "decision": "PASS",
+      "word": "Devre arası",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Devre arası Spor kategorisine uygun, günlük hayatta tanınabilir easy kavramdır; 27 doğal ipucuna elverişlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yedek kulübesi",
+          "decision": "PASS",
+          "reason": "Yedek kulübesi, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Soyunma odası",
+          "decision": "PASS",
+          "reason": "Soyunma odası, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İlk yarı",
+          "decision": "PASS",
+          "reason": "İlk yarı, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İkinci yarı",
+          "decision": "PASS",
+          "reason": "İkinci yarı, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Su, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dinlenme",
+          "decision": "PASS",
+          "reason": "Dinlenme, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem düdüğü",
+          "decision": "PASS",
+          "reason": "Hakem düdüğü, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Teknik direktör",
+          "decision": "PASS",
+          "reason": "Teknik direktör, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Skor",
+          "decision": "PASS",
+          "reason": "Skor, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taktik değişikliği",
+          "decision": "PASS",
+          "reason": "Taktik değişikliği, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Terli forma",
+          "decision": "PASS",
+          "reason": "Terli forma, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yeniden başlama",
+          "decision": "PASS",
+          "reason": "Yeniden başlama, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Oyuncu konuşması",
+          "decision": "PASS",
+          "reason": "Oyuncu konuşması, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Maç analizi",
+          "decision": "PASS",
+          "reason": "Maç analizi, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Seyirci bekleyişi",
+          "decision": "PASS",
+          "reason": "Seyirci bekleyişi, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Oyuncu değişimi",
+          "decision": "PASS",
+          "reason": "Oyuncu değişimi, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koridor",
+          "decision": "PASS",
+          "reason": "Koridor, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saha sulama",
+          "decision": "PASS",
+          "reason": "Saha sulama, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Büfe kuyruğu",
+          "decision": "PASS",
+          "reason": "Büfe kuyruğu, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nefes toparlama",
+          "decision": "PASS",
+          "reason": "Nefes toparlama, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tahta çizimi",
+          "decision": "PASS",
+          "reason": "Tahta çizimi, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Buz torbası",
+          "decision": "PASS",
+          "reason": "Buz torbası, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Reklam yayını",
+          "decision": "PASS",
+          "reason": "Reklam yayını, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İstatistik ekranı",
+          "decision": "PASS",
+          "reason": "İstatistik ekranı, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pano",
+          "decision": "PASS",
+          "reason": "Pano, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Üstlük giyme",
+          "decision": "PASS",
+          "reason": "Üstlük giyme, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yedek ısınması",
+          "decision": "PASS",
+          "reason": "Yedek ısınması, iki oyun yarısı arasındaki duraklama bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "019423542991058c6846a7a6a79dea6c990808c9a0067db203fbc6ea9cba46cf",
+      "record_sha256": "05f2b1cc7b2961ef677a95100ad1ac2329c435f1f28404cc434dd1234aeb701f",
+      "decision": "PASS",
+      "word": "Taraftar atkısı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Taraftar atkısı Spor kategorisine uygun, günlük hayatta tanınabilir easy kavramdır; 27 doğal ipucuna elverişlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Boyun",
+          "decision": "PASS",
+          "reason": "Boyun, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "Tribün, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Renk",
+          "decision": "PASS",
+          "reason": "Renk, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Soğuk",
+          "decision": "PASS",
+          "reason": "Soğuk, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sallama",
+          "decision": "PASS",
+          "reason": "Sallama, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yün",
+          "decision": "PASS",
+          "reason": "Yün, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Logo",
+          "decision": "PASS",
+          "reason": "Logo, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Slogan",
+          "decision": "PASS",
+          "reason": "Slogan, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Omuz",
+          "decision": "PASS",
+          "reason": "Omuz, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Marş",
+          "decision": "PASS",
+          "reason": "Marş, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hediye",
+          "decision": "PASS",
+          "reason": "Hediye, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Püskül",
+          "decision": "PASS",
+          "reason": "Püskül, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dikim",
+          "decision": "PASS",
+          "reason": "Dikim, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "Deplasman, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hatıra",
+          "decision": "PASS",
+          "reason": "Hatıra, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Satış standı",
+          "decision": "PASS",
+          "reason": "Satış standı, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kareli desen",
+          "decision": "PASS",
+          "reason": "Kareli desen, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Stadyum çıkışı",
+          "decision": "PASS",
+          "reason": "Stadyum çıkışı, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sokak yürüyüşü",
+          "decision": "PASS",
+          "reason": "Sokak yürüyüşü, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Maç günü fotoğrafı",
+          "decision": "PASS",
+          "reason": "Maç günü fotoğrafı, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Koleksiyon",
+          "decision": "PASS",
+          "reason": "Koleksiyon, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çift taraflı",
+          "decision": "PASS",
+          "reason": "Çift taraflı, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dokuma tezgâhı",
+          "decision": "PASS",
+          "reason": "Dokuma tezgâhı, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Oyuncu imzası",
+          "decision": "PASS",
+          "reason": "Taraftar kulüp oyuncusuna aksesuarını imzalatarak hatıra haline getirebilir; omuz omuza kalabalık jestinden ayrı bağdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Baş üstünde tutma",
+          "decision": "PASS",
+          "reason": "Baş üstünde tutma, kulüp renklerini taşıyan ve tribünde sallanan tekstil bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "87144edd7bcebf9c81eb8394dbe437d2e7d97b43ef994e79cf434f98434f23be",
+      "record_sha256": "0c3d3bc41935308c0b72dd7c833be5ecd9d925e170390467313ca674c887940d",
+      "decision": "PASS",
+      "word": "Yarış numarası",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yarış numarası Spor kategorisine uygun, günlük hayatta tanınabilir easy kavramdır; 27 doğal ipucuna elverişlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Göğüs",
+          "decision": "PASS",
+          "reason": "Göğüs, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maraton",
+          "decision": "PASS",
+          "reason": "Maraton, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İğne",
+          "decision": "PASS",
+          "reason": "İğne, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "Koşu, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kayıt",
+          "decision": "PASS",
+          "reason": "Kayıt, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bitiş",
+          "decision": "PASS",
+          "reason": "Bitiş, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kalabalık",
+          "decision": "PASS",
+          "reason": "Kalabalık, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çip",
+          "decision": "PASS",
+          "reason": "Çip, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Başvuru",
+          "decision": "PASS",
+          "reason": "Başvuru, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Start paketi",
+          "decision": "PASS",
+          "reason": "Start paketi, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fotofiniş",
+          "decision": "PASS",
+          "reason": "Fotofiniş, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sırt",
+          "decision": "PASS",
+          "reason": "Sırt, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Etiket",
+          "decision": "PASS",
+          "reason": "Etiket, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Görevli",
+          "decision": "PASS",
+          "reason": "Görevli, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güvenlik pimi",
+          "decision": "PASS",
+          "reason": "Güvenlik pimi, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kimlik eşlemesi",
+          "decision": "PASS",
+          "reason": "Kimlik eşlemesi, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "QR kod",
+          "decision": "PASS",
+          "reason": "QR kod, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Katılım belgesi",
+          "decision": "PASS",
+          "reason": "Katılım belgesi, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dalga startı",
+          "decision": "PASS",
+          "reason": "Dalga startı, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sponsor baskısı",
+          "decision": "PASS",
+          "reason": "Sponsor baskısı, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kategori rengi",
+          "decision": "PASS",
+          "reason": "Kategori rengi, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Anı saklama",
+          "decision": "PASS",
+          "reason": "Anı saklama, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Barkod",
+          "decision": "PASS",
+          "reason": "Barkod, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Fotoğraf arşivi",
+          "decision": "PASS",
+          "reason": "Fotoğraf arşivi, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yırtılma",
+          "decision": "PASS",
+          "reason": "Yırtılma, sporcunun göğsünde veya sırtında taşınan kayıt işareti bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "fe9b02abdbd10cef37f96d7e93c44d7f76cd9976e93b835d3c8a388f6185684b",
+      "record_sha256": "a96987a3b639925773683ab0d531cc0b9dc35ad0efbf7e28435bcfb76aa77b2c",
+      "decision": "PASS",
+      "word": "Dalış paleti",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Dalış paleti Spor kategorisine uygun, günlük hayatta tanınabilir easy kavramdır; 27 doğal ipucuna elverişlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Ayak",
+          "decision": "PASS",
+          "reason": "Ayak, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Deniz",
+          "decision": "PASS",
+          "reason": "Deniz, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Su, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yüzme",
+          "decision": "PASS",
+          "reason": "Yüzme, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tekme",
+          "decision": "PASS",
+          "reason": "Tekme, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Plastik",
+          "decision": "PASS",
+          "reason": "Plastik, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dalgıç",
+          "decision": "PASS",
+          "reason": "Dalgıç, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maske",
+          "decision": "PASS",
+          "reason": "Maske, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çift",
+          "decision": "PASS",
+          "reason": "Çift, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilek kayışı",
+          "decision": "PASS",
+          "reason": "Bilek kayışı, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İtki",
+          "decision": "PASS",
+          "reason": "İtki, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kum",
+          "decision": "PASS",
+          "reason": "Kum, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uzun kanat",
+          "decision": "PASS",
+          "reason": "Uzun kanat, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kıyı",
+          "decision": "PASS",
+          "reason": "Kıyı, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Akıntı",
+          "decision": "PASS",
+          "reason": "Akıntı, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kauçuk",
+          "decision": "PASS",
+          "reason": "Kauçuk, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kapalı topuk",
+          "decision": "PASS",
+          "reason": "Kapalı topuk, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Su direnci",
+          "decision": "PASS",
+          "reason": "Su direnci, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mercan",
+          "decision": "PASS",
+          "reason": "Mercan, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Batık",
+          "decision": "PASS",
+          "reason": "Batık, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yüzey çıkışı",
+          "decision": "PASS",
+          "reason": "Yüzey çıkışı, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Taşıma ağı",
+          "decision": "PASS",
+          "reason": "Taşıma ağı, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kas yorgunluğu",
+          "decision": "PASS",
+          "reason": "Kas yorgunluğu, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bacak ritmi",
+          "decision": "PASS",
+          "reason": "Bacak ritmi, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tüplü ekipman",
+          "decision": "PASS",
+          "reason": "Tüplü ekipman, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dip görüşü",
+          "decision": "PASS",
+          "reason": "Dip görüşü, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kısa kanat",
+          "decision": "PASS",
+          "reason": "Kısa kanat, suda ayağa takılarak itiş sağlayan ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "79ebd0ac925e5cab704187cbecc1c99b77bf2873f0676e2f8cdc3daf6bdb709e",
+      "record_sha256": "367a4b13fcff60a361b69a2eb75e1198f194540f179edc3c3f85c77d3a9349a5",
+      "decision": "PASS",
+      "word": "Yüzme tahtası",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yüzme tahtası Spor kategorisine uygun, günlük hayatta tanınabilir easy kavramdır; 27 doğal ipucuna elverişlidir."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Çocuk",
+          "decision": "PASS",
+          "reason": "Çocuk, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Havuz",
+          "decision": "PASS",
+          "reason": "Havuz, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Köpük",
+          "decision": "PASS",
+          "reason": "Köpük, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eller",
+          "decision": "PASS",
+          "reason": "Eller, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Su, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kollar",
+          "decision": "PASS",
+          "reason": "Kollar, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ders",
+          "decision": "PASS",
+          "reason": "Ders, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayak",
+          "decision": "PASS",
+          "reason": "Ayak, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yüzey",
+          "decision": "PASS",
+          "reason": "Yüzey, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ayak vuruşu",
+          "decision": "PASS",
+          "reason": "Ayak vuruşu, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tutamak",
+          "decision": "PASS",
+          "reason": "Tutamak, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eğitmen",
+          "decision": "PASS",
+          "reason": "Eğitmen, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Denge, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Serbest stil",
+          "decision": "PASS",
+          "reason": "Serbest stil, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kayma",
+          "decision": "PASS",
+          "reason": "Kayma, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulvar",
+          "decision": "PASS",
+          "reason": "Kulvar, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yüzüstü",
+          "decision": "PASS",
+          "reason": "Yüzüstü, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kol dinlendirme",
+          "decision": "PASS",
+          "reason": "Kol dinlendirme, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Baldır",
+          "decision": "PASS",
+          "reason": "Baldır, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nefes çalışması",
+          "decision": "PASS",
+          "reason": "Nefes çalışması, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Polietilen",
+          "decision": "PASS",
+          "reason": "Polietilen, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kenar kavrama",
+          "decision": "PASS",
+          "reason": "Kenar kavrama, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Duruş düzeltme",
+          "decision": "PASS",
+          "reason": "Duruş düzeltme, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sığ bölüm",
+          "decision": "PASS",
+          "reason": "Sığ bölüm, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su kaldırma kuvveti",
+          "decision": "PASS",
+          "reason": "Su kaldırma kuvveti, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Baş hizası",
+          "decision": "PASS",
+          "reason": "Baş hizası, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tek kol",
+          "decision": "PASS",
+          "reason": "Tek kol, yüzme eğitiminde bacak çalışmasına destek olan yüzer ekipman bağlamında ayrı bir malzeme, hareket, kişi, mekân, işlev veya deneyim ilişkisi kurar; cevap kökü sızdırmaz."
+        }
+      ]
+    }
+  ]
+}

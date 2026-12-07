@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "6f854c3e6b0eb025df3c7743d1f83e4ffd0e611ffec10647e1ee5d8335345878",
+    "batch_id": "c-f7922ec83b99-medium-b0009",
+    "runtime": {
+      "word": "Motokros",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kask",
+          "Motosiklet",
+          "Toprak pist",
+          "Çamur",
+          "Rampa",
+          "Eldiven",
+          "Yarış",
+          "Viraj",
+          "Koruyucu zırh"
+        ],
+        "medium": [
+          "Süspansiyon",
+          "Teker izi",
+          "Gaz kolu",
+          "İniş",
+          "Start kapısı",
+          "Lastik dişi",
+          "Toz bulutu",
+          "Benzin",
+          "Diz koruyucu"
+        ],
+        "hard": [
+          "Zincir yağı",
+          "Hava filtresi",
+          "Debriyaj",
+          "Yarış numarası",
+          "Gözlük camı",
+          "Parkur görevlisi",
+          "Podyum",
+          "Çamurluk",
+          "Sıçrama mesafesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0009 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:20:32.548878+00:00",
+      "rationale": "Motokros: Spor kategorisinde medium; günlük temel kelimeden daha çok spor bağlamı gerektirir. Hintability HIGH: Toprak parkurda motosiklet yarışının ekipman, sürüş tekniği, zemin ve bakım yönleri vardır.\neasy/Kask: Motokros bağlamında Kask ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Motosiklet: Motokros bağlamında Motosiklet ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Toprak pist: Motokros bağlamında Toprak pist ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Çamur: Motokros bağlamında Çamur ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Rampa: Motokros bağlamında Rampa ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Eldiven: Motokros bağlamında Eldiven ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Yarış: Motokros bağlamında Yarış ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Viraj: Motokros bağlamında Viraj ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Koruyucu zırh: Motokros bağlamında Koruyucu zırh ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\nmedium/Süspansiyon: Motokros bağlamında Süspansiyon ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Teker izi: Motokros bağlamında Teker izi ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Gaz kolu: Motokros bağlamında Gaz kolu ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/İniş: Motokros bağlamında İniş ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Start kapısı: Motokros bağlamında Start kapısı ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Lastik dişi: Motokros bağlamında Lastik dişi ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Toz bulutu: Motokros bağlamında Toz bulutu ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Benzin: Motokros bağlamında Benzin ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Diz koruyucu: Motokros bağlamında Diz koruyucu ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nhard/Zincir yağı: Motokros bağlamında Zincir yağı ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Hava filtresi: Motokros bağlamında Hava filtresi ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Debriyaj: Motokros bağlamında Debriyaj ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Yarış numarası: Motokros bağlamında Yarış numarası ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Gözlük camı: Motokros bağlamında Gözlük camı ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Parkur görevlisi: Motokros bağlamında Parkur görevlisi ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Podyum: Motokros bağlamında Podyum ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Çamurluk: Motokros motosikletinde sıçrayan çamuru sınırlayan ayrı parça; zeminin kendisi değildir.\nhard/Sıçrama mesafesi: Rampa geçişinde motorun havada katettiği uzaklık ölçülür."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3c834ac5ac88dc935d96fceb1338ebebdf16f3b9663ae6ce9614bd298dc1a4dd",
+    "batch_id": "c-f7922ec83b99-medium-b0009",
+    "runtime": {
+      "word": "Dağcılık",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Zirve",
+          "İp",
+          "Tırmanış",
+          "Kaya",
+          "Kar",
+          "Çadır",
+          "Sırt çantası",
+          "Buz baltası",
+          "Krampon"
+        ],
+        "medium": [
+          "Rota",
+          "Karabina",
+          "Rakım",
+          "Eğim",
+          "Oksijen",
+          "Rehber",
+          "Emniyet kemeri",
+          "Hava tahmini",
+          "Kamp alanı"
+        ],
+        "hard": [
+          "Bivak",
+          "Çığ sondası",
+          "Buzul çatlağı",
+          "İrtifa hastalığı",
+          "Buz vidası",
+          "Taş düşmesi",
+          "Zirve defteri",
+          "Eriyen kar",
+          "Gün doğumu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0009 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:20:32.549129+00:00",
+      "rationale": "Dağcılık: Spor kategorisinde medium; günlük temel kelimeden daha çok spor bağlamı gerektirir. Hintability HIGH: Zirveye ilerlemenin rota, ekipman, hava, güvenlik ve kamp bağları geniştir.\neasy/Zirve: Dağcılık bağlamında Zirve ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/İp: Dağcılık bağlamında İp ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Tırmanış: Dağcılık bağlamında Tırmanış ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Kaya: Dağcılık bağlamında Kaya ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Kar: Dağcılık bağlamında Kar ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Çadır: Dağcılık bağlamında Çadır ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Sırt çantası: Dağcılık bağlamında Sırt çantası ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Buz baltası: Dağcılık bağlamında Buz baltası ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Krampon: Dağcılık bağlamında Krampon ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\nmedium/Rota: Dağcılık bağlamında Rota ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Karabina: Dağcılık bağlamında Karabina ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Rakım: Dağcılık bağlamında Rakım ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Eğim: Dağcılık bağlamında Eğim ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Oksijen: Dağcılık bağlamında Oksijen ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Rehber: Dağcılık bağlamında Rehber ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Emniyet kemeri: Dağcılık bağlamında Emniyet kemeri ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Hava tahmini: Dağcılık bağlamında Hava tahmini ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Kamp alanı: Dağcılık bağlamında Kamp alanı ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nhard/Bivak: Dağcılık bağlamında Bivak ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Çığ sondası: Dağcılık bağlamında Çığ sondası ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Buzul çatlağı: Dağcılık bağlamında Buzul çatlağı ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/İrtifa hastalığı: Dağcılık bağlamında İrtifa hastalığı ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Taş düşmesi: Dağcılık bağlamında Taş düşmesi ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Zirve defteri: Dağcılık bağlamında Zirve defteri ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Eriyen kar: Dağcılık bağlamında Eriyen kar ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Gün doğumu: Dağcılık bağlamında Gün doğumu ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Buz vidası: Buzlu dağ rotasında emniyet bağlantısı kurmak için kullanılan metal ankrajdır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "750026540807db64edaf8a12a10a267eef06941a0163fd32ae045554e7f08db9",
+    "batch_id": "c-f7922ec83b99-medium-b0009",
+    "runtime": {
+      "word": "Açık su yüzme",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Deniz",
+          "Göl",
+          "Mayo",
+          "Dalga",
+          "Kıyı",
+          "Şamandıra",
+          "Finiş",
+          "Bone",
+          "Gözlük"
+        ],
+        "medium": [
+          "Akıntı",
+          "Tekne",
+          "Parkur",
+          "Soğuk",
+          "Nefes",
+          "Mesafe",
+          "Can kurtaran",
+          "İstikamet",
+          "Yarış hakemi"
+        ],
+        "hard": [
+          "Tuzlu tat",
+          "Gelgit",
+          "Denizanası",
+          "Beslenme noktası",
+          "Güneş yansıması",
+          "Sahil rüzgârı",
+          "Su sıcaklığı",
+          "Güneş kremi",
+          "GPS saati"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0009 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:20:32.549267+00:00",
+      "rationale": "Açık su yüzme: Spor kategorisinde medium; günlük temel kelimeden daha çok spor bağlamı gerektirir. Hintability HIGH: Doğal sulardaki yarışın akıntı, kıyı, güvenlik, yön ve deneyim bağları vardır.\neasy/Deniz: Açık su yüzme bağlamında Deniz ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Göl: Açık su yüzme bağlamında Göl ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Dalga: Açık su yüzme bağlamında Dalga ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Kıyı: Açık su yüzme bağlamında Kıyı ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Şamandıra: Açık su yüzme bağlamında Şamandıra ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Finiş: Açık su yüzme bağlamında Finiş ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Bone: Açık su yüzme bağlamında Bone ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Gözlük: Açık su yüzme bağlamında Gözlük ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\nmedium/Akıntı: Açık su yüzme bağlamında Akıntı ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Tekne: Açık su yüzme bağlamında Tekne ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Parkur: Açık su yüzme bağlamında Parkur ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Soğuk: Açık su yüzme bağlamında Soğuk ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Nefes: Açık su yüzme bağlamında Nefes ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Mesafe: Açık su yüzme bağlamında Mesafe ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Can kurtaran: Açık su yüzme bağlamında Can kurtaran ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/İstikamet: Açık su yüzme bağlamında İstikamet ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Yarış hakemi: Açık su yüzme bağlamında Yarış hakemi ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nhard/Tuzlu tat: Açık su yüzme bağlamında Tuzlu tat ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Gelgit: Açık su yüzme bağlamında Gelgit ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Denizanası: Açık su yüzme bağlamında Denizanası ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Beslenme noktası: Açık su yüzme bağlamında Beslenme noktası ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Güneş yansıması: Açık su yüzme bağlamında Güneş yansıması ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Sahil rüzgârı: Açık su yüzme bağlamında Sahil rüzgârı ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/GPS saati: Açık su yüzme bağlamında GPS saati ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\neasy/Mayo: Açık suda yarışan kişinin giydiği temel yüzme giysisidir; cevap kökünü taşımaz.\nhard/Su sıcaklığı: Doğal suyun sıcaklığı kıyafet ve güvenlik hazırlığını etkiler.\nhard/Güneş kremi: Uzun açık su parkurunda güneşe açık cilt için hazırlık malzemesidir."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d27ff6abdbcf3e9916a45b5089f60de53b74c67c9ee1f95ce85b4848cd27f205",
+    "batch_id": "c-f7922ec83b99-medium-b0009",
+    "runtime": {
+      "word": "Kelebek yüzme",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Havuz",
+          "Kulaç",
+          "Kulvar",
+          "Yarış",
+          "Gözlük",
+          "Ayak vuruşu",
+          "Nefes",
+          "Duvar",
+          "Finiş"
+        ],
+        "medium": [
+          "Yunus vuruşu",
+          "Çift kol",
+          "Omuz",
+          "Gövde dalgası",
+          "Dönüş",
+          "Ritim",
+          "Bacak senkronu",
+          "Başlangıç bloğu",
+          "Saniye farkı"
+        ],
+        "hard": [
+          "Omuz sakatlığı",
+          "Kalça hareketi",
+          "Su altı çıkışı",
+          "Eşzamanlı dokunuş",
+          "Hakem kontrolü",
+          "Baş kaldırma",
+          "Bel esnekliği",
+          "Su sıçraması",
+          "Enerji tüketimi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0009 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:20:32.549401+00:00",
+      "rationale": "Kelebek yüzme: Spor kategorisinde medium; günlük temel kelimeden daha çok spor bağlamı gerektirir. Hintability HIGH: Tanıdık yüzme stilinin hareket tekniği, yarış kuralı, vücut ve havuz çağrışımları geniştir.\neasy/Havuz: Kelebek yüzme bağlamında Havuz ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Kulaç: Kelebek yüzme bağlamında Kulaç ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Kulvar: Kelebek yüzme bağlamında Kulvar ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Yarış: Kelebek yüzme bağlamında Yarış ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Gözlük: Kelebek yüzme bağlamında Gözlük ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Ayak vuruşu: Kelebek yüzme bağlamında Ayak vuruşu ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Nefes: Kelebek yüzme bağlamında Nefes ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Duvar: Kelebek yüzme bağlamında Duvar ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Finiş: Kelebek yüzme bağlamında Finiş ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\nmedium/Yunus vuruşu: Kelebek yüzme bağlamında Yunus vuruşu ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Çift kol: Kelebek yüzme bağlamında Çift kol ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Omuz: Kelebek yüzme bağlamında Omuz ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Gövde dalgası: Kelebek yüzme bağlamında Gövde dalgası ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Dönüş: Kelebek yüzme bağlamında Dönüş ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Ritim: Kelebek yüzme bağlamında Ritim ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Bacak senkronu: Kelebek yüzme bağlamında Bacak senkronu ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Başlangıç bloğu: Kelebek yüzme bağlamında Başlangıç bloğu ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Saniye farkı: Kelebek yüzme bağlamında Saniye farkı ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nhard/Kalça hareketi: Kelebek yüzme bağlamında Kalça hareketi ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Su altı çıkışı: Kelebek yüzme bağlamında Su altı çıkışı ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Eşzamanlı dokunuş: Kelebek yüzme bağlamında Eşzamanlı dokunuş ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Hakem kontrolü: Kelebek yüzme bağlamında Hakem kontrolü ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Bel esnekliği: Kelebek yüzme bağlamında Bel esnekliği ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Omuz sakatlığı: Kelebek stilindeki güçlü eşzamanlı kol çekişi omzu zorlayabilir.\nhard/Baş kaldırma: Nefes alma anında başın su üstüne çıkarılma tekniğidir.\nhard/Su sıçraması: İki kolun eşzamanlı suya girişi belirgin sıçrama oluşturur.\nhard/Enerji tüketimi: Kelebek stili yoğun gövde ve kol hareketiyle yüksek efor gerektirir."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b6f9fa12b5c0abf01654532e4cd9c9961808fc03ff86b9e72c2ff6971ae482c2",
+    "batch_id": "c-f7922ec83b99-medium-b0009",
+    "runtime": {
+      "word": "Hızlı hücum",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Basketbol",
+          "Top",
+          "Pota",
+          "Pas",
+          "Koşu",
+          "Rakip",
+          "Turnike",
+          "Sayı",
+          "Savunma"
+        ],
+        "medium": [
+          "Top kapma",
+          "Boş koridor",
+          "Kanat oyuncusu",
+          "Geçiş",
+          "Smaç",
+          "Ribaund",
+          "Ani yön değişimi",
+          "İlk pas",
+          "Boş pota"
+        ],
+        "hard": [
+          "Uyumsuz eşleşme",
+          "Geri koşuş",
+          "Açık alan",
+          "Sayısal üstünlük",
+          "İki kişilik pas",
+          "Dengesiz yerleşim",
+          "Kanat açılımı",
+          "Outlet pası",
+          "Erken şut"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0009 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:20:32.549531+00:00",
+      "rationale": "Hızlı hücum: Spor kategorisinde medium; günlük temel kelimeden daha çok spor bağlamı gerektirir. Hintability HIGH: Basketboldaki top kazanma ve savunma yerleşmeden sonuca gitme süreci çok sayıda ayrı çağrışım sunar.\neasy/Basketbol: Hızlı hücum bağlamında Basketbol ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Top: Hızlı hücum bağlamında Top ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Pota: Hızlı hücum bağlamında Pota ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Pas: Hızlı hücum bağlamında Pas ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Koşu: Hızlı hücum bağlamında Koşu ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Rakip: Hızlı hücum bağlamında Rakip ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Turnike: Hızlı hücum bağlamında Turnike ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Sayı: Hızlı hücum bağlamında Sayı ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Savunma: Hızlı hücum bağlamında Savunma ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\nmedium/Top kapma: Hızlı hücum bağlamında Top kapma ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Boş koridor: Hızlı hücum bağlamında Boş koridor ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Kanat oyuncusu: Hızlı hücum bağlamında Kanat oyuncusu ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Geçiş: Hızlı hücum bağlamında Geçiş ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Smaç: Hızlı hücum bağlamında Smaç ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Ribaund: Hızlı hücum bağlamında Ribaund ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Ani yön değişimi: Hızlı hücum bağlamında Ani yön değişimi ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nhard/Geri koşuş: Hızlı hücum bağlamında Geri koşuş ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Açık alan: Hızlı hücum bağlamında Açık alan ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Sayısal üstünlük: Hızlı hücum bağlamında Sayısal üstünlük ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/İki kişilik pas: Hızlı hücum bağlamında İki kişilik pas ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Erken şut: Hızlı hücum bağlamında Erken şut ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nmedium/İlk pas: Top kazanımından hemen sonra yapılan ilk ileri pas geçişi başlatır.\nmedium/Boş pota: Rakip henüz yerleşmeden çember çevresinde kısa süreli boşluk oluşabilir.\nhard/Uyumsuz eşleşme: Geçiş anında savunma yerleşmediği için farklı mevkiler karşı karşıya kalabilir.\nhard/Dengesiz yerleşim: Rakibin savunma dizilişi tamamlanmadan hücum fırsatı doğar.\nhard/Kanat açılımı: Hızlı geçişte yan koridora açılan oyuncu pas seçeneği oluşturur.\nhard/Outlet pası: Basketbolda ribaund sonrası ileri oyuncuya atılan çıkış pasıdır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5b16b41edaed4951d7e7079888a6c7411b3670cbd90a67cbb0618034c58ed39e",
+    "batch_id": "c-f7922ec83b99-medium-b0009",
+    "runtime": {
+      "word": "Üç sayı çizgisi",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Basketbol",
+          "Pota",
+          "Parke",
+          "Uzak şut",
+          "Yay",
+          "Şutör",
+          "Saha",
+          "İsabet",
+          "Hakem"
+        ],
+        "medium": [
+          "Mesafe",
+          "Ayak basma",
+          "Köşe",
+          "Dış alan",
+          "Çember",
+          "Savunma",
+          "Skor",
+          "Perdeleme",
+          "Top dolaşımı"
+        ],
+        "hard": [
+          "NBA farkı",
+          "FIBA ölçüsü",
+          "Yarıçap",
+          "Üç parmak",
+          "Video inceleme",
+          "Son saniye",
+          "Isı haritası",
+          "Geri çekilme",
+          "Alan savunması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0009 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:20:32.549660+00:00",
+      "rationale": "Üç sayı çizgisi: Spor kategorisinde medium; günlük temel kelimeden daha çok spor bağlamı gerektirir. Hintability MEDIUM: Basketbol saha geometrisi, şut, ayak konumu ve taktik üzerinden 27 açıklanabilir çağrışım sunar.\neasy/Basketbol: Üç sayı çizgisi bağlamında Basketbol ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Pota: Üç sayı çizgisi bağlamında Pota ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Parke: Üç sayı çizgisi bağlamında Parke ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Uzak şut: Üç sayı çizgisi bağlamında Uzak şut ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Yay: Üç sayı çizgisi bağlamında Yay ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Şutör: Üç sayı çizgisi bağlamında Şutör ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Saha: Üç sayı çizgisi bağlamında Saha ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/İsabet: Üç sayı çizgisi bağlamında İsabet ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Hakem: Üç sayı çizgisi bağlamında Hakem ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\nmedium/Mesafe: Üç sayı çizgisi bağlamında Mesafe ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Ayak basma: Üç sayı çizgisi bağlamında Ayak basma ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Köşe: Üç sayı çizgisi bağlamında Köşe ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Dış alan: Üç sayı çizgisi bağlamında Dış alan ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Çember: Üç sayı çizgisi bağlamında Çember ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Savunma: Üç sayı çizgisi bağlamında Savunma ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Skor: Üç sayı çizgisi bağlamında Skor ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Perdeleme: Üç sayı çizgisi bağlamında Perdeleme ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Top dolaşımı: Üç sayı çizgisi bağlamında Top dolaşımı ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nhard/NBA farkı: Üç sayı çizgisi bağlamında NBA farkı ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/FIBA ölçüsü: Üç sayı çizgisi bağlamında FIBA ölçüsü ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Yarıçap: Üç sayı çizgisi bağlamında Yarıçap ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Video inceleme: Üç sayı çizgisi bağlamında Video inceleme ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Son saniye: Üç sayı çizgisi bağlamında Son saniye ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Isı haritası: Üç sayı çizgisi bağlamında Isı haritası ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Geri çekilme: Üç sayı çizgisi bağlamında Geri çekilme ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Alan savunması: Üç sayı çizgisi bağlamında Alan savunması ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Üç parmak: Başarılı üç sayılık şutta hakemin el işareti sayı değerini gösterir."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6ac40822e1496dc17e69813a89e02a8e4fffbebb55e85f550beee2c52f140db9",
+    "batch_id": "c-f7922ec83b99-medium-b0009",
+    "runtime": {
+      "word": "Serbest atış",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Basketbol",
+          "Pota",
+          "Faul",
+          "Top",
+          "Hakem",
+          "İsabet",
+          "Çember",
+          "Oyuncu",
+          "Salon"
+        ],
+        "medium": [
+          "Sabit duruş",
+          "Tek başına",
+          "Çizgi",
+          "Ritüel",
+          "Sessizlik",
+          "Parmak uçları",
+          "Ribaund",
+          "Diz kırma",
+          "Potaya bakış"
+        ],
+        "hard": [
+          "Şut yüzdesi",
+          "Tribün baskısı",
+          "Son saniye",
+          "İkinci hak",
+          "Teknik faul",
+          "Takım faulü",
+          "Pota altı dizilişi",
+          "Düdük sonrası",
+          "Konsantrasyon"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0009 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:20:32.549782+00:00",
+      "rationale": "Serbest atış: Spor kategorisinde medium; günlük temel kelimeden daha çok spor bağlamı gerektirir. Hintability HIGH: Basketboldaki faul sonrası şutun mekan, kural, teknik, oyuncu ve sonuç çağrışımları geniştir.\neasy/Basketbol: Serbest atış bağlamında Basketbol ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Pota: Serbest atış bağlamında Pota ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Faul: Serbest atış bağlamında Faul ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Top: Serbest atış bağlamında Top ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Hakem: Serbest atış bağlamında Hakem ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/İsabet: Serbest atış bağlamında İsabet ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Çember: Serbest atış bağlamında Çember ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Oyuncu: Serbest atış bağlamında Oyuncu ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Salon: Serbest atış bağlamında Salon ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\nmedium/Sabit duruş: Serbest atış bağlamında Sabit duruş ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Tek başına: Serbest atış bağlamında Tek başına ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Çizgi: Serbest atış bağlamında Çizgi ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Ritüel: Serbest atış bağlamında Ritüel ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Sessizlik: Serbest atış bağlamında Sessizlik ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Parmak uçları: Serbest atış bağlamında Parmak uçları ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Ribaund: Serbest atış bağlamında Ribaund ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Diz kırma: Serbest atış bağlamında Diz kırma ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Potaya bakış: Serbest atış bağlamında Potaya bakış ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nhard/Şut yüzdesi: Serbest atış bağlamında Şut yüzdesi ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Tribün baskısı: Serbest atış bağlamında Tribün baskısı ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Son saniye: Serbest atış bağlamında Son saniye ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/İkinci hak: Serbest atış bağlamında İkinci hak ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Teknik faul: Serbest atış bağlamında Teknik faul ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Takım faulü: Serbest atış bağlamında Takım faulü ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Düdük sonrası: Serbest atış bağlamında Düdük sonrası ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Konsantrasyon: Serbest atış bağlamında Konsantrasyon ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Pota altı dizilişi: Serbest atış sırasında diğer oyuncular çember çevresindeki yerlerini alır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c3813b10afc63e4b712adc7d63498afa4347a47d6965c6c76ba114e694ba097d",
+    "batch_id": "c-f7922ec83b99-medium-b0009",
+    "runtime": {
+      "word": "Sıçrama tahtası",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Havuz",
+          "Atlama",
+          "Sporcu",
+          "Yaylanma",
+          "Uçuş",
+          "Kenar",
+          "Su yüzeyi",
+          "Yükseklik",
+          "Takla"
+        ],
+        "medium": [
+          "Basamak",
+          "Kaymaz yüzey",
+          "Antrenör",
+          "Esnek gövde",
+          "Dalga",
+          "Ritmik hazırlık",
+          "Diz açısı",
+          "Sıra bekleme",
+          "Esneklik"
+        ],
+        "hard": [
+          "Ayarlı dayanak",
+          "Yay sertliği",
+          "Islak ayak izi",
+          "Zamanlama",
+          "Kısa yaklaşma",
+          "Sabit uç",
+          "Havada dönüş",
+          "Puan kesintisi",
+          "Sırt üstü giriş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0009 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:20:32.549908+00:00",
+      "rationale": "Sıçrama tahtası: Spor kategorisinde medium; günlük temel kelimeden daha çok spor bağlamı gerektirir. Hintability MEDIUM: Havuz atlayışında yaylanan platformun fiziksel, hazırlık ve yarış bağları vardır.\neasy/Havuz: Sıçrama tahtası bağlamında Havuz ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Atlama: Sıçrama tahtası bağlamında Atlama ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Sporcu: Sıçrama tahtası bağlamında Sporcu ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Yaylanma: Sıçrama tahtası bağlamında Yaylanma ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Uçuş: Sıçrama tahtası bağlamında Uçuş ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Kenar: Sıçrama tahtası bağlamında Kenar ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Yükseklik: Sıçrama tahtası bağlamında Yükseklik ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Takla: Sıçrama tahtası bağlamında Takla ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\nmedium/Basamak: Sıçrama tahtası bağlamında Basamak ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Kaymaz yüzey: Sıçrama tahtası bağlamında Kaymaz yüzey ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Antrenör: Sıçrama tahtası bağlamında Antrenör ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Dalga: Sıçrama tahtası bağlamında Dalga ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Ritmik hazırlık: Sıçrama tahtası bağlamında Ritmik hazırlık ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Diz açısı: Sıçrama tahtası bağlamında Diz açısı ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Sıra bekleme: Sıçrama tahtası bağlamında Sıra bekleme ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Esneklik: Sıçrama tahtası bağlamında Esneklik ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nhard/Yay sertliği: Sıçrama tahtası bağlamında Yay sertliği ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Islak ayak izi: Sıçrama tahtası bağlamında Islak ayak izi ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Zamanlama: Sıçrama tahtası bağlamında Zamanlama ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Havada dönüş: Sıçrama tahtası bağlamında Havada dönüş ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Puan kesintisi: Sıçrama tahtası bağlamında Puan kesintisi ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Sırt üstü giriş: Sıçrama tahtası bağlamında Sırt üstü giriş ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\neasy/Su yüzeyi: Dalış tahtasından ayrılan sporcu hareketini su yüzeyine girişle bitirir.\nmedium/Esnek gövde: Dalış tahtasının eğilip geri itme sağlayan malzeme özelliğidir.\nhard/Ayarlı dayanak: Tahtanın altında yer değiştirebilen destek, esneme tepkisini etkiler.\nhard/Kısa yaklaşma: Sporcu tahtanın ucuna yaklaşırken kontrollü birkaç adım atar.\nhard/Sabit uç: Esnek tahta bir uçtan sabitlenir, diğer uçta sıçrama yapılır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "bbbcfde5e7e4d663302a404bd21c200a306200a25bb486d8d3068cc72ab25151",
+    "batch_id": "c-f7922ec83b99-medium-b0009",
+    "runtime": {
+      "word": "Kano slalom",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kürek",
+          "Nehir",
+          "Akıntı",
+          "Kapı",
+          "Kask",
+          "Yelek",
+          "Yarış",
+          "Dalga",
+          "Bot"
+        ],
+        "medium": [
+          "Direk",
+          "Ceza saniyesi",
+          "Dönüş",
+          "Parkur",
+          "Girdap",
+          "Hız",
+          "Su geçidi",
+          "Fiberglas",
+          "Denge"
+        ],
+        "hard": [
+          "Kapı rengi",
+          "Akarsu yatağı",
+          "Kıyı hakemi",
+          "Kürek açısı",
+          "Kaya arası",
+          "Su seviyesi",
+          "Köpük izi",
+          "Çapraz giriş",
+          "Bitiş sensörü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0009 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:20:32.550022+00:00",
+      "rationale": "Kano slalom: Spor kategorisinde medium; günlük temel kelimeden daha çok spor bağlamı gerektirir. Hintability HIGH: Akarsuda kapılardan geçilen yarışın ekipman, akış, rota, ceza ve güvenlik bağları vardır.\neasy/Kürek: Kano slalom bağlamında Kürek ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Nehir: Kano slalom bağlamında Nehir ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Akıntı: Kano slalom bağlamında Akıntı ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Kapı: Kano slalom bağlamında Kapı ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Kask: Kano slalom bağlamında Kask ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Yelek: Kano slalom bağlamında Yelek ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Yarış: Kano slalom bağlamında Yarış ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Dalga: Kano slalom bağlamında Dalga ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Bot: Kano slalom bağlamında Bot ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\nmedium/Direk: Kano slalom bağlamında Direk ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Ceza saniyesi: Kano slalom bağlamında Ceza saniyesi ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Dönüş: Kano slalom bağlamında Dönüş ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Parkur: Kano slalom bağlamında Parkur ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Girdap: Kano slalom bağlamında Girdap ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Hız: Kano slalom bağlamında Hız ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Su geçidi: Kano slalom bağlamında Su geçidi ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Denge: Kano slalom bağlamında Denge ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nhard/Kapı rengi: Kano slalom bağlamında Kapı rengi ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Akarsu yatağı: Kano slalom bağlamında Akarsu yatağı ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Kıyı hakemi: Kano slalom bağlamında Kıyı hakemi ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Kürek açısı: Kano slalom bağlamında Kürek açısı ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Kaya arası: Kano slalom bağlamında Kaya arası ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Su seviyesi: Kano slalom bağlamında Su seviyesi ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Köpük izi: Kano slalom bağlamında Köpük izi ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Çapraz giriş: Kano slalom bağlamında Çapraz giriş ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Bitiş sensörü: Kano slalom bağlamında Bitiş sensörü ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nmedium/Fiberglas: Slalom teknelerinde kullanılabilen hafif kompozit gövde malzemesidir."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7fb452e9db8b004a0e4f75fb7cbf0e3e9cba6a6fd609902ea991c5ca4f98bceb",
+    "batch_id": "c-f7922ec83b99-medium-b0009",
+    "runtime": {
+      "word": "Denge aleti",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Jimnastik",
+          "Dar yüzey",
+          "Sporcu",
+          "Takla",
+          "Minder",
+          "Salon",
+          "Yükseklik",
+          "Düşme",
+          "Ayak"
+        ],
+        "medium": [
+          "Dönüş",
+          "Koreografi",
+          "Odak",
+          "Parmak ucu",
+          "Bacak açma",
+          "Antrenör",
+          "İniş",
+          "Kollar",
+          "Esneklik"
+        ],
+        "hard": [
+          "On santimetre",
+          "Puan kesintisi",
+          "Titreme",
+          "Tebeşir tozu",
+          "Ayak bileği",
+          "Hakem notu",
+          "Başlangıç selamı",
+          "Yürüyüş adımı",
+          "Son duruş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0009 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:20:32.550132+00:00",
+      "rationale": "Denge aleti: Spor kategorisinde medium; günlük temel kelimeden daha çok spor bağlamı gerektirir. Hintability HIGH: Jimnastik aletinin dar yüzey, hareket, hazırlık, puanlama ve beden kontrolü bağları vardır.\neasy/Jimnastik: Denge aleti bağlamında Jimnastik ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Dar yüzey: Denge aleti bağlamında Dar yüzey ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Sporcu: Denge aleti bağlamında Sporcu ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Takla: Denge aleti bağlamında Takla ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Minder: Denge aleti bağlamında Minder ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Salon: Denge aleti bağlamında Salon ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Yükseklik: Denge aleti bağlamında Yükseklik ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Düşme: Denge aleti bağlamında Düşme ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\neasy/Ayak: Denge aleti bağlamında Ayak ayrı bir ilişkidir; Kelimenin sık karşılaşılan ekipman, yer veya doğrudan eylem yönüne işaret eder.\nmedium/Dönüş: Denge aleti bağlamında Dönüş ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Koreografi: Denge aleti bağlamında Koreografi ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Odak: Denge aleti bağlamında Odak ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Parmak ucu: Denge aleti bağlamında Parmak ucu ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Bacak açma: Denge aleti bağlamında Bacak açma ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Antrenör: Denge aleti bağlamında Antrenör ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/İniş: Denge aleti bağlamında İniş ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Kollar: Denge aleti bağlamında Kollar ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nmedium/Esneklik: Denge aleti bağlamında Esneklik ayrı bir ilişkidir; Kelimenin işleyiş, hazırlık, kural veya çevre yönünden dolaylı fakat somut çağrışımıdır.\nhard/On santimetre: Denge aleti bağlamında On santimetre ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Puan kesintisi: Denge aleti bağlamında Puan kesintisi ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Titreme: Denge aleti bağlamında Titreme ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Tebeşir tozu: Denge aleti bağlamında Tebeşir tozu ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Ayak bileği: Denge aleti bağlamında Ayak bileği ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Hakem notu: Denge aleti bağlamında Hakem notu ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Başlangıç selamı: Denge aleti bağlamında Başlangıç selamı ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Yürüyüş adımı: Denge aleti bağlamında Yürüyüş adımı ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır.\nhard/Son duruş: Denge aleti bağlamında Son duruş ayrı bir ilişkidir; Kelimeyle ilişkili daha uzak teknik, deneyimsel, güvenlik ya da sonuç bağını çağrıştırır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

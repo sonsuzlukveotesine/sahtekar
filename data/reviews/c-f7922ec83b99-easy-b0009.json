@@ -1,0 +1,1767 @@
+{
+  "batch_id": "c-f7922ec83b99-easy-b0009",
+  "checkpoint_sha256": "453fa56c8fc4732e9d766a2e2a4bb9610fc0950d06d81df4c197a281b8b29b8b",
+  "reviewer": "native-independent-quality-sport-easy-b0009-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpointte 10 easy kelime ve 270 ipucunun tam bağımsız incelemesi; beş yeni ipucu ve 265 korunan ipucu. Tüm 27 gerekçe satırı her kelimede mevcut ve güncel runtime ipuçlarıyla eşleşiyor. Birleşik deterministik validator 995 aday/0 hata orchestrator bildirimi."
+  },
+  "hesitations": [
+    "Saha görevlisi/Krampon izi farklı saha bakım ilişkisi kurar; mesleği tek başına belirlememesi sosyal çıkarım oyununda kabul edilebilir.",
+    "Yarış bayrağı için sarı, kırmızı ve yeşil işaretler farklı yarış durumlarıdır; aynı ilişki türü otomatik tekrar sayılmaz."
+  ],
+  "records": [
+    {
+      "record_id": "94ee0084e4d06217d7ca0918ad2e8ca69cf910e590d583db6501745c4a172c7a",
+      "record_sha256": "e29b4570afe01bf9d83da17cac8d2937acd4ee58cc6f96de542a721601bfc028",
+      "decision": "PASS",
+      "word": "Krampon",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Krampon Spor kategorisinde tanınır, easy kelime düzeyine ve 27 farklı ipucu üretimine uygundur."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Çim",
+          "decision": "PASS",
+          "reason": "üzerinde tutuş sağlar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bağcık",
+          "decision": "PASS",
+          "reason": "ayağa sabitlenir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "yaygın kullanım oyunu. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dişli taban",
+          "decision": "PASS",
+          "reason": "zemine tutunur. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Soyunma odası",
+          "decision": "PASS",
+          "reason": "maçtan önce giyilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "vuruş sırasında temas eder. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayak bileği",
+          "decision": "PASS",
+          "reason": "giysinin yakınındaki eklem. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Beden numarası",
+          "decision": "PASS",
+          "reason": "uygun çift seçimini belirler. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çamur",
+          "decision": "PASS",
+          "reason": "ıslak sahada kirletir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sentetik zemin",
+          "decision": "PASS",
+          "reason": "uygun taban türünü etkiler. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kayma",
+          "decision": "PASS",
+          "reason": "tutuşla önlenmeye çalışılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Vida",
+          "decision": "PASS",
+          "reason": "bazı dişleri sabitler. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deri",
+          "decision": "PASS",
+          "reason": "bazı modellerin malzemesi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kuru bez",
+          "decision": "PASS",
+          "reason": "bakım için kullanılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yedek çift",
+          "decision": "PASS",
+          "reason": "oyuncu çantasında tutulabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sürat",
+          "decision": "PASS",
+          "reason": "zemin kavramasıyla desteklenir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sert saha",
+          "decision": "PASS",
+          "reason": "diş seçimini değiştirir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taban plakası",
+          "decision": "PASS",
+          "reason": "dişlerin bağlı olduğu parça. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çift düğüm",
+          "decision": "PASS",
+          "reason": "bağcığın açılmasını önler. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Basınç noktası",
+          "decision": "PASS",
+          "reason": "ayağa yük binen bölge. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Islak çim",
+          "decision": "PASS",
+          "reason": "uzun diş gerektirebilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sürtünme",
+          "decision": "PASS",
+          "reason": "zeminle hareket ilişkisi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kanat oyuncusu",
+          "decision": "PASS",
+          "reason": "sık yön değiştiren kullanıcısı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yan adım",
+          "decision": "PASS",
+          "reason": "tutuş gerektiren hareket. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Topuk desteği",
+          "decision": "PASS",
+          "reason": "ayağı sabit tutar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yıpranma",
+          "decision": "PASS",
+          "reason": "yoğun kullanımla oluşur. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Malzeme çantası",
+          "decision": "PASS",
+          "reason": "yedek ekipmanı taşır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "a08193ea269354a7706134da958f8177aea0245ed8a6d99410d0738bbdda0557",
+      "record_sha256": "6d86d272e83bd642d1d4d7464a848949170f9d592f2d49067138a893704a3866",
+      "decision": "PASS",
+      "word": "Maç bileti",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Maç bileti Spor kategorisinde tanınır, easy kelime düzeyine ve 27 farklı ipucu üretimine uygundur."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Giriş",
+          "decision": "PASS",
+          "reason": "sahaya izleme hakkı sağlar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "izleyicinin oturduğu yer. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koltuk",
+          "decision": "PASS",
+          "reason": "atanmış oturma yeri. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gişe",
+          "decision": "PASS",
+          "reason": "satın alma noktası. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Turnike",
+          "decision": "PASS",
+          "reason": "geçişte kontrol edilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "QR kod",
+          "decision": "PASS",
+          "reason": "dijital giriş kimliği. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "kullanıldığı mekân. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "tipik alıcı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kapı",
+          "decision": "PASS",
+          "reason": "giriş noktası. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ön satış",
+          "decision": "PASS",
+          "reason": "genel satıştan önce alınabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sezonluk kart",
+          "decision": "PASS",
+          "reason": "tek karşılaşma hakkına alternatif. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fiyat",
+          "decision": "PASS",
+          "reason": "satın alma bedeli. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kontrol noktası",
+          "decision": "PASS",
+          "reason": "geçerlilik denetlenir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İsim",
+          "decision": "PASS",
+          "reason": "kişiye özel olabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dijital cüzdan",
+          "decision": "PASS",
+          "reason": "telefonda saklanabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kapasite",
+          "decision": "PASS",
+          "reason": "satış üst sınırı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıra numarası",
+          "decision": "PASS",
+          "reason": "oturma düzenini belirtir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İade",
+          "decision": "PASS",
+          "reason": "iptalde geri ödeme süreci. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Karaborsa",
+          "decision": "PASS",
+          "reason": "izinsiz yeniden satış riski. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Boş koltuk",
+          "decision": "PASS",
+          "reason": "alınmasına rağmen kullanılmayabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sahtecilik",
+          "decision": "PASS",
+          "reason": "giriş belgesi taklit edilebilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Baskı mürekkebi",
+          "decision": "PASS",
+          "reason": "kâğıt nüshanın parçası. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Konuk tribünü",
+          "decision": "PASS",
+          "reason": "ayrı satış bölümü. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uzak deplasman",
+          "decision": "PASS",
+          "reason": "seyahatle birlikte planlanır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güvenlik taraması",
+          "decision": "PASS",
+          "reason": "giriş öncesi aşama. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son dakika",
+          "decision": "PASS",
+          "reason": "maça yakın satın alma. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yırtık köşe",
+          "decision": "PASS",
+          "reason": "kâğıt nüshanın hasarı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "6920f27604b0bd0fc2102335ef24d18da537f243a1ce3771150b62902cc36587",
+      "record_sha256": "b1170784527f0722a9afed5ecff4c323c02a7bf1a3736b2296b06f88636c018b",
+      "decision": "PASS",
+      "word": "Şampiyonluk kutlaması",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Şampiyonluk kutlaması Spor kategorisinde tanınır, easy kelime düzeyine ve 27 farklı ipucu üretimine uygundur."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kupa",
+          "decision": "PASS",
+          "reason": "kazanılan ödül sergilenir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Madalya",
+          "decision": "PASS",
+          "reason": "oyunculara takılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alkış",
+          "decision": "PASS",
+          "reason": "seyircinin tepkisi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sevinç",
+          "decision": "PASS",
+          "reason": "galibiyet duygusu. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "birlikte katılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "destekçi kalabalık. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Marş",
+          "decision": "PASS",
+          "reason": "kalabalık söyleyebilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Fotoğraf",
+          "decision": "PASS",
+          "reason": "anı kaydedilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Konfeti",
+          "decision": "PASS",
+          "reason": "sahneye saçılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Meydan",
+          "decision": "PASS",
+          "reason": "şehirde toplanma yeri. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Üstü açık otobüs",
+          "decision": "PASS",
+          "reason": "takımın şehir turu aracı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şehir turu",
+          "decision": "PASS",
+          "reason": "taraftarla buluşma yolu. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Aile",
+          "decision": "PASS",
+          "reason": "oyuncularla anı paylaşır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Röportaj",
+          "decision": "PASS",
+          "reason": "kazananlarla yapılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Havai fişek",
+          "decision": "PASS",
+          "reason": "gece gösterisi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Soyunma odası",
+          "decision": "PASS",
+          "reason": "maç sonu özel sevinç alanı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulüp bayrağı",
+          "decision": "PASS",
+          "reason": "renkli simge taşınır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gece",
+          "decision": "PASS",
+          "reason": "etkinlik geç saatlere uzanabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Balkon",
+          "decision": "PASS",
+          "reason": "kalabalığa hitap yeri. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ertesi gün manşeti",
+          "decision": "PASS",
+          "reason": "başarı basına yansır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saha işgali",
+          "decision": "PASS",
+          "reason": "seyirci sahaya girebilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gözyaşı",
+          "decision": "PASS",
+          "reason": "duygusal boşalım. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sponsor sahnesi",
+          "decision": "PASS",
+          "reason": "ödül sunum alanı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Toplu selfie",
+          "decision": "PASS",
+          "reason": "takım anı kaydeder. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mikrofon",
+          "decision": "PASS",
+          "reason": "konuşma ve tezahürat yükseltir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Davul",
+          "decision": "PASS",
+          "reason": "ritim veren taraftar aracı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güvenlik çemberi",
+          "decision": "PASS",
+          "reason": "kalabalık yönetilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "6a0f27b55626fd166bf48d8fdb2c9f0367e1f909825b595fbebdbc3046df0786",
+      "record_sha256": "47f8cde561a85d64e12c770f62a5edb6d6d4d522cebffea552efe15cd1bff3d7",
+      "decision": "PASS",
+      "word": "Mola",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Mola Spor kategorisinde tanınır, easy kelime düzeyine ve 27 farklı ipucu üretimine uygundur."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "oyuncu içebilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Nefes",
+          "decision": "PASS",
+          "reason": "oyuncu soluklanır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dinlenme",
+          "decision": "PASS",
+          "reason": "ara verilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenör",
+          "decision": "PASS",
+          "reason": "kısa talimat verir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Havlu",
+          "decision": "PASS",
+          "reason": "ter silinir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "birlikte toplanır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "ara hakkını kullanır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kenar",
+          "decision": "PASS",
+          "reason": "oyun alanı dışında toplanma. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Geri sayım",
+          "decision": "PASS",
+          "reason": "ara sonunda süre işler. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taktik tahtası",
+          "decision": "PASS",
+          "reason": "kısa plan çizilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Oyuncu değişimi",
+          "decision": "PASS",
+          "reason": "araya denk gelebilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Düdük",
+          "decision": "PASS",
+          "reason": "oyuna dönüş işareti. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toparlanma",
+          "decision": "PASS",
+          "reason": "yorulan sporcu kendine gelir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yedek kulübesi",
+          "decision": "PASS",
+          "reason": "ara sırasında gidilebilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kısa süre",
+          "decision": "PASS",
+          "reason": "oyun akışı sınırlı kesilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sakatlık",
+          "decision": "PASS",
+          "reason": "ara verilmesine yol açabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Son saniye",
+          "decision": "PASS",
+          "reason": "kritik anda istenebilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Soğuma",
+          "decision": "PASS",
+          "reason": "çok uzun arada beden yavaşlar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Televizyon reklamı",
+          "decision": "PASS",
+          "reason": "yayın araya içerik koyabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kamera",
+          "decision": "PASS",
+          "reason": "ara sırasında takıma döner. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mikrofon",
+          "decision": "PASS",
+          "reason": "antrenör talimatını yakalayabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Süre talebi",
+          "decision": "PASS",
+          "reason": "oyuncu veya antrenör oyunu kısa süre durdurmayı ister. Bu gerekçe güncel ipucuyla eşleşir; ilişki doğal, cevap sızıntısı veya aynı kavramın tekrarı yoktur."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Buz torbası",
+          "decision": "PASS",
+          "reason": "küçük sakatlıkta uygulanabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nabız",
+          "decision": "PASS",
+          "reason": "kısa dinlenmede düşebilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zaman hakemi",
+          "decision": "PASS",
+          "reason": "ara süresini izler. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Duran kronometre",
+          "decision": "PASS",
+          "reason": "oyun süresi askıya alınır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rakip planı",
+          "decision": "PASS",
+          "reason": "ara sırasında gözden geçirilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "765db5dcff900e82e5b2ff8a9fa14672be11b5a4b81c7738868b9713346ac5c0",
+      "record_sha256": "48c1eeeac36a39a856245eb8da18f51a327c94bf57196c1805c91a6064bc3d9d",
+      "decision": "PASS",
+      "word": "Takım otobüsü",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Takım otobüsü Spor kategorisinde tanınır, easy kelime düzeyine ve 27 farklı ipucu üretimine uygundur."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yol",
+          "decision": "PASS",
+          "reason": "seyahat eder. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şoför",
+          "decision": "PASS",
+          "reason": "aracı sürer. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koltuk",
+          "decision": "PASS",
+          "reason": "oyuncular oturur. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bagaj",
+          "decision": "PASS",
+          "reason": "ekipman yerleştirilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "varış noktası olabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "yolcu topluluğu. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pencere",
+          "decision": "PASS",
+          "reason": "dışarı bakılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Park yeri",
+          "decision": "PASS",
+          "reason": "maç öncesi bekler. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "seyahat nedeni. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "uzak karşılaşmaya götürür. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Konvoy",
+          "decision": "PASS",
+          "reason": "birlikte hareket eden araçlar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kamp",
+          "decision": "PASS",
+          "reason": "uzun hazırlığa taşır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taraftar karşılama",
+          "decision": "PASS",
+          "reason": "varışta kalabalık oluşur. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uyku",
+          "decision": "PASS",
+          "reason": "uzun yolculukta yapılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Klima",
+          "decision": "PASS",
+          "reason": "araç içi sıcaklığı ayarlar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Havalimanı",
+          "decision": "PASS",
+          "reason": "uçuş sonrası taşıma. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güvenlik",
+          "decision": "PASS",
+          "reason": "kalabalıkta eşlik edebilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Forma çantası",
+          "decision": "PASS",
+          "reason": "ekipman bagajı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Plaka",
+          "decision": "PASS",
+          "reason": "aracın tanıtıcı işareti. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yakıt",
+          "decision": "PASS",
+          "reason": "uzun yola gerekir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Lastik",
+          "decision": "PASS",
+          "reason": "yol güvenliği parçası. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Polis eskortu",
+          "decision": "PASS",
+          "reason": "kalabalık geçişinde eşlik eder. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yol listesi",
+          "decision": "PASS",
+          "reason": "yolcuları sayar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kupa geçidi",
+          "decision": "PASS",
+          "reason": "zafer turunda kullanılabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dinlenme tesisi",
+          "decision": "PASS",
+          "reason": "uzun yolda durak. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tünel girişi",
+          "decision": "PASS",
+          "reason": "stadyum altına yaklaşır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "GPS",
+          "decision": "PASS",
+          "reason": "rota bulmayı sağlar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "b848fe081860c51b311ccd92c9e7e5fa65805d8c9f2747bf6eabf2f5b07e306f",
+      "record_sha256": "abd94c189fdbf07274d2f7a0b9b5683dd3543b00568f9e1b81cf8914faf1396a",
+      "decision": "PASS",
+      "word": "Yarış bayrağı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yarış bayrağı Spor kategorisinde tanınır, easy kelime düzeyine ve 27 farklı ipucu üretimine uygundur."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Renk",
+          "decision": "PASS",
+          "reason": "farklı anlamları kodlar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pist",
+          "decision": "PASS",
+          "reason": "gösterildiği alan. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Görevli",
+          "decision": "PASS",
+          "reason": "elde tutup gösterir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Direk",
+          "decision": "PASS",
+          "reason": "kumaşın sapı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dalgalanma",
+          "decision": "PASS",
+          "reason": "rüzgârda görünür. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Başlangıç",
+          "decision": "PASS",
+          "reason": "start sinyali olabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Finiş",
+          "decision": "PASS",
+          "reason": "bitiş işareti olabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sallama",
+          "decision": "PASS",
+          "reason": "görevli işareti göstermek için kumaşı elle hareket ettirir. Bu gerekçe güncel ipucuyla eşleşir; ilişki doğal, cevap sızıntısı veya aynı kavramın tekrarı yoktur."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Uyarı",
+          "decision": "PASS",
+          "reason": "tehlike bildirir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Damalı desen",
+          "decision": "PASS",
+          "reason": "bitişte görülen biçim. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sarı işaret",
+          "decision": "PASS",
+          "reason": "dikkat ve yavaşlama bildirir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kırmızı işaret",
+          "decision": "PASS",
+          "reason": "kırmızı renk yarışın güvenlik nedeniyle durdurulacağını bildirir. Bu gerekçe güncel ipucuyla eşleşir; ilişki doğal, cevap sızıntısı veya aynı kavramın tekrarı yoktur."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yeşil işaret",
+          "decision": "PASS",
+          "reason": "pistin açıldığını bildirir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "kumaşı hareket ettirir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yarış kontrolü",
+          "decision": "PASS",
+          "reason": "gösterim kararını verir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Görünürlük",
+          "decision": "PASS",
+          "reason": "uzaktan algılanmalıdır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Son tur",
+          "decision": "PASS",
+          "reason": "bitiş yaklaşır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güvenlik aracı",
+          "decision": "PASS",
+          "reason": "uyarı dönemiyle ilişkili. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Telsiz",
+          "decision": "PASS",
+          "reason": "görevlilere karar iletir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kaza",
+          "decision": "PASS",
+          "reason": "uyarıya yol açabilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sis",
+          "decision": "PASS",
+          "reason": "görüşü zorlaştırır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "El işareti",
+          "decision": "PASS",
+          "reason": "görevli hareketiyle gösterir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hakem kulesi",
+          "decision": "PASS",
+          "reason": "resmî gözlem noktası. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kumaş",
+          "decision": "PASS",
+          "reason": "fiziksel malzemesi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yavaşlama",
+          "decision": "PASS",
+          "reason": "uyarı sonrası sürücü tepkisi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yeniden başlama",
+          "decision": "PASS",
+          "reason": "duruş sonrası sinyal. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pist kenarı",
+          "decision": "PASS",
+          "reason": "gösterildiği konum. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "e6deed7d757f971e3927293007d137848c892cb73ad6021e9c64429c47e7a0a9",
+      "record_sha256": "5580c7e113d94531c62047815dcea0352987aef1e3ed170fba504c070bebfe6d",
+      "decision": "PASS",
+      "word": "Saha görevlisi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Saha görevlisi Spor kategorisinde tanınır, easy kelime düzeyine ve 27 farklı ipucu üretimine uygundur."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Çim",
+          "decision": "PASS",
+          "reason": "bakım yaptığı zemin. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "çalışma mekânı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Temizlik",
+          "decision": "PASS",
+          "reason": "görevlerinden biri. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Malzeme",
+          "decision": "PASS",
+          "reason": "ekipman taşır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yelek",
+          "decision": "PASS",
+          "reason": "tanıtıcı giysi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kapı",
+          "decision": "PASS",
+          "reason": "giriş düzeniyle uğraşır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çizgi",
+          "decision": "PASS",
+          "reason": "oyun alanında kontrol eder. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kale ağı",
+          "decision": "PASS",
+          "reason": "kurulum parçası. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "hazırladığı alanda oynar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çim biçme",
+          "decision": "PASS",
+          "reason": "zemin bakım işi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Su taşıma",
+          "decision": "PASS",
+          "reason": "oyun arasında destek işi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bariyer",
+          "decision": "PASS",
+          "reason": "seyirci geçişini düzenler. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Soyunma odası",
+          "decision": "PASS",
+          "reason": "hazırlık alanını açar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "maç öncesi kontrol alanı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tabela",
+          "decision": "PASS",
+          "reason": "yönlendirme kurar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çizgi boyası",
+          "decision": "PASS",
+          "reason": "alan işaretlemede kullanılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yağmur örtüsü",
+          "decision": "PASS",
+          "reason": "zemini korumaya serilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Turnike arızası",
+          "decision": "PASS",
+          "reason": "giriş sorununda yardım eder. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yedek direk",
+          "decision": "PASS",
+          "reason": "kırılan ekipmanı değiştirir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Elektrik panosu",
+          "decision": "PASS",
+          "reason": "tesis altyapısıyla ilgilenir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Köşe bayrağı",
+          "decision": "PASS",
+          "reason": "saha donanımı kurar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Paspas",
+          "decision": "PASS",
+          "reason": "ıslak zemini siler. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Işık testi",
+          "decision": "PASS",
+          "reason": "maç öncesi tesis kontrolü. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güvenlik koridoru",
+          "decision": "PASS",
+          "reason": "oyuncu geçişini açık tutar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son kontrol",
+          "decision": "PASS",
+          "reason": "başlama öncesi inceleme. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Krampon izi",
+          "decision": "PASS",
+          "reason": "görevli oyun sonrası çimde oluşan izleri gözleyip zemini düzeltir. Bu gerekçe güncel ipucuyla eşleşir; ilişki doğal, cevap sızıntısı veya aynı kavramın tekrarı yoktur."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çim yaması",
+          "decision": "PASS",
+          "reason": "hasarlı zemini onarır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "bd57a0d5cd36e6b9b448218e28dc2e4f39ce80b51d3059b485e1875b81baa1c0",
+      "record_sha256": "fbbd5af3c7b07ab0c84aa756f7a05c02f0db1f23b11a73e6c80a45dac4cb9319",
+      "decision": "PASS",
+      "word": "Spor gazetesi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Spor gazetesi Spor kategorisinde tanınır, easy kelime düzeyine ve 27 farklı ipucu üretimine uygundur."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Haber",
+          "decision": "PASS",
+          "reason": "temel içeriği. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Manşet",
+          "decision": "PASS",
+          "reason": "ön sayfa başlığı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Skor",
+          "decision": "PASS",
+          "reason": "maç sonucu yazar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Fotoğraf",
+          "decision": "PASS",
+          "reason": "görsel içerik. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sayfa",
+          "decision": "PASS",
+          "reason": "basılı bölümü. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Okur",
+          "decision": "PASS",
+          "reason": "takip eden kişi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kâğıt",
+          "decision": "PASS",
+          "reason": "basılı malzeme. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "haber konusu. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "haber konusu olan olay. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Transfer söylentisi",
+          "decision": "PASS",
+          "reason": "haber türü. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Röportaj",
+          "decision": "PASS",
+          "reason": "sporcu söyleşisi yayımlar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Köşe yazısı",
+          "decision": "PASS",
+          "reason": "yorum bölümü. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Baskı",
+          "decision": "PASS",
+          "reason": "kâğıda üretim aşaması. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Reklam",
+          "decision": "PASS",
+          "reason": "finansman alanı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lig tablosu",
+          "decision": "PASS",
+          "reason": "durum verisi sunar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Muhabir",
+          "decision": "PASS",
+          "reason": "haberi toplar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tiraj",
+          "decision": "PASS",
+          "reason": "basım sayısı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kapak",
+          "decision": "PASS",
+          "reason": "öne çıkarılan sayfa. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Arşiv",
+          "decision": "PASS",
+          "reason": "eski sayıların saklanması. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Düzeltme",
+          "decision": "PASS",
+          "reason": "hatalı haberin giderilmesi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Özel sayı",
+          "decision": "PASS",
+          "reason": "tek başarıya ayrılan baskı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gece baskısı",
+          "decision": "PASS",
+          "reason": "geç maç sonrası üretim. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulüp açıklaması",
+          "decision": "PASS",
+          "reason": "haber kaynağı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kaynak doğrulama",
+          "decision": "PASS",
+          "reason": "iddianın kontrolü. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son dakika",
+          "decision": "PASS",
+          "reason": "baskı öncesi yeni gelişme. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Basın toplantısı",
+          "decision": "PASS",
+          "reason": "haber toplanan ortam. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Taraftar yorumu",
+          "decision": "PASS",
+          "reason": "okur tepkisi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "7dfa607510f7dfa7841eafe7f6826fb812131e920a05b41408b12b2ff07a6c1b",
+      "record_sha256": "4103724d52e3c35402b0a30c8ca1602e8ad2ac00a1ef37f8424574dae68b2ceb",
+      "decision": "PASS",
+      "word": "Maç afişi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Maç afişi Spor kategorisinde tanınır, easy kelime düzeyine ve 27 farklı ipucu üretimine uygundur."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "üzerinde yer alan taraf. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tarih",
+          "decision": "PASS",
+          "reason": "etkinlik günü yazılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saat",
+          "decision": "PASS",
+          "reason": "başlangıç zamanı yazılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "diğer taraf tanıtılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "oynanacağı yer duyurulur. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Görsel",
+          "decision": "PASS",
+          "reason": "dikkat çekici öge. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Duyuru",
+          "decision": "PASS",
+          "reason": "etkinliği ilan eder. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Duvar",
+          "decision": "PASS",
+          "reason": "basılı sürüm asılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Renk",
+          "decision": "PASS",
+          "reason": "tasarımda kullanılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tasarım",
+          "decision": "PASS",
+          "reason": "görsel düzenleme işi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sponsor logosu",
+          "decision": "PASS",
+          "reason": "destekçi markası yer alır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yazı tipi",
+          "decision": "PASS",
+          "reason": "bilgi biçimi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sosyal medya",
+          "decision": "PASS",
+          "reason": "dijital sürüm paylaşılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Baskı",
+          "decision": "PASS",
+          "reason": "kâğıt çoğaltılır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilet satışı",
+          "decision": "PASS",
+          "reason": "ilanda yönlendirilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ev sahibi",
+          "decision": "PASS",
+          "reason": "düzenleyen taraf belirtilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "konuk takım bağlamı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Oyuncu fotoğrafı",
+          "decision": "PASS",
+          "reason": "tanıtım yüzü seçilir. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yırtık kâğıt",
+          "decision": "PASS",
+          "reason": "eski basılı ilan izi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dijital ekran",
+          "decision": "PASS",
+          "reason": "alternatif gösterim yeri. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ön satış",
+          "decision": "PASS",
+          "reason": "duyuru zamanıyla ilişki. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulüp hesabı",
+          "decision": "PASS",
+          "reason": "resmî paylaşım kanalı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şehir meydanı",
+          "decision": "PASS",
+          "reason": "geniş sergileme yeri. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Reklam panosu",
+          "decision": "PASS",
+          "reason": "açık hava ilan alanı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Arka plan",
+          "decision": "PASS",
+          "reason": "tasarım katmanı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eski rekabet",
+          "decision": "PASS",
+          "reason": "tanıtım teması. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kısa slogan",
+          "decision": "PASS",
+          "reason": "akılda kalıcı çağrı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "cd4f3db19871bcfd05000417a7c0c5a000c625a84f97e28d609da49286c82353",
+      "record_sha256": "04d52ea8da05510d5d1e784a4ff92a261abd4183e80c5147f3a4934a20d3951f",
+      "decision": "PASS",
+      "word": "Spor saati",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Spor saati Spor kategorisinde tanınır, easy kelime düzeyine ve 27 farklı ipucu üretimine uygundur."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Bilek",
+          "decision": "PASS",
+          "reason": "takıldığı yer. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kronometre",
+          "decision": "PASS",
+          "reason": "süre ölçümü. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Nabız",
+          "decision": "PASS",
+          "reason": "vücut ölçümü. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "yaygın kullanım. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ekran",
+          "decision": "PASS",
+          "reason": "bilgi gösterimi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Adım",
+          "decision": "PASS",
+          "reason": "hareket sayımı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şarj",
+          "decision": "PASS",
+          "reason": "enerji doldurma. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mesafe",
+          "decision": "PASS",
+          "reason": "kat edilen yol ölçümü. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ter",
+          "decision": "PASS",
+          "reason": "egzersizde temas eder. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "GPS",
+          "decision": "PASS",
+          "reason": "konum izleme. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kalori",
+          "decision": "PASS",
+          "reason": "enerji tahmini. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tempo",
+          "decision": "PASS",
+          "reason": "hız ritmi gösterimi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uyku",
+          "decision": "PASS",
+          "reason": "dinlenme kaydı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antrenman kaydı",
+          "decision": "PASS",
+          "reason": "çalışma geçmişi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bildirim",
+          "decision": "PASS",
+          "reason": "telefondan uyarı aktarır. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sensör",
+          "decision": "PASS",
+          "reason": "ölçümü yapan parça. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Suya dayanıklılık",
+          "decision": "PASS",
+          "reason": "yüzme kullanımına olanak. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kayış",
+          "decision": "PASS",
+          "reason": "bileğe bağlar. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uydu sinyali",
+          "decision": "PASS",
+          "reason": "konum ölçüm girdisi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Optik ışık",
+          "decision": "PASS",
+          "reason": "nabız sensörü yöntemi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Interval ayarı",
+          "decision": "PASS",
+          "reason": "cihaz, çalışma ve dinlenme bölümlerini süreyle programlar. Bu gerekçe güncel ipucuyla eşleşir; ilişki doğal, cevap sızıntısı veya aynı kavramın tekrarı yoktur."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Veri senkronizasyonu",
+          "decision": "PASS",
+          "reason": "telefona kayıt aktarımı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pil ömrü",
+          "decision": "PASS",
+          "reason": "şarj aralığı. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Toparlanma",
+          "decision": "PASS",
+          "reason": "egzersiz sonrası tahmin. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rota haritası",
+          "decision": "PASS",
+          "reason": "izlenen yolun gösterimi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Titreşim",
+          "decision": "PASS",
+          "reason": "sessiz uyarı biçimi. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kişisel rekor",
+          "decision": "PASS",
+          "reason": "eski performansla karşılaştırma. İfade doğal ve aynı kavramın yeniden anlatımı veya cevap sızıntısı değil."
+        }
+      ]
+    }
+  ]
+}

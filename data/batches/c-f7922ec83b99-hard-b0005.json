@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "9166b71466ac5591c62734a15f3ed22537a118a6338325196625f9456471cabe",
+    "batch_id": "c-f7922ec83b99-hard-b0005",
+    "runtime": {
+      "word": "Avantaj kuralı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Faul",
+          "Hakem",
+          "Devam işareti",
+          "Düdük",
+          "Hücum",
+          "İhlal",
+          "Oyun akışı",
+          "Pozisyon",
+          "Top"
+        ],
+        "medium": [
+          "Ayakta kalan forvet",
+          "Geciken karar",
+          "Hentbol",
+          "Takım yararı",
+          "Sonradan kart",
+          "Temas",
+          "Pas zinciri",
+          "Hakem takdiri",
+          "Ceza sahası"
+        ],
+        "hard": [
+          "Rugby",
+          "Geri çağırma",
+          "Önceki nokta",
+          "Kaleciyle karşı karşıya",
+          "Yerde kalan oyuncu",
+          "Penaltıya dönüş",
+          "Temasa rağmen şut",
+          "Topa sahip olma",
+          "Boş kaleye ilerleme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0005 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:28.729401+00:00",
+      "rationale": "hard: Avantaj kuralı genel kültürce tanınır, fakat belirli spor bağlamı ve dolaylı çağrışım gerektirir.\nhintability HIGH: Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi; kişi, nesne, kural, ortam ve sonuç ilişkileri farklıdır.\neasy/Faul: Faul, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Hakem: Hakem, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Devam işareti: Devam işareti, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Düdük: Düdük, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Hücum: Hücum, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/İhlal: İhlal, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Oyun akışı: Oyun akışı, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Pozisyon: Pozisyon, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Top: Top, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Ayakta kalan forvet: Faul görse de dengesini koruyan hücum oyuncusu atak fırsatını sürdürebilir.\nmedium/Geciken karar: Geciken karar, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Hentbol: Hentbolda da hakem faul gören takım topu kullanabiliyorsa oyunun sürmesine karar verebilir.\nmedium/Takım yararı: Takım yararı, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Sonradan kart: Sonradan kart, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Temas: Temas, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Pas zinciri: Pas zinciri, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Hakem takdiri: Hakem oyunu durdurmanın mı sürdürmenin mi faul gören takıma yararlı olduğunu tartar.\nmedium/Ceza sahası: Ceza sahasındaki bir ihlalden hemen sonra açık gol fırsatı devam ediyorsa hakem oyunu kesmeden avantajı uygulayabilir.\nhard/Rugby: Rugby, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Geri çağırma: Geri çağırma, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Önceki nokta: Önceki nokta, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Kaleciyle karşı karşıya: Faul sonrasında belirgin gol fırsatı varsa hakem atağı sürdürür.\nhard/Yerde kalan oyuncu: İhlale uğrayan oyuncu yerde kalsa da takım atağını sürdürebilir.\nhard/Penaltıya dönüş: Penaltıya dönüş, Hakemin ihlal sonrası hücum yararını koruyarak oyunu sürdürmesi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Topu kazanan taraf: Hakem ihlal sonrası topa sahip olan tarafın çıkarını gözler.\nhard/Topa sahip olma: İhlalden sonra topu elinde tutan takımın oyun yararı hakemin devam kararında belirleyicidir.\nhard/Boş kaleye ilerleme: İhlal sonrasında açık gol fırsatı doğduysa hakem atağı kesmeyebilir.\nHedefli revizyon hard/Topu kazanan taraf→Temasa rağmen şut: Hücum oyuncusu ihlal sırasında ayakta kalıp şut fırsatı bulursa hakem oyunu sürdürebilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2c7b572c3b119e2d4212dc8309f21371f36ece00b789d384ddde2d5f4b4d21bc",
+    "batch_id": "c-f7922ec83b99-hard-b0005",
+    "runtime": {
+      "word": "Çekiç atma",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Atletizm",
+          "Daire",
+          "Tel kafes",
+          "Metal top",
+          "Savurma",
+          "Ölçüm",
+          "Mesafe",
+          "Dönüş",
+          "Stadyum"
+        ],
+        "medium": [
+          "Çelik tel",
+          "Sap",
+          "Eldiven",
+          "Parmak kenetlenmesi",
+          "İniş izi",
+          "Sektör",
+          "Hakem bayrağı",
+          "Denge",
+          "Hızlanma"
+        ],
+        "hard": [
+          "Dört tur",
+          "Omuz ekseni",
+          "Kafes kapısı",
+          "Uçuş açısı",
+          "Atış sırası",
+          "Bırakış hızı",
+          "Çizgi ihlali",
+          "Ağırlık merkezi",
+          "Daire çıkışı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0005 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:28.729401+00:00",
+      "rationale": "hard: Çekiç atma genel kültürce tanınır, fakat belirli spor bağlamı ve dolaylı çağrışım gerektirir.\nhintability HIGH: Atletin tele bağlı ağırlığı dönüşle savurduğu branş; kişi, nesne, kural, ortam ve sonuç ilişkileri farklıdır.\neasy/Atletizm: Atletizm, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Daire: Daire, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Tel kafes: Tel kafes, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Metal top: Metal top, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Savurma: Savurma, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Ölçüm: Ölçüm, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Mesafe: Mesafe, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Dönüş: Dönüş, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Stadyum: Stadyum, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Çelik tel: Çelik tel, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Sap: Sap, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Eldiven: Eldiven, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Tutuş biçimi: Atlet sapı eldivenli elleriyle belirli biçimde kavrar.\nmedium/İniş izi: İniş izi, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Sektör: Sektör, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Hakem bayrağı: Hakem bayrağı, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Denge: Denge, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Hızlanma: Hızlanma, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Dört tur: Dört tur, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Omuz ekseni: Dönüş sırasında omuz hizası atışın dengesini etkiler.\nhard/Kafes kapısı: Kafes kapısı, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Uçuş açısı: Uçuş açısı, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Atış sırası: Atış sırası, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Bırakış hızı: Ağırlığın elde ayrıldığı andaki hız uçuş mesafesini belirler.\nhard/Çizgi ihlali: Çizgi ihlali, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Ağırlık merkezi: Ağırlık merkezi, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Daire çıkışı: Daire çıkışı, Atletin tele bağlı ağırlığı dönüşle savurduğu branş bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nHedefli revizyon medium/Tutuş biçimi→Parmak kenetlenmesi: Atlet tel sapın kulpunu iki elle tutarken parmaklarını birbirine geçirir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "1fedf52d6afb8c1475723d9a414ce93b9045883864b925898046d99d88f194b6",
+    "batch_id": "c-f7922ec83b99-hard-b0005",
+    "runtime": {
+      "word": "Seyirci yasağı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Boş tribün",
+          "Ceza",
+          "Maç",
+          "Stadyum",
+          "Taraftar",
+          "Güvenlik",
+          "Kulüp",
+          "Bilet",
+          "Sessizlik"
+        ],
+        "medium": [
+          "Kapalı kapılar",
+          "Disiplin kurulu",
+          "Ev sahibi",
+          "Saha olayı",
+          "Deplasman",
+          "İtiraz dilekçesi",
+          "Gelir kaybı",
+          "Giriş turnikesi",
+          "Yayın sesi"
+        ],
+        "hard": [
+          "Tek maçlık ceza",
+          "Antrenör talimatı",
+          "Satılamayan loca",
+          "Bilet iadesi",
+          "Güvenlik raporu",
+          "Basın akreditasyonu",
+          "Ev sahibi dezavantajı",
+          "Federasyon tebligatı",
+          "Tribün olayları"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0005 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:28.729401+00:00",
+      "rationale": "hard: Seyirci yasağı genel kültürce tanınır, fakat belirli spor bağlamı ve dolaylı çağrışım gerektirir.\nhintability HIGH: Disiplin kararıyla tribünlere girişin kısıtlanması; kişi, nesne, kural, ortam ve sonuç ilişkileri farklıdır.\neasy/Boş tribün: Boş tribün, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Ceza: Ceza, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Maç: Maç, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Stadyum: Stadyum, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Taraftar: Taraftar, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Güvenlik: Güvenlik, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Kulüp: Kulüp, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Bilet: Bilet, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Sessizlik: Sessizlik, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Kapalı kapılar: Kapalı kapılar, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Disiplin kurulu: Disiplin kurulu, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Ev sahibi: Ev sahibi, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Saha olayı: Saha olayı, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Deplasman: Deplasman, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/İtiraz dilekçesi: Kulüp kapalı tribün cezasına karşı disiplin merciine başvurabilir.\nmedium/Gelir kaybı: Gelir kaybı, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Giriş turnikesi: Giriş turnikesi, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Yayın sesi: Yayın sesi, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Tek maçlık ceza: Tek maçlık ceza, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Antrenör talimatı: Boş tribünde saha kenarındaki teknik yönlendirme daha duyulur olabilir.\nhard/Satılamayan loca: Satılamayan loca, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Maç duyurusu: Kulüp giriş kısıtını maç öncesinde taraftara duyurur.\nhard/Güvenlik raporu: Güvenlik raporu, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Basın akreditasyonu: Seyircisiz maçta basın mensupları ayrı giriş izniyle bulunabilir.\nhard/Ev sahibi dezavantajı: Ev sahibi dezavantajı, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Federasyon tebligatı: Federasyon tebligatı, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Tribün olayları: Tribün olayları, Disiplin kararıyla tribünlere girişin kısıtlanması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nHedefli revizyon hard/Maç duyurusu→Bilet iadesi: Yasak ilanından önce satılmış giriş hakları için para iadesi yapılabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ba8c2a1205562632015032d85d542ec92e4805a707a99511eae4e8829fca963a",
+    "batch_id": "c-f7922ec83b99-hard-b0005",
+    "runtime": {
+      "word": "Federasyon",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Branş",
+          "Kurul",
+          "Yönetim",
+          "Lisans",
+          "Milli takım",
+          "Yarışma",
+          "Başkan",
+          "Kural",
+          "Sporcu"
+        ],
+        "medium": [
+          "Takvim",
+          "Hakem ataması",
+          "Disiplin",
+          "Üyelik",
+          "Tescil",
+          "Eğitim",
+          "Olimpiyat kotası",
+          "Kulüpler",
+          "Şampiyona"
+        ],
+        "hard": [
+          "Uluslararası çatı",
+          "Genel kurul",
+          "Delege",
+          "Bütçe denetimi",
+          "Akreditasyon",
+          "Statü",
+          "Temsil hakkı",
+          "Seçim sandığı",
+          "İdari talimat"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0005 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:28.729401+00:00",
+      "rationale": "hard: Federasyon genel kültürce tanınır, fakat belirli spor bağlamı ve dolaylı çağrışım gerektirir.\nhintability HIGH: Bir spor dalını düzenleyen üst yönetim; kişi, nesne, kural, ortam ve sonuç ilişkileri farklıdır.\neasy/Branş: Branş, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Kurul: Kurul, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Yönetim: Yönetim, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Lisans: Lisans, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Milli takım: Milli takım, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Yarışma: Yarışma, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Başkan: Başkan, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Kural: Kural, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Sporcu: Sporcu, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Takvim: Takvim, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Hakem ataması: Hakem ataması, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Disiplin: Disiplin, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Üyelik: Üyelik, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Tescil: Tescil, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Eğitim: Eğitim, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Olimpiyat kotası: Olimpiyat kotası, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Kulüpler: Kulüpler, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Şampiyona: Şampiyona, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Uluslararası çatı: Uluslararası çatı, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Genel kurul: Genel kurul, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Delege: Delege, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Bütçe denetimi: Üst spor yönetimi kulüp ve branş mali düzenini denetleyebilir.\nhard/Akreditasyon: Akreditasyon, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Statü: Statü, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Temsil hakkı: Temsil hakkı, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Seçim sandığı: Seçim sandığı, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/İdari talimat: İdari talimat, Bir spor dalını düzenleyen üst yönetim bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e31f4f476a87f2a8733e773521baebff85698b880423b5911d8023a85b0c493c",
+    "batch_id": "c-f7922ec83b99-hard-b0005",
+    "runtime": {
+      "word": "Sakatlık molası",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Doktor",
+          "Hakem",
+          "Oyuncu",
+          "Tedavi",
+          "Oyun durur",
+          "Ağrı",
+          "Sedye",
+          "Saha kenarı",
+          "Zaman"
+        ],
+        "medium": [
+          "Sağlık ekibi",
+          "Buz torbası",
+          "Kontrol",
+          "Kanama",
+          "Oyuncu değişikliği",
+          "Düdük",
+          "Süre eklenmesi",
+          "Tribün bekleyişi",
+          "Geri dönüş"
+        ],
+        "hard": [
+          "İlk yardım çantası",
+          "Kronometre",
+          "Hakem çağrısı",
+          "Sargı bezi",
+          "Sağlık protokolü",
+          "Rakip bekler",
+          "Güvenlik önceliği",
+          "Sarsıntı testi",
+          "Teşhis"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0005 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:28.729401+00:00",
+      "rationale": "hard: Sakatlık molası genel kültürce tanınır, fakat belirli spor bağlamı ve dolaylı çağrışım gerektirir.\nhintability HIGH: Sporcuya sağlık müdahalesi için oyunun kısa süre durması; kişi, nesne, kural, ortam ve sonuç ilişkileri farklıdır.\neasy/Doktor: Doktor, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Hakem: Hakem, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Oyuncu: Oyuncu, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Tedavi: Tedavi, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Oyun durur: Oyun durur, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Ağrı: Ağrı, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Sedye: Sedye, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Saha kenarı: Saha kenarı, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Zaman: Zaman, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Sağlık ekibi: Sağlık ekibi, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Buz torbası: Buz torbası, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Kontrol: Kontrol, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Kanama: Kanama, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Oyuncu değişikliği: Oyuncu değişikliği, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Düdük: Düdük, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Süre eklenmesi: Tedavi yüzünden duran oyun süresi maç sonuna eklenebilir.\nmedium/Tribün bekleyişi: Tribün bekleyişi, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Geri dönüş: Geri dönüş, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/İlk yardım çantası: Sağlık ekibi saha kenarında müdahale malzemesi bulundurur.\nhard/Kronometre: Kronometre, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Hakem çağrısı: Hakem çağrısı, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Sargı bezi: Sargı bezi, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Sağlık protokolü: Sağlık protokolü, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Rakip bekler: Rakip bekler, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Güvenlik önceliği: Güvenlik önceliği, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Sarsıntı testi: Baş darbesi alan oyuncu oyuna dönmeden sağlık değerlendirmesine alınabilir.\nhard/Teşhis: Teşhis, Sporcuya sağlık müdahalesi için oyunun kısa süre durması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "aaf55e4e35fc1e26117d173e1b831d3fc4f851096654c917bde19a72de3658e2",
+    "batch_id": "c-f7922ec83b99-hard-b0005",
+    "runtime": {
+      "word": "Karting",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Küçük araç",
+          "Pist",
+          "Kask",
+          "Direksiyon",
+          "Lastik",
+          "Motor",
+          "Yarış",
+          "Viraj",
+          "Hız"
+        ],
+        "medium": [
+          "Şasi",
+          "Tulum",
+          "Tur zamanı",
+          "Start çizgisi",
+          "Fren pedalı",
+          "Güvenlik bariyeri",
+          "Düşük oturuş",
+          "Yakıt deposu",
+          "Egzoz"
+        ],
+        "hard": [
+          "Açık teker",
+          "Zincir aktarımı",
+          "Şikan",
+          "Apeks",
+          "Benzin kokusu",
+          "Ağırlık sınıfı",
+          "Genç sürücü",
+          "Kırmızı bayrak",
+          "Isınma turu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0005 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:28.729401+00:00",
+      "rationale": "hard: Karting genel kültürce tanınır, fakat belirli spor bağlamı ve dolaylı çağrışım gerektirir.\nhintability HIGH: Küçük açık yarış araçlarıyla pist sürüşü; kişi, nesne, kural, ortam ve sonuç ilişkileri farklıdır.\neasy/Küçük araç: Küçük araç, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Pist: Pist, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Kask: Kask, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Direksiyon: Direksiyon, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Lastik: Lastik, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Motor: Motor, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Yarış: Yarış, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Viraj: Viraj, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Hız: Hız, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Şasi: Şasi, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Tulum: Tulum, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Tur zamanı: Tur zamanı, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Start çizgisi: Start çizgisi, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Fren pedalı: Fren pedalı, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Güvenlik bariyeri: Güvenlik bariyeri, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Düşük oturuş: Düşük oturuş, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Yakıt deposu: Yakıt deposu, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Egzoz: Egzoz, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Açık teker: Açık teker, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Zincir aktarımı: Zincir aktarımı, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Şikan: Şikan, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Apeks: Apeks, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Benzin kokusu: Pist alanındaki küçük motorların yakıtı duyusal bir çağrışımdır.\nhard/Ağırlık sınıfı: Ağırlık sınıfı, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Genç sürücü: Genç sürücü, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Kırmızı bayrak: Kırmızı bayrak, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Isınma turu: Isınma turu, Küçük açık yarış araçlarıyla pist sürüşü bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8cba6fd38ff7a0f860b06c62c35eeb970ac7deda639fcec6819a8d443f01f7a0",
+    "batch_id": "c-f7922ec83b99-hard-b0005",
+    "runtime": {
+      "word": "Kulüp başkanı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Yönetici",
+          "Takım",
+          "Seçim",
+          "Taraftar",
+          "Basın toplantısı",
+          "Transfer",
+          "Yönetim kurulu",
+          "Bütçe",
+          "Stadyum"
+        ],
+        "medium": [
+          "Genel kurul",
+          "İmza",
+          "Sponsorluk",
+          "Teknik direktör",
+          "Oy pusulası",
+          "Mali tablo",
+          "Forma tanıtımı",
+          "Kulüp binası",
+          "Açıklama"
+        ],
+        "hard": [
+          "Delege",
+          "Yönetim listesi",
+          "İbra",
+          "Tüzük",
+          "Divan kurulu",
+          "Aidat",
+          "Borç anlaşması",
+          "Devir teslim",
+          "İstifa"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0005 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:28.729401+00:00",
+      "rationale": "hard: Kulüp başkanı genel kültürce tanınır, fakat belirli spor bağlamı ve dolaylı çağrışım gerektirir.\nhintability HIGH: Spor kulübünün seçilmiş üst yöneticisi; kişi, nesne, kural, ortam ve sonuç ilişkileri farklıdır.\neasy/Yönetici: Yönetici, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Takım: Takım, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Seçim: Seçim, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Taraftar: Taraftar, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Basın toplantısı: Basın toplantısı, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Transfer: Transfer, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Yönetim kurulu: Yönetim kurulu, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Bütçe: Bütçe, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Stadyum: Stadyum, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Genel kurul: Genel kurul, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/İmza: İmza, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Sponsorluk: Sponsorluk, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Teknik direktör: Teknik direktör, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Oy pusulası: Kulüp üyeleri başkan seçiminde oy kullanır.\nmedium/Mali tablo: Mali tablo, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Forma tanıtımı: Forma tanıtımı, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Kulüp binası: Kulüp binası, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Açıklama: Açıklama, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Delege: Delege, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Yönetim listesi: Başkan adayı seçime yönetim kadrosuyla katılır.\nhard/İbra: İbra, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Tüzük: Tüzük, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Divan kurulu: Divan kurulu, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Aidat: Aidat, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Borç anlaşması: Başkan kulübün mali yükünü yönetmek için alacaklılarla anlaşabilir.\nhard/Devir teslim: Yeni seçilen başkana görev ve belgeler devredilir.\nhard/İstifa: İstifa, Spor kulübünün seçilmiş üst yöneticisi bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "de20d2ff1293458297bd7d59410b9dad561c71d244ba728467aecb8752107155",
+    "batch_id": "c-f7922ec83b99-hard-b0005",
+    "runtime": {
+      "word": "Puan silme",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ceza",
+          "Lig tablosu",
+          "Kulüp",
+          "Sıralama",
+          "İhlal",
+          "Disiplin",
+          "Karar",
+          "Eksi bakiye",
+          "Alt sıra"
+        ],
+        "medium": [
+          "Geçersiz oyuncu",
+          "İtiraz",
+          "Sezon",
+          "Farkın açılması",
+          "Lisans sorunu",
+          "Maç sonucu",
+          "Rakip avantajı",
+          "Temyiz",
+          "Tablo değişimi"
+        ],
+        "hard": [
+          "İptal edilen galibiyet",
+          "Mali yükümlülük",
+          "Karar kurulu",
+          "Küme hattı",
+          "Geri alınan derece",
+          "Yönetmelik",
+          "Mahkeme",
+          "İtiraz süresi",
+          "İdari yaptırım"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0005 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:28.729401+00:00",
+      "rationale": "hard: Puan silme genel kültürce tanınır, fakat belirli spor bağlamı ve dolaylı çağrışım gerektirir.\nhintability HIGH: Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması; kişi, nesne, kural, ortam ve sonuç ilişkileri farklıdır.\neasy/Ceza: Ceza, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Lig tablosu: Lig tablosu, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Kulüp: Kulüp, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Sıralama: Sıralama, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/İhlal: İhlal, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Disiplin: Disiplin, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Karar: Karar, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Eksi bakiye: Eksi bakiye, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Alt sıra: Alt sıra, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Geçersiz oyuncu: Talimatlara aykırı oynatılan oyuncu disiplin yaptırımına yol açabilir.\nmedium/İtiraz: İtiraz, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Sezon: Sezon, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Farkın açılması: Farkın açılması, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Lisans sorunu: Lisans sorunu, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Maç sonucu: Maç sonucu, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Rakip avantajı: Rakip avantajı, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Temyiz: Temyiz, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Tablo değişimi: Tablo değişimi, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/İptal edilen galibiyet: Kazanılmış maçtan gelen kazanım disiplin kararıyla geri alınabilir.\nhard/Mali yükümlülük: Mali yükümlülük, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Karar kurulu: Karar kurulu, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Küme hattı: Küme hattı, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Geri alınan derece: Geri alınan derece, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Yönetmelik: Yönetmelik, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Mahkeme: Mahkeme, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/İtiraz süresi: Kulüp puan eksiltme kararına belirlenen süre içinde itiraz edebilir.\nhard/İdari yaptırım: İdari yaptırım, Disiplin yaptırımıyla lig sıralamasındaki kazanımın geri alınması bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c6b15b64a2729b5f41f2ea1fadbecea6c7ab6b6321cdd867b0176643ed0df1f1",
+    "batch_id": "c-f7922ec83b99-hard-b0005",
+    "runtime": {
+      "word": "Gol çizgisi teknolojisi",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Futbol",
+          "Kale",
+          "Top",
+          "Hakem saati",
+          "Sensör",
+          "Kamera",
+          "Karar",
+          "Ağ",
+          "Şüpheli vuruş"
+        ],
+        "medium": [
+          "Tartışmalı kurtarış",
+          "Anlık uyarı",
+          "Milimetre",
+          "Görüntü işleme",
+          "Titreşim",
+          "Tam geçiş",
+          "Gizlenen top",
+          "Stadyum sistemi",
+          "Optik takip"
+        ],
+        "hard": [
+          "Hawk-Eye",
+          "Manyetik alan",
+          "Farklı açılar",
+          "Saat sinyali",
+          "Perspektif",
+          "Kale önü karambolü",
+          "Dünya Kupası",
+          "Kamera kalibrasyonu",
+          "Gecikmesiz karar"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0005 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:28.729401+00:00",
+      "rationale": "hard: Gol çizgisi teknolojisi genel kültürce tanınır, fakat belirli spor bağlamı ve dolaylı çağrışım gerektirir.\nhintability HIGH: Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme; kişi, nesne, kural, ortam ve sonuç ilişkileri farklıdır.\neasy/Futbol: Futbol, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Kale: Kale, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Top: Top, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Hakem saati: Hakem saati, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Sensör: Sensör, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Kamera: Kamera, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Karar: Karar, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Ağ: Ağ, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Şüpheli vuruş: Şüpheli vuruş, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Tartışmalı kurtarış: Kalecinin çizgi yakınında çıkardığı topun gol sayılıp sayılmadığı elektronik sistemle belirlenebilir.\nmedium/Anlık uyarı: Anlık uyarı, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Milimetre: Milimetre, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Görüntü işleme: Görüntü işleme, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Titreşim: Titreşim, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Tam geçiş: Tam geçiş, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Gizlenen top: Kalabalık pozisyonda hakemin görüşü kapanırken sistem topu kameralarla takip eder.\nmedium/Stadyum sistemi: Stadyum sistemi, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Optik takip: Optik takip, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Hawk-Eye: Hawk-Eye, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Manyetik alan: Manyetik alan, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Farklı açılar: Farklı açılar, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Saat sinyali: Saat sinyali, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Perspektif: Perspektif, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Kale önü karambolü: Kalabalık ceza sahasında topun tamamının kale içine geçip geçmediği tartışılabilir.\nhard/Dünya Kupası: Dünya Kupası, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Kamera kalibrasyonu: Kamera kalibrasyonu, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Gecikmesiz karar: Gecikmesiz karar, Topun kale düzlemini geçip geçmediğini elektronik olarak belirleme bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a1f3f72ea469a7d25bc945c488e328f3339bf47009d90ccf7d9765551952c434",
+    "batch_id": "c-f7922ec83b99-hard-b0005",
+    "runtime": {
+      "word": "Olimpiyat açılışı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Bayraklar",
+          "Sporcular",
+          "Meşale",
+          "Stadyum",
+          "Geçit",
+          "Ülkeler",
+          "Tören",
+          "Alev",
+          "Seyirci"
+        ],
+        "medium": [
+          "Ulusal kafile",
+          "Ev sahibi",
+          "Konuşma",
+          "Marş",
+          "Işık gösterisi",
+          "Kostüm",
+          "Tribün",
+          "Sahne",
+          "Televizyon"
+        ],
+        "hard": [
+          "Alfabetik sıra",
+          "Sporcu yemini",
+          "Protokol",
+          "Ateşleme anı",
+          "Sanatsal tema",
+          "Ev sahibi kültürü",
+          "Dron gösterisi",
+          "Yunanistan kafilesi",
+          "Stadyum koreografisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0005 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:13:28.729401+00:00",
+      "rationale": "hard: Olimpiyat açılışı genel kültürce tanınır, fakat belirli spor bağlamı ve dolaylı çağrışım gerektirir.\nhintability HIGH: Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören; kişi, nesne, kural, ortam ve sonuç ilişkileri farklıdır.\neasy/Bayraklar: Bayraklar, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Sporcular: Sporcular, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Meşale: Meşale, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Stadyum: Stadyum, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Geçit: Geçit, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Ülkeler: Ülkeler, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Tören: Tören, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Alev: Alev, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\neasy/Seyirci: Seyirci, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Ulusal kafile: Ulusal kafile, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Ev sahibi: Ev sahibi, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Konuşma: Konuşma, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Marş: Marş, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Işık gösterisi: Işık gösterisi, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Kostüm: Kostüm, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Tribün: Tribün, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Sahne: Sahne, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nmedium/Televizyon: Televizyon, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Alfabetik sıra: Alfabetik sıra, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Sporcu yemini: Sporcu yemini, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Protokol: Protokol, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Ateşleme anı: Ateşleme anı, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Sanatsal tema: Sanatsal tema, Oyunların başlangıcında sporcular ve ev sahibi tarafından yapılan tören bağlamındaki somut nesne, kişi, işaret, aşama ya da sonuçla ilişkilidir.\nhard/Ev sahibi kültürü: Ev sahibi ülke sahne gösterisinde kültürel öğelerini sunar.\nhard/Dron gösterisi: Çağdaş açılış törenlerinde ışıklı hava gösterileri kullanılabilir.\nhard/Yunanistan kafilesi: Olimpiyat geçidinde Yunanistan geleneğe göre önde yürür.\nhard/Stadyum koreografisi: Törenin geniş ölçekli sahne düzeni tribün ve saha boyunca uygulanır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  }
+]

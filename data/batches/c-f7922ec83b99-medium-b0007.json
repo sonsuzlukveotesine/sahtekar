@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "01a1db1fdfb27af87c39f565ec67d102cb7c237aaf4a547ad68fe9182cc56b2a",
+    "batch_id": "c-f7922ec83b99-medium-b0007",
+    "runtime": {
+      "word": "Rüzgâr sörfü",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Yelken",
+          "Tahta",
+          "Tutamak",
+          "Dalga",
+          "Deniz",
+          "Denge",
+          "Sahil",
+          "Yarış",
+          "Yön"
+        ],
+        "medium": [
+          "Direk",
+          "İskota",
+          "Can yeleği",
+          "Kavança",
+          "Rota",
+          "Düşüş",
+          "Hızlanma",
+          "Ayak bağı",
+          "Yüzgeç"
+        ],
+        "hard": [
+          "Yelken açısı",
+          "Su sıçraması",
+          "Tahta kenarı",
+          "Dalga tepesi",
+          "Akıntı",
+          "Su geçirmez kıyafet",
+          "Güneş kremi",
+          "Yelken gerginliği",
+          "Trapez kemeri"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0007 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:50.426897+00:00",
+      "rationale": "Rüzgâr sörfü: Spor medium; Türkçe oyuncularca tanınır, fakat hakkında konuşmak biraz düşünme gerektirir. Hintability HIGH: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı; nesne, eylem, ortam ve sonuç çeşitliliği 27 ipucu sağlar.\neasy/Yelken: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Yelken ayrı, açıklanabilir bir çağrışımdır.\neasy/Tahta: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Tahta ayrı, açıklanabilir bir çağrışımdır.\neasy/Tutamak: Sporcu yelkeni kontrol ederken bumbayı eliyle tutar; ekipmanın kavrama noktasıdır.\neasy/Dalga: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Dalga ayrı, açıklanabilir bir çağrışımdır.\neasy/Deniz: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Deniz ayrı, açıklanabilir bir çağrışımdır.\neasy/Denge: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Denge ayrı, açıklanabilir bir çağrışımdır.\neasy/Sahil: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Sahil ayrı, açıklanabilir bir çağrışımdır.\neasy/Yarış: Rüzgâr sörfü ulusal ve uluslararası yarışmalarda uygulanan bir su sporudur.\neasy/Yön: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Yön ayrı, açıklanabilir bir çağrışımdır.\nmedium/Direk: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Direk ayrı, açıklanabilir bir çağrışımdır.\nmedium/İskota: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında İskota ayrı, açıklanabilir bir çağrışımdır.\nmedium/Can yeleği: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Can yeleği ayrı, açıklanabilir bir çağrışımdır.\nmedium/Kavança: Rüzgârı arkadan alırken yelkeni diğer yana geçirmek için yapılan dönüş manevrasıdır.\nmedium/Rota: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Rota ayrı, açıklanabilir bir çağrışımdır.\nmedium/Düşüş: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Düşüş ayrı, açıklanabilir bir çağrışımdır.\nmedium/Hızlanma: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Hızlanma ayrı, açıklanabilir bir çağrışımdır.\nmedium/Ayak bağı: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Ayak bağı ayrı, açıklanabilir bir çağrışımdır.\nmedium/Yüzgeç: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Yüzgeç ayrı, açıklanabilir bir çağrışımdır.\nhard/Yelken açısı: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Yelken açısı ayrı, açıklanabilir bir çağrışımdır.\nhard/Su sıçraması: Tahtanın dalga üzerinde kayışı sırasında çevreye sıçrayan su, yön ve yelken ayarından ayrı duyusal çağrışımdır.\nhard/Tahta kenarı: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Tahta kenarı ayrı, açıklanabilir bir çağrışımdır.\nhard/Dalga tepesi: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Dalga tepesi ayrı, açıklanabilir bir çağrışımdır.\nhard/Akıntı: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Akıntı ayrı, açıklanabilir bir çağrışımdır.\nhard/Su geçirmez kıyafet: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Su geçirmez kıyafet ayrı, açıklanabilir bir çağrışımdır.\nhard/Güneş kremi: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Güneş kremi ayrı, açıklanabilir bir çağrışımdır.\nhard/Yelken gerginliği: rüzgârın yelkenli tahta üzerindeki hareketi, deniz ortamı ve ekipmanı bağlamında Yelken gerginliği ayrı, açıklanabilir bir çağrışımdır.\nhard/Trapez kemeri: Sporcu rüzgârın çekişine karşı bedenini yelken direğine bağlanan kemerle dengeler."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f00a71ffec010920edd29b352c6ff81ff709351e3b042cdc284709126bdc0066",
+    "batch_id": "c-f7922ec83b99-medium-b0007",
+    "runtime": {
+      "word": "Frizbi",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Atış",
+          "Yakalama",
+          "Park",
+          "Çim",
+          "Arkadaş",
+          "Açık hava",
+          "Rüzgâr",
+          "Köpek",
+          "Oyun"
+        ],
+        "medium": [
+          "Uçuş",
+          "Takım",
+          "Paslaşma",
+          "Sayı bölgesi",
+          "Savunma",
+          "Koşu",
+          "Plastik",
+          "Sıçrama",
+          "Dönme"
+        ],
+        "hard": [
+          "Parmak ucu",
+          "Bilek hareketi",
+          "Dairesel kenar",
+          "Ters rüzgâr",
+          "Düşüş noktası",
+          "Arka el atışı",
+          "Ön el atışı",
+          "Saha çizgisi",
+          "Havada kıvrılma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0007 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:50.426897+00:00",
+      "rationale": "Frizbi: Spor medium; Türkçe oyuncularca tanınır, fakat hakkında konuşmak biraz düşünme gerektirir. Hintability HIGH: uçan diski elden ele atma, yakalama ve açık alanda oynama; nesne, eylem, ortam ve sonuç çeşitliliği 27 ipucu sağlar.\neasy/Atış: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Atış ayrı, açıklanabilir bir çağrışımdır.\neasy/Yakalama: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Yakalama ayrı, açıklanabilir bir çağrışımdır.\neasy/Park: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Park ayrı, açıklanabilir bir çağrışımdır.\neasy/Çim: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Çim ayrı, açıklanabilir bir çağrışımdır.\neasy/Arkadaş: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Arkadaş ayrı, açıklanabilir bir çağrışımdır.\neasy/Açık hava: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Açık hava ayrı, açıklanabilir bir çağrışımdır.\neasy/Rüzgâr: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Rüzgâr ayrı, açıklanabilir bir çağrışımdır.\neasy/Köpek: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Köpek ayrı, açıklanabilir bir çağrışımdır.\neasy/Oyun: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Oyun ayrı, açıklanabilir bir çağrışımdır.\nmedium/Uçuş: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Uçuş ayrı, açıklanabilir bir çağrışımdır.\nmedium/Takım: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Takım ayrı, açıklanabilir bir çağrışımdır.\nmedium/Paslaşma: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Paslaşma ayrı, açıklanabilir bir çağrışımdır.\nmedium/Sayı bölgesi: Ultimate frizbide disk rakibin sayı bölgesinde yakalanınca sayı kazanılır.\nmedium/Savunma: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Savunma ayrı, açıklanabilir bir çağrışımdır.\nmedium/Koşu: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Koşu ayrı, açıklanabilir bir çağrışımdır.\nmedium/Plastik: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Plastik ayrı, açıklanabilir bir çağrışımdır.\nmedium/Sıçrama: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Sıçrama ayrı, açıklanabilir bir çağrışımdır.\nmedium/Dönme: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Dönme ayrı, açıklanabilir bir çağrışımdır.\nhard/Parmak ucu: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Parmak ucu ayrı, açıklanabilir bir çağrışımdır.\nhard/Bilek hareketi: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Bilek hareketi ayrı, açıklanabilir bir çağrışımdır.\nhard/Dairesel kenar: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Dairesel kenar ayrı, açıklanabilir bir çağrışımdır.\nhard/Ters rüzgâr: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Ters rüzgâr ayrı, açıklanabilir bir çağrışımdır.\nhard/Düşüş noktası: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Düşüş noktası ayrı, açıklanabilir bir çağrışımdır.\nhard/Arka el atışı: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Arka el atışı ayrı, açıklanabilir bir çağrışımdır.\nhard/Ön el atışı: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Ön el atışı ayrı, açıklanabilir bir çağrışımdır.\nhard/Saha çizgisi: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Saha çizgisi ayrı, açıklanabilir bir çağrışımdır.\nhard/Havada kıvrılma: uçan diski elden ele atma, yakalama ve açık alanda oynama bağlamında Havada kıvrılma ayrı, açıklanabilir bir çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e2d012f8ca8fe318c7cc4b336109fe55ef463db012f35e9eab64f0b108d11dcf",
+    "batch_id": "c-f7922ec83b99-medium-b0007",
+    "runtime": {
+      "word": "Üç adım atlama",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kum",
+          "Pist",
+          "Sporcu",
+          "Uzaklık",
+          "Koşu",
+          "Olimpiyat",
+          "Ölçüm",
+          "İniş",
+          "Sıçrama"
+        ],
+        "medium": [
+          "Sekme",
+          "Hızlanma",
+          "Denge",
+          "Hakem",
+          "Deneme",
+          "Faul çizgisi",
+          "Ayak",
+          "Havuz",
+          "Kalkış"
+        ],
+        "hard": [
+          "Tek ayak",
+          "Ölçü bandı",
+          "Diz çekişi",
+          "Son basış",
+          "Ritim",
+          "Saha rekoru",
+          "Atlama tahtası",
+          "Kum izi",
+          "Koşu yolu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0007 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:50.426897+00:00",
+      "rationale": "Üç adım atlama: Spor medium; Türkçe oyuncularca tanınır, fakat hakkında konuşmak biraz düşünme gerektirir. Hintability HIGH: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi; nesne, eylem, ortam ve sonuç çeşitliliği 27 ipucu sağlar.\neasy/Kum: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Kum ayrı, açıklanabilir bir çağrışımdır.\neasy/Pist: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Pist ayrı, açıklanabilir bir çağrışımdır.\neasy/Sporcu: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Sporcu ayrı, açıklanabilir bir çağrışımdır.\neasy/Uzaklık: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Uzaklık ayrı, açıklanabilir bir çağrışımdır.\neasy/Koşu: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Koşu ayrı, açıklanabilir bir çağrışımdır.\neasy/Olimpiyat: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Olimpiyat ayrı, açıklanabilir bir çağrışımdır.\neasy/Ölçüm: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Ölçüm ayrı, açıklanabilir bir çağrışımdır.\neasy/İniş: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında İniş ayrı, açıklanabilir bir çağrışımdır.\neasy/Sıçrama: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Sıçrama ayrı, açıklanabilir bir çağrışımdır.\nmedium/Sekme: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Sekme ayrı, açıklanabilir bir çağrışımdır.\nmedium/Hızlanma: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Hızlanma ayrı, açıklanabilir bir çağrışımdır.\nmedium/Denge: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Denge ayrı, açıklanabilir bir çağrışımdır.\nmedium/Hakem: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Hakem ayrı, açıklanabilir bir çağrışımdır.\nmedium/Deneme: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Deneme ayrı, açıklanabilir bir çağrışımdır.\nmedium/Faul çizgisi: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Faul çizgisi ayrı, açıklanabilir bir çağrışımdır.\nmedium/Ayak: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Ayak ayrı, açıklanabilir bir çağrışımdır.\nmedium/Havuz: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Havuz ayrı, açıklanabilir bir çağrışımdır.\nmedium/Kalkış: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Kalkış ayrı, açıklanabilir bir çağrışımdır.\nhard/Tek ayak: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Tek ayak ayrı, açıklanabilir bir çağrışımdır.\nhard/Ölçü bandı: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Ölçü bandı ayrı, açıklanabilir bir çağrışımdır.\nhard/Diz çekişi: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Diz çekişi ayrı, açıklanabilir bir çağrışımdır.\nhard/Son basış: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Son basış ayrı, açıklanabilir bir çağrışımdır.\nhard/Ritim: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Ritim ayrı, açıklanabilir bir çağrışımdır.\nhard/Saha rekoru: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Saha rekoru ayrı, açıklanabilir bir çağrışımdır.\nhard/Atlama tahtası: Atlet üçlü atlayışın ilk basışını pistteki kalkış tahtasından yapar.\nhard/Kum izi: İnişin kumda bıraktığı en yakın iz ölçüm noktasını belirler.\nhard/Koşu yolu: atletizmde koşu, sekme, adım ve kumdaki inişin ölçülmesi bağlamında Koşu yolu ayrı, açıklanabilir bir çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ba97541684b23f66019383b8601c636fdf1f80560f9cb57c7355e2dc32c4263d",
+    "batch_id": "c-f7922ec83b99-medium-b0007",
+    "runtime": {
+      "word": "Serbest dalış",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Nefes",
+          "Deniz",
+          "Derinlik",
+          "Maske",
+          "Palet",
+          "Su",
+          "Kulak",
+          "Yüzme",
+          "Dalgıç"
+        ],
+        "medium": [
+          "Basınç",
+          "Eşitleme",
+          "Halat",
+          "Dip",
+          "Güvenlik",
+          "Yüzeye çıkış",
+          "Süre",
+          "Islak kıyafet",
+          "Sakinlik"
+        ],
+        "hard": [
+          "Hipoksi",
+          "Gözcü",
+          "Kulak zarı",
+          "Yüzerlik",
+          "Dipte dönüş",
+          "İniş hızı",
+          "Ağırlık kemeri",
+          "Zaman sayacı",
+          "Şamandıra"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0007 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:50.426897+00:00",
+      "rationale": "Serbest dalış: Spor medium; Türkçe oyuncularca tanınır, fakat hakkında konuşmak biraz düşünme gerektirir. Hintability HIGH: nefes tutarak su altında ilerleme, basınç ve güvenlik; nesne, eylem, ortam ve sonuç çeşitliliği 27 ipucu sağlar.\neasy/Nefes: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Nefes ayrı, açıklanabilir bir çağrışımdır.\neasy/Deniz: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Deniz ayrı, açıklanabilir bir çağrışımdır.\neasy/Derinlik: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Derinlik ayrı, açıklanabilir bir çağrışımdır.\neasy/Maske: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Maske ayrı, açıklanabilir bir çağrışımdır.\neasy/Palet: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Palet ayrı, açıklanabilir bir çağrışımdır.\neasy/Su: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Su ayrı, açıklanabilir bir çağrışımdır.\neasy/Kulak: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Kulak ayrı, açıklanabilir bir çağrışımdır.\neasy/Yüzme: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Yüzme ayrı, açıklanabilir bir çağrışımdır.\neasy/Dalgıç: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Dalgıç ayrı, açıklanabilir bir çağrışımdır.\nmedium/Basınç: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Basınç ayrı, açıklanabilir bir çağrışımdır.\nmedium/Eşitleme: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Eşitleme ayrı, açıklanabilir bir çağrışımdır.\nmedium/Halat: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Halat ayrı, açıklanabilir bir çağrışımdır.\nmedium/Dip: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Dip ayrı, açıklanabilir bir çağrışımdır.\nmedium/Güvenlik: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Güvenlik ayrı, açıklanabilir bir çağrışımdır.\nmedium/Yüzeye çıkış: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Yüzeye çıkış ayrı, açıklanabilir bir çağrışımdır.\nmedium/Süre: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Süre ayrı, açıklanabilir bir çağrışımdır.\nmedium/Islak kıyafet: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Islak kıyafet ayrı, açıklanabilir bir çağrışımdır.\nmedium/Sakinlik: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Sakinlik ayrı, açıklanabilir bir çağrışımdır.\nhard/Hipoksi: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Hipoksi ayrı, açıklanabilir bir çağrışımdır.\nhard/Gözcü: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Gözcü ayrı, açıklanabilir bir çağrışımdır.\nhard/Kulak zarı: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Kulak zarı ayrı, açıklanabilir bir çağrışımdır.\nhard/Yüzerlik: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Yüzerlik ayrı, açıklanabilir bir çağrışımdır.\nhard/Dipte dönüş: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Dipte dönüş ayrı, açıklanabilir bir çağrışımdır.\nhard/İniş hızı: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında İniş hızı ayrı, açıklanabilir bir çağrışımdır.\nhard/Ağırlık kemeri: Dalgıç suya inişte yüzerliği dengelemek için ağırlık kemeri kullanabilir.\nhard/Zaman sayacı: nefes tutarak su altında ilerleme, basınç ve güvenlik bağlamında Zaman sayacı ayrı, açıklanabilir bir çağrışımdır.\nhard/Şamandıra: Dalış hattı ve yüzeydeki güvenlik desteği çoğu zaman şamandıraya bağlanır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a834fc5e0f57a62abcb0d535d567be35531fdac7a3b16a23564e315a48c620f1",
+    "batch_id": "c-f7922ec83b99-medium-b0007",
+    "runtime": {
+      "word": "Oyun kurucu",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Pas",
+          "Takım",
+          "Top",
+          "Hücum",
+          "Saha",
+          "Savunmacı",
+          "Karar",
+          "Oyuncu",
+          "Basketbol"
+        ],
+        "medium": [
+          "Taktik",
+          "Asist",
+          "Boş alan",
+          "Tempo",
+          "Yön değiştirme",
+          "Savunma",
+          "Top sürme",
+          "Görüş",
+          "Liderlik"
+        ],
+        "hard": [
+          "Perde",
+          "Set hücumu",
+          "Sayı fırsatı",
+          "Açılan koridor",
+          "Maç okuma",
+          "Pas açısı",
+          "Baskı kırma",
+          "Alan paylaşımı",
+          "Son saniye"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0007 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:50.426897+00:00",
+      "rationale": "Oyun kurucu: Spor medium; Türkçe oyuncularca tanınır, fakat hakkında konuşmak biraz düşünme gerektirir. Hintability HIGH: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları; nesne, eylem, ortam ve sonuç çeşitliliği 27 ipucu sağlar.\neasy/Pas: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Pas ayrı, açıklanabilir bir çağrışımdır.\neasy/Takım: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Takım ayrı, açıklanabilir bir çağrışımdır.\neasy/Top: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Top ayrı, açıklanabilir bir çağrışımdır.\neasy/Hücum: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Hücum ayrı, açıklanabilir bir çağrışımdır.\neasy/Saha: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Saha ayrı, açıklanabilir bir çağrışımdır.\neasy/Savunmacı: Oyun kurucu pas veya top sürmeyle karşısındaki savunmacıyı aşmaya çalışır.\neasy/Karar: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Karar ayrı, açıklanabilir bir çağrışımdır.\neasy/Oyuncu: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Oyuncu ayrı, açıklanabilir bir çağrışımdır.\neasy/Basketbol: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Basketbol ayrı, açıklanabilir bir çağrışımdır.\nmedium/Taktik: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Taktik ayrı, açıklanabilir bir çağrışımdır.\nmedium/Asist: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Asist ayrı, açıklanabilir bir çağrışımdır.\nmedium/Boş alan: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Boş alan ayrı, açıklanabilir bir çağrışımdır.\nmedium/Tempo: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Tempo ayrı, açıklanabilir bir çağrışımdır.\nmedium/Yön değiştirme: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Yön değiştirme ayrı, açıklanabilir bir çağrışımdır.\nmedium/Savunma: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Savunma ayrı, açıklanabilir bir çağrışımdır.\nmedium/Top sürme: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Top sürme ayrı, açıklanabilir bir çağrışımdır.\nmedium/Görüş: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Görüş ayrı, açıklanabilir bir çağrışımdır.\nmedium/Liderlik: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Liderlik ayrı, açıklanabilir bir çağrışımdır.\nhard/Perde: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Perde ayrı, açıklanabilir bir çağrışımdır.\nhard/Set hücumu: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Set hücumu ayrı, açıklanabilir bir çağrışımdır.\nhard/Sayı fırsatı: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Sayı fırsatı ayrı, açıklanabilir bir çağrışımdır.\nhard/Açılan koridor: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Açılan koridor ayrı, açıklanabilir bir çağrışımdır.\nhard/Maç okuma: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Maç okuma ayrı, açıklanabilir bir çağrışımdır.\nhard/Pas açısı: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Pas açısı ayrı, açıklanabilir bir çağrışımdır.\nhard/Baskı kırma: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Baskı kırma ayrı, açıklanabilir bir çağrışımdır.\nhard/Alan paylaşımı: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Alan paylaşımı ayrı, açıklanabilir bir çağrışımdır.\nhard/Son saniye: takım hücumunu yönlendiren oyuncunun pas, alan ve tempo kararları bağlamında Son saniye ayrı, açıklanabilir bir çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c009597862a88f006bc1aa16ab8e71f327f41264b7f063a20de1c1e2d38f5217",
+    "batch_id": "c-f7922ec83b99-medium-b0007",
+    "runtime": {
+      "word": "Tenis kortu",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Raket",
+          "Top",
+          "File",
+          "Servis",
+          "Çizgi",
+          "Hakem",
+          "Oyuncu",
+          "Zemin",
+          "Maç"
+        ],
+        "medium": [
+          "Baz çizgisi",
+          "Toprak",
+          "Çim",
+          "Sert yüzey",
+          "Tekler",
+          "Çiftler",
+          "Saha görevlisi",
+          "Tribün",
+          "Skor tabelası"
+        ],
+        "hard": [
+          "Arka alan",
+          "Yan çizgi",
+          "Servis karesi",
+          "Saha süpürme",
+          "Yağmur örtüsü",
+          "Top izi",
+          "Çizgi hakemi",
+          "Merkez işareti",
+          "Kayarak duruş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0007 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:50.426897+00:00",
+      "rationale": "Tenis kortu: Spor medium; Türkçe oyuncularca tanınır, fakat hakkında konuşmak biraz düşünme gerektirir. Hintability HIGH: tenis oyununun çizgileri, yüzeyi ve saha donanımı; nesne, eylem, ortam ve sonuç çeşitliliği 27 ipucu sağlar.\neasy/Raket: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Raket ayrı, açıklanabilir bir çağrışımdır.\neasy/Top: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Top ayrı, açıklanabilir bir çağrışımdır.\neasy/File: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında File ayrı, açıklanabilir bir çağrışımdır.\neasy/Servis: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Servis ayrı, açıklanabilir bir çağrışımdır.\neasy/Çizgi: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Çizgi ayrı, açıklanabilir bir çağrışımdır.\neasy/Hakem: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Hakem ayrı, açıklanabilir bir çağrışımdır.\neasy/Oyuncu: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Oyuncu ayrı, açıklanabilir bir çağrışımdır.\neasy/Zemin: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Zemin ayrı, açıklanabilir bir çağrışımdır.\neasy/Maç: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Maç ayrı, açıklanabilir bir çağrışımdır.\nmedium/Baz çizgisi: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Baz çizgisi ayrı, açıklanabilir bir çağrışımdır.\nmedium/Toprak: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Toprak ayrı, açıklanabilir bir çağrışımdır.\nmedium/Çim: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Çim ayrı, açıklanabilir bir çağrışımdır.\nmedium/Sert yüzey: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Sert yüzey ayrı, açıklanabilir bir çağrışımdır.\nmedium/Tekler: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Tekler ayrı, açıklanabilir bir çağrışımdır.\nmedium/Çiftler: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Çiftler ayrı, açıklanabilir bir çağrışımdır.\nmedium/Saha görevlisi: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Saha görevlisi ayrı, açıklanabilir bir çağrışımdır.\nmedium/Tribün: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Tribün ayrı, açıklanabilir bir çağrışımdır.\nmedium/Skor tabelası: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Skor tabelası ayrı, açıklanabilir bir çağrışımdır.\nhard/Arka alan: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Arka alan ayrı, açıklanabilir bir çağrışımdır.\nhard/Yan çizgi: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Yan çizgi ayrı, açıklanabilir bir çağrışımdır.\nhard/Servis karesi: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Servis karesi ayrı, açıklanabilir bir çağrışımdır.\nhard/Saha süpürme: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Saha süpürme ayrı, açıklanabilir bir çağrışımdır.\nhard/Yağmur örtüsü: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Yağmur örtüsü ayrı, açıklanabilir bir çağrışımdır.\nhard/Top izi: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Top izi ayrı, açıklanabilir bir çağrışımdır.\nhard/Çizgi hakemi: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Çizgi hakemi ayrı, açıklanabilir bir çağrışımdır.\nhard/Merkez işareti: tenis oyununun çizgileri, yüzeyi ve saha donanımı bağlamında Merkez işareti ayrı, açıklanabilir bir çağrışımdır.\nhard/Kayarak duruş: Toprak kortta oyuncu kayarak topa yetişip kendini durdurabilir."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3e3270514cc086edf696d2774293129b83e3fdf096d50bcbecf23c35cefb5003",
+    "batch_id": "c-f7922ec83b99-medium-b0007",
+    "runtime": {
+      "word": "Voleybol filesi",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Top",
+          "Smaç",
+          "Pas",
+          "Blok",
+          "Saha",
+          "Takım",
+          "Hakem",
+          "Direk",
+          "Çizgi"
+        ],
+        "medium": [
+          "Anten",
+          "Yükseklik",
+          "Dokunma",
+          "Kurulum",
+          "Gerginlik",
+          "Set",
+          "İp",
+          "Sınır",
+          "Alt bant"
+        ],
+        "hard": [
+          "Üst bant",
+          "Kare örgü",
+          "Direk kılıfı",
+          "Orta çizgi",
+          "Yan bant",
+          "Kablo",
+          "Göz açıklığı",
+          "Blok teması",
+          "Germe vidası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0007 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:50.426897+00:00",
+      "rationale": "Voleybol filesi: Spor medium; Türkçe oyuncularca tanınır, fakat hakkında konuşmak biraz düşünme gerektirir. Hintability HIGH: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları; nesne, eylem, ortam ve sonuç çeşitliliği 27 ipucu sağlar.\neasy/Top: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Top ayrı, açıklanabilir bir çağrışımdır.\neasy/Smaç: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Smaç ayrı, açıklanabilir bir çağrışımdır.\neasy/Pas: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Pas ayrı, açıklanabilir bir çağrışımdır.\neasy/Blok: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Blok ayrı, açıklanabilir bir çağrışımdır.\neasy/Saha: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Saha ayrı, açıklanabilir bir çağrışımdır.\neasy/Takım: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Takım ayrı, açıklanabilir bir çağrışımdır.\neasy/Hakem: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Hakem ayrı, açıklanabilir bir çağrışımdır.\neasy/Direk: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Direk ayrı, açıklanabilir bir çağrışımdır.\neasy/Çizgi: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Çizgi ayrı, açıklanabilir bir çağrışımdır.\nmedium/Anten: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Anten ayrı, açıklanabilir bir çağrışımdır.\nmedium/Yükseklik: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Yükseklik ayrı, açıklanabilir bir çağrışımdır.\nmedium/Dokunma: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Dokunma ayrı, açıklanabilir bir çağrışımdır.\nmedium/Kurulum: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Kurulum ayrı, açıklanabilir bir çağrışımdır.\nmedium/Gerginlik: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Gerginlik ayrı, açıklanabilir bir çağrışımdır.\nmedium/Set: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Set ayrı, açıklanabilir bir çağrışımdır.\nmedium/İp: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında İp ayrı, açıklanabilir bir çağrışımdır.\nmedium/Sınır: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Sınır ayrı, açıklanabilir bir çağrışımdır.\nmedium/Alt bant: Filenin alt kenarını belirleyen bant, üst banttan ayrı fiziksel parçadır.\nhard/Üst bant: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Üst bant ayrı, açıklanabilir bir çağrışımdır.\nhard/Kare örgü: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Kare örgü ayrı, açıklanabilir bir çağrışımdır.\nhard/Direk kılıfı: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Direk kılıfı ayrı, açıklanabilir bir çağrışımdır.\nhard/Orta çizgi: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Orta çizgi ayrı, açıklanabilir bir çağrışımdır.\nhard/Yan bant: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Yan bant ayrı, açıklanabilir bir çağrışımdır.\nhard/Kablo: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Kablo ayrı, açıklanabilir bir çağrışımdır.\nhard/Göz açıklığı: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Göz açıklığı ayrı, açıklanabilir bir çağrışımdır.\nhard/Blok teması: voleybolda oyun alanını ayıran donanımın konumu, yapısı ve temasları bağlamında Blok teması ayrı, açıklanabilir bir çağrışımdır.\nhard/Germe vidası: Direkteki germe düzeneği filenin üst kablosunu sıkı tutabilir."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "203fc6b8b9c0c4b96fccba3aa4416d3deea3387e9766600b1570f4a916dce53c",
+    "batch_id": "c-f7922ec83b99-medium-b0007",
+    "runtime": {
+      "word": "Spor hekimi",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sakatlık",
+          "Muayene",
+          "Sağlık",
+          "Tedavi",
+          "Kas",
+          "İyileşme",
+          "İlk yardım",
+          "Klinik",
+          "Kontrol"
+        ],
+        "medium": [
+          "Fizik tedavi",
+          "Dizlik",
+          "Rapor",
+          "Antrenman",
+          "Kulüp",
+          "İlaç",
+          "Esneme",
+          "Ağrı",
+          "Ameliyat"
+        ],
+        "hard": [
+          "MR",
+          "Rehabilitasyon",
+          "Tendon",
+          "Buz torbası",
+          "Nüks",
+          "Saha kenarı",
+          "Geri dönüş",
+          "İzin belgesi",
+          "Şişlik"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0007 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:50.426897+00:00",
+      "rationale": "Spor hekimi: Spor medium; Türkçe oyuncularca tanınır, fakat hakkında konuşmak biraz düşünme gerektirir. Hintability HIGH: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş; nesne, eylem, ortam ve sonuç çeşitliliği 27 ipucu sağlar.\neasy/Sakatlık: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Sakatlık ayrı, açıklanabilir bir çağrışımdır.\neasy/Muayene: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Muayene ayrı, açıklanabilir bir çağrışımdır.\neasy/Sağlık: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Sağlık ayrı, açıklanabilir bir çağrışımdır.\neasy/Tedavi: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Tedavi ayrı, açıklanabilir bir çağrışımdır.\neasy/Kas: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Kas ayrı, açıklanabilir bir çağrışımdır.\neasy/İyileşme: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında İyileşme ayrı, açıklanabilir bir çağrışımdır.\neasy/İlk yardım: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında İlk yardım ayrı, açıklanabilir bir çağrışımdır.\neasy/Klinik: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Klinik ayrı, açıklanabilir bir çağrışımdır.\neasy/Kontrol: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Kontrol ayrı, açıklanabilir bir çağrışımdır.\nmedium/Fizik tedavi: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Fizik tedavi ayrı, açıklanabilir bir çağrışımdır.\nmedium/Dizlik: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Dizlik ayrı, açıklanabilir bir çağrışımdır.\nmedium/Rapor: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Rapor ayrı, açıklanabilir bir çağrışımdır.\nmedium/Antrenman: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Antrenman ayrı, açıklanabilir bir çağrışımdır.\nmedium/Kulüp: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Kulüp ayrı, açıklanabilir bir çağrışımdır.\nmedium/İlaç: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında İlaç ayrı, açıklanabilir bir çağrışımdır.\nmedium/Esneme: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Esneme ayrı, açıklanabilir bir çağrışımdır.\nmedium/Ağrı: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Ağrı ayrı, açıklanabilir bir çağrışımdır.\nmedium/Ameliyat: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Ameliyat ayrı, açıklanabilir bir çağrışımdır.\nhard/MR: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında MR ayrı, açıklanabilir bir çağrışımdır.\nhard/Rehabilitasyon: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Rehabilitasyon ayrı, açıklanabilir bir çağrışımdır.\nhard/Tendon: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Tendon ayrı, açıklanabilir bir çağrışımdır.\nhard/Buz torbası: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Buz torbası ayrı, açıklanabilir bir çağrışımdır.\nhard/Nüks: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Nüks ayrı, açıklanabilir bir çağrışımdır.\nhard/Saha kenarı: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Saha kenarı ayrı, açıklanabilir bir çağrışımdır.\nhard/Geri dönüş: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Geri dönüş ayrı, açıklanabilir bir çağrışımdır.\nhard/İzin belgesi: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında İzin belgesi ayrı, açıklanabilir bir çağrışımdır.\nhard/Şişlik: antrenman ve müsabakada sakatlık değerlendirmesi ile spora dönüş bağlamında Şişlik ayrı, açıklanabilir bir çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "1b492d95e63d98edabff9796f1a5ff23d1a1e1f08260f859674f215d0a72c2bb",
+    "batch_id": "c-f7922ec83b99-medium-b0007",
+    "runtime": {
+      "word": "Madalya töreni",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ödül",
+          "Podyum",
+          "Alkış",
+          "Kazanan",
+          "Yarış",
+          "Seyirci",
+          "Bayrak",
+          "Sahne",
+          "Fotoğraf"
+        ],
+        "medium": [
+          "Sıralama",
+          "Anons",
+          "Takdim",
+          "Boyun",
+          "Altın",
+          "Gümüş",
+          "Bronz",
+          "Milli marş",
+          "Mikrofon"
+        ],
+        "hard": [
+          "Protokol",
+          "Kurdele",
+          "Flaş",
+          "Ödül tepsisi",
+          "El sıkışma",
+          "Kürsü basamağı",
+          "Çiçek buketi",
+          "Basın alanı",
+          "Ülke adı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0007 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:50.426897+00:00",
+      "rationale": "Madalya töreni: Spor medium; Türkçe oyuncularca tanınır, fakat hakkında konuşmak biraz düşünme gerektirir. Hintability HIGH: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol; nesne, eylem, ortam ve sonuç çeşitliliği 27 ipucu sağlar.\neasy/Ödül: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Ödül ayrı, açıklanabilir bir çağrışımdır.\neasy/Podyum: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Podyum ayrı, açıklanabilir bir çağrışımdır.\neasy/Alkış: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Alkış ayrı, açıklanabilir bir çağrışımdır.\neasy/Kazanan: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Kazanan ayrı, açıklanabilir bir çağrışımdır.\neasy/Yarış: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Yarış ayrı, açıklanabilir bir çağrışımdır.\neasy/Seyirci: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Seyirci ayrı, açıklanabilir bir çağrışımdır.\neasy/Bayrak: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Bayrak ayrı, açıklanabilir bir çağrışımdır.\neasy/Sahne: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Sahne ayrı, açıklanabilir bir çağrışımdır.\neasy/Fotoğraf: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Fotoğraf ayrı, açıklanabilir bir çağrışımdır.\nmedium/Sıralama: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Sıralama ayrı, açıklanabilir bir çağrışımdır.\nmedium/Anons: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Anons ayrı, açıklanabilir bir çağrışımdır.\nmedium/Takdim: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Takdim ayrı, açıklanabilir bir çağrışımdır.\nmedium/Boyun: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Boyun ayrı, açıklanabilir bir çağrışımdır.\nmedium/Altın: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Altın ayrı, açıklanabilir bir çağrışımdır.\nmedium/Gümüş: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Gümüş ayrı, açıklanabilir bir çağrışımdır.\nmedium/Bronz: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Bronz ayrı, açıklanabilir bir çağrışımdır.\nmedium/Milli marş: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Milli marş ayrı, açıklanabilir bir çağrışımdır.\nmedium/Mikrofon: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Mikrofon ayrı, açıklanabilir bir çağrışımdır.\nhard/Protokol: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Protokol ayrı, açıklanabilir bir çağrışımdır.\nhard/Kurdele: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Kurdele ayrı, açıklanabilir bir çağrışımdır.\nhard/Flaş: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Flaş ayrı, açıklanabilir bir çağrışımdır.\nhard/Ödül tepsisi: Takdim edilecek madalyalar görevli tarafından tepsiyle taşınabilir.\nhard/El sıkışma: Derece alan sporcu ödülü veren görevliyle el sıkışabilir.\nhard/Kürsü basamağı: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Kürsü basamağı ayrı, açıklanabilir bir çağrışımdır.\nhard/Çiçek buketi: Bazı madalya takdimlerinde derece alan sporcuya çiçek de verilir.\nhard/Basın alanı: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Basın alanı ayrı, açıklanabilir bir çağrışımdır.\nhard/Ülke adı: yarışma sonrasında derecelerin ödüllendirilmesi ve protokol bağlamında Ülke adı ayrı, açıklanabilir bir çağrışımdır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "261a461212b47daed10d6c6e084d03c1a9a5849d505beb2d97cfa567f7fa325e",
+    "batch_id": "c-f7922ec83b99-medium-b0007",
+    "runtime": {
+      "word": "Yedek kulübesi",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Bekleme",
+          "Takım",
+          "Antrenör",
+          "Maç",
+          "Oyuncu",
+          "Saha kenarı",
+          "Oturma",
+          "Forma",
+          "Değişiklik"
+        ],
+        "medium": [
+          "Isınma",
+          "Taktik",
+          "Su şişesi",
+          "İlk on bir",
+          "Numara tabelası",
+          "Görevli",
+          "Sağlık ekibi",
+          "Yorgunluk",
+          "Sakatlık"
+        ],
+        "hard": [
+          "Teknik alan",
+          "Yağmurluk",
+          "İtiraz",
+          "Devre arası",
+          "Süre kazanma",
+          "Isınma yeleği",
+          "Kamera",
+          "Pleksiglas",
+          "Dördüncü hakem"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0007 native joint Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:50.426897+00:00",
+      "rationale": "Yedek kulübesi: Spor medium; Türkçe oyuncularca tanınır, fakat hakkında konuşmak biraz düşünme gerektirir. Hintability HIGH: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı; nesne, eylem, ortam ve sonuç çeşitliliği 27 ipucu sağlar.\neasy/Bekleme: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Bekleme ayrı, açıklanabilir bir çağrışımdır.\neasy/Takım: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Takım ayrı, açıklanabilir bir çağrışımdır.\neasy/Antrenör: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Antrenör ayrı, açıklanabilir bir çağrışımdır.\neasy/Maç: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Maç ayrı, açıklanabilir bir çağrışımdır.\neasy/Oyuncu: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Oyuncu ayrı, açıklanabilir bir çağrışımdır.\neasy/Saha kenarı: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Saha kenarı ayrı, açıklanabilir bir çağrışımdır.\neasy/Oturma: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Oturma ayrı, açıklanabilir bir çağrışımdır.\neasy/Forma: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Forma ayrı, açıklanabilir bir çağrışımdır.\neasy/Değişiklik: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Değişiklik ayrı, açıklanabilir bir çağrışımdır.\nmedium/Isınma: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Isınma ayrı, açıklanabilir bir çağrışımdır.\nmedium/Taktik: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Taktik ayrı, açıklanabilir bir çağrışımdır.\nmedium/Su şişesi: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Su şişesi ayrı, açıklanabilir bir çağrışımdır.\nmedium/İlk on bir: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında İlk on bir ayrı, açıklanabilir bir çağrışımdır.\nmedium/Numara tabelası: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Numara tabelası ayrı, açıklanabilir bir çağrışımdır.\nmedium/Görevli: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Görevli ayrı, açıklanabilir bir çağrışımdır.\nmedium/Sağlık ekibi: Sakatlanan oyuncuya müdahale için sağlık görevlileri kulübe çevresinde hazır bekler.\nmedium/Yorgunluk: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Yorgunluk ayrı, açıklanabilir bir çağrışımdır.\nmedium/Sakatlık: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Sakatlık ayrı, açıklanabilir bir çağrışımdır.\nhard/Teknik alan: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Teknik alan ayrı, açıklanabilir bir çağrışımdır.\nhard/Yağmurluk: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Yağmurluk ayrı, açıklanabilir bir çağrışımdır.\nhard/İtiraz: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında İtiraz ayrı, açıklanabilir bir çağrışımdır.\nhard/Devre arası: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Devre arası ayrı, açıklanabilir bir çağrışımdır.\nhard/Süre kazanma: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Süre kazanma ayrı, açıklanabilir bir çağrışımdır.\nhard/Isınma yeleği: Sahaya girmeyi bekleyen oyuncuların hazırlık sırasında giydiği ayrı antrenman giysisidir.\nhard/Kamera: oyuna girmeyi bekleyen takımın saha kenarındaki alanı ve maç akışı bağlamında Kamera ayrı, açıklanabilir bir çağrışımdır.\nhard/Pleksiglas: Saha kenarındaki oturma alanının saydam koruyucu panellerinde kullanılabilen malzemedir.\nhard/Dördüncü hakem: Oyuncu değişikliği sırasında dördüncü hakem kulübe ile saha arasında iletişim kurar."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

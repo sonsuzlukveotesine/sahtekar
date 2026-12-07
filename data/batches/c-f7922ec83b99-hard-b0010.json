@@ -1,0 +1,307 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "374dec1876d7c25be7c9a32300c2df329065aee50e1b87b125aa189c182fe10b",
+    "batch_id": "c-f7922ec83b99-hard-b0010",
+    "runtime": {
+      "word": "Deplasman golü kuralı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Futbol",
+          "Gol",
+          "Rakip saha",
+          "İki maç",
+          "Eleme",
+          "Tribün",
+          "Skor",
+          "Seyahat",
+          "Ev sahibi"
+        ],
+        "medium": [
+          "Rövanş",
+          "Beraberlik",
+          "İlk ayak",
+          "Konuk takım",
+          "Toplam skor",
+          "Eşitlik",
+          "Avrupa kupası",
+          "Saha avantajı",
+          "Turu geçmek"
+        ],
+        "hard": [
+          "1-1",
+          "Gollü beraberlik",
+          "İlk maç sonucu",
+          "Dış saha",
+          "Gollü yenilgi",
+          "1-0, 1-2",
+          "Bir golün değeri",
+          "İkinci karşılaşma",
+          "Eşleşme hesabı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0010 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:15:33.990090+00:00",
+      "rationale": "hard: İki ayaklı eşleşmelerde saha dışındaki golün eşitlik hesabındaki özel rolüne dayanan, kural bilgisi gerektiren tarihsel futbol kavramıdır.\nhintability HIGH: saha, seyahat, skor, eşitlik, eleme ve tribün eksenlerinde ayrı çağrışımlar kurulur.\neasy/Futbol: Kavramın kullanıldığı spor.\neasy/Gol: Karşılaştırılan skor birimi.\neasy/Rakip saha: Golün atıldığı yerin önemini çağrıştırır.\neasy/İki maç: Eşleşmenin iki karşılaşmadan oluştuğunu düşündürür.\neasy/Eleme: Kuralın ilgili olduğu turnuva aşaması.\neasy/Tribün: Ev sahibi ve konuk ayrımını hatırlatır.\neasy/Skor: İki karşılaşmanın sonucu karşılaştırılır.\neasy/Seyahat: Takımın kendi sahasından uzaklaşmasıyla bağlantı.\neasy/Ev sahibi: Karşı sahada oynayan tarafı belirleyen karşıt rol.\nmedium/Rövanş: İkinci karşılaşmadaki hesapla bağlantı.\nmedium/Beraberlik: Eşit toplam skor durumunu düşündürür.\nmedium/İlk ayak: İki maçlı eşleşmenin başlangıcı.\nmedium/Konuk takım: Diğer takımın sahasındaki oyuncu grubu.\nmedium/Toplam skor: İki maçın golleri birlikte ele alınır.\nmedium/Eşitlik: Özel ayırma hesabının doğduğu durum.\nmedium/Avrupa kupası: Kavramın bilindiği turnuva bağlamı.\nmedium/Saha avantajı: Ev sahibi olmanın karşılaştırmalı etkisi.\nmedium/Turu geçmek: Kuralın etkileyebildiği sonuç.\nhard/1-1: İki ayaklı eşleşmede olası skor örneği.\nhard/Gollü beraberlik: İki ayaklı eşleşmede konuk takımın file bulduğu beraberlik biçimi.\nhard/İlk maç sonucu: Rövanştaki tur hesabını etkileyen önceki skor.\nhard/Dış saha: Konuk tarafın oynadığı yer.\nhard/Gollü yenilgi: Konuk takımın mağlup olsa da gol atması, iki ayaklı eşitlik hesabında ayrı değer taşıyabilir.\nhard/1-0, 1-2: İki ayakta karşı taraflara göre alınan bu skorlar, eşit toplamda konuk golünün belirleyici olabileceği örnek oluşturur.\nhard/Bir golün değeri: Eşit toplam skor halinde golün atıldığı yere bağlanan özel önem.\nhard/İkinci karşılaşma: İlk sonucun ardından yapılan maç.\nhard/Eşleşme hesabı: İki sonucun birlikte değerlendirilmesi.\nrevision: 19 sorunlu ipucu bağımsız QA gerekçelerine göre hedefli değiştirildi; diğer ipuçları korundu.\nrevision: İkinci bağımsız QA tarafından işaretlenen dört ipucu hedefli değiştirildi; 131 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7ca25af326b1006710987254772b11f304e11e35d0000568a8f50386693b7942",
+    "batch_id": "c-f7922ec83b99-hard-b0010",
+    "runtime": {
+      "word": "Finansal fair play",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Futbol",
+          "Kulüp",
+          "Bütçe",
+          "Transfer",
+          "Para",
+          "Gelir",
+          "Gider",
+          "Yönetim",
+          "Rekabet"
+        ],
+        "medium": [
+          "Denetim",
+          "Borç",
+          "Sponsor",
+          "Maaş",
+          "Bilanço",
+          "Ceza",
+          "Lisans",
+          "Kulüp kasası",
+          "Muhasebe"
+        ],
+        "hard": [
+          "Transfer bütçesi",
+          "Mali disiplin",
+          "Zarar",
+          "Kulüp başkanı",
+          "Sözleşme bedeli",
+          "Bilet hasılatı",
+          "Yayın geliri",
+          "Yaptırım",
+          "Gelir-gider dengesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0010 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:15:33.990090+00:00",
+      "rationale": "hard: Kulüplerin sportif rekabet içinde gelir ve harcamalarını dengelemeye yönelik düzenlemeleri anlamak, gündelik spor bilgisinden daha özel mali bilgi gerektirir.\nhintability HIGH: kulüp yönetimi, ekonomi, transfer, denetim ve yaptırım eksenleri farklı ipuçları sağlar.\neasy/Futbol: Kulüplerin mali düzenlemeleriyle bilinen spor.\neasy/Kulüp: Mali kayıtları incelenen kuruluş.\neasy/Bütçe: Gelir ve gider planının temel kavramı.\neasy/Transfer: Kulüp harcamasının yaygın kalemi.\neasy/Para: Mali çerçevenin genel konusu.\neasy/Gelir: Hesaplarda izlenen kaynak akışı.\neasy/Gider: Hesaplarda izlenen harcama akışı.\neasy/Yönetim: Kulübün mali kararlarını alan yapı.\neasy/Rekabet: Kulüpler arasındaki sportif yarış.\nmedium/Denetim: Kulüp maliyetlerinin incelenmesi.\nmedium/Borç: Kulüp bilançosunun yükümlülük yönü.\nmedium/Sponsor: Kulüp gelirinin olası kaynağı.\nmedium/Maaş: Oyunculara yapılan düzenli ödeme.\nmedium/Bilanço: Varlık ve yükümlülükleri gösteren mali tablo.\nmedium/Ceza: Kural ihlaline bağlanabilecek sonuç.\nmedium/Lisans: Mali koşullarla ilişkilendirilebilen yarışma izni.\nmedium/Kulüp kasası: Mali kaynakların tutulduğu mecazi yer.\nmedium/Muhasebe: Gelir ve gider kayıtlarının tutulduğu alan.\nhard/Transfer bütçesi: Oyuncu alımı için ayrılan mali kaynak.\nhard/Mali disiplin: Kulüp bütçesinin kontrol altında tutulması.\nhard/Zarar: Gelirin gideri karşılamamasının sonucu.\nhard/Kulüp başkanı: Mali tercihlerden sorumlu yönetici rolü.\nhard/Sözleşme bedeli: Oyuncu anlaşmasının parasal yönü.\nhard/Bilet hasılatı: Kulübün maç günü gelirlerinden biri.\nhard/Yayın geliri: Kulüplerin medya kaynaklı geliri.\nhard/Yaptırım: Uyumsuzluk sonrası uygulanabilecek sonuç.\nhard/Gelir-gider dengesi: Kulüp mali düzenlemelerinde izlenen iki akışın ilişkisi.\nrevision: 19 sorunlu ipucu bağımsız QA gerekçelerine göre hedefli değiştirildi; diğer ipuçları korundu.\nrevision: İkinci bağımsız QA tarafından işaretlenen dört ipucu hedefli değiştirildi; 131 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e78a01cb251aa9c8148b8f7e72a17e17b5658f6e1dc8e42bd8b1a7dd596f3ee2",
+    "batch_id": "c-f7922ec83b99-hard-b0010",
+    "runtime": {
+      "word": "Yabancı oyuncu sınırı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Takım",
+          "Futbol",
+          "Kadro",
+          "Lig",
+          "Transfer",
+          "Ülke",
+          "Yurt dışı transfer",
+          "Kulüp",
+          "Sayı"
+        ],
+        "medium": [
+          "Vatandaşlık",
+          "Lisans",
+          "Sezon",
+          "Federasyon",
+          "Yerel oyuncu",
+          "Kontenjan",
+          "İlk on bir",
+          "Pasaport",
+          "Kadro planı"
+        ],
+        "hard": [
+          "Çifte vatandaşlık",
+          "Tescil",
+          "Altyapı",
+          "Maç kadrosu",
+          "Sözleşme",
+          "Statü",
+          "Yedek kulübesi",
+          "Federasyon kararı",
+          "Sezon başı listesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0010 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:15:33.990090+00:00",
+      "rationale": "hard: Takım kadrolarında ülke dışından gelen sporculara yönelik sayı kısıtını bilmek, lig organizasyonu ve kadro düzenlemelerine aşinalık gerektirir.\nhintability HIGH: kadro, vatandaşlık, transfer, lig, lisans ve seçme alanları çeşitlilik sağlar.\neasy/Takım: Oyuncuların bir araya geldiği sportif grup.\neasy/Futbol: Kadro kurallarının sık konuşulduğu spor.\neasy/Kadro: Oyuncu listesinin kendisi.\neasy/Lig: Kuralların uygulandığı yarışma düzeni.\neasy/Transfer: Dışarıdan sporcu katılmasının yolu.\neasy/Ülke: Vatandaşlık ayrımının kaynağı.\neasy/Yurt dışı transfer: Farklı ülkeden oyuncunun kadroya katılma yolu.\neasy/Kulüp: Kadroyu oluşturan kuruluş.\neasy/Sayı: Kısıtın nicelik yönü.\nmedium/Vatandaşlık: Oyuncunun hangi ülkeye bağlı sayıldığını belirler.\nmedium/Lisans: Sporcunun yarışmaya kaydedilmesi.\nmedium/Sezon: Kadro düzenlemelerinin takvim aralığı.\nmedium/Federasyon: Yarışma kurallarını belirleyen kurum.\nmedium/Yerel oyuncu: Dış ülkeden gelen oyuncuyla karşıt kadro türü.\nmedium/Kontenjan: Ayrılan azami kadro payı.\nmedium/İlk on bir: Maça başlayan kadro bölümü.\nmedium/Pasaport: Vatandaşlıkla ilişkilendirilen belge.\nmedium/Kadro planı: Oyuncu tercihlerini önceden düzenleme.\nhard/Çifte vatandaşlık: Oyuncu statüsünü etkileyebilen kimlik durumu.\nhard/Tescil: Sporcunun resmi kayda alınması.\nhard/Altyapı: Yerel oyuncu yetiştirme yolu.\nhard/Maç kadrosu: Karşılaşma için seçilen oyuncu listesi.\nhard/Sözleşme: Sporcunun kulüple yaptığı anlaşma.\nhard/Statü: Oyuncunun kurallar içindeki sınıflandırılması.\nhard/Yedek kulübesi: Maç kadrosundaki başlangıç dışı oyuncuların yeri.\nhard/Federasyon kararı: Oyuncu statüsünü belirleyen kural koyucu kurumun düzenlemesi.\nhard/Sezon başı listesi: Kulübün kadro kotasına göre hazırladığı oyuncu kaydı.\nrevision: 19 sorunlu ipucu bağımsız QA gerekçelerine göre hedefli değiştirildi; diğer ipuçları korundu.\nrevision: İkinci bağımsız QA tarafından işaretlenen dört ipucu hedefli değiştirildi; 131 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "78cf5bc4a849fd14f9a52dc191d5e04537c369f0605c55e7b3823655fe0bbe5d",
+    "batch_id": "c-f7922ec83b99-hard-b0010",
+    "runtime": {
+      "word": "Draft seçimi",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Basketbol",
+          "Takım",
+          "Genç oyuncu",
+          "Lig",
+          "Sıra",
+          "Aday",
+          "Amerika",
+          "Kariyer",
+          "Forma"
+        ],
+        "medium": [
+          "NBA",
+          "Üniversite",
+          "Seçim hakkı",
+          "Birinci tur",
+          "Acemi",
+          "Sürpriz tercih",
+          "Takım ihtiyacı",
+          "İzleme raporu",
+          "Lig komiseri"
+        ],
+        "hard": [
+          "Lotarya",
+          "Sıra takası",
+          "Potansiyel",
+          "Gözlemci",
+          "İlk tercih",
+          "İsim anonsu",
+          "Takım şapkası",
+          "Yeni yetenek",
+          "Oyuncu hakları"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0010 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:15:33.990090+00:00",
+      "rationale": "hard: Özellikle Kuzey Amerika liglerinde genç sporcuların takımlara sıralı biçimde dağıtılmasına ilişkin özel bir organizasyon terimidir.\nhintability HIGH: genç sporcu, lig, sıra, hak, takım ve kariyer başlangıcı eksenleri doğal ipuçları üretir.\neasy/Basketbol: Kavramın yaygın bilindiği spor.\neasy/Takım: Sporcuyu bünyesine alan taraf.\neasy/Genç oyuncu: Sürece katılan sporcu profili.\neasy/Lig: Takımların ortak seçme düzeni.\neasy/Sıra: Takımların seçim hakkı dizilişi.\neasy/Aday: Seçilmeyi bekleyen sporcu.\neasy/Amerika: Kavramın yaygınlaşmış olduğu coğrafya.\neasy/Kariyer: Sporcunun profesyonel yolculuğu.\neasy/Forma: Seçim sonrası takım aidiyeti simgesi.\nmedium/NBA: Kavramla özdeşleşen basketbol ligi.\nmedium/Üniversite: Bazı adayların yetiştiği spor ortamı.\nmedium/Seçim hakkı: Takımın aday alma sırası.\nmedium/Birinci tur: Sıralı seçmenin erken aşaması.\nmedium/Acemi: Profesyonel düzeye yeni gelen oyuncu.\nmedium/Sürpriz tercih: Takımın beklenenden farklı bir adayı seçmesi, sıralı oyuncu alma sürecine özgü olaydır.\nmedium/Takım ihtiyacı: Aday değerlendirmesinde rol oynayan gereksinim.\nmedium/İzleme raporu: Adayı değerlendirme belgesi.\nmedium/Lig komiseri: Oyuncu tercihlerinin duyurulmasında görev alabilen lig yöneticisi.\nhard/Lotarya: Bazı liglerde ilk sıraları belirleyen çekiliş.\nhard/Sıra takası: Takımların seçme haklarını değiştirmesi.\nhard/Potansiyel: Adayın ilerideki performans beklentisi.\nhard/Gözlemci: Adayları izleyen görevli.\nhard/İlk tercih: Bir takımın en erken seçme olanağı.\nhard/İsim anonsu: Adayın seçildiğinin ilanı.\nhard/Takım şapkası: Yeni seçilen sporcunun kulüp simgesini taşıdığı nesne.\nhard/Yeni yetenek: Profesyonel lige katılan sporcu.\nhard/Oyuncu hakları: Takımın seçim sonrası sporcu üzerindeki sözleşme hakkı.\nrevision: 19 sorunlu ipucu bağımsız QA gerekçelerine göre hedefli değiştirildi; diğer ipuçları korundu.\nrevision: İkinci bağımsız QA tarafından işaretlenen dört ipucu hedefli değiştirildi; 131 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0b7284a73392de829047dba18d451161451237bb32884df67d1317859b5a3761",
+    "batch_id": "c-f7922ec83b99-hard-b0010",
+    "runtime": {
+      "word": "Maraton duvarı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Koşu",
+          "Yorgunluk",
+          "Yarışı bırakmak",
+          "Su",
+          "Tempo",
+          "Bacak",
+          "Bitiş çizgisi",
+          "Uzun mesafe",
+          "Ter"
+        ],
+        "medium": [
+          "Enerji kaybı",
+          "Karbonhidrat",
+          "Yavaşlama",
+          "Kaslar",
+          "Dayanıklılık",
+          "Beslenme",
+          "Otuzuncu kilometre",
+          "Zihinsel mücadele",
+          "İkmal noktası"
+        ],
+        "hard": [
+          "Glikojen",
+          "Yakıt deposu",
+          "Jel",
+          "Adım kısalması",
+          "Kan şekeri",
+          "Yürüme molası",
+          "Efor yönetimi",
+          "Sıvı kaybı",
+          "Psikolojik eşik"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0010 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:15:33.990090+00:00",
+      "rationale": "hard: Uzun koşunun ileri bölümünde enerji tükenmesiyle beliren ani performans düşüşünü anlatan koşucu jargonu; yarışın adıyla aynı kavram değildir.\nhintability HIGH: beden, yakıt, tempo, yarış mesafesi, beslenme ve zihinsel deneyimden farklı çağrışımlar kurulur.\neasy/Koşu: Olayın yaşandığı spor eylemi.\neasy/Yorgunluk: Koşucunun baskın bedensel hissi.\neasy/Yarışı bırakmak: Ani enerji düşüşünün neden olabileceği davranış.\neasy/Su: Koşuda alınan temel sıvı.\neasy/Tempo: Düşüşe uğrayabilen koşu hızı.\neasy/Bacak: Zorlanmanın hissedildiği uzuv.\neasy/Bitiş çizgisi: Koşucunun ulaşmaya çalıştığı hedef.\neasy/Uzun mesafe: Olayın görüldüğü yarış tipi.\neasy/Ter: Uzun eforun fiziksel belirtisi.\nmedium/Enerji kaybı: Ani güç düşüşünün açıklaması.\nmedium/Karbonhidrat: Uzun koşu için kullanılan yakıt kaynağı.\nmedium/Yavaşlama: Koşucunun hızındaki görünür değişim.\nmedium/Kaslar: Enerji azalmasından etkilenen doku.\nmedium/Dayanıklılık: Uzun eforu sürdürme kapasitesi.\nmedium/Beslenme: Yarış öncesi ve sırasındaki yakıt planı.\nmedium/Otuzuncu kilometre: Uzun yarışın ilerleyen bölümüne işaret eder.\nmedium/Zihinsel mücadele: Zorluk anında sürdürme çabası.\nmedium/İkmal noktası: Koşucunun sıvı veya besin aldığı yer.\nhard/Glikojen: Kasların depoladığı enerjiyle ilgili madde.\nhard/Yakıt deposu: Tükenen bedensel enerji için mecaz.\nhard/Jel: Uzun koşuda alınabilen yoğun enerji ürünü.\nhard/Adım kısalması: Zorlanmayla değişebilen koşu biçimi.\nhard/Kan şekeri: Uzun koşuda enerji arzının sürdürülmesiyle ilgili bedensel gösterge; ani enerji düşüşüne anlamlı bağ kurar.\nhard/Yürüme molası: Koşuyu sürdüremeyen sporcunun geçici hareket değişimi.\nhard/Efor yönetimi: Koşu boyunca enerjiyi ayarlama.\nhard/Sıvı kaybı: Yetersiz hidrasyonun efor güçlüğüne katkısı.\nhard/Psikolojik eşik: Zorlanma sırasında koşucunun aşmaya çalıştığı zihinsel sınır.\nrevision: 19 sorunlu ipucu bağımsız QA gerekçelerine göre hedefli değiştirildi; diğer ipuçları korundu.\nrevision: İkinci bağımsız QA tarafından işaretlenen dört ipucu hedefli değiştirildi; 131 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  }
+]

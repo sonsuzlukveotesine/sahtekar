@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "d2d468f3fe64804eff6af7817480379b4de2e2227bc2bbc276e22b9479db181f",
+    "batch_id": "c-760b9913c8ef-hard-b0001",
+    "runtime": {
+      "word": "Alize rüzgârları",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Rüzgâr",
+          "Deniz",
+          "Yelken",
+          "Ekvator",
+          "Tropikler",
+          "Doğu",
+          "Gemi",
+          "Sıcak hava",
+          "Yön"
+        ],
+        "medium": [
+          "Ticaret yolu",
+          "Kuzey yarımküre",
+          "Enlem",
+          "Okyanus geçişi",
+          "Kuzeydoğu",
+          "Güneydoğu",
+          "Basınç kuşağı",
+          "Pusula",
+          "Nem taşıma"
+        ],
+        "hard": [
+          "Dönenceler",
+          "Coriolis",
+          "Alçalan hava",
+          "Yükselen hava",
+          "ITCZ",
+          "Atlantik rotası",
+          "Dolaşım hücresi",
+          "Batıya seyir",
+          "Süreklilik"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0001 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:40:20.226376+00:00",
+      "rationale": "hard: Dünya ölçeğinde düzenli esen tropikal rüzgârların yön ve kökenini anlamak, temel hava bilgisi ötesinde coğrafya bilgisi gerektirir.\nhintability HIGH: enlem, denizcilik, bulut, yön ve dolaşım ayrı çağrışımlar sağlar.\neasy/Rüzgâr: Sürekli hava hareketinin genel türü.\neasy/Deniz: Eski gemi rotalarının geçtiği geniş alan.\neasy/Yelken: Esintiden güç alan ulaşım aracı.\neasy/Ekvator: Rüzgârların yöneldiği yakın kuşak.\neasy/Tropikler: Etkin olduğu iklim bölgesi.\neasy/Doğu: Genel esme yönünün geldiği taraf.\neasy/Gemi: Tarihsel deniz ulaşımı bağlamı.\neasy/Sıcak hava: Tropikal hava dolaşımıyla bağlantı.\neasy/Yön: Sürekliliğiyle rota planlamasını etkiler.\nmedium/Ticaret yolu: Yelkenli deniz taşımacılığını etkilemiş rota.\nmedium/Kuzey yarımküre: Bu yarımkürede akımın kuzeydoğudan geldiği coğrafi alan.\nmedium/Enlem: Hava hareketinin kuşaklara göre değişmesi.\nmedium/Okyanus geçişi: Denizcilerin düzenli esintiden yararlandığı yolculuk.\nmedium/Kuzeydoğu: Kuzey yarımkürede geliş yönü.\nmedium/Güneydoğu: Güney yarımkürede geliş yönü.\nmedium/Basınç kuşağı: Havanın hareketini başlatan bölgeler.\nmedium/Pusula: Denizcilerin düzenli hava akımıyla birlikte kullandığı yön aracı.\nmedium/Nem taşıma: Deniz üzerinden hava kütlesinin getirdiği etki.\nhard/Dönenceler: Tropikal kuşağın sınırlarına işaret eder.\nhard/Coriolis: Dönen Dünya nedeniyle hava akımının sapması.\nhard/Alçalan hava: Subtropik yüksek basınçla ilişkili hareket.\nhard/Yükselen hava: Ekvator çevresinde ısınan havanın hareketi.\nhard/ITCZ: Ekvator yakınındaki yakınsama kuşağı.\nhard/Atlantik rotası: Yelken döneminde düzenli hava akışının etkilediği geçiş.\nhard/Dolaşım hücresi: Tropiklerdeki büyük ölçekli hava devinimi.\nhard/Batıya seyir: Doğudan esen hava akımıyla kolaylaşabilen yön.\nhard/Süreklilik: Mevsimlik fırtınadan ayrılan düzenli özellik.\nrevision: İlk bağımsız QA tarafından işaretlenen yedi ipucu hedefli değiştirildi; 263 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9e0c323c9aa74f1b34cb423701b079e88293eef0b8d49ac92688d7f1086e2489",
+    "batch_id": "c-760b9913c8ef-hard-b0001",
+    "runtime": {
+      "word": "Yağmur gölgesi",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Dağ",
+          "Yağmur",
+          "Kuraklık",
+          "Bulut",
+          "Rüzgâr",
+          "Vadi",
+          "Yamaç",
+          "Çöl",
+          "Nem"
+        ],
+        "medium": [
+          "Rüzgâr altı",
+          "Rüzgâr önü",
+          "Dağ sırası",
+          "Kuru hava",
+          "Yükselme",
+          "İniş",
+          "Orman sınırı",
+          "Yağış farkı",
+          "Yerleşim"
+        ],
+        "hard": [
+          "Fön etkisi",
+          "Yoğuşma",
+          "Kuru ova",
+          "Orografi",
+          "Hava kütlesi",
+          "Buhar kaybı",
+          "Bitki örtüsü farkı",
+          "Tarımsal verim",
+          "Bulut dağılması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0001 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:40:20.226376+00:00",
+      "rationale": "hard: Dağın rüzgâr altı tarafında yağışın azalmasını açıklayan iklimsel mekanizma, yer şekli ve hava hareketi ilişkisini kavramayı gerektirir.\nhintability HIGH: dağ, rüzgâr, bulut, yağış, kuraklık ve yerleşim eksenleri çeşitlidir.\neasy/Dağ: Nemli havanın yükselmeye zorlandığı engel.\neasy/Yağmur: Dağın bir yüzünde yoğunlaşan yağış.\neasy/Kuraklık: Diğer yüzde görülebilen sonuç.\neasy/Bulut: Yükselen havadaki su damlacıkları.\neasy/Rüzgâr: Nemli havayı dağa taşıyan hareket.\neasy/Vadi: Az yağışlı yamaçta bulunabilen yer şekli.\neasy/Yamaç: Dağın iki tarafındaki farklı alanlardan biri.\neasy/Çöl: Uzun süreli kuraklığın oluşabileceği ortam.\neasy/Nem: Yağışın ham maddesi olan hava içeriği.\nmedium/Rüzgâr altı: Dağın az yağış alan yönü.\nmedium/Rüzgâr önü: Havanın yükselip yağış bıraktığı karşı yön.\nmedium/Dağ sırası: Nemli hava akışına geniş engel oluşturan şekil.\nmedium/Kuru hava: Yağış bıraktıktan sonra inen hava.\nmedium/Yükselme: Havanın dağ boyunca yukarı hareketi.\nmedium/İniş: Dağın öte yüzünde havanın aşağı hareketi.\nmedium/Orman sınırı: Yağış farkıyla değişebilen bitki görünümü.\nmedium/Yağış farkı: İki yamaç arasında görülen sonuç.\nmedium/Yerleşim: Su azlığı yüzünden etkilenebilen insan etkinliği.\nhard/Fön etkisi: İnen havanın ısınıp kurumasıyla bağlantı.\nhard/Yoğuşma: Yükselen nemli havanın suya dönüşmesi.\nhard/Kuru ova: Dağın rüzgâr altındaki alanında gelişebilen az yağışlı düzlük.\nhard/Orografi: Dağın yağış üzerindeki yer şekli etkisi.\nhard/Hava kütlesi: Dağa çarpan nemli hava bütünü.\nhard/Buhar kaybı: Yağış sonrası havadaki nemin azalması.\nhard/Bitki örtüsü farkı: İki yamacın yağışa bağlı görünüm ayrılığı.\nhard/Tarımsal verim: Azalan yağışın üretime yansıyan sonucu.\nhard/Bulut dağılması: Dağın rüzgâr altına inen kuru havada bulutların seyrelmesi, kurak yamacın görünür sonucudur.\nrevision: İlk bağımsız QA tarafından işaretlenen yedi ipucu hedefli değiştirildi; 263 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b66d2c42358518dd6ed9a2081e4a8c06257077ec6e9b275a1f1e6ccafb323820",
+    "batch_id": "c-760b9913c8ef-hard-b0001",
+    "runtime": {
+      "word": "Pasifik Ateş Çemberi",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Deprem",
+          "Yanardağ",
+          "Okyanus",
+          "Japonya",
+          "Kül",
+          "Tsunami",
+          "Ada",
+          "Lav",
+          "Kıyı"
+        ],
+        "medium": [
+          "Şili",
+          "Endonezya",
+          "Alaska",
+          "Volkan zinciri",
+          "Derin hendek",
+          "Kıta kenarı",
+          "Sarsıntı kuşağı",
+          "Ada yayı",
+          "Tahliye"
+        ],
+        "hard": [
+          "Dalma-batma",
+          "Magmanın yükselişi",
+          "Pasifik levhası",
+          "Çarpışma sınırı",
+          "Fay kırılması",
+          "Sismik harita",
+          "Sismograf",
+          "Kuzey Amerika kıyısı",
+          "Okyanus çevresi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0001 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:40:20.226376+00:00",
+      "rationale": "hard: Büyük Okyanus çevresindeki deprem ve volkan yoğunluğunu bir arada anlatan küresel coğrafya kavramıdır; harita ve tektonik bilgi ister.\nhintability HIGH: okyanus, kıta kenarı, deprem, yanardağ, levha ve ülke örnekleri farklı alanlardır.\neasy/Deprem: Bölgede sık yaşanan yer sarsıntısı.\neasy/Yanardağ: Bölgedeki etkin yer şekli.\neasy/Okyanus: Kuşağın çevresinde uzandığı büyük su alanı.\neasy/Japonya: Kuşağın üzerinde bulunan ülke örneği.\neasy/Kül: Volkan patlamasının dışarı attığı madde.\neasy/Tsunami: Deniz tabanı depreminden doğabilen dalga.\neasy/Ada: Kuşakta bol bulunan kara biçimi.\neasy/Lav: Volkanlardan çıkan erimiş kaya.\neasy/Kıyı: Kuşağın izlediği kara-deniz sınırı.\nmedium/Şili: Pasifik kıyısındaki deprem ülkesi örneği.\nmedium/Endonezya: Birçok yanardağı olan takımada ülkesi.\nmedium/Alaska: Kuzey Pasifik kenarındaki deprem bölgesi.\nmedium/Volkan zinciri: Kıta ve ada kenarlarında sıralanan patlama noktaları.\nmedium/Derin hendek: Dalma-batma sınırında oluşabilen deniz tabanı çukuru.\nmedium/Kıta kenarı: Kuşağın kara tarafındaki uzanışı.\nmedium/Sarsıntı kuşağı: Depremlerin çizgisel yoğunlaşması.\nmedium/Ada yayı: Dalma-batma boyunca oluşan volkanik adalar.\nmedium/Tahliye: Afet tehlikesinde insanları uzaklaştırma.\nhard/Dalma-batma: Bir levhanın diğerinin altına girmesi.\nhard/Magmanın yükselişi: Derin süreçten yanardağa giden hareket.\nhard/Pasifik levhası: Kuşağın merkezindeki büyük tektonik parça.\nhard/Çarpışma sınırı: Levhaların karşılaştığı etkin kenar.\nhard/Fay kırılması: Deprem oluşturan yer kabuğu hareketi.\nhard/Sismik harita: Sarsıntı noktalarının mekânsal gösterimi.\nhard/Sismograf: Bölgedeki sık depremi kaydeden ölçüm aracı.\nhard/Kuzey Amerika kıyısı: Kuşağın doğu tarafındaki coğrafi alan.\nhard/Okyanus çevresi: Kuşağın haritadaki halka benzeri yerleşimi.\nrevision: İlk bağımsız QA tarafından işaretlenen yedi ipucu hedefli değiştirildi; 263 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a93999a459ba736711b9604b03063e60ede95138bc5fae969a9df4eb86687652",
+    "batch_id": "c-760b9913c8ef-hard-b0001",
+    "runtime": {
+      "word": "Permafrost",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Don",
+          "Toprak",
+          "Kutup",
+          "Buz",
+          "Soğuk",
+          "Kış",
+          "Sibirya",
+          "Yer altı",
+          "Çözülme"
+        ],
+        "medium": [
+          "Alaska",
+          "Tundra",
+          "Bina temeli",
+          "Yüzey toprağı",
+          "Kutup dairesi",
+          "Bataklık",
+          "Kök derinliği",
+          "Termometre",
+          "İklim ısınması"
+        ],
+        "hard": [
+          "Aktif tabaka",
+          "Metan",
+          "Karbon deposu",
+          "Zemin çökmesi",
+          "Don derinliği",
+          "Yalıtım",
+          "Buz merceği",
+          "Kuzey enlemleri",
+          "Boru hattı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0001 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:40:20.226376+00:00",
+      "rationale": "hard: Yüksek enlem ve dağlarda uzun süre donmuş kalan zemini anlatan özel ama genel kültürde karşılaşılabilir iklim-coğrafya terimidir.\nhintability HIGH: toprak, don, kutup, inşaat, çözülme ve karbon eksenleri farklı çağrışımlar üretir.\neasy/Don: Zeminin düşük sıcaklıkla katılaşması.\neasy/Toprak: Kavramın temel malzemesi.\neasy/Kutup: Uzun soğuk koşulların görüldüğü bölge.\neasy/Buz: Zemin içindeki donmuş su.\neasy/Soğuk: Uzun süreli donmanın koşulu.\neasy/Kış: Don olayının kolaylaştığı mevsim.\neasy/Sibirya: Geniş donmuş zemin alanı örneği.\neasy/Yer altı: Donmuş tabakanın bulunduğu konum.\neasy/Çözülme: Isınmayla donmuş zeminde görülen süreç.\nmedium/Alaska: Yüksek enlemli donmuş zemin bölgesi.\nmedium/Tundra: Donmuş zeminle sık ilişkili bitki örtüsü.\nmedium/Bina temeli: Zemin çözülürse etkilenebilen yapı bölümü.\nmedium/Yüzey toprağı: Donmuş derin katmanın üstündeki toprak bölümü.\nmedium/Kutup dairesi: Yüksek enlem bağlamını konumlandırır.\nmedium/Bataklık: Çözülmüş suyun yüzeyde birikmesiyle oluşabilen yer.\nmedium/Kök derinliği: Donmuş tabakanın sınırlayabildiği bitki gelişimi.\nmedium/Termometre: Zemin sıcaklığını ölçme aracı.\nmedium/İklim ısınması: Çözülmeyi hızlandırabilen geniş süreç.\nhard/Aktif tabaka: Yazın çözülüp kışın donan yüzey bölümü.\nhard/Metan: Çözülme sırasında açığa çıkabilen gaz.\nhard/Karbon deposu: Donmuş toprakta saklanan organik madde.\nhard/Zemin çökmesi: Buz çözülmesi sonrası görülebilen yapı etkisi.\nhard/Don derinliği: Soğuğun zeminde ulaştığı seviye.\nhard/Yalıtım: Zemin ısısını yönetmeye yönelik yapı tekniği.\nhard/Buz merceği: Toprağın içinde oluşabilen buz katmanı.\nhard/Kuzey enlemleri: Uzun süreli soğuğun coğrafi alanı.\nhard/Boru hattı: Çözülmeyle zarar görebilen altyapı.\nrevision: İlk bağımsız QA tarafından işaretlenen yedi ipucu hedefli değiştirildi; 263 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "844dcc2ac38466c9ee1b5238215c26864dd3afdd6615f9536ccae419f57d0e62",
+    "batch_id": "c-760b9913c8ef-hard-b0001",
+    "runtime": {
+      "word": "Körfez Akıntısı",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Atlantik",
+          "Deniz suyu",
+          "Sıcaklık",
+          "Avrupa",
+          "Kıyı",
+          "Okyanus",
+          "Deniz yüzeyi",
+          "Harita",
+          "İklim"
+        ],
+        "medium": [
+          "Meksika Körfezi",
+          "Kuzey Atlantik",
+          "Ilık kıyı",
+          "Florida",
+          "İngiltere",
+          "Şamandıra",
+          "Deniz yolu",
+          "Rüzgâr",
+          "Isı taşıma"
+        ],
+        "hard": [
+          "Sargasso Denizi",
+          "Batı sınırı",
+          "Kuzeye kıvrılma",
+          "Norveç kıyısı",
+          "Yüzey akımı",
+          "Enlem farkı",
+          "Kış ılıklığı",
+          "Batı rüzgârları",
+          "Okyanus girdabı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0001 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:40:20.226376+00:00",
+      "rationale": "hard: Atlantik’teki belirli sıcak su akışının Avrupa iklimiyle bağlantısını tanımak, genel deniz bilgisinden özel harita bilgisine geçmeyi gerektirir.\nhintability HIGH: deniz, sıcaklık, akış, kıyı, Avrupa ve denizcilik bağları geniştir.\neasy/Atlantik: Akışın yer aldığı okyanus.\neasy/Deniz suyu: Taşınan fiziksel madde.\neasy/Sıcaklık: Akışın taşıdığı temel özellik.\neasy/Avrupa: İklim etkisiyle anılan kıta.\neasy/Kıyı: Deniz etkisinin hissedildiği kara sınırı.\neasy/Okyanus: Büyük ölçekli su dolaşım ortamı.\neasy/Deniz yüzeyi: Sıcak su hareketinin gerçekleştiği üst katman.\neasy/Harita: Denizdeki yolun gösterildiği araç.\neasy/İklim: Sıcak su taşınmasının etkileyebildiği düzen.\nmedium/Meksika Körfezi: Adın bağlandığı Atlantik kıyı bölgesi.\nmedium/Kuzey Atlantik: Akışın uzandığı kuzey deniz alanı.\nmedium/Ilık kıyı: Sıcak suyun etkileyebildiği kıyı niteliği.\nmedium/Florida: Akışın yakınından geçtiği yarımada.\nmedium/İngiltere: Atlantik iklimiyle ilişkilendirilen ülke.\nmedium/Şamandıra: Atlantik yüzey suyunun hareketini izleyebilen yüzer ölçüm aracı.\nmedium/Deniz yolu: Akışın etkileyebildiği ulaşım alanı.\nmedium/Rüzgâr: Yüzey suyu hareketini etkileyen etmen.\nmedium/Isı taşıma: Suyun sıcaklık enerjisini bir yerden başka yere götürmesi.\nhard/Sargasso Denizi: Batı sınırı akımlarıyla çevrili Atlantik bölgesi.\nhard/Batı sınırı: Okyanus havzasındaki hızlı akışın konumu.\nhard/Kuzeye kıvrılma: Atlantik içinde sıcak suyun izlediği yön değişimi.\nhard/Norveç kıyısı: Kuzeye uzanan sıcak deniz etkisinin konuşulduğu yer.\nhard/Yüzey akımı: Denizin üst katmanındaki hareket türü.\nhard/Enlem farkı: Güneyden kuzeye sıcaklık taşınmasıyla bağlantı.\nhard/Kış ılıklığı: Bazı kıyılarda etkilediği mevsim koşulu.\nhard/Batı rüzgârları: Atlantik hava dolaşımında sıcaklığın kara üzerine taşınması.\nhard/Okyanus girdabı: Batı kenarında güçlü su hareketinin bulunduğu büyük dolaşım sistemi.\nrevision: İlk bağımsız QA tarafından işaretlenen yedi ipucu hedefli değiştirildi; 263 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c365a445286bc8ebea826e51c4cbd08e449b67e149ce11f33c5a3952761730b6",
+    "batch_id": "c-760b9913c8ef-hard-b0001",
+    "runtime": {
+      "word": "Tektonik levha",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Deprem",
+          "Kıta",
+          "Yer kabuğu",
+          "Dağ",
+          "Harita",
+          "Okyanus",
+          "Hareket",
+          "Yanardağ",
+          "Sınır"
+        ],
+        "medium": [
+          "Kıtaların kayması",
+          "Deniz tabanı",
+          "Magma",
+          "Çarpışma",
+          "Uzaklaşma",
+          "Yanal kayma",
+          "Sarsıntı",
+          "Sürtünme",
+          "Jeoloji"
+        ],
+        "hard": [
+          "Astenosfer",
+          "Manto",
+          "Dalma batma",
+          "Okyanus ortası sırt",
+          "Kıta kenarı",
+          "Milimetrik hız",
+          "Sıcak nokta",
+          "Dağ kuşağı",
+          "Kırılma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0001 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:40:20.226376+00:00",
+      "rationale": "hard: Kıtaların hareketi, deprem, okyanus tabanı ve dağ oluşumunu bağlayan jeolojik coğrafya kavramıdır; temel yüzey şekillerinden daha soyuttur.\nhintability HIGH: kıta, deprem, deniz dibi, hareket, dağ ve sınır süreçleri farklı ipucu alanlarıdır.\neasy/Deprem: Yer kabuğu parçalarının hareketiyle oluşabilir.\neasy/Kıta: Bu büyük kabuk parçalarının bir bölümünü taşır.\neasy/Yer kabuğu: Kavramın bulunduğu dış katman.\neasy/Dağ: Çarpışmanın uzun dönemli sonucu olabilir.\neasy/Harita: Büyük parçaların konumunu gösterir.\neasy/Okyanus: Deniz tabanında da kabuk parçaları vardır.\neasy/Hareket: Parçaların çok yavaş yer değiştirmesi.\neasy/Yanardağ: Bazı sınırların görünen etkinliği.\neasy/Sınır: Parçaların karşılaştığı çizgi.\nmedium/Kıtaların kayması: Yeryüzü parçalarının uzun dönemli yer değiştirmesi.\nmedium/Deniz tabanı: Okyanus altındaki kabuk alanı.\nmedium/Magma: Bazı sınırların altından yükselen eriyik.\nmedium/Çarpışma: İki parçanın birbirine yaklaşması.\nmedium/Uzaklaşma: İki parçanın birbirinden ayrılması.\nmedium/Yanal kayma: Komşu parçaların birbirine göre sürtünerek hareketi.\nmedium/Sarsıntı: Ani hareketin yüzeydeki hissi.\nmedium/Sürtünme: Yan yana hareket eden kabuk parçalarının temas etkisi.\nmedium/Jeoloji: Kabuk hareketini inceleyen bilim.\nhard/Astenosfer: Sert kabuğun altında hareketi kolaylaştıran katman.\nhard/Manto: Dış kabuğun altındaki Dünya katmanı.\nhard/Dalma batma: Bir kabuk parçasının diğerinin altına girişi.\nhard/Okyanus ortası sırt: Ayrılma boyunca yeni kabuğun oluşabildiği yapı.\nhard/Kıta kenarı: Bazı parçaların denizle birleştiği alan.\nhard/Milimetrik hız: Yıllık hareketin küçük ölçeği.\nhard/Sıcak nokta: Sınır dışında da volkanizm yaratabilen kaynak.\nhard/Dağ kuşağı: Uzun çarpışma süreçlerinin uzantısı.\nhard/Kırılma: Sert parçadaki ani ayrılma.\nrevision: İlk bağımsız QA tarafından işaretlenen yedi ipucu hedefli değiştirildi; 263 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b95a362a283b47efd3e06c97849a204668002c0d91c73a49a1891aa4bcccd1e4",
+    "batch_id": "c-760b9913c8ef-hard-b0001",
+    "runtime": {
+      "word": "Kutup dairesi",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kuzey",
+          "Güney",
+          "Harita",
+          "Soğuk",
+          "Buz",
+          "Gece",
+          "Gündüz",
+          "Enlem",
+          "Güneş"
+        ],
+        "medium": [
+          "Paralel",
+          "Kutup günü",
+          "Kutup gecesi",
+          "Yaz gündönümü",
+          "Kış gündönümü",
+          "Eksen eğikliği",
+          "Arktik",
+          "Antarktik",
+          "Sınır çizgisi"
+        ],
+        "hard": [
+          "66,5 derece",
+          "Svalbard",
+          "Yarımküre",
+          "Güneş açısı",
+          "Işık kuşağı",
+          "Norveç kıyısı",
+          "Grönland",
+          "Mevsim karşıtlığı",
+          "Ufuk çizgisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0001 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:40:20.226376+00:00",
+      "rationale": "hard: Enlem, Güneş ışığı ve gece-gündüz sürelerini birlikte düşündüren özel coğrafi sınırdır; yalnız yön bilgisiyle çözülmez.\nhintability HIGH: harita, paralel, ışık, mevsim, gece, gündüz ve kutup yerleri farklı çağrışımlar sağlar.\neasy/Kuzey: Dünya üzerindeki bilinen kutup yönü.\neasy/Güney: Karşı yarımküredeki eş kutup yönü.\neasy/Harita: Coğrafi sınırın çizildiği ortam.\neasy/Soğuk: Kutup çevresiyle yaygın ilişki.\neasy/Buz: Yüksek enlem manzarasının unsuru.\neasy/Gece: Kutup çevresinde sıra dışı uzayabilen zaman.\neasy/Gündüz: Kutup çevresinde sıra dışı uzayabilen zaman.\neasy/Enlem: Sınırı tanımlayan coğrafi koordinat.\neasy/Güneş: Işık süresini belirleyen gök cismi.\nmedium/Paralel: Haritadaki doğu-batı yönlü enlem çizgisi.\nmedium/Kutup günü: Güneşin batmadığı dönem.\nmedium/Kutup gecesi: Güneşin doğmadığı dönem.\nmedium/Yaz gündönümü: Işık süresi sınırının belirginleştiği tarih.\nmedium/Kış gündönümü: Karanlık süresi sınırının belirginleştiği tarih.\nmedium/Eksen eğikliği: Işık düzeninin temel nedeni.\nmedium/Arktik: Kuzey çevresinin coğrafi adı.\nmedium/Antarktik: Güney çevresinin coğrafi adı.\nmedium/Sınır çizgisi: Haritadaki kuşak kenarı.\nhard/66,5 derece: Yaklaşık coğrafi enlem değeri.\nhard/Svalbard: Kuzey kutup kuşağındaki takımada örneği.\nhard/Yarımküre: Kuzey ve güneyde birer örnek bulunması.\nhard/Güneş açısı: Ufuk üzerindeki ışın konumu.\nhard/Işık kuşağı: Enleme göre değişen aydınlanma alanı.\nhard/Norveç kıyısı: Kuzey sınırının geçtiği yerlerden biri.\nhard/Grönland: Yüksek enlemdeki ada örneği.\nhard/Mevsim karşıtlığı: Kuzey ve güneyde ışık dönemlerinin tersliği.\nhard/Ufuk çizgisi: Güneşin doğup batmasının gözlendiği sınır.\nrevision: İlk bağımsız QA tarafından işaretlenen yedi ipucu hedefli değiştirildi; 263 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "76b663adf49f065c3a7023d86732ffef8057694ef54f8496bde1328a95751180",
+    "batch_id": "c-760b9913c8ef-hard-b0001",
+    "runtime": {
+      "word": "Cebelitarık Boğazı",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Akdeniz",
+          "Atlas Okyanusu",
+          "İspanya",
+          "Fas",
+          "Afrika",
+          "Avrupa",
+          "Gemi",
+          "Kıyı",
+          "Geçit"
+        ],
+        "medium": [
+          "Ticaret rotası",
+          "Karşı kıyı",
+          "Tanca",
+          "Endülüs",
+          "Deniz trafiği",
+          "Kaya",
+          "Feribot",
+          "Alboran Denizi",
+          "Tarifa"
+        ],
+        "hard": [
+          "Herkül Sütunları",
+          "Ceuta",
+          "İber Yarımadası",
+          "Tuzluluk farkı",
+          "Süveyş rotası",
+          "Okyanusa çıkış",
+          "Göç güzergâhı",
+          "Denizaltı eşiği",
+          "Akıntı alışverişi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0001 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:40:20.226376+00:00",
+      "rationale": "hard: Akdeniz ile Atlas Okyanusu arasındaki belirli dar su geçidini konumlandırmak, harita ve kıta bilgisi isteyen özel ad düzeyindedir.\nhintability HIGH: iki deniz, iki kıta, gemiler, kıyı kentleri ve tarihsel geçiş farklı çağrışımlar verir.\neasy/Akdeniz: Geçidin doğusundaki deniz.\neasy/Atlas Okyanusu: Geçidin batısındaki büyük su alanı.\neasy/İspanya: Kuzey kıyısındaki ülke.\neasy/Fas: Güney kıyısındaki ülke.\neasy/Afrika: Geçidin güneyindeki kıta.\neasy/Avrupa: Geçidin kuzeyindeki kıta.\neasy/Gemi: Dar su yolunu kullanan araç.\neasy/Kıyı: Karşılıklı kara kenarları.\neasy/Geçit: İki büyük su alanı arasındaki bağlantı.\nmedium/Ticaret rotası: Akdeniz ile okyanus arasında gemilerin kullandığı yol.\nmedium/Karşı kıyı: İspanya ve Fas arasındaki yakın kara kenarı.\nmedium/Tanca: Fas tarafındaki kıyı kenti.\nmedium/Endülüs: İspanya tarafındaki tarihsel bölge.\nmedium/Deniz trafiği: Geçitteki gemi hareketi.\nmedium/Kaya: Kuzey kıyıdaki ünlü kaya kütlesi.\nmedium/Feribot: Karşı kıyılar arasında yolcu taşıyan araç.\nmedium/Alboran Denizi: Geçidin doğusundaki Batı Akdeniz deniz alanı.\nmedium/Tarifa: İspanya tarafında geçide yakın kıyı kenti.\nhard/Herkül Sütunları: Antik dünyada geçidin çevresine verilen ad.\nhard/Ceuta: Afrika yakasında, dar su geçidinin kıyısındaki kent.\nhard/İber Yarımadası: Kuzey kıyının bulunduğu kara parçası.\nhard/Tuzluluk farkı: Akdeniz ile Atlantik suları arasında iki yönlü akıntıyı etkileyen özellik.\nhard/Süveyş rotası: Atlas Okyanusu yönünden Akdeniz’e geçen gemilerin izleyebildiği ticaret güzergâhı.\nhard/Okyanusa çıkış: Akdeniz’den batıya deniz bağlantısı.\nhard/Göç güzergâhı: Afrika ile Avrupa arasındaki dar deniz geçişinin insani hareketle ilişkisi.\nhard/Denizaltı eşiği: Geçit tabanındaki sığlık özelliği.\nhard/Akıntı alışverişi: İki su kütlesi arasındaki hareket.\nrevision: İlk bağımsız QA tarafından işaretlenen yedi ipucu hedefli değiştirildi; 263 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "dfa3cc32d64cb8e4eb8eee0487c3e6e3516e9c274ce5cf4c2ffe7934f2a61180",
+    "batch_id": "c-760b9913c8ef-hard-b0001",
+    "runtime": {
+      "word": "Kara köprüsü",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "İki kıta",
+          "Mamut",
+          "Göç",
+          "Deniz",
+          "Harita",
+          "Geçiş",
+          "Buz çağı",
+          "Kıyı",
+          "Hayvanlar"
+        ],
+        "medium": [
+          "Bering",
+          "Alaska",
+          "Sibirya",
+          "Deniz seviyesi",
+          "Buzullar",
+          "Atalar",
+          "Kıtalararası yol",
+          "Suların çekilmesi",
+          "Eski kıyı çizgisi"
+        ],
+        "hard": [
+          "Beringiya",
+          "Pleistosen",
+          "Megafauna",
+          "Sular altında kalma",
+          "İlk yerleşim",
+          "Sığ deniz",
+          "Kıyı göçü",
+          "Buzul erimesi",
+          "Arkeolojik iz"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0001 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:40:20.226376+00:00",
+      "rationale": "hard: Deniz seviyesi düştüğünde karaları birleştiren geçici kara bağlantısının tarihsel göçü açıklaması, coğrafya ile geçmiş iklimi birleştiren zor kavramdır.\nhintability HIGH: deniz seviyesi, buz çağı, göç, kıta, hayvan ve eski harita bağlantıları çeşitlidir.\neasy/İki kıta: Bağlantının birleştirebildiği büyük kara parçaları.\neasy/Mamut: Buzul çağındaki kara bağlantılarından yararlanabilen büyük memeli örneği.\neasy/Göç: İnsan ve hayvanların yeni alana hareketi.\neasy/Deniz: Seviye değişimiyle açılıp kapanan engel.\neasy/Harita: Eski kıyıların gösterildiği araç.\neasy/Geçiş: Bağlantının temel işlevi.\neasy/Buz çağı: Deniz düzeyinin düştüğü tarihsel dönem.\neasy/Kıyı: Sular çekilince değişen kara sınırı.\neasy/Hayvanlar: Bağlantıyı kullanarak yayılabilen canlılar.\nmedium/Bering: Asya ile Amerika arasında bilinen örnek.\nmedium/Alaska: Örnek bağlantının Amerika tarafı.\nmedium/Sibirya: Örnek bağlantının Asya tarafı.\nmedium/Deniz seviyesi: Kara bağlantısının görünmesini belirler.\nmedium/Buzullar: Suyu karada tutarak denizi düşürebilir.\nmedium/Atalar: Eski insan topluluklarının hareketi.\nmedium/Kıtalararası yol: Bugün denizle ayrılan alanlar arası eski rota.\nmedium/Suların çekilmesi: Geçici kuru zemini açığa çıkaran olay.\nmedium/Eski kıyı çizgisi: Bugünkünden farklı kara-deniz sınırı.\nhard/Beringiya: Asya-Amerika bağlantısının tarihsel adı.\nhard/Pleistosen: Buzul dönemlerinin yaşandığı jeolojik zaman.\nhard/Megafauna: Büyük hayvanların kıtalar arası yayılması.\nhard/Sular altında kalma: Deniz yükseldiğinde bağlantının kaybolması.\nhard/İlk yerleşim: İnsan göçüyle yeni kıtada yaşam başlangıcı.\nhard/Sığ deniz: Seviye düşüşüyle kuru karaya dönüşebilen alan.\nhard/Kıyı göçü: Deniz seviyesinin düştüğü dönemlerde kara boyunca gerçekleşebilen hareket.\nhard/Buzul erimesi: Seviyeyi yeniden yükselten süreç.\nhard/Arkeolojik iz: Eski geçişleri anlamaya yardım eden bulgu.\nrevision: İlk bağımsız QA tarafından işaretlenen yedi ipucu hedefli değiştirildi; 263 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fd612bf2db430ea0f592e627ebae02420d00348ad63ae21abf701d7fbad0db19",
+    "batch_id": "c-760b9913c8ef-hard-b0001",
+    "runtime": {
+      "word": "Buzul vadisi",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kar",
+          "Dağ",
+          "Çukur",
+          "Kaya",
+          "Eriyen su",
+          "Şelale",
+          "Yamaç",
+          "Göl",
+          "Soğuk"
+        ],
+        "medium": [
+          "U biçimi",
+          "Aşındırma",
+          "Buz dili",
+          "Dik duvar",
+          "Vadi tabanı",
+          "Dağ geçidi",
+          "Erime dönemi",
+          "Tortu",
+          "Yüksek rakım"
+        ],
+        "hard": [
+          "Taban eğimi",
+          "Moren",
+          "Sirk gölü",
+          "Asılı vadi",
+          "Kaya cilası",
+          "Buzul çizikleri",
+          "Geri çekilme",
+          "Enine kesit",
+          "Dağ buzulu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0001 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:40:20.226376+00:00",
+      "rationale": "hard: Buz kütlesinin uzun süreli aşındırmasıyla oluşan özel vadi biçimini tanımak, temel dağ-vadi bilgisinin ötesinde jeomorfoloji gerektirir.\nhintability HIGH: buzul, kaya, dağ, kesit, erime, göl ve aşındırma alanları ayrı ipuçları sağlar.\neasy/Kar: Buz kütlesinin birikerek oluşmasına katkı veren yağış.\neasy/Dağ: Buz kütlesinin hareket ettiği yüksek arazi.\neasy/Çukur: Dağlar arasındaki uzun oyuk yer biçimi.\neasy/Kaya: Buz tarafından sürüklenip aşınabilen malzeme.\neasy/Eriyen su: Buz geri çekilince ortaya çıkan akış.\neasy/Şelale: Buzulun oyarak oluşturduğu asılı yan vadiden ana vadiye dökülebilen su.\neasy/Yamaç: Çukurun iki yanındaki eğimli arazi.\neasy/Göl: Bazı çukurlarda birikebilen su.\neasy/Soğuk: Buz oluşumunun iklim koşulu.\nmedium/U biçimi: Kesitte görülen ayırt edici geniş taban.\nmedium/Aşındırma: Buzun kayayı oyarak biçim vermesi.\nmedium/Buz dili: Ana kütleden aşağı uzanan hareketli buz.\nmedium/Dik duvar: Buz oymasının bırakabildiği yamaç.\nmedium/Vadi tabanı: Buzun genişlettiği alt bölüm.\nmedium/Dağ geçidi: Yüksek arazideki yakın coğrafi bağlam.\nmedium/Erime dönemi: Buz azaldıkça biçimin görünür olması.\nmedium/Tortu: Buzun sürükleyip bıraktığı malzeme.\nmedium/Yüksek rakım: Buzun kalabildiği coğrafi koşul.\nhard/Taban eğimi: Buzun oyduğu çukurun uzunlamasına yüzey niteliği.\nhard/Moren: Buzun taşıyıp bıraktığı taş yığını.\nhard/Sirk gölü: Buzul aşındırmasının başka bir yakın yer şekli.\nhard/Asılı vadi: Ana çukura yukarıdan bağlanan yan vadi.\nhard/Kaya cilası: Hareketli buzun kaya yüzeyini sürtünmeyle düzgünleştirmesi.\nhard/Buzul çizikleri: Kayada hareket yönünü gösteren izler.\nhard/Geri çekilme: Buz kütlesi küçülünce boşalan alan.\nhard/Enine kesit: Geniş tabanlı biçimi gösteren bakış.\nhard/Dağ buzulu: Şekli oluşturan hareketli buz kütlesi.\nrevision: İlk bağımsız QA tarafından işaretlenen yedi ipucu hedefli değiştirildi; 263 PASS ipucu korundu."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  }
+]

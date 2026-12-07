@@ -1,0 +1,1768 @@
+{
+  "batch_id": "c-f7922ec83b99-medium-b0007",
+  "checkpoint_sha256": "7f78577003d5af2755b620cb28011c3680e779ca4ffce1ce4400042f53cae9ec",
+  "reviewer": "native-independent-quality-sport-medium-b0007-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpointte 10 medium kelime ve 270 ipucunun tam bağımsız yeniden incelemesi; 3 yeni ve 267 korunan kayıt. Birleşik deterministik validator 945 aday kelimede 0 hata."
+  },
+  "hesitations": [
+    "Su sıçraması farklı su sporlarına da uyabilir; windsurf tahtasının dalgayı yarma deneyimiyle anlamlı ve oyunda yararlı belirsizlik sağlar.",
+    "Isınma yeleği ile Isınma aynı ilişkisel alanın ekipman ve hareket taraflarıdır; aynı kavramın yeniden ifadesi değildir.",
+    "Pleksiglas her kulübede bulunmaz; görülen şeffaf barınak panelleriyle açıklanabilir dolaylı ilişki kurar."
+  ],
+  "records": [
+    {
+      "record_id": "01a1db1fdfb27af87c39f565ec67d102cb7c237aaf4a547ad68fe9182cc56b2a",
+      "record_sha256": "5a04260b9199d8c3be682c21953b62e5f240d1d0c3de028c69ed29fac531c8e7",
+      "decision": "PASS",
+      "word": "Rüzgâr sörfü",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Rüzgâr sörfü, Spor kategorisine uygun ve orta düzeyde tanınabilir. Güncel 27 ipucunda doğal ve açıklanabilir farklı ilişki bulunuyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yelken",
+          "decision": "PASS",
+          "reason": "Yelken, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tahta",
+          "decision": "PASS",
+          "reason": "Tahta, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tutamak",
+          "decision": "PASS",
+          "reason": "Tutamak, rüzgâr gücüyle su üstünde ilerleyen spor bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dalga",
+          "decision": "PASS",
+          "reason": "Dalga, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Deniz",
+          "decision": "PASS",
+          "reason": "Deniz, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Denge, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sahil",
+          "decision": "PASS",
+          "reason": "Sahil, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, rüzgâr gücüyle su üstünde ilerleyen spor bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yön",
+          "decision": "PASS",
+          "reason": "Yön, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Direk",
+          "decision": "PASS",
+          "reason": "Direk, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İskota",
+          "decision": "PASS",
+          "reason": "İskota, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Can yeleği",
+          "decision": "PASS",
+          "reason": "Can yeleği, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kavança",
+          "decision": "PASS",
+          "reason": "Kavança, rüzgâr gücüyle su üstünde ilerleyen spor bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rota",
+          "decision": "PASS",
+          "reason": "Rota, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Düşüş",
+          "decision": "PASS",
+          "reason": "Düşüş, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hızlanma",
+          "decision": "PASS",
+          "reason": "Hızlanma, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ayak bağı",
+          "decision": "PASS",
+          "reason": "Ayak bağı, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yüzgeç",
+          "decision": "PASS",
+          "reason": "Yüzgeç, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yelken açısı",
+          "decision": "PASS",
+          "reason": "Yelken açısı, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su sıçraması",
+          "decision": "PASS",
+          "reason": "Rüzgârla hızlanan tahta dalgayı yararken su sıçrar; yelkenin açısı veya gerginliğiyle aynı kavram değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tahta kenarı",
+          "decision": "PASS",
+          "reason": "Tahta kenarı, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dalga tepesi",
+          "decision": "PASS",
+          "reason": "Dalga tepesi, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Akıntı",
+          "decision": "PASS",
+          "reason": "Akıntı, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su geçirmez kıyafet",
+          "decision": "PASS",
+          "reason": "Su geçirmez kıyafet, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güneş kremi",
+          "decision": "PASS",
+          "reason": "Güneş kremi, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yelken gerginliği",
+          "decision": "PASS",
+          "reason": "Yelken gerginliği, rüzgârla hareket eden yelkenli tahta ve deniz koşulları bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Trapez kemeri",
+          "decision": "PASS",
+          "reason": "Trapez kemeri, rüzgâr gücüyle su üstünde ilerleyen spor bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        }
+      ]
+    },
+    {
+      "record_id": "f00a71ffec010920edd29b352c6ff81ff709351e3b042cdc284709126bdc0066",
+      "record_sha256": "3967afa2f83ee7967674ab764441c6998bf1441e8943c15a483e5289b602514a",
+      "decision": "PASS",
+      "word": "Frizbi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Frizbi, Spor kategorisine uygun ve orta düzeyde tanınabilir. Güncel 27 ipucunda doğal ve açıklanabilir farklı ilişki bulunuyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Atış",
+          "decision": "PASS",
+          "reason": "Atış, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yakalama",
+          "decision": "PASS",
+          "reason": "Yakalama, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Park",
+          "decision": "PASS",
+          "reason": "Park, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çim",
+          "decision": "PASS",
+          "reason": "Çim, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Arkadaş",
+          "decision": "PASS",
+          "reason": "Arkadaş, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Açık hava",
+          "decision": "PASS",
+          "reason": "Açık hava, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Rüzgâr, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Köpek",
+          "decision": "PASS",
+          "reason": "Köpek, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyun",
+          "decision": "PASS",
+          "reason": "Oyun, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uçuş",
+          "decision": "PASS",
+          "reason": "Uçuş, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Paslaşma",
+          "decision": "PASS",
+          "reason": "Paslaşma, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sayı bölgesi",
+          "decision": "PASS",
+          "reason": "Sayı bölgesi, dönen diskin atılıp yakalandığı oyun bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Savunma",
+          "decision": "PASS",
+          "reason": "Savunma, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "Koşu, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Plastik",
+          "decision": "PASS",
+          "reason": "Plastik, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıçrama",
+          "decision": "PASS",
+          "reason": "Sıçrama, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dönme",
+          "decision": "PASS",
+          "reason": "Dönme, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Parmak ucu",
+          "decision": "PASS",
+          "reason": "Parmak ucu, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bilek hareketi",
+          "decision": "PASS",
+          "reason": "Bilek hareketi, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dairesel kenar",
+          "decision": "PASS",
+          "reason": "Dairesel kenar, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ters rüzgâr",
+          "decision": "PASS",
+          "reason": "Ters rüzgâr, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Düşüş noktası",
+          "decision": "PASS",
+          "reason": "Düşüş noktası, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Arka el atışı",
+          "decision": "PASS",
+          "reason": "Arka el atışı, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ön el atışı",
+          "decision": "PASS",
+          "reason": "Ön el atışı, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saha çizgisi",
+          "decision": "PASS",
+          "reason": "Saha çizgisi, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Havada kıvrılma",
+          "decision": "PASS",
+          "reason": "Havada kıvrılma, uçan diskin atılması, yakalanması ve takım oyunu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        }
+      ]
+    },
+    {
+      "record_id": "e2d012f8ca8fe318c7cc4b336109fe55ef463db012f35e9eab64f0b108d11dcf",
+      "record_sha256": "097514ea5f5e203a8fd44ecceac8e177cd3cfaceba8a42a523fd35531ee56f5b",
+      "decision": "PASS",
+      "word": "Üç adım atlama",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Üç adım atlama, Spor kategorisine uygun ve orta düzeyde tanınabilir. Güncel 27 ipucunda doğal ve açıklanabilir farklı ilişki bulunuyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kum",
+          "decision": "PASS",
+          "reason": "Kum, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pist",
+          "decision": "PASS",
+          "reason": "Pist, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Uzaklık",
+          "decision": "PASS",
+          "reason": "Uzaklık, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "Koşu, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Olimpiyat",
+          "decision": "PASS",
+          "reason": "Olimpiyat, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ölçüm",
+          "decision": "PASS",
+          "reason": "Ölçüm, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İniş",
+          "decision": "PASS",
+          "reason": "İniş, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıçrama",
+          "decision": "PASS",
+          "reason": "Sıçrama, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sekme",
+          "decision": "PASS",
+          "reason": "Sekme, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hızlanma",
+          "decision": "PASS",
+          "reason": "Hızlanma, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Denge, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deneme",
+          "decision": "PASS",
+          "reason": "Deneme, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Faul çizgisi",
+          "decision": "PASS",
+          "reason": "Faul çizgisi, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ayak",
+          "decision": "PASS",
+          "reason": "Ayak, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Havuz",
+          "decision": "PASS",
+          "reason": "Havuz, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kalkış",
+          "decision": "PASS",
+          "reason": "Kalkış, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tek ayak",
+          "decision": "PASS",
+          "reason": "Tek ayak, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ölçü bandı",
+          "decision": "PASS",
+          "reason": "Ölçü bandı, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Diz çekişi",
+          "decision": "PASS",
+          "reason": "Diz çekişi, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son basış",
+          "decision": "PASS",
+          "reason": "Son basış, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ritim",
+          "decision": "PASS",
+          "reason": "Ritim, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saha rekoru",
+          "decision": "PASS",
+          "reason": "Saha rekoru, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Atlama tahtası",
+          "decision": "PASS",
+          "reason": "Atlama tahtası, sekme, adım ve atlayıştan oluşan atletizm branşı bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kum izi",
+          "decision": "PASS",
+          "reason": "Kum izi, sekme, adım ve atlayıştan oluşan atletizm branşı bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Koşu yolu",
+          "decision": "PASS",
+          "reason": "Koşu yolu, koşu, sekme, adım ve kum havuzuna iniş evreleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        }
+      ]
+    },
+    {
+      "record_id": "ba97541684b23f66019383b8601c636fdf1f80560f9cb57c7355e2dc32c4263d",
+      "record_sha256": "1422dd07b85420bf03b571bfe084fe2d6d07417986784630081da727d7e65236",
+      "decision": "PASS",
+      "word": "Serbest dalış",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Serbest dalış, Spor kategorisine uygun ve orta düzeyde tanınabilir. Güncel 27 ipucunda doğal ve açıklanabilir farklı ilişki bulunuyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Nefes",
+          "decision": "PASS",
+          "reason": "Nefes, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Deniz",
+          "decision": "PASS",
+          "reason": "Deniz, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Derinlik",
+          "decision": "PASS",
+          "reason": "Derinlik, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maske",
+          "decision": "PASS",
+          "reason": "Maske, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Palet",
+          "decision": "PASS",
+          "reason": "Palet, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Su, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulak",
+          "decision": "PASS",
+          "reason": "Kulak, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yüzme",
+          "decision": "PASS",
+          "reason": "Yüzme, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dalgıç",
+          "decision": "PASS",
+          "reason": "Dalgıç, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Basınç",
+          "decision": "PASS",
+          "reason": "Basınç, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eşitleme",
+          "decision": "PASS",
+          "reason": "Eşitleme, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Halat",
+          "decision": "PASS",
+          "reason": "Halat, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dip",
+          "decision": "PASS",
+          "reason": "Dip, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güvenlik",
+          "decision": "PASS",
+          "reason": "Güvenlik, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yüzeye çıkış",
+          "decision": "PASS",
+          "reason": "Yüzeye çıkış, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Süre",
+          "decision": "PASS",
+          "reason": "Süre, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Islak kıyafet",
+          "decision": "PASS",
+          "reason": "Islak kıyafet, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sakinlik",
+          "decision": "PASS",
+          "reason": "Sakinlik, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hipoksi",
+          "decision": "PASS",
+          "reason": "Hipoksi, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gözcü",
+          "decision": "PASS",
+          "reason": "Gözcü, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulak zarı",
+          "decision": "PASS",
+          "reason": "Kulak zarı, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yüzerlik",
+          "decision": "PASS",
+          "reason": "Yüzerlik, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dipte dönüş",
+          "decision": "PASS",
+          "reason": "Dipte dönüş, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İniş hızı",
+          "decision": "PASS",
+          "reason": "İniş hızı, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ağırlık kemeri",
+          "decision": "PASS",
+          "reason": "Ağırlık kemeri, tek nefesle yapılan sualtı inişi bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zaman sayacı",
+          "decision": "PASS",
+          "reason": "Zaman sayacı, tek nefesle su altında iniş ve güvenli çıkış bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şamandıra",
+          "decision": "PASS",
+          "reason": "Şamandıra, tek nefesle yapılan sualtı inişi bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        }
+      ]
+    },
+    {
+      "record_id": "a834fc5e0f57a62abcb0d535d567be35531fdac7a3b16a23564e315a48c620f1",
+      "record_sha256": "556340280ea3c20ec8ba9915c80b41f19b8d872842935c5b3b2076b8e11c5e7f",
+      "decision": "PASS",
+      "word": "Oyun kurucu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Oyun kurucu, Spor kategorisine uygun ve orta düzeyde tanınabilir. Güncel 27 ipucunda doğal ve açıklanabilir farklı ilişki bulunuyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Pas",
+          "decision": "PASS",
+          "reason": "Pas, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hücum",
+          "decision": "PASS",
+          "reason": "Hücum, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Savunmacı",
+          "decision": "PASS",
+          "reason": "Savunmacı, takım hücumunu yönlendiren oyuncu rolü bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Karar",
+          "decision": "PASS",
+          "reason": "Karar, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Basketbol",
+          "decision": "PASS",
+          "reason": "Basketbol, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taktik",
+          "decision": "PASS",
+          "reason": "Taktik, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Asist",
+          "decision": "PASS",
+          "reason": "Asist, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Boş alan",
+          "decision": "PASS",
+          "reason": "Boş alan, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tempo",
+          "decision": "PASS",
+          "reason": "Tempo, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yön değiştirme",
+          "decision": "PASS",
+          "reason": "Yön değiştirme, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Savunma",
+          "decision": "PASS",
+          "reason": "Savunma, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Top sürme",
+          "decision": "PASS",
+          "reason": "Top sürme, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Görüş",
+          "decision": "PASS",
+          "reason": "Görüş, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Liderlik",
+          "decision": "PASS",
+          "reason": "Liderlik, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Perde",
+          "decision": "PASS",
+          "reason": "Perde, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Set hücumu",
+          "decision": "PASS",
+          "reason": "Set hücumu, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sayı fırsatı",
+          "decision": "PASS",
+          "reason": "Sayı fırsatı, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Açılan koridor",
+          "decision": "PASS",
+          "reason": "Açılan koridor, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Maç okuma",
+          "decision": "PASS",
+          "reason": "Maç okuma, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pas açısı",
+          "decision": "PASS",
+          "reason": "Pas açısı, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Baskı kırma",
+          "decision": "PASS",
+          "reason": "Baskı kırma, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Alan paylaşımı",
+          "decision": "PASS",
+          "reason": "Alan paylaşımı, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son saniye",
+          "decision": "PASS",
+          "reason": "Son saniye, hücumun temposunu ve pas yönünü belirleyen oyuncu bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        }
+      ]
+    },
+    {
+      "record_id": "c009597862a88f006bc1aa16ab8e71f327f41264b7f063a20de1c1e2d38f5217",
+      "record_sha256": "91a9df0a8209be851823e6b8204fa3d0b70a3f86842c80de33089de34b56094e",
+      "decision": "PASS",
+      "word": "Tenis kortu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Tenis kortu, Spor kategorisine uygun ve orta düzeyde tanınabilir. Güncel 27 ipucunda doğal ve açıklanabilir farklı ilişki bulunuyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Raket",
+          "decision": "PASS",
+          "reason": "Raket, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "File",
+          "decision": "PASS",
+          "reason": "File, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Servis",
+          "decision": "PASS",
+          "reason": "Servis, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çizgi",
+          "decision": "PASS",
+          "reason": "Çizgi, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Zemin",
+          "decision": "PASS",
+          "reason": "Zemin, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Baz çizgisi",
+          "decision": "PASS",
+          "reason": "Baz çizgisi, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Toprak",
+          "decision": "PASS",
+          "reason": "Toprak, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çim",
+          "decision": "PASS",
+          "reason": "Çim, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sert yüzey",
+          "decision": "PASS",
+          "reason": "Sert yüzey, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tekler",
+          "decision": "PASS",
+          "reason": "Tekler, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çiftler",
+          "decision": "PASS",
+          "reason": "Çiftler, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saha görevlisi",
+          "decision": "PASS",
+          "reason": "Saha görevlisi, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "Tribün, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Skor tabelası",
+          "decision": "PASS",
+          "reason": "Skor tabelası, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Arka alan",
+          "decision": "PASS",
+          "reason": "Arka alan, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yan çizgi",
+          "decision": "PASS",
+          "reason": "Yan çizgi, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Servis karesi",
+          "decision": "PASS",
+          "reason": "Servis karesi, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saha süpürme",
+          "decision": "PASS",
+          "reason": "Saha süpürme, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yağmur örtüsü",
+          "decision": "PASS",
+          "reason": "Yağmur örtüsü, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Top izi",
+          "decision": "PASS",
+          "reason": "Top izi, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çizgi hakemi",
+          "decision": "PASS",
+          "reason": "Çizgi hakemi, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Merkez işareti",
+          "decision": "PASS",
+          "reason": "Merkez işareti, tenis karşılaşmasının çizgili oyun alanı ve zemin türleri bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kayarak duruş",
+          "decision": "PASS",
+          "reason": "Kayarak duruş, tenis karşılaşmasının çizgili oyun alanı bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        }
+      ]
+    },
+    {
+      "record_id": "3e3270514cc086edf696d2774293129b83e3fdf096d50bcbecf23c35cefb5003",
+      "record_sha256": "c1e6015fe118f0fe0c8610876be9721b8582fa0976d5b63c0dd96f77f137078b",
+      "decision": "PASS",
+      "word": "Voleybol filesi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Voleybol filesi, Spor kategorisine uygun ve orta düzeyde tanınabilir. Güncel 27 ipucunda doğal ve açıklanabilir farklı ilişki bulunuyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Smaç",
+          "decision": "PASS",
+          "reason": "Smaç, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pas",
+          "decision": "PASS",
+          "reason": "Pas, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Blok",
+          "decision": "PASS",
+          "reason": "Blok, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Direk",
+          "decision": "PASS",
+          "reason": "Direk, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çizgi",
+          "decision": "PASS",
+          "reason": "Çizgi, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Anten",
+          "decision": "PASS",
+          "reason": "Anten, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yükseklik",
+          "decision": "PASS",
+          "reason": "Yükseklik, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dokunma",
+          "decision": "PASS",
+          "reason": "Dokunma, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kurulum",
+          "decision": "PASS",
+          "reason": "Kurulum, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gerginlik",
+          "decision": "PASS",
+          "reason": "Gerginlik, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Set",
+          "decision": "PASS",
+          "reason": "Set, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İp",
+          "decision": "PASS",
+          "reason": "İp, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sınır",
+          "decision": "PASS",
+          "reason": "Sınır, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Alt bant",
+          "decision": "PASS",
+          "reason": "Alt bant, iki voleybol sahasını ayıran ağlı ekipman bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Üst bant",
+          "decision": "PASS",
+          "reason": "Üst bant, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kare örgü",
+          "decision": "PASS",
+          "reason": "Kare örgü, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Direk kılıfı",
+          "decision": "PASS",
+          "reason": "Direk kılıfı, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Orta çizgi",
+          "decision": "PASS",
+          "reason": "Orta çizgi, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yan bant",
+          "decision": "PASS",
+          "reason": "Yan bant, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kablo",
+          "decision": "PASS",
+          "reason": "Kablo, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Göz açıklığı",
+          "decision": "PASS",
+          "reason": "Göz açıklığı, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Blok teması",
+          "decision": "PASS",
+          "reason": "Blok teması, iki takımın alanını ayıran gerili oyun ekipmanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Germe vidası",
+          "decision": "PASS",
+          "reason": "Germe vidası, iki voleybol sahasını ayıran ağlı ekipman bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        }
+      ]
+    },
+    {
+      "record_id": "203fc6b8b9c0c4b96fccba3aa4416d3deea3387e9766600b1570f4a916dce53c",
+      "record_sha256": "435843c8f72abb9d4b2140c4bf625b1107f99c1011e0f9fd9e7cb8f85d047abf",
+      "decision": "PASS",
+      "word": "Spor hekimi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Spor hekimi, Spor kategorisine uygun ve orta düzeyde tanınabilir. Güncel 27 ipucunda doğal ve açıklanabilir farklı ilişki bulunuyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Sakatlık",
+          "decision": "PASS",
+          "reason": "Sakatlık, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Muayene",
+          "decision": "PASS",
+          "reason": "Muayene, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sağlık",
+          "decision": "PASS",
+          "reason": "Sağlık, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tedavi",
+          "decision": "PASS",
+          "reason": "Tedavi, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kas",
+          "decision": "PASS",
+          "reason": "Kas, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İyileşme",
+          "decision": "PASS",
+          "reason": "İyileşme, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İlk yardım",
+          "decision": "PASS",
+          "reason": "İlk yardım, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Klinik",
+          "decision": "PASS",
+          "reason": "Klinik, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kontrol",
+          "decision": "PASS",
+          "reason": "Kontrol, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fizik tedavi",
+          "decision": "PASS",
+          "reason": "Fizik tedavi, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dizlik",
+          "decision": "PASS",
+          "reason": "Dizlik, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rapor",
+          "decision": "PASS",
+          "reason": "Rapor, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulüp",
+          "decision": "PASS",
+          "reason": "Kulüp, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İlaç",
+          "decision": "PASS",
+          "reason": "İlaç, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Esneme",
+          "decision": "PASS",
+          "reason": "Esneme, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ağrı",
+          "decision": "PASS",
+          "reason": "Ağrı, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ameliyat",
+          "decision": "PASS",
+          "reason": "Ameliyat, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "MR",
+          "decision": "PASS",
+          "reason": "MR, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rehabilitasyon",
+          "decision": "PASS",
+          "reason": "Rehabilitasyon, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tendon",
+          "decision": "PASS",
+          "reason": "Tendon, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Buz torbası",
+          "decision": "PASS",
+          "reason": "Buz torbası, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nüks",
+          "decision": "PASS",
+          "reason": "Nüks, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Saha kenarı",
+          "decision": "PASS",
+          "reason": "Saha kenarı, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geri dönüş",
+          "decision": "PASS",
+          "reason": "Geri dönüş, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İzin belgesi",
+          "decision": "PASS",
+          "reason": "İzin belgesi, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şişlik",
+          "decision": "PASS",
+          "reason": "Şişlik, sporcunun sakatlık, muayene ve sahaya dönüş sağlık süreci bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        }
+      ]
+    },
+    {
+      "record_id": "1b492d95e63d98edabff9796f1a5ff23d1a1e1f08260f859674f215d0a72c2bb",
+      "record_sha256": "e37464b126ec2f4c4fabea632436eab17f5a1042d05c1c47ce3b65b684c0f58a",
+      "decision": "PASS",
+      "word": "Madalya töreni",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Madalya töreni, Spor kategorisine uygun ve orta düzeyde tanınabilir. Güncel 27 ipucunda doğal ve açıklanabilir farklı ilişki bulunuyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Ödül",
+          "decision": "PASS",
+          "reason": "Ödül, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Podyum",
+          "decision": "PASS",
+          "reason": "Podyum, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alkış",
+          "decision": "PASS",
+          "reason": "Alkış, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kazanan",
+          "decision": "PASS",
+          "reason": "Kazanan, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Seyirci",
+          "decision": "PASS",
+          "reason": "Seyirci, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bayrak",
+          "decision": "PASS",
+          "reason": "Bayrak, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sahne",
+          "decision": "PASS",
+          "reason": "Sahne, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Fotoğraf",
+          "decision": "PASS",
+          "reason": "Fotoğraf, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıralama",
+          "decision": "PASS",
+          "reason": "Sıralama, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Anons",
+          "decision": "PASS",
+          "reason": "Anons, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Takdim",
+          "decision": "PASS",
+          "reason": "Takdim, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Boyun",
+          "decision": "PASS",
+          "reason": "Boyun, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Altın",
+          "decision": "PASS",
+          "reason": "Altın, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gümüş",
+          "decision": "PASS",
+          "reason": "Gümüş, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bronz",
+          "decision": "PASS",
+          "reason": "Bronz, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Milli marş",
+          "decision": "PASS",
+          "reason": "Milli marş, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mikrofon",
+          "decision": "PASS",
+          "reason": "Mikrofon, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Protokol",
+          "decision": "PASS",
+          "reason": "Protokol, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kurdele",
+          "decision": "PASS",
+          "reason": "Kurdele, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Flaş",
+          "decision": "PASS",
+          "reason": "Flaş, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ödül tepsisi",
+          "decision": "PASS",
+          "reason": "Ödül tepsisi, yarışma ödüllerinin resmî takdimi bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "El sıkışma",
+          "decision": "PASS",
+          "reason": "El sıkışma, yarışma ödüllerinin resmî takdimi bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kürsü basamağı",
+          "decision": "PASS",
+          "reason": "Kürsü basamağı, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çiçek buketi",
+          "decision": "PASS",
+          "reason": "Çiçek buketi, yarışma ödüllerinin resmî takdimi bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Basın alanı",
+          "decision": "PASS",
+          "reason": "Basın alanı, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ülke adı",
+          "decision": "PASS",
+          "reason": "Ülke adı, yarışma sonrası derece alanlara ödül takdimi bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        }
+      ]
+    },
+    {
+      "record_id": "261a461212b47daed10d6c6e084d03c1a9a5849d505beb2d97cfa567f7fa325e",
+      "record_sha256": "ddbe9fec0ebb0be538648005645474197a0a96f0e52fcc3e85fde96de85b7598",
+      "decision": "PASS",
+      "word": "Yedek kulübesi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yedek kulübesi, Spor kategorisine uygun ve orta düzeyde tanınabilir. Güncel 27 ipucunda doğal ve açıklanabilir farklı ilişki bulunuyor."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Bekleme",
+          "decision": "PASS",
+          "reason": "Bekleme, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenör",
+          "decision": "PASS",
+          "reason": "Antrenör, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha kenarı",
+          "decision": "PASS",
+          "reason": "Saha kenarı, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oturma",
+          "decision": "PASS",
+          "reason": "Oturma, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Değişiklik",
+          "decision": "PASS",
+          "reason": "Değişiklik, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Isınma",
+          "decision": "PASS",
+          "reason": "Isınma, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taktik",
+          "decision": "PASS",
+          "reason": "Taktik, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Su şişesi",
+          "decision": "PASS",
+          "reason": "Su şişesi, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İlk on bir",
+          "decision": "PASS",
+          "reason": "İlk on bir, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Numara tabelası",
+          "decision": "PASS",
+          "reason": "Numara tabelası, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Görevli",
+          "decision": "PASS",
+          "reason": "Görevli, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sağlık ekibi",
+          "decision": "PASS",
+          "reason": "Sağlık ekibi, oyuna sonradan girebilecek oyuncuların maç alanı yanındaki bölümü bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yorgunluk",
+          "decision": "PASS",
+          "reason": "Yorgunluk, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sakatlık",
+          "decision": "PASS",
+          "reason": "Sakatlık, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Teknik alan",
+          "decision": "PASS",
+          "reason": "Teknik alan, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yağmurluk",
+          "decision": "PASS",
+          "reason": "Yağmurluk, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İtiraz",
+          "decision": "PASS",
+          "reason": "İtiraz, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Devre arası",
+          "decision": "PASS",
+          "reason": "Devre arası, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Süre kazanma",
+          "decision": "PASS",
+          "reason": "Süre kazanma, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Isınma yeleği",
+          "decision": "PASS",
+          "reason": "Oyuna girmeyi bekleyen yedek oyuncuların giyebildiği ayırt edici ekipmandır; Isınma hareketinin yeniden söylenmesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kamera",
+          "decision": "PASS",
+          "reason": "Kamera, maçta sahaya çıkmayı bekleyen takım üyelerinin teknik alanı bağlamında açıklanabilir farklı bir nesne, eylem, kişi, yer veya sonuç ilişkisi kuruyor; doğrudan cevap kökü değil."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pleksiglas",
+          "decision": "PASS",
+          "reason": "Bazı kulübelerin oyuncuları yağmurdan koruyan şeffaf panel malzemesidir; cevap bileşeni içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dördüncü hakem",
+          "decision": "PASS",
+          "reason": "Dördüncü hakem, oyuna sonradan girebilecek oyuncuların maç alanı yanındaki bölümü bağlamında ayrı bir nesne, hareket, sonuç veya deneyim çağrışımı kurar; doğrudan cevap parçası vermez."
+        }
+      ]
+    }
+  ]
+}

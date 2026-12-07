@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "b0bdd40d140a38557a436dbb496e111b3c0cae56c5edb79430254b45c5698870",
+    "batch_id": "c-f7922ec83b99-easy-b0005",
+    "runtime": {
+      "word": "Faul",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kural",
+          "Düdük",
+          "Hakem",
+          "Temas",
+          "Sakatlık",
+          "Ceza",
+          "Oyuncu",
+          "Maç",
+          "Müdahale"
+        ],
+        "medium": [
+          "Serbest atış",
+          "Avantaj",
+          "İtiraz",
+          "Omuz",
+          "Dirsek",
+          "Kayarak giriş",
+          "Yere düşme",
+          "Sportmenlik",
+          "Duran oyun"
+        ],
+        "hard": [
+          "Disiplin raporu",
+          "VAR incelemesi",
+          "Penaltı noktası",
+          "Tehlikeli hareket",
+          "Rakibi tutma",
+          "Yüksek ayak",
+          "Avantaj işareti",
+          "Elle müdahale",
+          "Kasıt"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0005 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:12:03.997754+00:00",
+      "rationale": "Kelime zorluğu easy: Faul, Türkçe konuşan oyuncuların spor bağlamında tanıdığı gündelik kavramdır. Hintability HIGH: oyun olayı, kişi, ekipman, mekân ve deneyim bağlantılarından 27 kısa ipucu çıkarılabilir. İpucu ilişkileri:\neasy/Kural: Faul ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Düdük: Faul ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Hakem: Faul ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Temas: Faul ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/İhlal: Faul ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Ceza: Faul ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Oyuncu: Faul ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Maç: Faul ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Müdahale: Faul ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\nmedium/Serbest atış: Faul ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Avantaj: Faul ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/İtiraz: Faul ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Omuz: Faul ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Dirsek: Faul ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Kayarak giriş: Faul ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Yere düşme: Faul ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Sportmenlik: Faul ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Duran oyun: Faul ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nhard/Disiplin raporu: Faul ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/VAR incelemesi: Faul ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Penaltı noktası: Faul ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Tehlikeli hareket: Faul ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Rakibi tutma: Faul ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Topu kesme: Faul ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Avantaj işareti: Faul ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Teknik karar: Faul ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Kasıt: Faul ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\n\nHedefli revizyon easy/İhlal→Sakatlık: Kural dışı temas oyuncunun sakatlanmasına yol açabilir.\nHedefli revizyon hard/Topu kesme→Yüksek ayak: Tehlikeli yükseklikte ayağın rakibe uzanması faul kararı doğurabilir.\nHedefli revizyon hard/Teknik karar→Elle müdahale: Rakibin ilerlemesini elle engelleme faul örneğidir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "1730a35048aca25431a007514cca6b3b212c2b4da8f764e69aec6cb5c9abf28f",
+    "batch_id": "c-f7922ec83b99-easy-b0005",
+    "runtime": {
+      "word": "Korner",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Savunmadan çıkış",
+          "Bayrak",
+          "Futbol",
+          "Top",
+          "Kale",
+          "Çizgi",
+          "Orta",
+          "Şut",
+          "Hakem"
+        ],
+        "medium": [
+          "Ceza sahası",
+          "Kafa vuruşu",
+          "Arka direk",
+          "Ön direk",
+          "Ayak içi",
+          "Havadan pas",
+          "Kaleci çıkışı",
+          "Duran top",
+          "Kısa pas"
+        ],
+        "hard": [
+          "Çeyrek daire",
+          "Alan savunması",
+          "İkinci top",
+          "Adam adama",
+          "Hava hâkimiyeti",
+          "Kalabalık kale önü",
+          "Savunma yerleşimi",
+          "İçeri kıvrılan vuruş",
+          "Yumrukla uzaklaştırma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0005 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:12:03.997944+00:00",
+      "rationale": "Kelime zorluğu easy: Korner, Türkçe konuşan oyuncuların spor bağlamında tanıdığı gündelik kavramdır. Hintability HIGH: oyun olayı, kişi, ekipman, mekân ve deneyim bağlantılarından 27 kısa ipucu çıkarılabilir. İpucu ilişkileri:\neasy/Köşe: Korner ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Bayrak: Korner ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Futbol: Korner ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Top: Korner ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Kale: Korner ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Çizgi: Korner ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Orta: Korner ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Şut: Korner ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Hakem: Korner ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\nmedium/Ceza sahası: Korner ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Kafa vuruşu: Korner ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Arka direk: Korner ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Ön direk: Korner ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Ayak içi: Korner ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Havadan pas: Korner ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Kaleci çıkışı: Korner ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Duran top: Korner ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Kısa pas: Korner ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nhard/Çeyrek daire: Korner ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Alan savunması: Korner ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/İkinci top: Korner ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Adam adama: Korner ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Hava hâkimiyeti: Korner ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Kalabalık kale önü: Korner ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Savunma yerleşimi: Korner ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/İçeri kıvrılan vuruş: Korner ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Çizgiden sekme: Korner ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\n\nHedefli revizyon easy/Köşe→Savunmadan çıkış: Savunmacıya son dokunan top kale çizgisinden çıkarsa bu vuruş verilir.\nHedefli revizyon hard/Çizgiden sekme→Yumrukla uzaklaştırma: Kaleci köşe vuruşundan gelen topu yumrukla uzaklaştırabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "56f465bc3058a55c3ab4ba7d5ddf20a5ac595663b6045e4ed6de74252b27b475",
+    "batch_id": "c-f7922ec83b99-easy-b0005",
+    "runtime": {
+      "word": "Sarı kart",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Hakem",
+          "Uyarı",
+          "Futbol",
+          "Oyuncu",
+          "Faul",
+          "Cep",
+          "Ceza",
+          "Kural",
+          "İtiraz"
+        ],
+        "medium": [
+          "İkinci uyarı",
+          "Disiplin",
+          "Defter",
+          "Aldatma",
+          "Geciktirme",
+          "Formadan çekme",
+          "Sert müdahale",
+          "Protesto",
+          "Oyun durması"
+        ],
+        "hard": [
+          "Biriken cezalar",
+          "Hakem raporu",
+          "Taktik ihlal",
+          "Topu uzaklaştırma",
+          "Alkış protestosu",
+          "Baraj mesafesi",
+          "Tekrarlanan ihlal",
+          "Forma çıkarma",
+          "Yedek kulübesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0005 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:12:03.998021+00:00",
+      "rationale": "Kelime zorluğu easy: Sarı kart, Türkçe konuşan oyuncuların spor bağlamında tanıdığı gündelik kavramdır. Hintability HIGH: oyun olayı, kişi, ekipman, mekân ve deneyim bağlantılarından 27 kısa ipucu çıkarılabilir. İpucu ilişkileri:\neasy/Hakem: Sarı kart ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Uyarı: Sarı kart ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Futbol: Sarı kart ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Oyuncu: Sarı kart ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Faul: Sarı kart ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Cep: Sarı kart ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Ceza: Sarı kart ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Kural: Sarı kart ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/İtiraz: Sarı kart ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\nmedium/İkinci uyarı: Sarı kart ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Disiplin: Sarı kart ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Defter: Sarı kart ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Maç cezası: Sarı kart ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Geciktirme: Sarı kart ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Formadan çekme: Sarı kart ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Sert müdahale: Sarı kart ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Protesto: Sarı kart ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Oyun durması: Sarı kart ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nhard/Biriken cezalar: Sarı kart ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Hakem raporu: Sarı kart ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Taktik ihlal: Sarı kart ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Topu uzaklaştırma: Sarı kart ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Alkış protestosu: Sarı kart ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Baraj mesafesi: Sarı kart ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Zamana oynama: Sarı kart ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Forma çıkarma: Sarı kart ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/İtiraz sınırı: Sarı kart ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\n\nHedefli revizyon medium/Maç cezası→Aldatma: Hakemi aldatmaya yönelik kendini yere bırakma ihtar nedeni olabilir.\nHedefli revizyon hard/İtiraz sınırı→Yedek kulübesi: İhtar yalnız sahadaki oyuncuya değil yedek kulübesindeki görevliye de gösterilebilir.\nHedefli revizyon hard/Tekrarlanan ihlal: Aynı oyuncunun farklı anlarda kuralı yinelemesi hakemin uyarı gerekçelerinden biridir; zaman geciktirmeden ayrı."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4e058b8d04e95210ab9a51dc5dceed7f6761124224edb77ad94b6dce54ae7554",
+    "batch_id": "c-f7922ec83b99-easy-b0005",
+    "runtime": {
+      "word": "Seyirci",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Tribün",
+          "Alkış",
+          "Maç",
+          "Stadyum",
+          "Taraftar",
+          "Kalabalık",
+          "Bilet",
+          "Tezahürat",
+          "Islık"
+        ],
+        "medium": [
+          "Oturma düzeni",
+          "Ayakta izleme",
+          "Giriş kapısı",
+          "Deplasman",
+          "Bayrak",
+          "Dev ekran",
+          "Dalga",
+          "Boş koltuk",
+          "Maç programı"
+        ],
+        "hard": [
+          "Turnike",
+          "Çıkış kuyruğu",
+          "Devre arası",
+          "Marş",
+          "Konfeti",
+          "Koreografi",
+          "Güvenlik araması",
+          "Bilet kontrolü",
+          "Anons"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0005 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:12:03.998090+00:00",
+      "rationale": "Kelime zorluğu easy: Seyirci, Türkçe konuşan oyuncuların spor bağlamında tanıdığı gündelik kavramdır. Hintability HIGH: oyun olayı, kişi, ekipman, mekân ve deneyim bağlantılarından 27 kısa ipucu çıkarılabilir. İpucu ilişkileri:\neasy/Tribün: Seyirci ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Alkış: Seyirci ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Maç: Seyirci ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Stadyum: Seyirci ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Taraftar: Seyirci ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Kalabalık: Seyirci ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Bilet: Seyirci ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Tezahürat: Seyirci ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Islık: Seyirci ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\nmedium/Oturma düzeni: Seyirci ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Ayakta izleme: Seyirci ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Giriş kapısı: Seyirci ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Deplasman: Seyirci ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Bayrak: Seyirci ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Dev ekran: Seyirci ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Dalga: Seyirci ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Boş koltuk: Seyirci ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Maç programı: Seyirci ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nhard/Turnike: Seyirci ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Çıkış kuyruğu: Seyirci ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Devre arası: Seyirci ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Marş: Seyirci ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Konfeti: Seyirci ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Koreografi: Seyirci ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Güvenlik araması: Seyirci ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Bilet kontrolü: Seyirci ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Anons: Seyirci ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\n"
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0d4f7370da035896e1371e285bd18ade2e8b6bdd374c535953c7b0d675ccdc8a",
+    "batch_id": "c-f7922ec83b99-easy-b0005",
+    "runtime": {
+      "word": "Düdük",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Hakem",
+          "Ses",
+          "Maç",
+          "Başlangıç",
+          "Bitiş",
+          "Faul",
+          "Çalma",
+          "Kural",
+          "Mola"
+        ],
+        "medium": [
+          "Nefes",
+          "Metal",
+          "Plastik",
+          "Boyun bağı",
+          "İşaret",
+          "Duraklama",
+          "Ağızlık",
+          "Tiz ton",
+          "Hava akımı"
+        ],
+        "hard": [
+          "Desibel",
+          "Titreşim",
+          "Kısa sinyal",
+          "Uzun sinyal",
+          "Kalabalıkta duyulma",
+          "Üçlü bitiş",
+          "Antrenman komutu",
+          "Akustik yankı",
+          "Oyun akışını kesme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0005 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:12:03.998157+00:00",
+      "rationale": "Kelime zorluğu easy: Düdük, Türkçe konuşan oyuncuların spor bağlamında tanıdığı gündelik kavramdır. Hintability HIGH: oyun olayı, kişi, ekipman, mekân ve deneyim bağlantılarından 27 kısa ipucu çıkarılabilir. İpucu ilişkileri:\neasy/Hakem: Düdük ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Ses: Düdük ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Maç: Düdük ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Başlangıç: Düdük ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Bitiş: Düdük ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Faul: Düdük ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Çalma: Düdük ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Kural: Düdük ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Mola: Düdük ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\nmedium/Nefes: Düdük ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Metal: Düdük ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Plastik: Düdük ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Boyun bağı: Düdük ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/İşaret: Düdük ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Duraklama: Düdük ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Ağızlık: Düdük ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/İp: Düdük ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Hava akımı: Düdük ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nhard/Desibel: Düdük ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Titreşim: Düdük ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Kısa sinyal: Düdük ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Uzun sinyal: Düdük ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Kalabalıkta duyulma: Düdük ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Yedek araç: Düdük ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Cepten çıkarma: Düdük ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Tek nefes: Düdük ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Oyun akışını kesme: Düdük ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\n\nHedefli revizyon medium/İp→Tiz ton: Küçük ses aracının keskin ve yüksek perdeli sesi kalabalıkta duyulur.\nHedefli revizyon hard/Yedek araç→Üçlü bitiş: Bazı hakemler maçın bitiminde art arda üç ses çıkarır.\nHedefli revizyon hard/Cepten çıkarma→Antrenman komutu: Antrenör çalışma grubuna sesli başlangıç veya durma işareti verebilir.\nHedefli revizyon hard/Akustik yankı: Hakem sinyalinin kapalı salonda yüzeylerden yansıyarak duyulması."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a949dce642993951b084987b873a45020f0ad48051571767dd2eec028a59e46a",
+    "batch_id": "c-f7922ec83b99-easy-b0005",
+    "runtime": {
+      "word": "Skor",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Sayı",
+          "Maç",
+          "Sonuç",
+          "Galibiyet",
+          "Mağlubiyet",
+          "Eşitlik",
+          "Tabela",
+          "Gol",
+          "Liderlik"
+        ],
+        "medium": [
+          "Devre",
+          "Ara fark",
+          "Çetele",
+          "Uzatma",
+          "Son saniye",
+          "Öne geçiş",
+          "Set",
+          "Tur",
+          "İstatistik"
+        ],
+        "hard": [
+          "Dijital ekran",
+          "Fark kapanması",
+          "Penaltılar",
+          "Rövanş hesabı",
+          "Averaj",
+          "Canlı yayın",
+          "Anlık güncelleme",
+          "Çift hane",
+          "Uzaklaşan fark"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0005 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:12:03.998224+00:00",
+      "rationale": "Kelime zorluğu easy: Skor, Türkçe konuşan oyuncuların spor bağlamında tanıdığı gündelik kavramdır. Hintability HIGH: oyun olayı, kişi, ekipman, mekân ve deneyim bağlantılarından 27 kısa ipucu çıkarılabilir. İpucu ilişkileri:\neasy/Sayı: Skor ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Maç: Skor ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Sonuç: Skor ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Galibiyet: Skor ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Mağlubiyet: Skor ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Eşitlik: Skor ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Tabela: Skor ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Gol: Skor ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Puan: Skor ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\nmedium/Devre: Skor ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Ara fark: Skor ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Çetele: Skor ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Uzatma: Skor ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Son saniye: Skor ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Beraberlik: Skor ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Set: Skor ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Tur: Skor ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/İstatistik: Skor ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nhard/Dijital ekran: Skor ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Fark kapanması: Skor ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Penaltılar: Skor ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Rövanş hesabı: Skor ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Averaj: Skor ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Canlı yayın: Skor ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Anlık güncelleme: Skor ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Çift hane: Skor ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Uzaklaşan fark: Skor ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\n\nHedefli revizyon medium/Öne geçiş: Maç sayımında bir tarafın üstünlüğü ele alması; eşitlikten ayrı değişim.\nHedefli revizyon easy/Liderlik: Ekrandaki sonuç bir tarafın o anda önde olduğunu gösterir; sayı birimi değildir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "802fc96b1e3a701ab1922b87102ce448493cfd33ce5e3612c56c2d05d2b0e03a",
+    "batch_id": "c-f7922ec83b99-easy-b0005",
+    "runtime": {
+      "word": "Pota",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Basketbol",
+          "Çember",
+          "File",
+          "Top",
+          "Smaç",
+          "Atış",
+          "Sayı",
+          "Salon",
+          "Yükseklik"
+        ],
+        "medium": [
+          "Pano",
+          "Ribaund",
+          "Üçlük",
+          "Serbest atış",
+          "Alley-oop",
+          "Dip çizgi",
+          "Şut",
+          "Hücum süresi",
+          "Tahta sekmesi"
+        ],
+        "hard": [
+          "Cam yüzey",
+          "Askı aparatı",
+          "Pano karesi",
+          "Sallanma",
+          "Altından geçiş",
+          "Direk desteği",
+          "Boyalı alan",
+          "Şut açısı",
+          "Blok"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0005 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:12:03.998289+00:00",
+      "rationale": "Kelime zorluğu easy: Pota, Türkçe konuşan oyuncuların spor bağlamında tanıdığı gündelik kavramdır. Hintability HIGH: oyun olayı, kişi, ekipman, mekân ve deneyim bağlantılarından 27 kısa ipucu çıkarılabilir. İpucu ilişkileri:\neasy/Basketbol: Pota ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Çember: Pota ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/File: Pota ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Top: Pota ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Smaç: Pota ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Atış: Pota ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Sayı: Pota ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Salon: Pota ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Yükseklik: Pota ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\nmedium/Pano: Pota ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Ribaund: Pota ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Üçlük: Pota ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Serbest atış: Pota ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Alley-oop: Pota ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Dip çizgi: Pota ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Şut: Pota ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Metal halka: Pota ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Tahta sekmesi: Pota ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nhard/Cam yüzey: Pota ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Askı aparatı: Pota ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Pano karesi: Pota ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Sallanma: Pota ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Altından geçiş: Pota ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Direk desteği: Pota ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Çember yüksekliği: Pota ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Şut açısı: Pota ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Blok: Pota ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\n\nHedefli revizyon medium/Metal halka→Hücum süresi: Basketboldaki süre kuralı bitmeden şutun hedefe yönelmesi gerekir.\nHedefli revizyon hard/Boyalı alan: Basketbol sahasında hedefin altında yer alan belirgin oyun bölgesi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "10856bc669fcf19b4a4992f849871c27841c38fc64e9b505603a260b23bab62e",
+    "batch_id": "c-f7922ec83b99-easy-b0005",
+    "runtime": {
+      "word": "Dambıl",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ağırlık",
+          "Kol",
+          "Kas",
+          "Spor salonu",
+          "Kaldırma",
+          "Egzersiz",
+          "Çift",
+          "Metal",
+          "Antrenman"
+        ],
+        "medium": [
+          "Tek el",
+          "Biceps",
+          "Tekrar",
+          "Set",
+          "Kavrama",
+          "Ayarlanabilir plakalar",
+          "Omuz presi",
+          "Bilek",
+          "Denge"
+        ],
+        "hard": [
+          "Direnç",
+          "Kauçuk kaplama",
+          "Altıgen başlık",
+          "Ev antrenmanı",
+          "İzolasyon",
+          "Çömelme",
+          "Yük artışı",
+          "Bilek sabitleme",
+          "Raf"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0005 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:12:03.998354+00:00",
+      "rationale": "Kelime zorluğu easy: Dambıl, Türkçe konuşan oyuncuların spor bağlamında tanıdığı gündelik kavramdır. Hintability HIGH: oyun olayı, kişi, ekipman, mekân ve deneyim bağlantılarından 27 kısa ipucu çıkarılabilir. İpucu ilişkileri:\neasy/Ağırlık: Dambıl ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Kol: Dambıl ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Kas: Dambıl ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Spor salonu: Dambıl ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Kaldırma: Dambıl ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Egzersiz: Dambıl ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Çift: Dambıl ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Metal: Dambıl ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Antrenman: Dambıl ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\nmedium/Tek el: Dambıl ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Biceps: Dambıl ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Tekrar: Dambıl ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Set: Dambıl ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Kavrama: Dambıl ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Ayarlanabilir plakalar: Dambıl ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Omuz presi: Dambıl ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Bilek: Dambıl ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Denge: Dambıl ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nhard/Direnç: Dambıl ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Kauçuk kaplama: Dambıl ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Altıgen başlık: Dambıl ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Ev antrenmanı: Dambıl ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/İzolasyon: Dambıl ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Simetri: Dambıl ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Yük artışı: Dambıl ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Bilek sabitleme: Dambıl ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Raf: Dambıl ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\n\nHedefli revizyon hard/Simetri→Çömelme: Ağırlık, çömelme hareketine ek direnç katmak için elde tutulabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "990dbeb70e220874c58eccb25362ead197d4a8becf9ca2ac9cf8d0d1b4a7a094",
+    "batch_id": "c-f7922ec83b99-easy-b0005",
+    "runtime": {
+      "word": "Koşu bandı",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Spor salonu",
+          "Yürüyüş",
+          "Kondisyon",
+          "Hız",
+          "Ekran",
+          "Motor",
+          "Adım",
+          "Ter",
+          "Ev"
+        ],
+        "medium": [
+          "Eğim",
+          "Düğme",
+          "Kemer",
+          "Kalori",
+          "Mesafe",
+          "Isınma",
+          "Nabız",
+          "Program",
+          "Tutacak"
+        ],
+        "hard": [
+          "Emniyet klipsi",
+          "Katlanır gövde",
+          "Şerit kayması",
+          "Hız ayarı",
+          "Darbe emici",
+          "Ayakkabı tabanı",
+          "İç mekân",
+          "Konsol",
+          "Priz"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0005 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:12:03.998424+00:00",
+      "rationale": "Kelime zorluğu easy: Koşu bandı, Türkçe konuşan oyuncuların spor bağlamında tanıdığı gündelik kavramdır. Hintability HIGH: oyun olayı, kişi, ekipman, mekân ve deneyim bağlantılarından 27 kısa ipucu çıkarılabilir. İpucu ilişkileri:\neasy/Spor salonu: Koşu bandı ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Yürüyüş: Koşu bandı ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Koşma: Koşu bandı ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Hız: Koşu bandı ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Ekran: Koşu bandı ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Motor: Koşu bandı ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Adım: Koşu bandı ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Ter: Koşu bandı ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Ev: Koşu bandı ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\nmedium/Eğim: Koşu bandı ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Düğme: Koşu bandı ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Kemer: Koşu bandı ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Kalori: Koşu bandı ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Mesafe: Koşu bandı ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Isınma: Koşu bandı ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Nabız: Koşu bandı ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Program: Koşu bandı ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Tutacak: Koşu bandı ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nhard/Emniyet klipsi: Koşu bandı ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Katlanır gövde: Koşu bandı ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Şerit kayması: Koşu bandı ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Hız ayarı: Koşu bandı ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Darbe emici: Koşu bandı ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Ayakkabı tabanı: Koşu bandı ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/İç mekân: Koşu bandı ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Konsol: Koşu bandı ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Priz: Koşu bandı ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\n\nHedefli revizyon easy/Koşma→Kondisyon: Ev veya salonda bu aletle kardiyovasküler dayanıklılık çalışılır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "086174e5002aa5be03a36988b1def75ced2b536ca8f6860e26de2156561a2eda",
+    "batch_id": "c-f7922ec83b99-easy-b0005",
+    "runtime": {
+      "word": "Rakip",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Beraberlik",
+          "Maç",
+          "Yarış",
+          "Mücadele",
+          "Kazanmak",
+          "Kaybetmek",
+          "Oyuncu",
+          "Rekabet",
+          "Saha"
+        ],
+        "medium": [
+          "Eşleşme",
+          "Final",
+          "Deplasman",
+          "Strateji",
+          "Puan farkı",
+          "Savunma",
+          "Hücum",
+          "Düello",
+          "Taktik"
+        ],
+        "hard": [
+          "Ön eleme",
+          "Analiz",
+          "Zayıf yön",
+          "Seri başı",
+          "Psikolojik baskı",
+          "Rövanş",
+          "Turnuva tablosu",
+          "Favori",
+          "El sıkışma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0005 native Word+Hint production",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T08:12:03.998491+00:00",
+      "rationale": "Kelime zorluğu easy: Rakip, Türkçe konuşan oyuncuların spor bağlamında tanıdığı gündelik kavramdır. Hintability HIGH: oyun olayı, kişi, ekipman, mekân ve deneyim bağlantılarından 27 kısa ipucu çıkarılabilir. İpucu ilişkileri:\neasy/Karşı takım: Rakip ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Maç: Rakip ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Yarış: Rakip ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Mücadele: Rakip ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Kazanmak: Rakip ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Kaybetmek: Rakip ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Oyuncu: Rakip ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Rekabet: Rakip ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\neasy/Saha: Rakip ile doğrudan spor bağlamı veya eylemi üzerinden ilişkilidir.\nmedium/Eşleşme: Rakip ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Final: Rakip ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Deplasman: Rakip ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Strateji: Rakip ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Puan farkı: Rakip ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Savunma: Rakip ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Hücum: Rakip ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Düello: Rakip ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nmedium/Taktik: Rakip ile oyun kuralı, ekipman veya süreç üzerinden ilişkilidir.\nhard/Ön eleme: Rakip ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Analiz: Rakip ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Video çözümleme: Rakip ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Seri başı: Rakip ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Psikolojik baskı: Rakip ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Rövanş: Rakip ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Turnuva tablosu: Rakip ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Favori: Rakip ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\nhard/Çekişme: Rakip ile dolaylı teknik, deneyimsel veya kültürel bağlantı üzerinden ilişkilidir.\n\nHedefli revizyon easy/Karşı takım→Beraberlik: İki taraf aynı puanla bitirirse birbirine üstün gelemez.\nHedefli revizyon hard/Çekişme→El sıkışma: Karşılıklı mücadele bitince iki sporcu sportmenlik için tokalaşır.\nHedefli revizyon hard/Zayıf yön: Karşı tarafın oyununda yararlanılabilecek açık; analiz eyleminden ayrı özellik."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

@@ -1,0 +1,307 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "922ef2139270a0eb76830efb280e40d15ba98bde5f6ecf65fbb957ed22b0913a",
+    "batch_id": "c-f7922ec83b99-medium-b0010",
+    "runtime": {
+      "word": "Bisiklet sprinti",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Pedal",
+          "Finiş",
+          "Hız",
+          "Kask",
+          "Gidon",
+          "Son düzlük",
+          "Rakip",
+          "Yarış",
+          "Tekerlek"
+        ],
+        "medium": [
+          "Vites",
+          "Kadro",
+          "Sele",
+          "Rüzgâr direnci",
+          "Atağa kalkmak",
+          "Pist",
+          "Tur",
+          "Zincir",
+          "Son metre"
+        ],
+        "hard": [
+          "Foto finiş",
+          "Öne eğilmek",
+          "Çekiş",
+          "Aerodinamik",
+          "Son tur zili",
+          "Tempo değişimi",
+          "Nabız",
+          "Diş oranı",
+          "Son hamle"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0010 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:15:24.643643+00:00",
+      "rationale": "Bisiklet sprinti: Spor kategorisinde medium; günlük temel kavrama göre daha özel spor bağlamı ve hakkında konuşma gerektirir. Hintability HIGH: ekipman, yarış/oyun işleyişi, beden hareketi, saha ve deneyim yönlerinden 27 ayrı çağrışım sunar.\neasy/Pedal: Hızlanmak için çevrilen temel parça.\neasy/Finiş: Kısa yarışın bitiş çizgisi.\neasy/Hız: Bu yarış biçiminin belirleyici hedefi.\neasy/Kask: Yarışçının koruyucu ekipmanı.\neasy/Gidon: Yarış aracının yönlendirme parçası.\neasy/Son düzlük: Kısa mesafeli atağın görüldüğü bölüm.\neasy/Rakip: Aynı anda hız için yarışan sporcu.\neasy/Yarış: Sürat karşılaşmasının genel bağlamı.\neasy/Tekerlek: Yarış aracının dönen ana parçası.\nmedium/Vites: Hızlanma sırasında ayarlanan aktarım düzeni.\nmedium/Kadro: Sporcunun kullandığı aracın gövdesi.\nmedium/Sele: Yarışçının oturduğu bölüm.\nmedium/Rüzgâr direnci: Sürat arttıkça belirginleşen karşı kuvvet.\nmedium/Atağa kalkmak: Rakibi geçmek için aniden hızlanmak.\nmedium/Pist: Kısa yarışın yapılabildiği kapalı parkur.\nmedium/Tur: Pist yarışındaki mesafe birimi.\nmedium/Zincir: Pedaldan tekerleğe gücü aktaran parça.\nmedium/Son metre: Yakın bitişlerde belirleyici an.\nhard/Foto finiş: Çok yakın bitişin görüntüyle karara bağlanması.\nhard/Öne eğilmek: Bitiş çizgisinde gövdeyi uzatma hareketi.\nhard/Çekiş: Hızlanırken tekerleğe aktarılan kuvvet.\nhard/Aerodinamik: Yüksek süratte hava akımına uyum.\nhard/Son tur zili: Pist yarışında son turun başladığını bildiren sesli işaret.\nhard/Tempo değişimi: Ani hızlanmanın yarış ritmini bozması.\nhard/Nabız: Kısa ve yoğun eforda hızla yükselir.\nhard/Diş oranı: Vites düzeninin hızlanmaya etkisi.\nhard/Son hamle: Bitişe yakın belirleyici geçiş girişimi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b537ddac00768aff11df42caff4528338f9389b4545aa63a89099e6b29052c22",
+    "batch_id": "c-f7922ec83b99-medium-b0010",
+    "runtime": {
+      "word": "Beyzbol sopası",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Top",
+          "Vuruş",
+          "Eldiven",
+          "Sayı",
+          "Atıcı",
+          "Vurucu",
+          "Saha",
+          "Ahşap",
+          "İki el"
+        ],
+        "medium": [
+          "Atış makinesi",
+          "Savurma",
+          "Kavrama",
+          "Alüminyum",
+          "Faul",
+          "Koşucu",
+          "Tutucu",
+          "Sap",
+          "Denge"
+        ],
+        "hard": [
+          "Tatlı nokta",
+          "Dış saha",
+          "Iskalama",
+          "Vuruş sırası",
+          "Bekleme çemberi",
+          "Bilek dönüşü",
+          "Çatlama",
+          "Uçuş mesafesi",
+          "Koruyucu kask"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0010 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:15:24.643768+00:00",
+      "rationale": "Beyzbol sopası: Spor kategorisinde medium; günlük temel kavrama göre daha özel spor bağlamı ve hakkında konuşma gerektirir. Hintability HIGH: ekipman, yarış/oyun işleyişi, beden hareketi, saha ve deneyim yönlerinden 27 ayrı çağrışım sunar.\neasy/Top: Vurulan nesne.\neasy/Vuruş: Bu ekipmanın temel kullanımı.\neasy/Eldiven: Aynı oyunda top yakalama ekipmanı.\neasy/Sayı: Vuruş sonrası koşucunun turu tamamlayarak kazandığı puan.\neasy/Atıcı: Topu vurucuya gönderen oyuncu.\neasy/Vurucu: Ekipmanı elinde tutan oyuncu.\neasy/Saha: Oyunun oynandığı alan.\neasy/Ahşap: Geleneksel üretim malzemelerinden biri.\neasy/İki el: Vuruş için yaygın tutuş biçimi.\nmedium/Atış makinesi: Vuruş antrenmanında top gönderen araç.\nmedium/Savurma: Topa temas öncesi yapılan hareket.\nmedium/Kavrama: Sapın elde tutulma biçimi.\nmedium/Alüminyum: Bazı düzeylerde kullanılan üretim malzemesi.\nmedium/Faul: Vuruş sonrası geçersiz bölgeye giden top.\nmedium/Koşucu: Vuruştan sonra üsler arasında ilerleyen oyuncu.\nmedium/Tutucu: Vurucunun arkasındaki savunma oyuncusu.\nmedium/Sap: Ekipmanın elde tutulan ince bölümü.\nmedium/Denge: Vuruş sırasında ağırlık aktarımı gerektirir.\nhard/Tatlı nokta: Temasın etkili olduğu yüzey bölgesi.\nhard/Dış saha: Sert vuruşla gönderilen topun uzaklara uçtuğu alan.\nhard/Iskalama: Savurma sırasında topa temas edememe.\nhard/Vuruş sırası: Oyuncuların ekipmanı kullanma düzeni.\nhard/Bekleme çemberi: Sıradaki vurucunun hazırlandığı alan.\nhard/Bilek dönüşü: Temas anındaki el hareketi.\nhard/Çatlama: Ahşap ekipmanda sert temastan doğabilen hasar.\nhard/Uçuş mesafesi: Temas sonrası topun katettiği yol.\nhard/Koruyucu kask: Vurucunun güvenlik ekipmanı."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "619baf60a3cffaf2bd6290f51a120b5d4d9c46627cec73ddb41b1e7f8d9f4321",
+    "batch_id": "c-f7922ec83b99-medium-b0010",
+    "runtime": {
+      "word": "Tenis çiftler maçı",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Dört oyuncu",
+          "Raket",
+          "File",
+          "Eş",
+          "Servis",
+          "Kort",
+          "Top",
+          "Takım",
+          "Set"
+        ],
+        "medium": [
+          "Yan çizgi",
+          "Çapraz servis",
+          "Vole",
+          "Yerleşim",
+          "Dönüşümlü servis",
+          "Karşılama",
+          "Açık alan",
+          "İletişim",
+          "File önü"
+        ],
+        "hard": [
+          "Araya girmek",
+          "Avustralya dizilişi",
+          "Karar puanı",
+          "Saha paylaşımı",
+          "Çift hata",
+          "Lob",
+          "Orta boşluk",
+          "İşaretleşme",
+          "Kısa çapraz"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0010 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:15:24.643803+00:00",
+      "rationale": "Tenis çiftler maçı: Spor kategorisinde medium; günlük temel kavrama göre daha özel spor bağlamı ve hakkında konuşma gerektirir. Hintability HIGH: ekipman, yarış/oyun işleyişi, beden hareketi, saha ve deneyim yönlerinden 27 ayrı çağrışım sunar.\neasy/Dört oyuncu: Sahada aynı anda bulunan kişi sayısı.\neasy/Raket: Oyuncuların topa vurma ekipmanı.\neasy/File: İki tarafı ayıran engel.\neasy/Eş: Aynı tarafta oynanan takım arkadaşı.\neasy/Servis: Puanı başlatan vuruş.\neasy/Kort: Karşılaşmanın oynandığı alan.\neasy/Top: Vuruşların hedefi.\neasy/Takım: İki kişilik tarafın birlikteliği.\neasy/Set: Karşılaşmanın ana puan bölümü.\nmedium/Yan çizgi: Bu formatta kullanılan geniş saha sınırı.\nmedium/Çapraz servis: Servis atışının yönü.\nmedium/Vole: File yakınında sık kullanılan vuruş.\nmedium/Yerleşim: İki takım arkadaşının sahadaki dağılımı.\nmedium/Dönüşümlü servis: Sıranın oyuncular arasında değişmesi.\nmedium/Karşılama: Rakip servisine verilen cevap.\nmedium/Açık alan: Rakiplerin yerleşiminde hedeflenebilen boşluk.\nmedium/İletişim: İki oyuncunun çakışmadan hareket etmesi için gerekir.\nmedium/File önü: Takım arkadaşlarından birinin sık konumlandığı alan.\nhard/Araya girmek: Filedeki oyuncunun çapraz topa müdahalesi.\nhard/Avustralya dizilişi: Çiftlerde kullanılan özel servis yerleşimi.\nhard/Karar puanı: Bazı formatlarda beraberliği çözen tek puan.\nhard/Saha paylaşımı: İki oyuncunun alanı birlikte kapatması.\nhard/Çift hata: Üst üste iki başarısız servis.\nhard/Lob: File oyuncusunun üzerinden gönderilen yüksek top.\nhard/Orta boşluk: Oyuncular arasına yöneltilen topun hedefi.\nhard/İşaretleşme: Eşlerin servis öncesi taktiği sessizce paylaşması.\nhard/Kısa çapraz: Rakip çiftin açısını zorlayan vuruş."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "44cdfcd71c3237112babf4b45f83225390120b065977a257a4d52a1e70f8280c",
+    "batch_id": "c-f7922ec83b99-medium-b0010",
+    "runtime": {
+      "word": "Halat çekme",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "İp",
+          "İki takım",
+          "İki uç",
+          "Güç",
+          "Karşı taraf",
+          "Çizgi",
+          "Eller",
+          "Takım oyunu",
+          "Denge"
+        ],
+        "medium": [
+          "Düğüm",
+          "Topuk",
+          "Geri yaslanmak",
+          "Eş zamanlılık",
+          "Kayma",
+          "Zemin",
+          "Sıra",
+          "Orta işaret",
+          "Direnç"
+        ],
+        "hard": [
+          "Sürtünme",
+          "Ağırlık merkezi",
+          "Komut",
+          "Çapa",
+          "Gerilim",
+          "İp yanığı",
+          "Düşme",
+          "Tempo",
+          "Düdük"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0010 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:15:24.643833+00:00",
+      "rationale": "Halat çekme: Spor kategorisinde medium; günlük temel kavrama göre daha özel spor bağlamı ve hakkında konuşma gerektirir. Hintability HIGH: ekipman, yarış/oyun işleyişi, beden hareketi, saha ve deneyim yönlerinden 27 ayrı çağrışım sunar.\neasy/İp: Karşılıklı tutulan nesne.\neasy/İki takım: Birbirine karşı güç uygulayan gruplar.\neasy/İki uç: Rakip takımların tuttuğu ipin karşılıklı uçları.\neasy/Güç: Sonucu etkileyen fiziksel özellik.\neasy/Karşı taraf: İpin öteki ucundaki rakipler.\neasy/Çizgi: Geçilmesi hedeflenen sınır.\neasy/Eller: İpin tutulduğu uzuvlar.\neasy/Takım oyunu: Birden fazla kişinin ortak eforu.\neasy/Denge: Ayakta kalmak ve kuvvet aktarmak için gerekir.\nmedium/Düğüm: İpin tutuş ve sınırında görülebilen bağ.\nmedium/Topuk: Yere basarak direnç kuran ayak bölümü.\nmedium/Geri yaslanmak: Vücut ağırlığıyla kuvveti artırmak.\nmedium/Eş zamanlılık: Takımın aynı anda güç uygulaması.\nmedium/Kayma: Zeminde tutuş kaybının sonucu.\nmedium/Zemin: Ayakların tutunmasını belirler.\nmedium/Sıra: Takım üyelerinin ip boyunca dizilişi.\nmedium/Orta işaret: İpin hareketini izlemeye yarayan belirti.\nmedium/Direnç: Rakibin kuvvetine karşı koyma.\nhard/Sürtünme: Ayakkabı ile zemin arasındaki tutunma.\nhard/Ağırlık merkezi: Geriye verildiğinde çekişe yardım eden denge noktası.\nhard/Komut: Takımın birlikte kuvvet uygulamasını sağlar.\nhard/Çapa: Dizilişin arkasındaki destekleyici oyuncu rolü.\nhard/Gerilim: İpin iki uçtan kuvvet altında kalması.\nhard/İp yanığı: Sert tutuşta ipin elde bırakabildiği sürtünme yarası.\nhard/Düşme: Bir taraf dengesini kaybettiğinde görülebilir.\nhard/Tempo: Birlikte uygulanan çekişin ritmi.\nhard/Düdük: Hakemin yarışın başlangıç ve bitişini bildirebildiği işaret."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ba1a399ccfbf2373be329ca5e7f37f42cb9e5aa5393bf2d12ffeee8eb02c0c8d",
+    "batch_id": "c-f7922ec83b99-medium-b0010",
+    "runtime": {
+      "word": "BMX",
+      "category": "Spor",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Küçük tekerlek",
+          "Kask",
+          "Pedal",
+          "Rampa",
+          "Zıplama",
+          "Gidon",
+          "Bisiklet",
+          "Parkur",
+          "Denge"
+        ],
+        "medium": [
+          "Freestyle",
+          "Toprak pist",
+          "Numara",
+          "Dizlik",
+          "Viraj",
+          "Havalanmak",
+          "Sele",
+          "Ayaklık",
+          "Başlangıç kapısı"
+        ],
+        "hard": [
+          "Zincir gerginliği",
+          "İniş açısı",
+          "Havada dönüş",
+          "Lastik tutuşu",
+          "Sele yüksekliği",
+          "Yarış kulvarı",
+          "Tek teker",
+          "Dişli",
+          "Koruma pedi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor medium b0010 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:15:24.643862+00:00",
+      "rationale": "BMX: Spor kategorisinde medium; günlük temel kavrama göre daha özel spor bağlamı ve hakkında konuşma gerektirir. Hintability HIGH: ekipman, yarış/oyun işleyişi, beden hareketi, saha ve deneyim yönlerinden 27 ayrı çağrışım sunar.\neasy/Küçük tekerlek: Bu bisiklet türünün ayırt edici fiziksel görünümü.\neasy/Kask: Sürücünün güvenlik ekipmanı.\neasy/Pedal: Aracı ilerleten parça.\neasy/Rampa: Akrobatik sürüşte kullanılan yapı.\neasy/Zıplama: Yaygın hareketlerden biri.\neasy/Gidon: Sürücünün yön verdiği parça.\neasy/Bisiklet: Bu sporun temel aracı.\neasy/Parkur: Yarış ve gösteri alanı.\neasy/Denge: Hareketleri yaparken gerekli beceri.\nmedium/Freestyle: Akrobatik sürüş disiplininin adı.\nmedium/Toprak pist: Yarış biçiminde kullanılan zemin.\nmedium/Numara: Sürücünün sergilediği akrobatik hareket.\nmedium/Dizlik: Düşmelere karşı koruyucu ekipman.\nmedium/Viraj: Yarış parkurunda hızla dönülen bölüm.\nmedium/Havalanmak: Rampadan çıkınca gerçekleşen hareket.\nmedium/Sele: Aracın alçak oturma bölümü.\nmedium/Ayaklık: Bazı hareketlerde kullanılan yan parça.\nmedium/Başlangıç kapısı: Yarış sürüşünün başladığı düzenek.\nhard/Zincir gerginliği: Pedaldan arka tekerleğe gücü aktaran zincirin sürüş öncesi ayarı; rampadan ayrı bir mekanik bakım çağrışımı.\nhard/İniş açısı: Sıçrama sonrası yere basışın yönü.\nhard/Havada dönüş: Akrobatik sürüşte yapılan hareket.\nhard/Lastik tutuşu: Viraj ve inişte zemine bağlanma.\nhard/Sele yüksekliği: Bu tür bisiklette sürüş biçimini etkileyen ayar.\nhard/Yarış kulvarı: Toprak parkurda izlenen hat.\nhard/Tek teker: Ön tekeri kaldırarak yapılan denge hareketi.\nhard/Dişli: Pedal gücünü arka tekerleğe aktaran parça.\nhard/Koruma pedi: Düşüşte darbeyi azaltan ekipman."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

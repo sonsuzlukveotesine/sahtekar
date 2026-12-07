@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "94ee0084e4d06217d7ca0918ad2e8ca69cf910e590d583db6501745c4a172c7a",
+    "batch_id": "c-f7922ec83b99-easy-b0009",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0009 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:21:13.102460+00:00",
+      "rationale": "Kelime zorluğu easy: Türkçe oyuncuların spor bağlamında tanıyabileceği kavram. Hintability HIGH: fiziksel, işlevsel, çevresel ve kültürel ilişki alanlarında 27 farklı açıklanabilir ipucu.\neasy/Çim: üzerinde tutuş sağlar.\neasy/Bağcık: ayağa sabitlenir.\neasy/Futbol: yaygın kullanım oyunu.\neasy/Dişli taban: zemine tutunur.\neasy/Soyunma odası: maçtan önce giyilir.\neasy/Top: vuruş sırasında temas eder.\neasy/Ayak bileği: giysinin yakınındaki eklem.\neasy/Beden numarası: uygun çift seçimini belirler.\neasy/Çamur: ıslak sahada kirletir.\nmedium/Sentetik zemin: uygun taban türünü etkiler.\nmedium/Kayma: tutuşla önlenmeye çalışılır.\nmedium/Vida: bazı dişleri sabitler.\nmedium/Deri: bazı modellerin malzemesi.\nmedium/Kuru bez: bakım için kullanılır.\nmedium/Yedek çift: oyuncu çantasında tutulabilir.\nmedium/Sürat: zemin kavramasıyla desteklenir.\nmedium/Sert saha: diş seçimini değiştirir.\nmedium/Taban plakası: dişlerin bağlı olduğu parça.\nhard/Çift düğüm: bağcığın açılmasını önler.\nhard/Basınç noktası: ayağa yük binen bölge.\nhard/Islak çim: uzun diş gerektirebilir.\nhard/Sürtünme: zeminle hareket ilişkisi.\nhard/Kanat oyuncusu: sık yön değiştiren kullanıcısı.\nhard/Yan adım: tutuş gerektiren hareket.\nhard/Topuk desteği: ayağı sabit tutar.\nhard/Yıpranma: yoğun kullanımla oluşur.\nhard/Malzeme çantası: yedek ekipmanı taşır."
+    },
+    "runtime": {
+      "word": "Krampon",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Çim",
+          "Bağcık",
+          "Futbol",
+          "Dişli taban",
+          "Soyunma odası",
+          "Top",
+          "Ayak bileği",
+          "Beden numarası",
+          "Çamur"
+        ],
+        "medium": [
+          "Sentetik zemin",
+          "Kayma",
+          "Vida",
+          "Deri",
+          "Kuru bez",
+          "Yedek çift",
+          "Sürat",
+          "Sert saha",
+          "Taban plakası"
+        ],
+        "hard": [
+          "Çift düğüm",
+          "Basınç noktası",
+          "Islak çim",
+          "Sürtünme",
+          "Kanat oyuncusu",
+          "Yan adım",
+          "Topuk desteği",
+          "Yıpranma",
+          "Malzeme çantası"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a08193ea269354a7706134da958f8177aea0245ed8a6d99410d0738bbdda0557",
+    "batch_id": "c-f7922ec83b99-easy-b0009",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0009 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:21:13.102460+00:00",
+      "rationale": "Kelime zorluğu easy: Türkçe oyuncuların spor bağlamında tanıyabileceği kavram. Hintability HIGH: fiziksel, işlevsel, çevresel ve kültürel ilişki alanlarında 27 farklı açıklanabilir ipucu.\neasy/Giriş: sahaya izleme hakkı sağlar.\neasy/Tribün: izleyicinin oturduğu yer.\neasy/Koltuk: atanmış oturma yeri.\neasy/Gişe: satın alma noktası.\neasy/Turnike: geçişte kontrol edilir.\neasy/QR kod: dijital giriş kimliği.\neasy/Stadyum: kullanıldığı mekân.\neasy/Taraftar: tipik alıcı.\neasy/Kapı: giriş noktası.\nmedium/Ön satış: genel satıştan önce alınabilir.\nmedium/Sezonluk kart: tek karşılaşma hakkına alternatif.\nmedium/Fiyat: satın alma bedeli.\nmedium/Kontrol noktası: geçerlilik denetlenir.\nmedium/İsim: kişiye özel olabilir.\nmedium/Dijital cüzdan: telefonda saklanabilir.\nmedium/Kapasite: satış üst sınırı.\nmedium/Sıra numarası: oturma düzenini belirtir.\nmedium/İade: iptalde geri ödeme süreci.\nhard/Karaborsa: izinsiz yeniden satış riski.\nhard/Boş koltuk: alınmasına rağmen kullanılmayabilir.\nhard/Sahtecilik: giriş belgesi taklit edilebilir.\nhard/Baskı mürekkebi: kâğıt nüshanın parçası.\nhard/Konuk tribünü: ayrı satış bölümü.\nhard/Uzak deplasman: seyahatle birlikte planlanır.\nhard/Güvenlik taraması: giriş öncesi aşama.\nhard/Son dakika: maça yakın satın alma.\nhard/Yırtık köşe: kâğıt nüshanın hasarı."
+    },
+    "runtime": {
+      "word": "Maç bileti",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Giriş",
+          "Tribün",
+          "Koltuk",
+          "Gişe",
+          "Turnike",
+          "QR kod",
+          "Stadyum",
+          "Taraftar",
+          "Kapı"
+        ],
+        "medium": [
+          "Ön satış",
+          "Sezonluk kart",
+          "Fiyat",
+          "Kontrol noktası",
+          "İsim",
+          "Dijital cüzdan",
+          "Kapasite",
+          "Sıra numarası",
+          "İade"
+        ],
+        "hard": [
+          "Karaborsa",
+          "Boş koltuk",
+          "Sahtecilik",
+          "Baskı mürekkebi",
+          "Konuk tribünü",
+          "Uzak deplasman",
+          "Güvenlik taraması",
+          "Son dakika",
+          "Yırtık köşe"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6920f27604b0bd0fc2102335ef24d18da537f243a1ce3771150b62902cc36587",
+    "batch_id": "c-f7922ec83b99-easy-b0009",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0009 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:21:13.102460+00:00",
+      "rationale": "Kelime zorluğu easy: Türkçe oyuncuların spor bağlamında tanıyabileceği kavram. Hintability HIGH: fiziksel, işlevsel, çevresel ve kültürel ilişki alanlarında 27 farklı açıklanabilir ipucu.\neasy/Kupa: kazanılan ödül sergilenir.\neasy/Madalya: oyunculara takılır.\neasy/Alkış: seyircinin tepkisi.\neasy/Sevinç: galibiyet duygusu.\neasy/Takım: birlikte katılır.\neasy/Taraftar: destekçi kalabalık.\neasy/Marş: kalabalık söyleyebilir.\neasy/Fotoğraf: anı kaydedilir.\neasy/Konfeti: sahneye saçılır.\nmedium/Meydan: şehirde toplanma yeri.\nmedium/Üstü açık otobüs: takımın şehir turu aracı.\nmedium/Şehir turu: taraftarla buluşma yolu.\nmedium/Aile: oyuncularla anı paylaşır.\nmedium/Röportaj: kazananlarla yapılır.\nmedium/Havai fişek: gece gösterisi.\nmedium/Soyunma odası: maç sonu özel sevinç alanı.\nmedium/Kulüp bayrağı: renkli simge taşınır.\nmedium/Gece: etkinlik geç saatlere uzanabilir.\nhard/Balkon: kalabalığa hitap yeri.\nhard/Ertesi gün manşeti: başarı basına yansır.\nhard/Saha işgali: seyirci sahaya girebilir.\nhard/Gözyaşı: duygusal boşalım.\nhard/Sponsor sahnesi: ödül sunum alanı.\nhard/Toplu selfie: takım anı kaydeder.\nhard/Mikrofon: konuşma ve tezahürat yükseltir.\nhard/Davul: ritim veren taraftar aracı.\nhard/Güvenlik çemberi: kalabalık yönetilir."
+    },
+    "runtime": {
+      "word": "Şampiyonluk kutlaması",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kupa",
+          "Madalya",
+          "Alkış",
+          "Sevinç",
+          "Takım",
+          "Taraftar",
+          "Marş",
+          "Fotoğraf",
+          "Konfeti"
+        ],
+        "medium": [
+          "Meydan",
+          "Üstü açık otobüs",
+          "Şehir turu",
+          "Aile",
+          "Röportaj",
+          "Havai fişek",
+          "Soyunma odası",
+          "Kulüp bayrağı",
+          "Gece"
+        ],
+        "hard": [
+          "Balkon",
+          "Ertesi gün manşeti",
+          "Saha işgali",
+          "Gözyaşı",
+          "Sponsor sahnesi",
+          "Toplu selfie",
+          "Mikrofon",
+          "Davul",
+          "Güvenlik çemberi"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6a0f27b55626fd166bf48d8fdb2c9f0367e1f909825b595fbebdbc3046df0786",
+    "batch_id": "c-f7922ec83b99-easy-b0009",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0009 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:21:13.102460+00:00",
+      "rationale": "Kelime zorluğu easy: Türkçe oyuncuların spor bağlamında tanıyabileceği kavram. Hintability HIGH: fiziksel, işlevsel, çevresel ve kültürel ilişki alanlarında 27 farklı açıklanabilir ipucu.\neasy/Su: oyuncu içebilir.\neasy/Nefes: oyuncu soluklanır.\neasy/Dinlenme: ara verilir.\neasy/Antrenör: kısa talimat verir.\neasy/Havlu: ter silinir.\neasy/Takım: birlikte toplanır.\neasy/Oyuncu: ara hakkını kullanır.\neasy/Kenar: oyun alanı dışında toplanma.\neasy/Geri sayım: ara sonunda süre işler.\nmedium/Taktik tahtası: kısa plan çizilir.\nmedium/Oyuncu değişimi: araya denk gelebilir.\nmedium/Düdük: oyuna dönüş işareti.\nmedium/Toparlanma: yorulan sporcu kendine gelir.\nmedium/Yedek kulübesi: ara sırasında gidilebilir.\nmedium/Kısa süre: oyun akışı sınırlı kesilir.\nmedium/Sakatlık: ara verilmesine yol açabilir.\nmedium/Son saniye: kritik anda istenebilir.\nmedium/Soğuma: çok uzun arada beden yavaşlar.\nhard/Televizyon reklamı: yayın araya içerik koyabilir.\nhard/Kamera: ara sırasında takıma döner.\nhard/Mikrofon: antrenör talimatını yakalayabilir.\nhard/Süre talebi: oyuncu veya antrenör oyunu kısa süre durdurmayı ister.\nhard/Buz torbası: küçük sakatlıkta uygulanabilir.\nhard/Nabız: kısa dinlenmede düşebilir.\nhard/Zaman hakemi: ara süresini izler.\nhard/Duran kronometre: oyun süresi askıya alınır.\nhard/Rakip planı: ara sırasında gözden geçirilir."
+    },
+    "runtime": {
+      "word": "Mola",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Su",
+          "Nefes",
+          "Dinlenme",
+          "Antrenör",
+          "Havlu",
+          "Takım",
+          "Oyuncu",
+          "Kenar",
+          "Geri sayım"
+        ],
+        "medium": [
+          "Taktik tahtası",
+          "Oyuncu değişimi",
+          "Düdük",
+          "Toparlanma",
+          "Yedek kulübesi",
+          "Kısa süre",
+          "Sakatlık",
+          "Son saniye",
+          "Soğuma"
+        ],
+        "hard": [
+          "Televizyon reklamı",
+          "Kamera",
+          "Mikrofon",
+          "Süre talebi",
+          "Buz torbası",
+          "Nabız",
+          "Zaman hakemi",
+          "Duran kronometre",
+          "Rakip planı"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "765db5dcff900e82e5b2ff8a9fa14672be11b5a4b81c7738868b9713346ac5c0",
+    "batch_id": "c-f7922ec83b99-easy-b0009",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0009 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:21:13.102460+00:00",
+      "rationale": "Kelime zorluğu easy: Türkçe oyuncuların spor bağlamında tanıyabileceği kavram. Hintability HIGH: fiziksel, işlevsel, çevresel ve kültürel ilişki alanlarında 27 farklı açıklanabilir ipucu.\neasy/Yol: seyahat eder.\neasy/Şoför: aracı sürer.\neasy/Koltuk: oyuncular oturur.\neasy/Bagaj: ekipman yerleştirilir.\neasy/Stadyum: varış noktası olabilir.\neasy/Oyuncu: yolcu topluluğu.\neasy/Pencere: dışarı bakılır.\neasy/Park yeri: maç öncesi bekler.\neasy/Maç: seyahat nedeni.\nmedium/Deplasman: uzak karşılaşmaya götürür.\nmedium/Konvoy: birlikte hareket eden araçlar.\nmedium/Kamp: uzun hazırlığa taşır.\nmedium/Taraftar karşılama: varışta kalabalık oluşur.\nmedium/Uyku: uzun yolculukta yapılır.\nmedium/Klima: araç içi sıcaklığı ayarlar.\nmedium/Havalimanı: uçuş sonrası taşıma.\nmedium/Güvenlik: kalabalıkta eşlik edebilir.\nmedium/Forma çantası: ekipman bagajı.\nhard/Plaka: aracın tanıtıcı işareti.\nhard/Yakıt: uzun yola gerekir.\nhard/Lastik: yol güvenliği parçası.\nhard/Polis eskortu: kalabalık geçişinde eşlik eder.\nhard/Yol listesi: yolcuları sayar.\nhard/Kupa geçidi: zafer turunda kullanılabilir.\nhard/Dinlenme tesisi: uzun yolda durak.\nhard/Tünel girişi: stadyum altına yaklaşır.\nhard/GPS: rota bulmayı sağlar."
+    },
+    "runtime": {
+      "word": "Takım otobüsü",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yol",
+          "Şoför",
+          "Koltuk",
+          "Bagaj",
+          "Stadyum",
+          "Oyuncu",
+          "Pencere",
+          "Park yeri",
+          "Maç"
+        ],
+        "medium": [
+          "Deplasman",
+          "Konvoy",
+          "Kamp",
+          "Taraftar karşılama",
+          "Uyku",
+          "Klima",
+          "Havalimanı",
+          "Güvenlik",
+          "Forma çantası"
+        ],
+        "hard": [
+          "Plaka",
+          "Yakıt",
+          "Lastik",
+          "Polis eskortu",
+          "Yol listesi",
+          "Kupa geçidi",
+          "Dinlenme tesisi",
+          "Tünel girişi",
+          "GPS"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b848fe081860c51b311ccd92c9e7e5fa65805d8c9f2747bf6eabf2f5b07e306f",
+    "batch_id": "c-f7922ec83b99-easy-b0009",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0009 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:21:13.102460+00:00",
+      "rationale": "Kelime zorluğu easy: Türkçe oyuncuların spor bağlamında tanıyabileceği kavram. Hintability HIGH: fiziksel, işlevsel, çevresel ve kültürel ilişki alanlarında 27 farklı açıklanabilir ipucu.\neasy/Renk: farklı anlamları kodlar.\neasy/Pist: gösterildiği alan.\neasy/Görevli: elde tutup gösterir.\neasy/Direk: kumaşın sapı.\neasy/Dalgalanma: rüzgârda görünür.\neasy/Başlangıç: start sinyali olabilir.\neasy/Finiş: bitiş işareti olabilir.\neasy/Sallama: görevli işareti göstermek için kumaşı elle hareket ettirir.\neasy/Uyarı: tehlike bildirir.\nmedium/Damalı desen: bitişte görülen biçim.\nmedium/Sarı işaret: dikkat ve yavaşlama bildirir.\nmedium/Kırmızı işaret: kırmızı renk yarışın güvenlik nedeniyle durdurulacağını bildirir.\nmedium/Yeşil işaret: pistin açıldığını bildirir.\nmedium/Rüzgâr: kumaşı hareket ettirir.\nmedium/Yarış kontrolü: gösterim kararını verir.\nmedium/Görünürlük: uzaktan algılanmalıdır.\nmedium/Son tur: bitiş yaklaşır.\nmedium/Güvenlik aracı: uyarı dönemiyle ilişkili.\nhard/Telsiz: görevlilere karar iletir.\nhard/Kaza: uyarıya yol açabilir.\nhard/Sis: görüşü zorlaştırır.\nhard/El işareti: görevli hareketiyle gösterir.\nhard/Hakem kulesi: resmî gözlem noktası.\nhard/Kumaş: fiziksel malzemesi.\nhard/Yavaşlama: uyarı sonrası sürücü tepkisi.\nhard/Yeniden başlama: duruş sonrası sinyal.\nhard/Pist kenarı: gösterildiği konum."
+    },
+    "runtime": {
+      "word": "Yarış bayrağı",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Renk",
+          "Pist",
+          "Görevli",
+          "Direk",
+          "Dalgalanma",
+          "Başlangıç",
+          "Finiş",
+          "Sallama",
+          "Uyarı"
+        ],
+        "medium": [
+          "Damalı desen",
+          "Sarı işaret",
+          "Kırmızı işaret",
+          "Yeşil işaret",
+          "Rüzgâr",
+          "Yarış kontrolü",
+          "Görünürlük",
+          "Son tur",
+          "Güvenlik aracı"
+        ],
+        "hard": [
+          "Telsiz",
+          "Kaza",
+          "Sis",
+          "El işareti",
+          "Hakem kulesi",
+          "Kumaş",
+          "Yavaşlama",
+          "Yeniden başlama",
+          "Pist kenarı"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e6deed7d757f971e3927293007d137848c892cb73ad6021e9c64429c47e7a0a9",
+    "batch_id": "c-f7922ec83b99-easy-b0009",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0009 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:21:13.102460+00:00",
+      "rationale": "Kelime zorluğu easy: Türkçe oyuncuların spor bağlamında tanıyabileceği kavram. Hintability HIGH: fiziksel, işlevsel, çevresel ve kültürel ilişki alanlarında 27 farklı açıklanabilir ipucu.\neasy/Çim: bakım yaptığı zemin.\neasy/Stadyum: çalışma mekânı.\neasy/Temizlik: görevlerinden biri.\neasy/Malzeme: ekipman taşır.\neasy/Yelek: tanıtıcı giysi.\neasy/Kapı: giriş düzeniyle uğraşır.\neasy/Çizgi: oyun alanında kontrol eder.\neasy/Kale ağı: kurulum parçası.\neasy/Oyuncu: hazırladığı alanda oynar.\nmedium/Çim biçme: zemin bakım işi.\nmedium/Su taşıma: oyun arasında destek işi.\nmedium/Bariyer: seyirci geçişini düzenler.\nmedium/Soyunma odası: hazırlık alanını açar.\nmedium/Tribün: maç öncesi kontrol alanı.\nmedium/Tabela: yönlendirme kurar.\nmedium/Çizgi boyası: alan işaretlemede kullanılır.\nmedium/Yağmur örtüsü: zemini korumaya serilir.\nmedium/Turnike arızası: giriş sorununda yardım eder.\nhard/Yedek direk: kırılan ekipmanı değiştirir.\nhard/Elektrik panosu: tesis altyapısıyla ilgilenir.\nhard/Köşe bayrağı: saha donanımı kurar.\nhard/Paspas: ıslak zemini siler.\nhard/Işık testi: maç öncesi tesis kontrolü.\nhard/Güvenlik koridoru: oyuncu geçişini açık tutar.\nhard/Son kontrol: başlama öncesi inceleme.\nhard/Krampon izi: görevli oyun sonrası çimde oluşan izleri gözleyip zemini düzeltir.\nhard/Çim yaması: hasarlı zemini onarır."
+    },
+    "runtime": {
+      "word": "Saha görevlisi",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Çim",
+          "Stadyum",
+          "Temizlik",
+          "Malzeme",
+          "Yelek",
+          "Kapı",
+          "Çizgi",
+          "Kale ağı",
+          "Oyuncu"
+        ],
+        "medium": [
+          "Çim biçme",
+          "Su taşıma",
+          "Bariyer",
+          "Soyunma odası",
+          "Tribün",
+          "Tabela",
+          "Çizgi boyası",
+          "Yağmur örtüsü",
+          "Turnike arızası"
+        ],
+        "hard": [
+          "Yedek direk",
+          "Elektrik panosu",
+          "Köşe bayrağı",
+          "Paspas",
+          "Işık testi",
+          "Güvenlik koridoru",
+          "Son kontrol",
+          "Krampon izi",
+          "Çim yaması"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "bd57a0d5cd36e6b9b448218e28dc2e4f39ce80b51d3059b485e1875b81baa1c0",
+    "batch_id": "c-f7922ec83b99-easy-b0009",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0009 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:21:13.102460+00:00",
+      "rationale": "Kelime zorluğu easy: Türkçe oyuncuların spor bağlamında tanıyabileceği kavram. Hintability HIGH: fiziksel, işlevsel, çevresel ve kültürel ilişki alanlarında 27 farklı açıklanabilir ipucu.\neasy/Haber: temel içeriği.\neasy/Manşet: ön sayfa başlığı.\neasy/Skor: maç sonucu yazar.\neasy/Fotoğraf: görsel içerik.\neasy/Sayfa: basılı bölümü.\neasy/Okur: takip eden kişi.\neasy/Kâğıt: basılı malzeme.\neasy/Takım: haber konusu.\neasy/Maç: haber konusu olan olay.\nmedium/Transfer söylentisi: haber türü.\nmedium/Röportaj: sporcu söyleşisi yayımlar.\nmedium/Köşe yazısı: yorum bölümü.\nmedium/Baskı: kâğıda üretim aşaması.\nmedium/Reklam: finansman alanı.\nmedium/Lig tablosu: durum verisi sunar.\nmedium/Muhabir: haberi toplar.\nmedium/Tiraj: basım sayısı.\nmedium/Kapak: öne çıkarılan sayfa.\nhard/Arşiv: eski sayıların saklanması.\nhard/Düzeltme: hatalı haberin giderilmesi.\nhard/Özel sayı: tek başarıya ayrılan baskı.\nhard/Gece baskısı: geç maç sonrası üretim.\nhard/Kulüp açıklaması: haber kaynağı.\nhard/Kaynak doğrulama: iddianın kontrolü.\nhard/Son dakika: baskı öncesi yeni gelişme.\nhard/Basın toplantısı: haber toplanan ortam.\nhard/Taraftar yorumu: okur tepkisi."
+    },
+    "runtime": {
+      "word": "Spor gazetesi",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Haber",
+          "Manşet",
+          "Skor",
+          "Fotoğraf",
+          "Sayfa",
+          "Okur",
+          "Kâğıt",
+          "Takım",
+          "Maç"
+        ],
+        "medium": [
+          "Transfer söylentisi",
+          "Röportaj",
+          "Köşe yazısı",
+          "Baskı",
+          "Reklam",
+          "Lig tablosu",
+          "Muhabir",
+          "Tiraj",
+          "Kapak"
+        ],
+        "hard": [
+          "Arşiv",
+          "Düzeltme",
+          "Özel sayı",
+          "Gece baskısı",
+          "Kulüp açıklaması",
+          "Kaynak doğrulama",
+          "Son dakika",
+          "Basın toplantısı",
+          "Taraftar yorumu"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7dfa607510f7dfa7841eafe7f6826fb812131e920a05b41408b12b2ff07a6c1b",
+    "batch_id": "c-f7922ec83b99-easy-b0009",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0009 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:21:13.102460+00:00",
+      "rationale": "Kelime zorluğu easy: Türkçe oyuncuların spor bağlamında tanıyabileceği kavram. Hintability HIGH: fiziksel, işlevsel, çevresel ve kültürel ilişki alanlarında 27 farklı açıklanabilir ipucu.\neasy/Takım: üzerinde yer alan taraf.\neasy/Tarih: etkinlik günü yazılır.\neasy/Saat: başlangıç zamanı yazılır.\neasy/Rakip: diğer taraf tanıtılır.\neasy/Stadyum: oynanacağı yer duyurulur.\neasy/Görsel: dikkat çekici öge.\neasy/Duyuru: etkinliği ilan eder.\neasy/Duvar: basılı sürüm asılır.\neasy/Renk: tasarımda kullanılır.\nmedium/Tasarım: görsel düzenleme işi.\nmedium/Sponsor logosu: destekçi markası yer alır.\nmedium/Yazı tipi: bilgi biçimi.\nmedium/Sosyal medya: dijital sürüm paylaşılır.\nmedium/Baskı: kâğıt çoğaltılır.\nmedium/Bilet satışı: ilanda yönlendirilir.\nmedium/Ev sahibi: düzenleyen taraf belirtilir.\nmedium/Deplasman: konuk takım bağlamı.\nmedium/Oyuncu fotoğrafı: tanıtım yüzü seçilir.\nhard/Yırtık kâğıt: eski basılı ilan izi.\nhard/Dijital ekran: alternatif gösterim yeri.\nhard/Ön satış: duyuru zamanıyla ilişki.\nhard/Kulüp hesabı: resmî paylaşım kanalı.\nhard/Şehir meydanı: geniş sergileme yeri.\nhard/Reklam panosu: açık hava ilan alanı.\nhard/Arka plan: tasarım katmanı.\nhard/Eski rekabet: tanıtım teması.\nhard/Kısa slogan: akılda kalıcı çağrı."
+    },
+    "runtime": {
+      "word": "Maç afişi",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Takım",
+          "Tarih",
+          "Saat",
+          "Rakip",
+          "Stadyum",
+          "Görsel",
+          "Duyuru",
+          "Duvar",
+          "Renk"
+        ],
+        "medium": [
+          "Tasarım",
+          "Sponsor logosu",
+          "Yazı tipi",
+          "Sosyal medya",
+          "Baskı",
+          "Bilet satışı",
+          "Ev sahibi",
+          "Deplasman",
+          "Oyuncu fotoğrafı"
+        ],
+        "hard": [
+          "Yırtık kâğıt",
+          "Dijital ekran",
+          "Ön satış",
+          "Kulüp hesabı",
+          "Şehir meydanı",
+          "Reklam panosu",
+          "Arka plan",
+          "Eski rekabet",
+          "Kısa slogan"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "cd4f3db19871bcfd05000417a7c0c5a000c625a84f97e28d609da49286c82353",
+    "batch_id": "c-f7922ec83b99-easy-b0009",
+    "source": {
+      "kind": "original",
+      "reference": "Spor easy b0009 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:21:13.102460+00:00",
+      "rationale": "Kelime zorluğu easy: Türkçe oyuncuların spor bağlamında tanıyabileceği kavram. Hintability HIGH: fiziksel, işlevsel, çevresel ve kültürel ilişki alanlarında 27 farklı açıklanabilir ipucu.\neasy/Bilek: takıldığı yer.\neasy/Kronometre: süre ölçümü.\neasy/Nabız: vücut ölçümü.\neasy/Koşu: yaygın kullanım.\neasy/Ekran: bilgi gösterimi.\neasy/Adım: hareket sayımı.\neasy/Şarj: enerji doldurma.\neasy/Mesafe: kat edilen yol ölçümü.\neasy/Ter: egzersizde temas eder.\nmedium/GPS: konum izleme.\nmedium/Kalori: enerji tahmini.\nmedium/Tempo: hız ritmi gösterimi.\nmedium/Uyku: dinlenme kaydı.\nmedium/Antrenman kaydı: çalışma geçmişi.\nmedium/Bildirim: telefondan uyarı aktarır.\nmedium/Sensör: ölçümü yapan parça.\nmedium/Suya dayanıklılık: yüzme kullanımına olanak.\nmedium/Kayış: bileğe bağlar.\nhard/Uydu sinyali: konum ölçüm girdisi.\nhard/Optik ışık: nabız sensörü yöntemi.\nhard/Interval ayarı: cihaz, çalışma ve dinlenme bölümlerini süreyle programlar.\nhard/Veri senkronizasyonu: telefona kayıt aktarımı.\nhard/Pil ömrü: şarj aralığı.\nhard/Toparlanma: egzersiz sonrası tahmin.\nhard/Rota haritası: izlenen yolun gösterimi.\nhard/Titreşim: sessiz uyarı biçimi.\nhard/Kişisel rekor: eski performansla karşılaştırma."
+    },
+    "runtime": {
+      "word": "Spor saati",
+      "category": "Spor",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Bilek",
+          "Kronometre",
+          "Nabız",
+          "Koşu",
+          "Ekran",
+          "Adım",
+          "Şarj",
+          "Mesafe",
+          "Ter"
+        ],
+        "medium": [
+          "GPS",
+          "Kalori",
+          "Tempo",
+          "Uyku",
+          "Antrenman kaydı",
+          "Bildirim",
+          "Sensör",
+          "Suya dayanıklılık",
+          "Kayış"
+        ],
+        "hard": [
+          "Uydu sinyali",
+          "Optik ışık",
+          "Interval ayarı",
+          "Veri senkronizasyonu",
+          "Pil ömrü",
+          "Toparlanma",
+          "Rota haritası",
+          "Titreşim",
+          "Kişisel rekor"
+        ]
+      }
+    }
+  }
+]

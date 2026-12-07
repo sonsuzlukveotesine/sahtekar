@@ -1,0 +1,1766 @@
+{
+  "batch_id": "c-f7922ec83b99-medium-b0005",
+  "checkpoint_sha256": "179b15a239aa4c8f902f8dd0e52e02e53052300ea6db6d689a3061a8e6172f31",
+  "reviewer": "native-independent-quality-sport-medium-b0005-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpointte 10 kelime ve 270 ipucu bağımsız tam yeniden incelendi; 4 hedefli yeni ipucu ve 266 korunan kayıt birlikte değerlendirildi. Birleşik deterministik validator 885 kelime/0 hata."
+  },
+  "hesitations": [
+    "Parkur içindeki teknik hard ipuçları bağlamı açıklanabilir olduğundan kabul edildi."
+  ],
+  "records": [
+    {
+      "record_id": "76dbdddb03336ef2d7738b8024cf5912eaafef2eeb2784e82ff25b91c2bfddbe",
+      "record_sha256": "59710ba066a52657450f1de3f12ad6b3e5a680d34b8c5b97e7b6337155fc1ed3",
+      "decision": "PASS",
+      "word": "Kura çekimi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kura çekimi, Spor kategorisine uygun tanınabilir medium kavramdır; 27 ipucunda yeterli ilişki çeşitliliği vardır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Torba",
+          "decision": "PASS",
+          "reason": "Torba, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takımlar",
+          "decision": "PASS",
+          "reason": "Takımlar, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eşleşme",
+          "decision": "PASS",
+          "reason": "Eşleşme, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rastgele",
+          "decision": "PASS",
+          "reason": "Rastgele, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Numara",
+          "decision": "PASS",
+          "reason": "Numara, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kâğıt",
+          "decision": "PASS",
+          "reason": "Kâğıt, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıralama",
+          "decision": "PASS",
+          "reason": "Sıralama, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Turnuva",
+          "decision": "PASS",
+          "reason": "Turnuva, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Grup",
+          "decision": "PASS",
+          "reason": "Grup, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Seribaşı",
+          "decision": "PASS",
+          "reason": "Seribaşı, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Olasılık",
+          "decision": "PASS",
+          "reason": "Olasılık, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kapalı zarf",
+          "decision": "PASS",
+          "reason": "Kapalı zarf, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şeffaf küre",
+          "decision": "PASS",
+          "reason": "Şeffaf küre, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tören",
+          "decision": "PASS",
+          "reason": "Tören, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fikstür",
+          "decision": "PASS",
+          "reason": "Fikstür, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ön eleme",
+          "decision": "PASS",
+          "reason": "Ön eleme, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çapraz tablo",
+          "decision": "PASS",
+          "reason": "Çapraz tablo, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Karıştırma",
+          "decision": "PASS",
+          "reason": "Karıştırma, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Canlı yayın",
+          "decision": "PASS",
+          "reason": "Canlı yayın, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Aynı ülke",
+          "decision": "PASS",
+          "reason": "Aynı ülke, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kısıtlama",
+          "decision": "PASS",
+          "reason": "Kısıtlama, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eşleşme ağacı",
+          "decision": "PASS",
+          "reason": "Eşleşme ağacı, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Top seçimi",
+          "decision": "PASS",
+          "reason": "Top seçimi, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ev sahibi",
+          "decision": "PASS",
+          "reason": "Ev sahibi, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sunucu",
+          "decision": "PASS",
+          "reason": "Sunucu, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İsim etiketi",
+          "decision": "PASS",
+          "reason": "İsim etiketi, takımların torba ve kısıt kurallarıyla eşleşmesini belirleme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "7e0ced1aa3c18f438a8c454a9b92f7f5986cc77e30bbaeadb45032dcfd05a671",
+      "record_sha256": "c8e4ef0062a290aa29c3a03976ec14882e5a93c001860d23b4787e239a66f638",
+      "decision": "PASS",
+      "word": "Çim hokeyi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Çim hokeyi, Spor kategorisine uygun tanınabilir medium kavramdır; 27 ipucunda yeterli ilişki çeşitliliği vardır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Sopa",
+          "decision": "PASS",
+          "reason": "Sopa, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kaleci",
+          "decision": "PASS",
+          "reason": "Kaleci, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kale",
+          "decision": "PASS",
+          "reason": "Kale, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gol",
+          "decision": "PASS",
+          "reason": "Gol, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pas",
+          "decision": "PASS",
+          "reason": "Pas, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ağızlık",
+          "decision": "PASS",
+          "reason": "Ağızlık, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sopa tutuşu",
+          "decision": "PASS",
+          "reason": "Sopa tutuşu, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kısa köşe",
+          "decision": "PASS",
+          "reason": "Kısa köşe, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ceza alanı",
+          "decision": "PASS",
+          "reason": "Ceza alanı, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sentetik zemin",
+          "decision": "PASS",
+          "reason": "Sentetik zemin, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Devre",
+          "decision": "PASS",
+          "reason": "Devre, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Daire çizgisi",
+          "decision": "PASS",
+          "reason": "Daire çizgisi, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tekmelik",
+          "decision": "PASS",
+          "reason": "Tekmelik oyuncunun bacağını sert top veya sopanın darbesinden koruyan ayrı ekipmandır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Düşük vuruş",
+          "decision": "PASS",
+          "reason": "Düşük vuruş, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Köşe savunması",
+          "decision": "PASS",
+          "reason": "Köşe savunması, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kaleci maskesi",
+          "decision": "PASS",
+          "reason": "Kaleci maskesi, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Top kontrolü",
+          "decision": "PASS",
+          "reason": "Top kontrolü, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Penaltı vuruşu",
+          "decision": "PASS",
+          "reason": "Penaltı vuruşu, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ters tutuş",
+          "decision": "PASS",
+          "reason": "Ters tutuş, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sürükleme",
+          "decision": "PASS",
+          "reason": "Sürükleme, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Olimpiyat",
+          "decision": "PASS",
+          "reason": "Olimpiyat, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Açık hava",
+          "decision": "PASS",
+          "reason": "Açık hava, sopa ile küçük topun çim veya sentetik sahada oynanması bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "a781ab5798a079c0e26c9a463584963dd36a7e50fbd5bd2d810952e195975aa0",
+      "record_sha256": "c93ec4f99dc441761e05b4a80d782982812d091d2c27dd6aefcabbd321540c87",
+      "decision": "PASS",
+      "word": "Ritmik jimnastik",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Ritmik jimnastik, Spor kategorisine uygun tanınabilir medium kavramdır; 27 ipucunda yeterli ilişki çeşitliliği vardır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kurdele",
+          "decision": "PASS",
+          "reason": "Kurdele, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çember",
+          "decision": "PASS",
+          "reason": "Çember, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Müzik",
+          "decision": "PASS",
+          "reason": "Müzik, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Esneklik",
+          "decision": "PASS",
+          "reason": "Esneklik, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Salon",
+          "decision": "PASS",
+          "reason": "Salon, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kostüm",
+          "decision": "PASS",
+          "reason": "Kostüm, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarışma",
+          "decision": "PASS",
+          "reason": "Yarışma, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dönüş",
+          "decision": "PASS",
+          "reason": "Dönüş, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Labut",
+          "decision": "PASS",
+          "reason": "Labut, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İp",
+          "decision": "PASS",
+          "reason": "İp, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Puan",
+          "decision": "PASS",
+          "reason": "Puan, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Zıplama",
+          "decision": "PASS",
+          "reason": "Zıplama, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Denge, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koreografi",
+          "decision": "PASS",
+          "reason": "Koreografi, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Minder",
+          "decision": "PASS",
+          "reason": "Minder, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Atış",
+          "decision": "PASS",
+          "reason": "Atış, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Cihaz değişimi",
+          "decision": "PASS",
+          "reason": "Cihaz değişimi, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Müzik süresi",
+          "decision": "PASS",
+          "reason": "Müzik süresi, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sanatsal puan",
+          "decision": "PASS",
+          "reason": "Sanatsal puan, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Vücut hareketi",
+          "decision": "PASS",
+          "reason": "Vücut hareketi, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yuvarlama",
+          "decision": "PASS",
+          "reason": "Yuvarlama, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yakalama",
+          "decision": "PASS",
+          "reason": "Yakalama, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Alan sınırı",
+          "decision": "PASS",
+          "reason": "Alan sınırı, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Olimpiyat",
+          "decision": "PASS",
+          "reason": "Olimpiyat, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Senkron",
+          "decision": "PASS",
+          "reason": "Senkron, alet, müzik ve beden hareketlerinin puanlandığı gösteri sporu bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "f4d9d3b531abfd67cc67a396a60936fdd17eaa55f36de5fee14c582fd5185192",
+      "record_sha256": "c4bc060cd29229b1628c655f301d540ec38b3750d8031d3511946ef17bd102d3",
+      "decision": "PASS",
+      "word": "Buz tırmanışı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Buz tırmanışı, Spor kategorisine uygun tanınabilir medium kavramdır; 27 ipucunda yeterli ilişki çeşitliliği vardır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kazma",
+          "decision": "PASS",
+          "reason": "Kazma, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Krampon",
+          "decision": "PASS",
+          "reason": "Krampon, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Don",
+          "decision": "PASS",
+          "reason": "Don, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dikey yüzey",
+          "decision": "PASS",
+          "reason": "Dikey yüzey, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İp",
+          "decision": "PASS",
+          "reason": "İp, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kask",
+          "decision": "PASS",
+          "reason": "Kask, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kış",
+          "decision": "PASS",
+          "reason": "Kış, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dağ",
+          "decision": "PASS",
+          "reason": "Dağ, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şelale",
+          "decision": "PASS",
+          "reason": "Şelale, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İp düğümü",
+          "decision": "PASS",
+          "reason": "Emniyet ipini bağlamak için kullanılan düğüm, donmuş yüzeyde tırmanış güvenliğinin somut parçasıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çatlak",
+          "decision": "PASS",
+          "reason": "Çatlak, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ankraj",
+          "decision": "PASS",
+          "reason": "Ankraj, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Emniyet",
+          "decision": "PASS",
+          "reason": "Emniyet, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eldiven",
+          "decision": "PASS",
+          "reason": "Eldiven, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yamaç",
+          "decision": "PASS",
+          "reason": "Yamaç, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Soğuk",
+          "decision": "PASS",
+          "reason": "Soğuk, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çelik uç",
+          "decision": "PASS",
+          "reason": "Çelik uç, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tutuş",
+          "decision": "PASS",
+          "reason": "Tutuş, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ön kol",
+          "decision": "PASS",
+          "reason": "Ön kol, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sivri diş",
+          "decision": "PASS",
+          "reason": "Sivri diş, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Karabina",
+          "decision": "PASS",
+          "reason": "Karabina, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çelik vida",
+          "decision": "PASS",
+          "reason": "Çelik vida, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Donma riski",
+          "decision": "PASS",
+          "reason": "Donma riski, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nefes buharı",
+          "decision": "PASS",
+          "reason": "Nefes buharı, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sarkıt",
+          "decision": "PASS",
+          "reason": "Sarkıt, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sabitleme",
+          "decision": "PASS",
+          "reason": "Sabitleme, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İniş rotası",
+          "decision": "PASS",
+          "reason": "İniş rotası, donmuş yüzeyde kazma, krampon ve emniyet ipiyle yükselme bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "ffe17e2b3e54443458a0d675b3b9ec2ac3557bf7f4f7afd7c99f1d457e3fad05",
+      "record_sha256": "d15a9a82489639da2c74af00905d856e442b78b290a03c9e1609219575bb8c46",
+      "decision": "PASS",
+      "word": "Serbest stil yüzme",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Serbest stil yüzme, Spor kategorisine uygun tanınabilir medium kavramdır; 27 ipucunda yeterli ilişki çeşitliliği vardır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Havuz",
+          "decision": "PASS",
+          "reason": "Havuz, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulvar",
+          "decision": "PASS",
+          "reason": "Kulvar, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Su, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulaç",
+          "decision": "PASS",
+          "reason": "Kulaç, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Nefes",
+          "decision": "PASS",
+          "reason": "Nefes, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gözlük",
+          "decision": "PASS",
+          "reason": "Gözlük, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bone",
+          "decision": "PASS",
+          "reason": "Bone, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kol dönüşü",
+          "decision": "PASS",
+          "reason": "Kol dönüşü, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ayak çırpma",
+          "decision": "PASS",
+          "reason": "Ayak çırpma, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ters dönüş",
+          "decision": "PASS",
+          "reason": "Ters dönüş, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çıkış takozu",
+          "decision": "PASS",
+          "reason": "Çıkış takozu, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Duvar itişi",
+          "decision": "PASS",
+          "reason": "Duvar itişi, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mesafe",
+          "decision": "PASS",
+          "reason": "Mesafe, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tempo",
+          "decision": "PASS",
+          "reason": "Tempo, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saniye",
+          "decision": "PASS",
+          "reason": "Saniye, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İki yana nefes",
+          "decision": "PASS",
+          "reason": "İki yana nefes, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su altı fazı",
+          "decision": "PASS",
+          "reason": "Su altı fazı, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çıkış açısı",
+          "decision": "PASS",
+          "reason": "Çıkış açısı, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "50 metre",
+          "decision": "PASS",
+          "reason": "50 metre, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Açık su",
+          "decision": "PASS",
+          "reason": "Açık su, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Omuz rotasyonu",
+          "decision": "PASS",
+          "reason": "Omuz rotasyonu, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Finiş teması",
+          "decision": "PASS",
+          "reason": "Finiş teması, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulvar ipi",
+          "decision": "PASS",
+          "reason": "Kulvar ipi, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dokunma paneli",
+          "decision": "PASS",
+          "reason": "Dokunma paneli, havuz yarışında serbest teknikle en hızlı bitişe ulaşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "bbdbe80e32a580d4ed4edf35d82bc3c2c8082be03de857800fd565cff6fe693d",
+      "record_sha256": "66cf1983440b161e2602403095ad0b5f140e9bb5847d4daaeafcd79d88da6295",
+      "decision": "PASS",
+      "word": "Tüplü dalış",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Tüplü dalış, Spor kategorisine uygun tanınabilir medium kavramdır; 27 ipucunda yeterli ilişki çeşitliliği vardır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Deniz",
+          "decision": "PASS",
+          "reason": "Deniz, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maske",
+          "decision": "PASS",
+          "reason": "Maske, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Palet",
+          "decision": "PASS",
+          "reason": "Palet, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Nefes",
+          "decision": "PASS",
+          "reason": "Nefes, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Derinlik",
+          "decision": "PASS",
+          "reason": "Derinlik, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mercan",
+          "decision": "PASS",
+          "reason": "Mercan, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Balık",
+          "decision": "PASS",
+          "reason": "Balık, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Su, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tekne",
+          "decision": "PASS",
+          "reason": "Tekne, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Regülatör",
+          "decision": "PASS",
+          "reason": "Regülatör, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Basınç",
+          "decision": "PASS",
+          "reason": "Basınç, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yelek",
+          "decision": "PASS",
+          "reason": "Yelek, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İşaret",
+          "decision": "PASS",
+          "reason": "İşaret, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Denge, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Görüş",
+          "decision": "PASS",
+          "reason": "Görüş, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hava",
+          "decision": "PASS",
+          "reason": "Hava, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İniş",
+          "decision": "PASS",
+          "reason": "İniş, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rehber",
+          "decision": "PASS",
+          "reason": "Rehber, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Vurgun",
+          "decision": "PASS",
+          "reason": "Vurgun, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Emniyet durağı",
+          "decision": "PASS",
+          "reason": "Emniyet durağı, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dekompresyon",
+          "decision": "PASS",
+          "reason": "Dekompresyon, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Manometre",
+          "decision": "PASS",
+          "reason": "Manometre, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yedek ağızlık",
+          "decision": "PASS",
+          "reason": "Yedek ağızlık, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yükselme hızı",
+          "decision": "PASS",
+          "reason": "Yükselme hızı, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Nötr batıcılık",
+          "decision": "PASS",
+          "reason": "Nötr batıcılık, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dip zamanı",
+          "decision": "PASS",
+          "reason": "Dip zamanı, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kabarcık",
+          "decision": "PASS",
+          "reason": "Kabarcık, solunum ekipmanıyla su altında kalma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "315c0b92b815edb1ea859fababe5e1b3aeee10a060683e8f7e758867277dcda0",
+      "record_sha256": "5e36064fbcbc474e45c4d134aeed39ad2773f8cb209b908d2e95a4bd4d400375",
+      "decision": "PASS",
+      "word": "Bisiklet turu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Bisiklet turu, Spor kategorisine uygun tanınabilir medium kavramdır; 27 ipucunda yeterli ilişki çeşitliliği vardır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yol",
+          "decision": "PASS",
+          "reason": "Yol, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pedal",
+          "decision": "PASS",
+          "reason": "Pedal, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tekerlek",
+          "decision": "PASS",
+          "reason": "Tekerlek, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kask",
+          "decision": "PASS",
+          "reason": "Kask, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım forması",
+          "decision": "PASS",
+          "reason": "Takım forması, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Etap",
+          "decision": "PASS",
+          "reason": "Etap, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yokuş",
+          "decision": "PASS",
+          "reason": "Yokuş, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Finiş",
+          "decision": "PASS",
+          "reason": "Finiş, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Peloton",
+          "decision": "PASS",
+          "reason": "Peloton, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sprint",
+          "decision": "PASS",
+          "reason": "Sprint, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lider",
+          "decision": "PASS",
+          "reason": "Lider, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sarı mayo",
+          "decision": "PASS",
+          "reason": "Sarı mayo, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yarış telsizi",
+          "decision": "PASS",
+          "reason": "Yarış telsizi, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İniş",
+          "decision": "PASS",
+          "reason": "İniş, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Viraj",
+          "decision": "PASS",
+          "reason": "Viraj, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Destek aracı",
+          "decision": "PASS",
+          "reason": "Destek aracı, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Mesafe",
+          "decision": "PASS",
+          "reason": "Mesafe, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Domestik",
+          "decision": "PASS",
+          "reason": "Domestik, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kaçış grubu",
+          "decision": "PASS",
+          "reason": "Kaçış grubu, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zamana karşı",
+          "decision": "PASS",
+          "reason": "Zamana karşı, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dağ etabı",
+          "decision": "PASS",
+          "reason": "Dağ etabı, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Beslenme noktası",
+          "decision": "PASS",
+          "reason": "Beslenme noktası, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rüzgâr kırma",
+          "decision": "PASS",
+          "reason": "Rüzgâr kırma, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sele ayarı",
+          "decision": "PASS",
+          "reason": "Sele ayarı, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su matarası",
+          "decision": "PASS",
+          "reason": "Su matarası, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yarış komiseri",
+          "decision": "PASS",
+          "reason": "Yarış komiseri, çok etaplı yol bisikleti yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "ffdcca04f465832a62a017ad8ef164f3631a1d53bfab857d6537744279b0dc46",
+      "record_sha256": "1a2b5694371f548db007e291f8e9177f3ea027ca4256b4a3a9b85f2330e2e3ff",
+      "decision": "PASS",
+      "word": "Parkur",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Parkur, Spor kategorisine uygun tanınabilir medium kavramdır; 27 ipucunda yeterli ilişki çeşitliliği vardır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Engel",
+          "decision": "PASS",
+          "reason": "Engel, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşmak",
+          "decision": "PASS",
+          "reason": "Koşmak, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Zıplamak",
+          "decision": "PASS",
+          "reason": "Zıplamak, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Duvar",
+          "decision": "PASS",
+          "reason": "Duvar, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Denge, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tırmanma",
+          "decision": "PASS",
+          "reason": "Tırmanma, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şehir",
+          "decision": "PASS",
+          "reason": "Şehir, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hareket",
+          "decision": "PASS",
+          "reason": "Hareket, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Akrobasi",
+          "decision": "PASS",
+          "reason": "Akrobasi, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Korkuluk",
+          "decision": "PASS",
+          "reason": "Korkuluk, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Merdiven",
+          "decision": "PASS",
+          "reason": "Merdiven, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bank",
+          "decision": "PASS",
+          "reason": "Bank, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Güvenli iniş",
+          "decision": "PASS",
+          "reason": "Güvenli iniş, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Akış",
+          "decision": "PASS",
+          "reason": "Akış, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ayak basışı",
+          "decision": "PASS",
+          "reason": "Ayak basışı, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Beton",
+          "decision": "PASS",
+          "reason": "Beton, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Vault",
+          "decision": "PASS",
+          "reason": "Vault, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Traceur",
+          "decision": "PASS",
+          "reason": "Traceur, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kong",
+          "decision": "PASS",
+          "reason": "Kong, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yuvarlanma",
+          "decision": "PASS",
+          "reason": "Yuvarlanma, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "El yerleştirme",
+          "decision": "PASS",
+          "reason": "El yerleştirme, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hat seçimi",
+          "decision": "PASS",
+          "reason": "Hat seçimi, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tutunma",
+          "decision": "PASS",
+          "reason": "Tutunma, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Beden kontrolü",
+          "decision": "PASS",
+          "reason": "Beden kontrolü, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Engel dizisi",
+          "decision": "PASS",
+          "reason": "Engel dizisi, şehir engellerini beden hareketleriyle aşma bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "7586842585ca689fe32bf2b3575fa7578576dafe106ef34464a234ad9572a781",
+      "record_sha256": "79e42946eb6e1eebb5c5cceb1678f9b1e7182577a51117424337f1487a8fae20",
+      "decision": "PASS",
+      "word": "Bayrak yarışı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Bayrak yarışı, Spor kategorisine uygun tanınabilir medium kavramdır; 27 ipucunda yeterli ilişki çeşitliliği vardır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşucu",
+          "decision": "PASS",
+          "reason": "Koşucu, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "El",
+          "decision": "PASS",
+          "reason": "El, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Değişim",
+          "decision": "PASS",
+          "reason": "Değişim, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulvar",
+          "decision": "PASS",
+          "reason": "Kulvar, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıra",
+          "decision": "PASS",
+          "reason": "Sıra, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Finiş",
+          "decision": "PASS",
+          "reason": "Finiş, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pist",
+          "decision": "PASS",
+          "reason": "Pist, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kronometre",
+          "decision": "PASS",
+          "reason": "Kronometre, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Baton",
+          "decision": "PASS",
+          "reason": "Baton, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "El uzatma",
+          "decision": "PASS",
+          "reason": "El uzatma, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hızlanma",
+          "decision": "PASS",
+          "reason": "Hızlanma, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Önceki sporcu",
+          "decision": "PASS",
+          "reason": "Önceki sporcu, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Başlangıç çizgisi",
+          "decision": "PASS",
+          "reason": "Başlangıç çizgisi, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dört kişi",
+          "decision": "PASS",
+          "reason": "Dört kişi, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kol hizası",
+          "decision": "PASS",
+          "reason": "Kol hizası, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Temas",
+          "decision": "PASS",
+          "reason": "Temas, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bekleme",
+          "decision": "PASS",
+          "reason": "Bekleme, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geçiş alanı",
+          "decision": "PASS",
+          "reason": "Geçiş alanı, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kör teslim",
+          "decision": "PASS",
+          "reason": "Kör teslim, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tempo uyumu",
+          "decision": "PASS",
+          "reason": "Tempo uyumu, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Düşen çubuk",
+          "decision": "PASS",
+          "reason": "Düşen çubuk, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Takım diskalifiyesi",
+          "decision": "PASS",
+          "reason": "Takım diskalifiyesi, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son ayak",
+          "decision": "PASS",
+          "reason": "Son ayak, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hız kesmeden",
+          "decision": "PASS",
+          "reason": "Hız kesmeden, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ters el",
+          "decision": "PASS",
+          "reason": "Ters el, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulvar ihlali",
+          "decision": "PASS",
+          "reason": "Kulvar ihlali, koşucular arasında baton devriyle süren takım yarışı bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "00de70d3edabb152d0ec73a628e5de315497386d12aba4e8b5361ae33ed220f5",
+      "record_sha256": "178738e0c77afe74cde6a0d44dcda1e59d9192ce59053599de4f95463b64899c",
+      "decision": "PASS",
+      "word": "Dripling",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Dripling, Spor kategorisine uygun tanınabilir medium kavramdır; 27 ipucunda yeterli ilişki çeşitliliği vardır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayak",
+          "decision": "PASS",
+          "reason": "Ayak, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "Koşu, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top sektirme",
+          "decision": "PASS",
+          "reason": "Top sektirme, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yön",
+          "decision": "PASS",
+          "reason": "Yön, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Basketbol",
+          "decision": "PASS",
+          "reason": "Basketbol, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilek",
+          "decision": "PASS",
+          "reason": "Bilek, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ritim değişimi",
+          "decision": "PASS",
+          "reason": "Top sürerken hareket ritmini değiştirerek savunmacının zamanlaması bozulabilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Diz hizası",
+          "decision": "PASS",
+          "reason": "Basketbolda alçak top sürüşünün somut yüksekliğini anlatır; vücut ağırlık merkezi ipucundan farklıdır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Savunma",
+          "decision": "PASS",
+          "reason": "Savunma, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Baskı",
+          "decision": "PASS",
+          "reason": "Baskı, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "El değişimi",
+          "decision": "PASS",
+          "reason": "El değişimi, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Omuz",
+          "decision": "PASS",
+          "reason": "Omuz, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Gövde yönü",
+          "decision": "PASS",
+          "reason": "Gövde yönü, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rakiple aralık",
+          "decision": "PASS",
+          "reason": "Rakiple aralık, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Topa bakmama",
+          "decision": "PASS",
+          "reason": "Topa bakmama, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Crossover",
+          "decision": "PASS",
+          "reason": "Crossover, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Düşük merkez",
+          "decision": "PASS",
+          "reason": "Düşük merkez, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Açık alan",
+          "decision": "PASS",
+          "reason": "Açık alan, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Vücut aldatması",
+          "decision": "PASS",
+          "reason": "Vücut aldatması, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yön kırma",
+          "decision": "PASS",
+          "reason": "Yön kırma, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yakın markaj",
+          "decision": "PASS",
+          "reason": "Yakın markaj, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Top kaybı",
+          "decision": "PASS",
+          "reason": "Top kaybı, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Top saklama",
+          "decision": "PASS",
+          "reason": "Top saklama, topu denetleyerek rakibi geçmeye yarayan sürüş hareketi bağlamında açıklanabilir ayrı bir nesne, hareket, kural veya sonuç ilişkisi kurar; diğer ipuçlarının eş anlamlı yeniden ifadesi değildir."
+        }
+      ]
+    }
+  ]
+}

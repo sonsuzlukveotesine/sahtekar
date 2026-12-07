@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "ad7c2444aa87fee59585c6e3494086c194b19a73460c612886942cc3a4394f27",
+    "batch_id": "c-f7922ec83b99-hard-b0006",
+    "runtime": {
+      "word": "Disk atma",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Atletizm",
+          "Daire",
+          "Metal",
+          "Savurma",
+          "Mesafe",
+          "Ölçüm",
+          "Sporcu",
+          "Saha",
+          "Dönüş"
+        ],
+        "medium": [
+          "Uçuş",
+          "Ağırlık",
+          "Sektör",
+          "Rüzgâr",
+          "Tutuş",
+          "Atış sırası",
+          "Hakem bayrağı",
+          "Bilek açısı",
+          "İniş izi"
+        ],
+        "hard": [
+          "Kanat etkisi",
+          "Serbest bırakma",
+          "Yatay uçuş",
+          "Dairesel kenar",
+          "Gövde rotasyonu",
+          "Uçuş açısı",
+          "Derece tablosu",
+          "Olimpiyat stadı",
+          "Denge"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0006 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T12:53:41.139675+00:00",
+      "rationale": "hard: Disk atma, genel kültürde bilinen fakat özel spor bağlamı ve dolaylı çıkarım isteyen kavramdır.\nhintability HIGH: atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş; nesne, kişi, işlem, ortam ve sonuç üzerinden 27 ayrı çağrışım bulunur.\neasy/Atletizm: Atletizm, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Daire: Daire, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Metal: Metal, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Savurma: Savurma, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Mesafe: Mesafe, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Ölçüm: Ölçüm, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Sporcu: Sporcu, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Saha: Saha, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Dönüş: Dönüş, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Uçuş: Uçuş, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Ağırlık: Ağırlık, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Sektör: Sektör, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Rüzgâr: Rüzgâr, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Tutuş: Tutuş, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Atış sırası: Atış sırası, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Hakem bayrağı: Hakem bayrağı, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Bilek açısı: Bilek açısı, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/İniş izi: İniş izi, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Kanat etkisi: Kanat etkisi, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Serbest bırakma: Serbest bırakma, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Yatay uçuş: Yatay uçuş, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Dairesel kenar: Sporcu atış nesnesinin dış kenarını tutarak savurur.\nhard/Gövde rotasyonu: Gövde rotasyonu, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Uçuş açısı: Uçuş açısı, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Derece tablosu: Ölçülen atış mesafeleri sıralama tablosuna yazılır.\nhard/Olimpiyat stadı: Olimpiyat stadı, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Denge: Denge, atletin yuvarlak ağırlığı yarışma sektörüne savurduğu branş bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f734c8ac34db43fdc9eb64b5fddd32882b1ba116444c31fa2db5f269574a08d3",
+    "batch_id": "c-f7922ec83b99-hard-b0006",
+    "runtime": {
+      "word": "Hükmen galibiyet",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Maç",
+          "Karar",
+          "Federasyon",
+          "Skor",
+          "Takım",
+          "Ceza",
+          "Sonuç",
+          "Saha",
+          "Rakip"
+        ],
+        "medium": [
+          "İhlal",
+          "Eksik kadro",
+          "Çekilme",
+          "Disiplin",
+          "Lisans",
+          "Kural",
+          "Fikstür",
+          "İtiraz",
+          "Kulüp"
+        ],
+        "hard": [
+          "Usulsüz oyuncu",
+          "Hakem raporu",
+          "Resmî skor",
+          "Puan tablosu",
+          "Başlamayan maç",
+          "Talimatname",
+          "Temyiz",
+          "Yaptırım",
+          "Kadro bildirimi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0006 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T12:53:41.139675+00:00",
+      "rationale": "hard: Hükmen galibiyet, genel kültürde bilinen fakat özel spor bağlamı ve dolaylı çıkarım isteyen kavramdır.\nhintability HIGH: rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç; nesne, kişi, işlem, ortam ve sonuç üzerinden 27 ayrı çağrışım bulunur.\neasy/Maç: Maç, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Karar: Karar, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Federasyon: Federasyon, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Skor: Skor, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Takım: Takım, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Ceza: Ceza, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Sonuç: Sonuç, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Saha: Saha, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Rakip: Rakip, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/İhlal: İhlal, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Eksik kadro: Eksik kadro, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Çekilme: Çekilme, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Disiplin: Disiplin, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Lisans: Lisans, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Kural: Kural, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Fikstür: Fikstür, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/İtiraz: İtiraz, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Kulüp: Kulüp, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Usulsüz oyuncu: Usulsüz oyuncu, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Hakem raporu: Hakem raporu, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Resmî skor: Resmî skor, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Puan tablosu: Puan tablosu, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Başlamayan maç: Başlamayan maç, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Talimatname: Talimatname, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Temyiz: Temyiz, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Yaptırım: Yaptırım, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Kadro bildirimi: Kadro bildirimi, rakibin kurala aykırılığı veya yokluğu üzerine verilen resmî sonuç bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e29fcf07fbb4e1753e3e05907906a1313df6c1a9b7cba516f5f0a1d7da157f02",
+    "batch_id": "c-f7922ec83b99-hard-b0006",
+    "runtime": {
+      "word": "En değerli oyuncu",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ödül",
+          "Takım",
+          "Yıldız",
+          "Maç",
+          "Sporcu",
+          "Performans",
+          "Alkış",
+          "Sezon",
+          "Kupa"
+        ],
+        "medium": [
+          "Oylama",
+          "Jüri",
+          "İstatistik",
+          "Liderlik",
+          "Kritik sayı",
+          "Takım başarısı",
+          "Plaket",
+          "Basın toplantısı",
+          "Final"
+        ],
+        "hard": [
+          "Çok yönlülük",
+          "Savunma katkısı",
+          "Maç sonu anonsu",
+          "Ödül konuşması",
+          "Taraftar oylaması",
+          "Oy pusulası",
+          "Oyun kurma",
+          "Öne çıkan asist",
+          "Sezon sonu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0006 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T12:53:41.139675+00:00",
+      "rationale": "hard: En değerli oyuncu, genel kültürde bilinen fakat özel spor bağlamı ve dolaylı çıkarım isteyen kavramdır.\nhintability HIGH: müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü; nesne, kişi, işlem, ortam ve sonuç üzerinden 27 ayrı çağrışım bulunur.\neasy/Ödül: Ödül, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Takım: Takım, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Yıldız: Yıldız, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Maç: Maç, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Sporcu: Sporcu, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Performans: Performans, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Alkış: Alkış, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Sezon: Sezon, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Kupa: Kupa, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Oylama: Oylama, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Jüri: Jüri, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/İstatistik: İstatistik, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Liderlik: Liderlik, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Kritik sayı: Kritik sayı, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Takım başarısı: Takım başarısı, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Plaket: Plaket, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Basın toplantısı: Basın toplantısı, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Final: Final, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Çok yönlülük: Çok yönlülük, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Savunma katkısı: Savunma katkısı, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Maç sonu anonsu: Maç sonu anonsu, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Ödül konuşması: Seçilen isim tören sırasında kısa kabul konuşması yapabilir.\nhard/Taraftar oylaması: Taraftar oylaması, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Oy pusulası: Bazı ödüllerde seçimi yapanlar pusula veya elektronik oy kullanır.\nhard/Oyun kurma: Takımı hücumda yönlendirme performansı bireysel ödül değerlendirmesine girebilir.\nhard/Öne çıkan asist: Öne çıkan asist, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Sezon sonu: Sezon sonu, müsabakada veya sezonda öne çıkan sporcunun bireysel ödülü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5536d37d8a01d750f6364748c96cdf1c96560e1d3ee8918c315db47c110304b2",
+    "batch_id": "c-f7922ec83b99-hard-b0006",
+    "runtime": {
+      "word": "Sportif direktör",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kulüp",
+          "Transfer",
+          "Yönetim",
+          "Futbol",
+          "Kadro",
+          "Teknik ekip",
+          "Başkan",
+          "İmza",
+          "Oyuncu"
+        ],
+        "medium": [
+          "İzleme ağı",
+          "Bütçe",
+          "Menajer",
+          "Sözleşme",
+          "Altyapı",
+          "Sezon planı",
+          "Teknik direktör",
+          "Piyasa",
+          "Transfer masası"
+        ],
+        "hard": [
+          "Scouting",
+          "Oyuncu profili",
+          "Uzun vadeli plan",
+          "Maaş bütçesi",
+          "İkna görüşmesi",
+          "Sözleşme uzatma",
+          "Kiralık oyuncu",
+          "Yabancı kontenjanı",
+          "Takım felsefesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0006 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T12:53:41.139675+00:00",
+      "rationale": "hard: Sportif direktör, genel kültürde bilinen fakat özel spor bağlamı ve dolaylı çıkarım isteyen kavramdır.\nhintability HIGH: kulübün kadro ve spor planlamasından sorumlu yönetim rolü; nesne, kişi, işlem, ortam ve sonuç üzerinden 27 ayrı çağrışım bulunur.\neasy/Kulüp: Kulüp, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Transfer: Transfer, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Yönetim: Yönetim, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Futbol: Futbol, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Kadro: Kadro, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Teknik ekip: Teknik ekip, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Başkan: Başkan, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/İmza: İmza, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Oyuncu: Oyuncu, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/İzleme ağı: İzleme ağı, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Bütçe: Bütçe, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Menajer: Menajer, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Sözleşme: Sözleşme, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Altyapı: Altyapı, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Sezon planı: Sezon planı, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Teknik direktör: Teknik direktör, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Piyasa: Piyasa, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Transfer masası: Kadro planlamasında kulüpler arası oyuncu görüşmelerini yürütür.\nhard/Scouting: Scouting, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Oyuncu profili: Oyuncu profili, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Uzun vadeli plan: Uzun vadeli plan, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Maaş bütçesi: Maaş bütçesi, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/İkna görüşmesi: İkna görüşmesi, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Sözleşme uzatma: Sözleşme uzatma, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Kiralık oyuncu: Kiralık oyuncu, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Yabancı kontenjanı: Yabancı kontenjanı, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Takım felsefesi: Takım felsefesi, kulübün kadro ve spor planlamasından sorumlu yönetim rolü bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "413f4cfadd6c636f28616448ecd1505cc024002ef7a7ad1bfe78c134dd976f1e",
+    "batch_id": "c-f7922ec83b99-hard-b0006",
+    "runtime": {
+      "word": "Sporcu lisansı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Belge",
+          "Kayıt numarası",
+          "Kulüp",
+          "Federasyon",
+          "Başvuru",
+          "Yarışma",
+          "İzin",
+          "Kimlik",
+          "Sezon"
+        ],
+        "medium": [
+          "Tescil",
+          "Sağlık raporu",
+          "Vize",
+          "Yenileme",
+          "Yaş grubu",
+          "Transfer",
+          "Branş",
+          "İmza",
+          "Fotoğraf"
+        ],
+        "hard": [
+          "Askıya alma",
+          "Geçerlilik tarihi",
+          "Çevrim içi portal",
+          "Kadro listesi",
+          "Yabancı statüsü",
+          "Disiplin",
+          "Kategori değişimi",
+          "Maç önü kontrol",
+          "Numaralı kart"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0006 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T12:53:41.139675+00:00",
+      "rationale": "hard: Sporcu lisansı, genel kültürde bilinen fakat özel spor bağlamı ve dolaylı çıkarım isteyen kavramdır.\nhintability HIGH: yarışmaya katılım hakkını belgeleyen resmî kayıt; nesne, kişi, işlem, ortam ve sonuç üzerinden 27 ayrı çağrışım bulunur.\neasy/Belge: Belge, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Kayıt numarası: Resmî katılım belgesinde kişiyi tanıtan bir numara bulunur.\neasy/Kulüp: Kulüp, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Federasyon: Federasyon, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Başvuru: Başvuru, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Yarışma: Yarışma, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/İzin: İzin, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Kimlik: Kimlik, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Sezon: Sezon, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Tescil: Tescil, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Sağlık raporu: Sağlık raporu, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Vize: Vize, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Yenileme: Yenileme, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Yaş grubu: Yaş grubu, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Transfer: Transfer, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Branş: Branş, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/İmza: İmza, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Fotoğraf: Fotoğraf, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Askıya alma: Askıya alma, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Geçerlilik tarihi: Geçerlilik tarihi, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Çevrim içi portal: Çevrim içi portal, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Kadro listesi: Kadro listesi, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Yabancı statüsü: Yabancı statüsü, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Disiplin: Disiplin, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Kategori değişimi: Kategori değişimi, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Maç önü kontrol: Görevli, yarışma öncesinde katılım belgesinin geçerli olup olmadığını denetleyebilir.\nhard/Numaralı kart: Numaralı kart, yarışmaya katılım hakkını belgeleyen resmî kayıt bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "85a739fd2e87e2829ec66dc8ff3a4fba30cee4b8dc54ba9dd3950ef3f82f92d1",
+    "batch_id": "c-f7922ec83b99-hard-b0006",
+    "runtime": {
+      "word": "Sponsorluk anlaşması",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Logo",
+          "Forma",
+          "Marka",
+          "Para",
+          "Kulüp",
+          "Reklam",
+          "İmza",
+          "Destek",
+          "Şirket"
+        ],
+        "medium": [
+          "Reklam panosu",
+          "İsim hakkı",
+          "Bütçe",
+          "Basın toplantısı",
+          "Sezon",
+          "Yıl sayısı",
+          "Ürün tanıtımı",
+          "Görünürlük",
+          "Taraftar"
+        ],
+        "hard": [
+          "Münhasırlık",
+          "Sektör çatışması",
+          "Aktivasyon",
+          "Forma göğsü",
+          "Karşılıklı yükümlülük",
+          "Performans primi",
+          "Stadyum tabelası",
+          "Dijital kampanya",
+          "Taraftar etkinliği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0006 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T12:53:41.139675+00:00",
+      "rationale": "hard: Sponsorluk anlaşması, genel kültürde bilinen fakat özel spor bağlamı ve dolaylı çıkarım isteyen kavramdır.\nhintability HIGH: markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme; nesne, kişi, işlem, ortam ve sonuç üzerinden 27 ayrı çağrışım bulunur.\neasy/Logo: Logo, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Forma: Forma, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Marka: Marka, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Para: Para, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Kulüp: Kulüp, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Reklam: Reklam, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/İmza: İmza, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Destek: Destek, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Şirket: Kulübe mali veya ayni kaynak sağlayan sponsor bir şirket olabilir.\nmedium/Reklam panosu: Reklam panosu, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/İsim hakkı: İsim hakkı, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Bütçe: Bütçe, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Basın toplantısı: Basın toplantısı, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Sezon: Sezon, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Yıl sayısı: Yıl sayısı, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Ürün tanıtımı: Ürün tanıtımı, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Görünürlük: Görünürlük, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Taraftar: Taraftar, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Münhasırlık: Münhasırlık, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Sektör çatışması: Sektör çatışması, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Aktivasyon: Aktivasyon, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Forma göğsü: Forma göğsü, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Karşılıklı yükümlülük: Karşılıklı yükümlülük, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Performans primi: Performans primi, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Stadyum tabelası: Stadyum tabelası, markanın kulübe kaynak sağlayıp görünürlük aldığı sözleşme bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Dijital kampanya: Sponsora vaat edilen görünürlük çevrim içi tanıtımla da sağlanabilir.\nhard/Taraftar etkinliği: Sponsor kulüp taraftarlarına yönelik ortak tanıtım etkinliği düzenleyebilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8d49511bb0b865e3a9af6c79e7595f9febdc921d1e2fc0691b959450a553e317",
+    "batch_id": "c-f7922ec83b99-hard-b0006",
+    "runtime": {
+      "word": "Transfer ücreti",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Oyuncu",
+          "Kulüp",
+          "Para",
+          "İmza",
+          "Piyasa",
+          "Banka havalesi",
+          "Sözleşme",
+          "Satış",
+          "Alış"
+        ],
+        "medium": [
+          "Pazarlık",
+          "Taksit",
+          "Sözleşme süresi",
+          "Menajer",
+          "Serbest kalma",
+          "Teklif",
+          "Kulüp kasası",
+          "Vergi",
+          "Yüzde payı"
+        ],
+        "hard": [
+          "Sonraki satış",
+          "Sabit bedel",
+          "Performans bonusu",
+          "Döviz kuru",
+          "Resmî açıklama",
+          "Finansal fair play",
+          "Bedelsiz ayrılık",
+          "Banka garantisi",
+          "Kiralama opsiyonu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0006 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T12:53:41.139675+00:00",
+      "rationale": "hard: Transfer ücreti, genel kültürde bilinen fakat özel spor bağlamı ve dolaylı çıkarım isteyen kavramdır.\nhintability HIGH: oyuncunun kulüp değiştirmesinde ödenen maddi bedel; nesne, kişi, işlem, ortam ve sonuç üzerinden 27 ayrı çağrışım bulunur.\neasy/Oyuncu: Oyuncu, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Kulüp: Kulüp, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Para: Para, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/İmza: İmza, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Piyasa: Piyasa, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Banka havalesi: Kulüpler arasındaki maddi ödeme bankadan aktarılabilir.\neasy/Sözleşme: Sözleşme, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Satış: Satış, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Alış: Alış, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Pazarlık: Pazarlık, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Taksit: Taksit, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Sözleşme süresi: Oyuncunun mevcut sözleşmesinde kalan süre kulüpler arası bedeli etkileyebilir.\nmedium/Menajer: Menajer, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Serbest kalma: Serbest kalma, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Teklif: Teklif, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Kulüp kasası: Kulüp kasası, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Vergi: Vergi, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Yüzde payı: Yüzde payı, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Sonraki satış: Sonraki satış, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Sabit bedel: Sabit bedel, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Performans bonusu: Performans bonusu, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Döviz kuru: Döviz kuru, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Resmî açıklama: Resmî açıklama, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Finansal fair play: Finansal fair play, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Bedelsiz ayrılık: Bedelsiz ayrılık, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Banka garantisi: Banka garantisi, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Kiralama opsiyonu: Kiralama opsiyonu, oyuncunun kulüp değiştirmesinde ödenen maddi bedel bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "849a9e2ef6c84ecf030cd45d87f111ec775328cdf1f04a967aa7c977906e3a70",
+    "batch_id": "c-f7922ec83b99-hard-b0006",
+    "runtime": {
+      "word": "Üçüncülük maçı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Turnuva",
+          "İki takım",
+          "Ödül",
+          "Final",
+          "Kaybedenler",
+          "Madalya",
+          "Saha",
+          "Düdük",
+          "Kürsü"
+        ],
+        "medium": [
+          "Yarı final",
+          "Teselli",
+          "Madalya hesabı",
+          "Kupa",
+          "Kapanış günü",
+          "Taraftar",
+          "Takvim",
+          "İkinci şans",
+          "Ödül töreni"
+        ],
+        "hard": [
+          "Dördüncülük",
+          "Final bileti kaçtı",
+          "Dünya Kupası",
+          "Bronz serisi",
+          "Finalden önce",
+          "Moral",
+          "Son düdük",
+          "Podyum",
+          "Eleme ağacı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0006 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T12:53:41.139675+00:00",
+      "rationale": "hard: Üçüncülük maçı, genel kültürde bilinen fakat özel spor bağlamı ve dolaylı çıkarım isteyen kavramdır.\nhintability HIGH: yarı final kaybedenlerinin madalya için oynadığı karşılaşma; nesne, kişi, işlem, ortam ve sonuç üzerinden 27 ayrı çağrışım bulunur.\neasy/Turnuva: Turnuva, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/İki takım: İki takım, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Ödül: Ödül, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Final: Final, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Kaybedenler: Kaybedenler, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Madalya: Madalya, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Saha: Saha, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Düdük: Üçüncü sırayı belirleyen karşılaşma hakem düdüğüyle başlar.\neasy/Kürsü: Kürsü, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Yarı final: Yarı final, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Teselli: Teselli, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Madalya hesabı: Kazananın madalya alması karşılaşmanın ayrı hedefidir.\nmedium/Kupa: Kupa, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Kapanış günü: Kapanış günü, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Taraftar: Taraftar, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Takvim: Takvim, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/İkinci şans: İkinci şans, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Ödül töreni: Ödül töreni, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Dördüncülük: Dördüncülük, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Final bileti kaçtı: Yarı finalde elenen taraf finale çıkamadığı için üçüncü sıra karşılaşmasına yönelir.\nhard/Dünya Kupası: Dünya Kupası, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Bronz serisi: Bronz serisi, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Finalden önce: Finalden önce, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Moral: Moral, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Son düdük: Son düdük, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Podyum: Podyum, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Eleme ağacı: Eleme ağacı, yarı final kaybedenlerinin madalya için oynadığı karşılaşma bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9aca44e739643a1f9e579dc5d0bff1e08d73c4f772fa75e90251c0c1554e004c",
+    "batch_id": "c-f7922ec83b99-hard-b0006",
+    "runtime": {
+      "word": "Sezon öncesi kamp",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Takım",
+          "Antrenman",
+          "Tatil dönüşü",
+          "Otel",
+          "Teknik direktör",
+          "Hazırlık",
+          "Oyuncu",
+          "Saha",
+          "Kondisyon"
+        ],
+        "medium": [
+          "Hazırlık maçı",
+          "Yükleme",
+          "Taktik",
+          "Fitness testi",
+          "Kadro seçimi",
+          "Dinlenme",
+          "Beslenme",
+          "Yurt dışı",
+          "Sabah koşusu"
+        ],
+        "hard": [
+          "Çift idman",
+          "Rakım",
+          "Laktat",
+          "Oda arkadaşı",
+          "Uyku düzeni",
+          "Takım kaynaşması",
+          "Basın ziyareti",
+          "Takım otobüsü",
+          "Sakatlık riski"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0006 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T12:53:41.139675+00:00",
+      "rationale": "hard: Sezon öncesi kamp, genel kültürde bilinen fakat özel spor bağlamı ve dolaylı çıkarım isteyen kavramdır.\nhintability HIGH: takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı; nesne, kişi, işlem, ortam ve sonuç üzerinden 27 ayrı çağrışım bulunur.\neasy/Takım: Takım, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Antrenman: Antrenman, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Tatil dönüşü: Sporcular yaz veya ara tatilden sonra toplu hazırlık için bir araya gelir.\neasy/Otel: Otel, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Teknik direktör: Teknik direktör, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Hazırlık: Hazırlık, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Oyuncu: Oyuncu, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Saha: Saha, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Kondisyon: Kondisyon, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Hazırlık maçı: Hazırlık maçı, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Yükleme: Yükleme, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Taktik: Taktik, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Fitness testi: Fitness testi, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Kadro seçimi: Kadro seçimi, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Dinlenme: Dinlenme, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Beslenme: Beslenme, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Yurt dışı: Yurt dışı, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Sabah koşusu: Sabah koşusu, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Çift idman: Çift idman, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Rakım: Rakım, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Laktat: Laktat, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Oda arkadaşı: Oda arkadaşı, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Uyku düzeni: Uyku düzeni, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Takım kaynaşması: Toplu hazırlık dönemi oyuncuların saha dışı uyumunu güçlendirir.\nhard/Basın ziyareti: Basın ziyareti, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Takım otobüsü: Takım otobüsü, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Sakatlık riski: Sakatlık riski, takımın yeni müsabaka dönemi öncesindeki toplu hazırlığı bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "600af920e9de66d607da0f2a9c026022e329cfe79e013439a3164496306ab8e3",
+    "batch_id": "c-f7922ec83b99-hard-b0006",
+    "runtime": {
+      "word": "Wild card",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Davet",
+          "Turnuva",
+          "Oyuncu",
+          "Sıralama",
+          "Organizasyon",
+          "Katılım",
+          "Tenis",
+          "Elemeler",
+          "İstisna"
+        ],
+        "medium": [
+          "Ana tablo",
+          "Kontenjan",
+          "Yerel sporcu",
+          "Genç yetenek",
+          "Başvuru",
+          "Organizasyon kararı",
+          "Liste",
+          "Doğrudan giriş",
+          "Şans"
+        ],
+        "hard": [
+          "Sıralama puanı",
+          "Ev sahibi hakkı",
+          "Sakatlıktan dönüş",
+          "Kort",
+          "Eski şampiyon",
+          "Sıralama barajı",
+          "Turnuva direktörü",
+          "Davet mektubu",
+          "Federasyon önerisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0006 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-03T12:53:41.139675+00:00",
+      "rationale": "hard: Wild card, genel kültürde bilinen fakat özel spor bağlamı ve dolaylı çıkarım isteyen kavramdır.\nhintability HIGH: sıralama kotası dışından turnuvaya verilen özel katılım daveti; nesne, kişi, işlem, ortam ve sonuç üzerinden 27 ayrı çağrışım bulunur.\neasy/Davet: Davet, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Turnuva: Turnuva, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Oyuncu: Oyuncu, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Sıralama: Sıralama, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Organizasyon: Organizasyon, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Katılım: Katılım, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Tenis: Tenis, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/Elemeler: Elemeler, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\neasy/İstisna: İstisna, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Ana tablo: Ana tablo, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Kontenjan: Kontenjan, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Yerel sporcu: Yerel sporcu, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Genç yetenek: Genç yetenek, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Başvuru: Başvuru, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Organizasyon kararı: Organizasyon kararı, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Liste: Liste, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Doğrudan giriş: Doğrudan giriş, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nmedium/Şans: Şans, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Sıralama puanı: Sıralama puanı, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Ev sahibi hakkı: Ev sahibi hakkı, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Sakatlıktan dönüş: Sakatlıktan dönüş, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Kort: Kort, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Eski şampiyon: Daha önce turnuvada başarı kazanmış isim organizatörden özel davet alabilir.\nhard/Sıralama barajı: Özel davet, doğrudan kabul için gereken sıralama eşiğine ulaşmayan oyuncuya katılım sağlayabilir.\nhard/Turnuva direktörü: Özel davet kararında organizasyonun yöneticisi rol oynayabilir.\nhard/Davet mektubu: Davet mektubu, sıralama kotası dışından turnuvaya verilen özel katılım daveti bağlamında ayrı bir nesne, kişi, kural, aşama veya sonuç çağrışımı kurar.\nhard/Federasyon önerisi: Ulusal spor kuruluşu özel davet için bir aday önerebilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": [],
+      "record_sha256": null
+    }
+  }
+]

@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "f530a761884083a49e23b21ba45d4ae8577216455bb1474c59cc9ed79f7d54da",
+    "batch_id": "c-f7922ec83b99-hard-b0007",
+    "runtime": {
+      "word": "Pit stop",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Formula 1",
+          "Lastik",
+          "Garaj",
+          "Mekanik",
+          "Kronometre",
+          "Yarış",
+          "Piste dönüş",
+          "Takım",
+          "Hızlı servis"
+        ],
+        "medium": [
+          "Somun",
+          "Kriko",
+          "Telsiz",
+          "Strateji",
+          "Yağmur lastiği",
+          "Hava tabancası",
+          "Ön kanat",
+          "Pit yolu",
+          "Ceza süresi"
+        ],
+        "hard": [
+          "Güvenli salım",
+          "Undercut",
+          "Trafiğe çıkış",
+          "Çifte duruş",
+          "Lastik battaniyesi",
+          "Sarı çizgi",
+          "Sıra kaybı",
+          "Lastik hamuru",
+          "Tekerlek taşıma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0007 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:44.534422+00:00",
+      "rationale": "hard: Pit stop, genel kültürde tanınabilir; çıkarım için spor kuralı, organizasyon veya teknik bağlam gerektirir.\nhintability HIGH: yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması; kişi, ekipman, ortam, işlem, kural ve sonuç üzerinden farklı çağrışımlar üretilebilir.\neasy/Formula 1: Formula 1, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Lastik: Lastik, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Garaj: Garaj, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Mekanik: Mekanik, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Kronometre: Kronometre, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Yarış: Yarış, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Piste dönüş: Piste dönüş, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Takım: Takım, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Hızlı servis: Hızlı servis, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Somun: Somun, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Kriko: Kriko, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Telsiz: Telsiz, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Strateji: Strateji, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Yağmur lastiği: Yağmur lastiği, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Hava tabancası: Hava tabancası, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Ön kanat: Ön kanat, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Pit yolu: Pit yolu, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Ceza süresi: Ceza süresi, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Güvenli salım: Güvenli salım, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Undercut: Undercut, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Trafiğe çıkış: Trafiğe çıkış, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Çifte duruş: Çifte duruş, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Lastik battaniyesi: Lastik battaniyesi, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Sarı çizgi: Sarı çizgi, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Duran saat: Duran saat, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Kask vizörü: Kask vizörü, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Servis penceresi: Servis penceresi, yarış sırasında aracın takım garajında kısa bakım görüp yeniden piste çıkması bağlamında açıklanabilir ayrı çağrışım kurar.\nHedefli revizyon hard/Duran saat→Sıra kaybı: Bakım durağında geçen süre otomobilin pistteki pozisyonunu geriletebilir.\nHedefli revizyon hard/Kask vizörü→Lastik hamuru: Takım duruşta yarış koşuluna uygun yeni lastik bileşiğini seçer.\nHedefli revizyon hard/Servis penceresi→Tekerlek taşıma: Mekanikler çıkarılan ve takılacak tekerlekleri kısa duruş boyunca taşır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "085a5c4030efa6d35a9721308d6e591661d3fd14ec3853ce708d53163d687119",
+    "batch_id": "c-f7922ec83b99-hard-b0007",
+    "runtime": {
+      "word": "Grup aşaması",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Takım",
+          "Turnuva",
+          "Puan",
+          "Maç",
+          "Fikstür",
+          "Rakip",
+          "Sıralama",
+          "Eleme",
+          "Tablo"
+        ],
+        "medium": [
+          "Kura",
+          "Deplasman",
+          "Beraberlik",
+          "Averaj",
+          "Son maç",
+          "Üst tur",
+          "Torba",
+          "İkili sonuç",
+          "Ev sahibi"
+        ],
+        "hard": [
+          "Çapraz eşleşme",
+          "Son hafta hesabı",
+          "Üçlü eşitlik",
+          "Puan silinmesi",
+          "Fair play puanı",
+          "Eş zamanlı başlama",
+          "İkinci sıra",
+          "En iyi üçüncü",
+          "Seribaşılık"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0007 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:44.534607+00:00",
+      "rationale": "hard: Grup aşaması, genel kültürde tanınabilir; çıkarım için spor kuralı, organizasyon veya teknik bağlam gerektirir.\nhintability HIGH: takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması; kişi, ekipman, ortam, işlem, kural ve sonuç üzerinden farklı çağrışımlar üretilebilir.\neasy/Takım: Takım, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Turnuva: Turnuva, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Puan: Puan, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Maç: Maç, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Fikstür: Fikstür, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Rakip: Rakip, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Sıralama: Sıralama, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Eleme: Eleme, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Tablo: Tablo, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Kura: Kura, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Deplasman: Deplasman, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Beraberlik: Beraberlik, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Averaj: Averaj, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Son maç: Son maç, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Üst tur: Üst tur, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Torba: Torba, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/İkili sonuç: İkili sonuç, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Ev sahibi: Ev sahibi, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Çapraz eşleşme: Çapraz eşleşme, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Son hafta hesabı: Son hafta hesabı, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Üçlü eşitlik: Üçlü eşitlik, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Puan silinmesi: Puan silinmesi, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Fair play puanı: Fair play puanı, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Eş zamanlı başlama: Eş zamanlı başlama, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/İkincilik bileti: İkincilik bileti, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Mini lig: Mini lig, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Grup liderliği: Grup liderliği, takımların turnuvada küçük havuzlarda oynayıp üst tura çıkmaya çalışması bağlamında açıklanabilir ayrı çağrışım kurar.\nHedefli revizyon hard/İkincilik bileti→İkinci sıra: Bazı turnuvalarda havuz ikincisi de eleme turuna yükselir.\nHedefli revizyon hard/Mini lig→En iyi üçüncü: Bazı turnuvalarda üçüncü sıradaki takımlar arasından en iyileri de yükselir.\nHedefli revizyon hard/Grup liderliği→Seribaşılık: Havuzu ilk sırada bitirmek sonraki tur eşleşmesinde seribaşı avantajı sağlayabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a40a252ce935602adf58bc3d32b6aa59a2a79a7415fe66de73f80c085269fb86",
+    "batch_id": "c-f7922ec83b99-hard-b0007",
+    "runtime": {
+      "word": "Olimpiyat kotası",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Beş halka",
+          "Sporcu",
+          "Ülke",
+          "Katılım",
+          "Branş",
+          "Elemeler",
+          "Yarışma",
+          "Milli takım",
+          "Hak"
+        ],
+        "medium": [
+          "Sıralama",
+          "Baraj derecesi",
+          "Federasyon",
+          "Dünya şampiyonası",
+          "Kıta elemesi",
+          "Akreditasyon",
+          "Seçme yarışı",
+          "Puan",
+          "Davet"
+        ],
+        "hard": [
+          "Ülke limiti",
+          "Son başvuru",
+          "Kafile listesi",
+          "Olimpiyat komitesi",
+          "Dünya sıralaması",
+          "Kıtalararası dağılım",
+          "Yedek aday",
+          "Derece belgesi",
+          "Yeniden dağıtım"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0007 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:44.534692+00:00",
+      "rationale": "hard: Olimpiyat kotası, genel kültürde tanınabilir; çıkarım için spor kuralı, organizasyon veya teknik bağlam gerektirir.\nhintability HIGH: sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi; kişi, ekipman, ortam, işlem, kural ve sonuç üzerinden farklı çağrışımlar üretilebilir.\neasy/Olimpiyat: Olimpiyat, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Sporcu: Sporcu, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Ülke: Ülke, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Katılım: Katılım, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Branş: Branş, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Elemeler: Elemeler, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Yarışma: Yarışma, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Milli takım: Milli takım, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Hak: Hak, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Sıralama: Sıralama, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Baraj derecesi: Baraj derecesi, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Federasyon: Federasyon, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Dünya şampiyonası: Dünya şampiyonası, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Kıta elemesi: Kıta elemesi, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Kontenjan: Kontenjan, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Seçme yarışı: Seçme yarışı, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Puan: Puan, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Davet: Davet, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Ülke limiti: Ülke limiti, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Son başvuru: Son başvuru, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Kafile listesi: Kafile listesi, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Olimpiyat komitesi: Olimpiyat komitesi, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Dünya sıralaması: Dünya sıralaması, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Pasaport: Pasaport, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Yedek aday: Yedek aday, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Derece belgesi: Derece belgesi, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Katılım onayı: Katılım onayı, sporcu veya ülkenin Olimpiyatlara katılma hakkı elde etmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nHedefli revizyon easy/Olimpiyat→Beş halka: Olimpiyat hareketinin beş halkalı simgesi, katılım hedefini çağrıştırır.\nHedefli revizyon medium/Kontenjan→Akreditasyon: Katılım hakkı kesinleşen sporcu için organizasyon kimliği hazırlanır.\nHedefli revizyon hard/Pasaport→Kıtalararası dağılım: Bazı branşlarda katılım yerleri kıtasal temsil gözetilerek dağıtılır.\nHedefli revizyon hard/Katılım onayı→Yeniden dağıtım: Kullanılmayan katılım hakları kurallara göre başka sporculara aktarılabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "96376d78defda1c523a7bfc31561f5796f004b5f7ccbd3ab49a9bad4675851be",
+    "batch_id": "c-f7922ec83b99-hard-b0007",
+    "runtime": {
+      "word": "Şampiyonluk primi",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kupa",
+          "Takım",
+          "Para",
+          "Ödül",
+          "Zafer",
+          "Kulüp",
+          "Futbolcu",
+          "Sezon",
+          "Başarı"
+        ],
+        "medium": [
+          "Sözleşme",
+          "Banka hesabı",
+          "Yönetim",
+          "Bütçe",
+          "Dağıtım",
+          "Hedef",
+          "Galibiyet",
+          "Sponsor",
+          "Bordro"
+        ],
+        "hard": [
+          "Brüt tutar",
+          "Muhasebe",
+          "Kulüp kasası",
+          "Ödeme takvimi",
+          "Vergi kesintisi",
+          "Paylaşım oranı",
+          "Net ödeme",
+          "Ödül havuzu",
+          "Sezon sonu toplantısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0007 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:44.534770+00:00",
+      "rationale": "hard: Şampiyonluk primi, genel kültürde tanınabilir; çıkarım için spor kuralı, organizasyon veya teknik bağlam gerektirir.\nhintability HIGH: sezon hedefini kazanan takım veya sporcuya ödenen ek para; kişi, ekipman, ortam, işlem, kural ve sonuç üzerinden farklı çağrışımlar üretilebilir.\neasy/Kupa: Kupa, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Takım: Takım, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Para: Para, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Ödül: Ödül, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Şampiyon: Şampiyon, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Kulüp: Kulüp, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Futbolcu: Futbolcu, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Sezon: Sezon, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Başarı: Başarı, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Sözleşme: Sözleşme, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Bonus: Bonus, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Yönetim: Yönetim, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Bütçe: Bütçe, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Dağıtım: Dağıtım, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Hedef: Hedef, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Galibiyet: Galibiyet, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Sponsor: Sponsor, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Bordro: Bordro, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Brüt tutar: Brüt tutar, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Soyunma odası: Soyunma odası, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Kulüp kasası: Kulüp kasası, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Ödeme takvimi: Ödeme takvimi, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Vergi kesintisi: Vergi kesintisi, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Paylaşım oranı: Paylaşım oranı, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Prim vaadi: Prim vaadi, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Kaptan: Kaptan, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Sezon sonu toplantısı: Sezon sonu toplantısı, sezon hedefini kazanan takım veya sporcuya ödenen ek para bağlamında açıklanabilir ayrı çağrışım kurar.\nHedefli revizyon easy/Şampiyon→Zafer: Başarılı sezon sonucunda ek ödeme gündeme gelebilir.\nHedefli revizyon medium/Bonus→Banka hesabı: Ek ödeme oyuncunun hesabına yatırılabilir.\nHedefli revizyon hard/Soyunma odası→Muhasebe: Kulübün mali birimi ek ödemeyi kayda geçirir.\nHedefli revizyon hard/Prim vaadi→Net ödeme: Brüt tutar ve kesintiler sonrası oyuncuya geçen para ayrı bir tutardır.\nHedefli revizyon hard/Kaptan→Ödül havuzu: Takıma ayrılan toplam ek para oyunculara dağıtılabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4d42901074a8e6273dd8904cb2502e754307a31ababfdd7a665d7d72b215a31f",
+    "batch_id": "c-f7922ec83b99-hard-b0007",
+    "runtime": {
+      "word": "Uzatma devresi",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Eşitlik",
+          "Maç",
+          "Hakem",
+          "Skor",
+          "Yorgunluk",
+          "Düdük",
+          "Eleme",
+          "Saha",
+          "Gol"
+        ],
+        "medium": [
+          "On beş dakika",
+          "Penaltı",
+          "Oyuncu değişikliği",
+          "Saha değiştirme",
+          "Kondisyon",
+          "Taktik",
+          "Final bileti",
+          "Devre arası",
+          "İkinci yarı"
+        ],
+        "hard": [
+          "120. dakika",
+          "Kas krampı",
+          "Son hamle",
+          "Geç gelen gol",
+          "Gümüş gol",
+          "Altın gol",
+          "Doksanıncı dakika",
+          "Yedek hakkı",
+          "Penaltı hazırlığı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0007 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:44.534844+00:00",
+      "rationale": "hard: Uzatma devresi, genel kültürde tanınabilir; çıkarım için spor kuralı, organizasyon veya teknik bağlam gerektirir.\nhintability HIGH: eşit biten eleme maçında normal süreden sonra oynanan ek devreler; kişi, ekipman, ortam, işlem, kural ve sonuç üzerinden farklı çağrışımlar üretilebilir.\neasy/Eşitlik: Eşitlik, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Maç: Maç, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Hakem: Hakem, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Skor: Skor, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Yorgunluk: Yorgunluk, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Düdük: Düdük, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Eleme: Eleme, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Saha: Saha, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Gol: Gol, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/On beş dakika: On beş dakika, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Penaltı: Penaltı, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Oyuncu değişikliği: Oyuncu değişikliği, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Saha değiştirme: Saha değiştirme, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Kondisyon: Kondisyon, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Taktik: Taktik, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Final bileti: Final bileti, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Devre arası: Devre arası, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/İkinci yarı: İkinci yarı, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/120. dakika: 120. dakika, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Yorgun bacak: Yorgun bacak, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Son hamle: Son hamle, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Geç gelen gol: Geç gelen gol, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Su molası: Su molası, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Altın gol: Altın gol, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Karar anı: Karar anı, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Yedek hakkı: Yedek hakkı, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Penaltı hazırlığı: Penaltı hazırlığı, eşit biten eleme maçında normal süreden sonra oynanan ek devreler bağlamında açıklanabilir ayrı çağrışım kurar.\nHedefli revizyon hard/Yorgun bacak→Kas krampı: Normal sürenin üstüne eklenen oyun kas zorlanmasına yol açabilir.\nHedefli revizyon hard/Su molası→Geceye sarkma: Ek oyun süresi geç başlayan karşılaşmanın bitişini ileri taşır.\nHedefli revizyon hard/Karar anı→Doksanıncı dakika: Normal 90 dakikanın bitişi ek bölümlere geçişin sınırıdır.\nHedefli revizyon hard/Geceye sarkma→Gümüş gol: Eski gümüş gol kuralı uzatma devresinin ilk yarısı sonunda üstünlük varsa karşılaşmayı bitirirdi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e5b389dd8ffa2c3fc439e130870a9a4f14e1f0167b3f4b9972a117c2737bdbf2",
+    "batch_id": "c-f7922ec83b99-hard-b0007",
+    "runtime": {
+      "word": "Hakem ataması",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Futbol",
+          "Maç",
+          "Federasyon",
+          "Düdük",
+          "Karar",
+          "Takvim",
+          "Saha",
+          "Derbi",
+          "Görev"
+        ],
+        "medium": [
+          "Merkez kurul",
+          "İsim listesi",
+          "Yardımcı hakem",
+          "VAR odası",
+          "Deplasman",
+          "Deneyim",
+          "İtiraz",
+          "Sezon",
+          "Duyuru"
+        ],
+        "hard": [
+          "Tarafsızlık",
+          "Uluslararası kokart",
+          "Performans notu",
+          "Son dakika değişikliği",
+          "Müsaitlik",
+          "Disiplin soruşturması",
+          "Gözlemci",
+          "Resmî yazı",
+          "Yedek isim"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0007 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:44.534922+00:00",
+      "rationale": "hard: Hakem ataması, genel kültürde tanınabilir; çıkarım için spor kuralı, organizasyon veya teknik bağlam gerektirir.\nhintability HIGH: bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi; kişi, ekipman, ortam, işlem, kural ve sonuç üzerinden farklı çağrışımlar üretilebilir.\neasy/Hakem: Hakem, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Maç: Maç, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Federasyon: Federasyon, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Düdük: Düdük, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Karar: Karar, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Takvim: Takvim, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Saha: Saha, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Derbi: Derbi, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Görev: Görev, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Merkez kurul: Merkez kurul, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/İsim listesi: İsim listesi, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Yardımcı hakem: Yardımcı hakem, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/VAR odası: VAR odası, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Deplasman: Deplasman, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Deneyim: Deneyim, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/İtiraz: İtiraz, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Sezon: Sezon, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Duyuru: Duyuru, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Tarafsızlık: Tarafsızlık, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Bölge kuralı: Bölge kuralı, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Performans notu: Performans notu, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Son dakika değişikliği: Son dakika değişikliği, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Güvenlik riski: Güvenlik riski, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Disiplin soruşturması: Disiplin soruşturması, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Gözlemci: Gözlemci, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Resmî yazı: Resmî yazı, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Haftalık liste: Haftalık liste, bir karşılaşmayı yönetecek hakem ekibinin yetkili kurulca belirlenmesi bağlamında açıklanabilir ayrı çağrışım kurar.\nHedefli revizyon easy/Hakem→Futbol: Hakem görevlendirmelerinin yaygın görüldüğü spor dalıdır.\nHedefli revizyon hard/Bölge kuralı→Uluslararası kokart: Görevlendirilecek hakemin yeterliliklerinden biri olabilir.\nHedefli revizyon hard/Güvenlik riski→Müsaitlik: Görev verilecek kişinin maç tarihinde uygun olması gerekir.\nHedefli revizyon hard/Haftalık liste→Yedek isim: İlk görevlendirilen kişi çekilirse alternatif görevli belirlenebilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8a89ed6e9ac4cca865ea54712404e5e6317049c837fa8f136d77fe55801d1c40",
+    "batch_id": "c-f7922ec83b99-hard-b0007",
+    "runtime": {
+      "word": "Kadro dışı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Oyuncu",
+          "Takım",
+          "Kulüp",
+          "Antrenör",
+          "Maç",
+          "Ceza",
+          "Antrenman",
+          "Liste",
+          "Tribün"
+        ],
+        "medium": [
+          "Disiplin",
+          "Teknik karar",
+          "Soyunma odası",
+          "Sözleşme",
+          "Yedek",
+          "Performans",
+          "Transfer",
+          "Forma",
+          "Açıklama"
+        ],
+        "hard": [
+          "Ayrı çalışma",
+          "Uzaklaştırma",
+          "Kontrat feshi",
+          "Yönetim kurulu",
+          "A takım",
+          "Altyapı",
+          "Tesis",
+          "Teknik heyet toplantısı",
+          "Affedilme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0007 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:44.534993+00:00",
+      "rationale": "hard: Kadro dışı, genel kültürde tanınabilir; çıkarım için spor kuralı, organizasyon veya teknik bağlam gerektirir.\nhintability HIGH: oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması; kişi, ekipman, ortam, işlem, kural ve sonuç üzerinden farklı çağrışımlar üretilebilir.\neasy/Oyuncu: Oyuncu, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Takım: Takım, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Kulüp: Kulüp, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Antrenör: Antrenör, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Maç: Maç, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Ceza: Ceza, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Antrenman: Antrenman, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Liste: Liste, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Tribün: Tribün, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Disiplin: Disiplin, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Teknik karar: Teknik karar, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Soyunma odası: Soyunma odası, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Sözleşme: Sözleşme, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Yedek: Yedek, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Performans: Performans, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Transfer: Transfer, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Forma: Forma, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Açıklama: Açıklama, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Ayrı çalışma: Ayrı çalışma, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Uzaklaştırma: Uzaklaştırma, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Lisans: Lisans, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Yönetim kurulu: Yönetim kurulu, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/A takım: A takım, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Altyapı: Altyapı, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Tesis: Tesis, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Menajer: Menajer, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Affedilme: Affedilme, oyuncunun bir süre takımın maç veya antrenman kadrosuna alınmaması bağlamında açıklanabilir ayrı çağrışım kurar.\nHedefli revizyon hard/Lisans→Kontrat feshi: Uzun süren kadrodan uzaklaştırma bazen sözleşmenin bitirilmesine kadar ilerleyebilir.\nHedefli revizyon hard/Menajer→Teknik heyet toplantısı: Oyuncunun takım planı dışına alınması teknik ekipte görüşülebilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "705f323653ed31ed8b4519e78cdcd106c40e0662771efb2d739a916c547a09c2",
+    "batch_id": "c-f7922ec83b99-hard-b0007",
+    "runtime": {
+      "word": "Güvenlik aracı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Formula 1",
+          "Pist",
+          "Yarış",
+          "Kaza",
+          "Takip",
+          "Hız",
+          "Sürücü",
+          "Tur",
+          "Bayrak"
+        ],
+        "medium": [
+          "Konvoy",
+          "Sarı ışık",
+          "Yavaşlama",
+          "Yeniden start",
+          "Lider",
+          "Telsiz",
+          "Pist görevlisi",
+          "Enkaz",
+          "Yağmur"
+        ],
+        "hard": [
+          "Tur bindirme",
+          "Delta zamanı",
+          "Lastik sıcaklığı",
+          "Pit yolu",
+          "Pist temizliği",
+          "Sanal mod",
+          "Stratejik pit stop",
+          "Geçiş yasağı",
+          "Yeşil bayrak"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0007 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:44.535071+00:00",
+      "rationale": "hard: Güvenlik aracı, genel kültürde tanınabilir; çıkarım için spor kuralı, organizasyon veya teknik bağlam gerektirir.\nhintability HIGH: motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç; kişi, ekipman, ortam, işlem, kural ve sonuç üzerinden farklı çağrışımlar üretilebilir.\neasy/Formula 1: Formula 1, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Pist: Pist, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Yarış: Yarış, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Kaza: Kaza, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Araç: Araç, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Hız: Hız, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Sürücü: Sürücü, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Tur: Tur, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Bayrak: Bayrak, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Konvoy: Konvoy, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Sarı ışık: Sarı ışık, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Yavaşlama: Yavaşlama, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Yeniden start: Yeniden start, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Lider: Lider, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Telsiz: Telsiz, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Pist görevlisi: Pist görevlisi, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Enkaz: Enkaz, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Yağmur: Yağmur, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Tur bindirme: Tur bindirme, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Delta zamanı: Delta zamanı, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Lastik sıcaklığı: Lastik sıcaklığı, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Pit yolu: Pit yolu, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Toparlanma: Toparlanma, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Sanal mod: Sanal mod, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Çift sıra: Çift sıra, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Geçiş yasağı: Geçiş yasağı, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Sıralama korunması: Sıralama korunması, motor sporlarında kaza veya tehlikede yarış temposunu düşürmek için piste çıkan araç bağlamında açıklanabilir ayrı çağrışım kurar.\nHedefli revizyon easy/Araç→Takip: Yarış otomobilleri tehlike sürerken önlerindeki güvenlik ekibini izler.\nHedefli revizyon hard/Toparlanma→Pist temizliği: Tehlike yaratan parçalar toplanırken yarış temposu düşürülür.\nHedefli revizyon hard/Çift sıra→Son viraj: Öncü otomobil yeniden başlatma öncesinde tur sonunda pistten ayrılır.\nHedefli revizyon hard/Sıralama korunması→Yeşil bayrak: Tehlike sonrasında yarışın yeniden serbest bırakıldığını gösterir.\nHedefli revizyon hard/Son viraj→Stratejik pit stop: Güvenlik aracı döneminde yarış hızı düştüğü için takım daha az zaman kaybıyla servis durağı planlayabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e92be624e0e38eb8ade32d0d3a5af78197b34b4ab54ec455c8333078c3584f96",
+    "batch_id": "c-f7922ec83b99-hard-b0007",
+    "runtime": {
+      "word": "Final serisi",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Basketbol",
+          "Takım",
+          "Kupa",
+          "Maç",
+          "Şampiyon",
+          "Rakip",
+          "Salon",
+          "Taraftar",
+          "Galibiyet"
+        ],
+        "medium": [
+          "Dört galibiyet",
+          "Ev sahibi",
+          "Deplasman",
+          "Yedi maç",
+          "Saha avantajı",
+          "Skor tablosu",
+          "Play-off",
+          "Eşleşme",
+          "Seri durumu"
+        ],
+        "hard": [
+          "2-2 eşitliği",
+          "Şampiyonluk maçı",
+          "Rotasyon",
+          "Yorgunluk",
+          "Deplasman galibiyeti",
+          "Sakatlık dönüşü",
+          "Uzayan rekabet",
+          "Maçlar arası dinlenme",
+          "Rakip analizi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0007 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:44.535141+00:00",
+      "rationale": "hard: Final serisi, genel kültürde tanınabilir; çıkarım için spor kuralı, organizasyon veya teknik bağlam gerektirir.\nhintability HIGH: şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması; kişi, ekipman, ortam, işlem, kural ve sonuç üzerinden farklı çağrışımlar üretilebilir.\neasy/Basketbol: Basketbol, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Takım: Takım, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Kupa: Kupa, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Maç: Maç, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Şampiyon: Şampiyon, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Rakip: Rakip, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Salon: Salon, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Taraftar: Taraftar, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Galibiyet: Galibiyet, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Dört galibiyet: Dört galibiyet, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Ev sahibi: Ev sahibi, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Deplasman: Deplasman, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Yedi maç: Yedi maç, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Saha avantajı: Saha avantajı, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Skor tablosu: Skor tablosu, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Play-off: Play-off, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Eşleşme: Eşleşme, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Seri durumu: Seri durumu, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/2-2 eşitliği: 2-2 eşitliği, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Şampiyonluk maçı: Şampiyonluk maçı, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Rotasyon: Rotasyon, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Yorgunluk: Yorgunluk, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Deplasman galibiyeti: Deplasman galibiyeti, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Sakatlık dönüşü: Sakatlık dönüşü, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Uzayan rekabet: Uzayan rekabet, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Karar maçı: Karar maçı, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Oyun planı: Oyun planı, şampiyonluğu belirlemek için aynı iki takımın birden çok karşılaşma oynaması bağlamında açıklanabilir ayrı çağrışım kurar.\nHedefli revizyon hard/Karar maçı→Maçlar arası dinlenme: Aynı iki takımın ardışık karşılaşmaları arasında toparlanma süresi vardır.\nHedefli revizyon hard/Oyun planı→Rakip analizi: Takımlar her karşılaşma sonrası bir sonraki oyuna karşı tarafı inceleyerek hazırlanır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "912a8d98ff8860666b17c1e7645adff3e0e7e4ec3d9383b8384bef5b89e9d6b7",
+    "batch_id": "c-f7922ec83b99-hard-b0007",
+    "runtime": {
+      "word": "Penaltı kurtarışı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kaleci",
+          "Top",
+          "Kale",
+          "Şut",
+          "Eldiven",
+          "Gol",
+          "Maç",
+          "Oyuncu",
+          "Atış"
+        ],
+        "medium": [
+          "Köşe seçimi",
+          "Refleks",
+          "Dalış",
+          "Eldiven teması",
+          "Çizgi",
+          "Direk",
+          "Islık",
+          "Takım sevinci",
+          "Seken top"
+        ],
+        "hard": [
+          "Ayak çizgide",
+          "İkinci hamle",
+          "Ters köşe",
+          "Tur atlama",
+          "Tribün sessizliği",
+          "Video inceleme",
+          "Islak zemin",
+          "Şut açısı",
+          "Top yönü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0007 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T05:59:44.535218+00:00",
+      "rationale": "hard: Penaltı kurtarışı, genel kültürde tanınabilir; çıkarım için spor kuralı, organizasyon veya teknik bağlam gerektirir.\nhintability HIGH: kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması; kişi, ekipman, ortam, işlem, kural ve sonuç üzerinden farklı çağrışımlar üretilebilir.\neasy/Kaleci: Kaleci, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Top: Top, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Kale: Kale, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Şut: Şut, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Eldiven: Eldiven, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Gol: Gol, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Maç: Maç, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Oyuncu: Oyuncu, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\neasy/Atış: Atış, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Köşe seçimi: Köşe seçimi, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Refleks: Refleks, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Dalış: Dalış, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Eldiven teması: Eldiven teması, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Çizgi: Çizgi, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Direk: Direk, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Islık: Islık, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Takım sevinci: Takım sevinci, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nmedium/Tekrar: Tekrar, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Ayak çizgide: Ayak çizgide, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Vuruş anı: Vuruş anı, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Ters köşe: Ters köşe, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Penaltı noktası: Penaltı noktası, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Tribün sessizliği: Tribün sessizliği, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Video inceleme: Video inceleme, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Islak zemin: Islak zemin, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Şut açısı: Şut açısı, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nhard/Top yönü: Top yönü, kalecinin penaltı noktasından çekilen şutu gole dönüşmeden durdurması bağlamında açıklanabilir ayrı çağrışım kurar.\nHedefli revizyon medium/Tekrar→Seken top: Kalecinin müdahalesinden sonra top oyun alanına geri dönebilir.\nHedefli revizyon hard/Vuruş anı→İkinci hamle: İlk müdahaleden dönen topa kalecinin yeniden uzanması gerekebilir.\nHedefli revizyon hard/Penaltı noktası→Tur atlama: Seri atışlardaki bir kurtarış takımın sonraki tura geçmesini sağlayabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  }
+]

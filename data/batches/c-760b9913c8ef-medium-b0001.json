@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "52be632be8084dad1ed04ab6c3907062f60065e0c91a40679ac0e648a613907c",
+    "batch_id": "c-760b9913c8ef-medium-b0001",
+    "runtime": {
+      "word": "Haliç",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Nehir ağzı",
+          "Deniz",
+          "Kıyı",
+          "İstanbul",
+          "Köprü",
+          "Liman",
+          "Gemi",
+          "Koy",
+          "İki yaka"
+        ],
+        "medium": [
+          "Gelgit",
+          "Çamur",
+          "İskele",
+          "Vapur",
+          "Tersane",
+          "Balıkçı",
+          "Sahil yolu",
+          "Tatlı su",
+          "Tuzlu su"
+        ],
+        "hard": [
+          "Tortu birikimi",
+          "Sazlık",
+          "Su yolu",
+          "Kürek",
+          "Kıyı dolgusu",
+          "Acı su",
+          "Yalı",
+          "Su kuşları",
+          "Taşkın"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0001 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:39:45.101063+00:00",
+      "rationale": "Haliç: Nehir ağzına denizin sokulduğu kıyı oluşumu; İstanbul özel adından ayrı genel coğrafi terim. Medium: temel kıyı biçiminden daha özel; 27 fiziksel, tarihî ve ulaşım çağrışımıyla hintability HIGH.\neasy/Nehir ağzı: Akarsuyun denize açıldığı bölüm.\neasy/Deniz: Bu oluşumun birleştiği su kütlesi.\neasy/Kıyı: Suyun kara ile buluştuğu sınır.\neasy/İstanbul: Türkiye'deki ünlü örneğin bulunduğu kent.\neasy/Köprü: İstanbul'daki örneğin üzerinden geçer.\neasy/Liman: Korunaklı kıyısında gemiler barınabilir.\neasy/Gemi: Geniş su yolunda dolaşabilir.\neasy/Koy: Deniz içeri uzanırken benzer görünüm verir.\neasy/İki yaka: Su yolunun karşılıklı kara kenarları.\nmedium/Gelgit: Bazı nehir ağızlarının su seviyesini etkiler.\nmedium/Çamur: Akarsuyun taşıdığı tortu kıyıda birikebilir.\nmedium/İskele: Su ulaşımının kıyıdaki durak noktası.\nmedium/Vapur: Kent içi su ulaşımında kullanılır.\nmedium/Tersane: Korunaklı iç kıyıda kurulabilir.\nmedium/Balıkçı: Nehir ve deniz suyunun buluştuğu alanda çalışır.\nmedium/Sahil yolu: Kıyı boyunca uzanan kent bağlantısı.\nmedium/Tatlı su: Akarsuyun denize getirdiği su türü.\nmedium/Tuzlu su: Denizden içeri sokulan su türü.\nhard/Tortu birikimi: Akarsuyun taşıdığı malzemenin çökelmesi.\nhard/Sazlık: Nehir ağzındaki sığ ve nemli alanda yetişebilen bitki örtüsü.\nhard/Su yolu: Kentin iki kıyısını ayıran geçiş alanı.\nhard/Kürek: Sakin sularda yapılan spor ve ulaşım.\nhard/Kıyı dolgusu: Yerleşim için su kenarında yapılan yapay genişleme.\nhard/Acı su: Tatlı ve tuzlu suyun karıştığı ağız kesiminin su niteliği.\nhard/Yalı: Kıyıdaki tarihî konut türü.\nhard/Su kuşları: Nehir ve denizin buluştuğu alanı kullanır.\nhard/Taşkın: Yüksek nehir debisinin alçak ağız çevresine yayılabilmesi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e668f96c17c93d77b018c4cddfcdf02b92814a3ef61513ae4848777cb4e2f04f",
+    "batch_id": "c-760b9913c8ef-medium-b0001",
+    "runtime": {
+      "word": "Karasal iklim",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Yaz sıcağı",
+          "Kış soğuğu",
+          "İç bölge",
+          "Sıcaklık farkı",
+          "Kar",
+          "Bozkır",
+          "Az yağış",
+          "Anadolu",
+          "Don"
+        ],
+        "medium": [
+          "Denizden uzaklık",
+          "Günlük fark",
+          "Kuru hava",
+          "Tahıl",
+          "Isınma",
+          "Yayla",
+          "İlkbahar yağmuru",
+          "Mevsim geçişi",
+          "Bitki örtüsü"
+        ],
+        "hard": [
+          "Denizellik",
+          "Kurak tarım",
+          "Toprak nemi",
+          "Geç don",
+          "Isı kapasitesi",
+          "İç platolar",
+          "Buharlaşma",
+          "Sert ayaz",
+          "Ekim takvimi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0001 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:39:45.101217+00:00",
+      "rationale": "Karasal iklim: Deniz etkisinden uzak iç bölgelerin mevsim koşulu. Medium: birden çok sıcaklık/yağış örüntüsünü birleştirir; yaşam, tarım, bitki, fiziksel süreçlerle hintability HIGH.\neasy/Yaz sıcağı: İç bölgelerde sıcak mevsimin belirginliği.\neasy/Kış soğuğu: İç bölgelerde sert geçen soğuk mevsim.\neasy/İç bölge: Deniz etkisinden uzak konum.\neasy/Sıcaklık farkı: Mevsimler arasında geniş değişim.\neasy/Kar: Soğuk kışlarda görülen yağış.\neasy/Bozkır: Bu koşullara uyumlu bitki örtüsü.\neasy/Az yağış: Birçok iç bölgede görülen koşul.\neasy/Anadolu: Türkiye'deki yaygın görüldüğü kara bölgesi.\neasy/Don: Kış gecelerinde oluşabilen buzlanma.\nmedium/Denizden uzaklık: Ilımanlaştırıcı su etkisinin azalması.\nmedium/Günlük fark: Gece ve gündüz sıcaklığının ayrılması.\nmedium/Kuru hava: İç kesimlerde nemin görece azlığı.\nmedium/Tahıl: Bu koşullarda yetiştirilen yaygın ürün.\nmedium/Isınma: Sert kışın günlük yaşam ihtiyacı.\nmedium/Yayla: İç kesimlerde sıcaklık farkının hissedildiği yer.\nmedium/İlkbahar yağmuru: Bazı iç bölgelerde belirgin mevsimsel yağış.\nmedium/Mevsim geçişi: Sıcaklık değişiminin belirginleştiği dönem.\nmedium/Bitki örtüsü: Yağış ve sıcaklığa uyum sağlar.\nhard/Denizellik: Bu koşulun karşısındaki ılımanlaştırıcı etki.\nhard/Kurak tarım: Yağışın sınırlı olduğu iç bölgelerde sulamasız üretim yöntemi.\nhard/Toprak nemi: Az yağışla düşebilen su içeriği.\nhard/Geç don: Bahar başında tarımı etkileyen soğuk.\nhard/Isı kapasitesi: Kara ve suyun farklı ısınma davranışı.\nhard/İç platolar: Deniz etkisinin zayıfladığı yüksek düzlükler.\nhard/Buharlaşma: Sıcak ve kuru dönemde artabilen süreç.\nhard/Sert ayaz: Açık kış gecelerinde yaşanan soğuk.\nhard/Ekim takvimi: Don ve sıcak dönemlere göre ayarlanır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "76dd0218524f191f4a3b36b193cfde2b25095f2db6f74cabbba69251f194d1bf",
+    "batch_id": "c-760b9913c8ef-medium-b0001",
+    "runtime": {
+      "word": "Okyanus akıntısı",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Su hareketi",
+          "Deniz",
+          "Yön",
+          "Sıcaklık",
+          "Rüzgâr",
+          "Gemi",
+          "Harita",
+          "Balık sürüsü",
+          "Kıyı"
+        ],
+        "medium": [
+          "Gulf Stream",
+          "Soğuk su",
+          "Sıcak su",
+          "Balıkçılık",
+          "İklim",
+          "Tuzluluk",
+          "Derinlik",
+          "Dönüş",
+          "Yüzer cisim"
+        ],
+        "hard": [
+          "Coriolis",
+          "Küresel dolaşım",
+          "Derinden yükselme",
+          "Deniz yüzeyi",
+          "Kuzey Atlantik",
+          "Sürüklenme rotası",
+          "Besin taşınımı",
+          "Su yoğunluğu",
+          "Kıyı sisleri"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0001 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:39:45.101267+00:00",
+      "rationale": "Okyanus akıntısı: Geniş denizlerdeki yönlü su dolaşımının genel adı; Körfez Akıntısı gibi tek özel akışla eş anlamlı değildir. Medium: su hareketinin iklim ve yaşam etkilerini düşünmek gerekir; hintability HIGH.\neasy/Su hareketi: Deniz suyunun sürekli yer değiştirmesi.\neasy/Deniz: Bu hareketin gerçekleştiği ortam.\neasy/Yön: Akışın izlediği doğrultu.\neasy/Sıcaklık: Farklı su kütlelerini ayıran özellik.\neasy/Rüzgâr: Yüzey suyunu hareket ettiren etken.\neasy/Gemi: Akıştan etkilenen ulaşım aracı.\neasy/Harita: Akış yollarının gösterildiği araç.\neasy/Balık sürüsü: Besin taşınan su yollarının çevresinde toplanabilen canlı grubu.\neasy/Kıyı: Akışın iklimini etkilediği kara kenarı.\nmedium/Gulf Stream: Atlas'taki sıcak su akışının bilinen adı.\nmedium/Soğuk su: Bazı akış kollarının taşıdığı kütle.\nmedium/Sıcak su: Bazı akış kollarının taşıdığı kütle.\nmedium/Balıkçılık: Besin taşıyan su yollarından etkilenir.\nmedium/İklim: Kıyı sıcaklıkları üzerinde etkili olabilir.\nmedium/Tuzluluk: Suyun yoğunluğunu ve dolaşımını etkiler.\nmedium/Derinlik: Yüzey ve alt su hareketlerini ayırır.\nmedium/Dönüş: Dünya'nın hareketi akış yönünü saptırır.\nmedium/Yüzer cisim: Su hareketiyle taşınabilir.\nhard/Coriolis: Dönüş nedeniyle akışların sapmasına verilen etki.\nhard/Küresel dolaşım: Farklı su kütlelerini çok uzun yollarda taşır.\nhard/Derinden yükselme: Besinli alt suyun yüzeye taşınması.\nhard/Deniz yüzeyi: Rüzgârın doğrudan etki ettiği tabaka.\nhard/Kuzey Atlantik: Gulf Stream'in etkili olduğu havza.\nhard/Sürüklenme rotası: Yüzen nesnelerin suyla izlediği yol.\nhard/Besin taşınımı: Suyun canlı yaşamına katkı sağlayan aktarımı.\nhard/Su yoğunluğu: Sıcaklık ve tuzlulukla değişen özellik.\nhard/Kıyı sisleri: Soğuk suyun havayı serinletmesiyle oluşabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8429ca2ee648e36f71369f54d22083d532699e9d00b04083734df39a2d256c11",
+    "batch_id": "c-760b9913c8ef-medium-b0001",
+    "runtime": {
+      "word": "Kum fırtınası",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Çöl",
+          "Rüzgâr",
+          "Toz",
+          "Görüş",
+          "Gözlük",
+          "Yüz örtüsü",
+          "Savrulma",
+          "Kuraklık",
+          "Gökyüzü"
+        ],
+        "medium": [
+          "Ufuk kaybı",
+          "Solunum",
+          "Çadır",
+          "Araç farı",
+          "Toprak yüzeyi",
+          "Tane boyu",
+          "Sıcak hava",
+          "Hava tahmini",
+          "Pencere"
+        ],
+        "hard": [
+          "Aşınma",
+          "Çökelme",
+          "Turuncu perde",
+          "Uçuş iptali",
+          "Filtre tıkanması",
+          "Elektriklenme",
+          "Kuru yatak",
+          "Hava kalitesi",
+          "Yol kapanması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0001 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:39:45.101312+00:00",
+      "rationale": "Kum fırtınası: Rüzgârın kuru yüzey malzemesini yükselttiği olay. Medium: sıradan rüzgârdan daha özgül; sağlık, ulaşım, hava ve yüzey süreçleriyle hintability HIGH.\neasy/Çöl: Olayın sık görüldüğü kuru alan.\neasy/Rüzgâr: Taneleri havalandıran kuvvet.\neasy/Toz: Havada taşınan ince parçacık.\neasy/Görüş: Yoğun havada azalır.\neasy/Gözlük: Gözü parçacıklardan korur.\neasy/Yüz örtüsü: Solunan havadan parçacıkları uzak tutar.\neasy/Savrulma: Tanelerin havada hareketi.\neasy/Kuraklık: Gevşek yüzey oluşumunu kolaylaştırır.\neasy/Gökyüzü: Olay sırasında sarımsı görünebilir.\nmedium/Ufuk kaybı: Yoğun parçacıkta uzak görüş kapanır.\nmedium/Solunum: Havadaki tanecikler nefesi zorlaştırır.\nmedium/Çadır: Açık alanda parçacık girişinden korunmalıdır.\nmedium/Araç farı: Düşük görüşte kullanılan ışık.\nmedium/Toprak yüzeyi: Rüzgârın malzemeyi söktüğü yer.\nmedium/Tane boyu: Havada taşınma uzaklığını etkiler.\nmedium/Sıcak hava: Kurak bölge koşullarına eşlik eder.\nmedium/Hava tahmini: Olay öncesinde uyarı sağlayabilir.\nmedium/Pencere: Parçacık girmemesi için kapatılır.\nhard/Aşınma: Havada taşınan tanelerin yüzeyi törpülemesi.\nhard/Çökelme: Rüzgâr durunca parçacıkların yere inmesi.\nhard/Turuncu perde: Görüş alanını kaplayan renkli hava görüntüsü.\nhard/Uçuş iptali: Görüş ve parçacık riski nedeniyle yaşanabilir.\nhard/Filtre tıkanması: Havadaki tanelerin makineye etkisi.\nhard/Elektriklenme: Sürtünen parçacıkların yük kazanması.\nhard/Kuru yatak: Gevşek malzemenin rüzgâra açık kaynağı.\nhard/Hava kalitesi: Parçacık miktarı arttıkça düşer.\nhard/Yol kapanması: Yoğun parçacık ve düşük görüşün kara ulaşımına etkisi."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e207f0f9420da86dd7ffebd8153f7154a4b85b8f2807d08a77dab75a37099c92",
+    "batch_id": "c-760b9913c8ef-medium-b0001",
+    "runtime": {
+      "word": "Akarsu havzası",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Nehir",
+          "Dere",
+          "Yağmur",
+          "Dağ",
+          "Göl",
+          "Vadi",
+          "Su toplama",
+          "Harita",
+          "Kaynak"
+        ],
+        "medium": [
+          "Kollar",
+          "Su bölümü",
+          "Ağız",
+          "Taşkın",
+          "Baraj",
+          "Toprak",
+          "Eğim",
+          "Yeraltı suyu",
+          "İçme suyu"
+        ],
+        "hard": [
+          "Drenaj ağı",
+          "Su dengesi",
+          "Sırt çizgisi",
+          "Sediman",
+          "Debi",
+          "Hidrolojik döngü",
+          "Yukarı çığır",
+          "Aşağı çığır",
+          "Ortak çıkış"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0001 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:39:45.101357+00:00",
+      "rationale": "Akarsu havzası: Bir ana su yoluna drene olan kara alanı. Medium: nehirden daha ilişkisel bir yer şekli; kollar, sınırlar, su kullanımı, taşkın ve ölçümle hintability HIGH.\neasy/Nehir: Suları toplayan ana akış.\neasy/Dere: Ana kola katılan küçük akış.\neasy/Yağmur: Bölgeye su sağlayan yağış.\neasy/Dağ: Suyun yönünü belirleyen yüksek yer.\neasy/Göl: Toplanan suyun birikebildiği yer.\neasy/Vadi: Akışın aşağıya izlediği çukur alan.\neasy/Su toplama: Bölgedeki küçük akışların birleşmesi.\neasy/Harita: Sınırların gösterildiği araç.\neasy/Kaynak: Akışın başladığı nokta.\nmedium/Kollar: Ana su yoluna katılan akışlar.\nmedium/Su bölümü: Komşu toplama alanlarını ayıran sırt.\nmedium/Ağız: Ana akışın denize ya da göle ulaştığı yer.\nmedium/Taşkın: Yağış fazlasında geniş alana yayılan su.\nmedium/Baraj: Ana akış üzerinde suyu tutan yapı.\nmedium/Toprak: Yağışın süzülmesini etkileyen yüzey.\nmedium/Eğim: Suyun akış hızını belirler.\nmedium/Yeraltı suyu: Yağışın bir bölümünün süzüldüğü kaynak.\nmedium/İçme suyu: Bölgede biriken suyun kullanım alanı.\nhard/Drenaj ağı: Bütün kolların oluşturduğu dallanan yapı.\nhard/Su dengesi: Yağış, buharlaşma ve akışın toplam ilişkisi.\nhard/Sırt çizgisi: Toplama alanının üst sınırını izler.\nhard/Sediman: Akışın taşıdığı katı malzeme.\nhard/Debi: Ana akıştan birim zamanda geçen su.\nhard/Hidrolojik döngü: Toplanan suyun daha büyük dolaşımı.\nhard/Yukarı çığır: Ana akışın kaynağa yakın bölümü.\nhard/Aşağı çığır: Ana akışın ağza yakın bölümü.\nhard/Ortak çıkış: Toplanan suyun alanı terk ettiği nokta."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8408500825023f71797371ff30cb0c758aebbe390f5ed1b63b1a84c7d2864740",
+    "batch_id": "c-760b9913c8ef-medium-b0001",
+    "runtime": {
+      "word": "İç deniz",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kara",
+          "Tuzlu su",
+          "Kıyı",
+          "Gemi",
+          "Balık",
+          "Harita",
+          "Boğaz",
+          "Ada",
+          "Marmara"
+        ],
+        "medium": [
+          "Kıyı turizmi",
+          "Kıyı kentleri",
+          "Tuzluluk",
+          "Derinlik",
+          "Liman",
+          "Sahil yolu",
+          "Akıntı",
+          "Balıkçılık",
+          "Çevre ülkeler"
+        ],
+        "hard": [
+          "Su alışverişi",
+          "Buharlaşma",
+          "Kıta arası",
+          "Çökelti",
+          "Kıyı çizgisi",
+          "Gemi yükü",
+          "Su seviyesi",
+          "Dip suyu",
+          "Geçiş bölgesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0001 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:39:45.101401+00:00",
+      "rationale": "İç deniz: Kara tarafından geniş ölçüde çevrili, dış suya dar geçişle bağlanabilen deniz alanı. Medium: sıradan denizden daha özel sınıflandırma; kıyı, ulaşım, su ve yerleşimle hintability HIGH.\neasy/Kara: Su kütlesini büyük ölçüde çevreler.\neasy/Tuzlu su: Deniz niteliğini veren özellik.\neasy/Kıyı: Suyun kara ile buluştuğu sınır.\neasy/Gemi: Bu suda ulaşım sağlar.\neasy/Balık: Bu sularda yaşayan canlı.\neasy/Harita: Kapalıya yakın deniz alanını gösterir.\neasy/Boğaz: Açık sulara dar bağlantı sağlayabilir.\neasy/Ada: Suyun ortasında kara parçası bulunabilir.\neasy/Marmara: Türkiye'deki bilinen örnek.\nmedium/Kıyı turizmi: Çevresindeki kıyıların gezi ve dinlenme kullanımı.\nmedium/Kıyı kentleri: Çevresindeki yerleşimler.\nmedium/Tuzluluk: Açık suyla alışverişe göre değişebilir.\nmedium/Derinlik: Suyun tabanına kadar olan mesafe.\nmedium/Liman: Gemi ulaşımının kıyı durağı.\nmedium/Sahil yolu: Yerleşimleri su boyunca bağlayabilir.\nmedium/Akıntı: Dar bağlantıda hızlanabilir.\nmedium/Balıkçılık: Kıyı yaşamının geçim faaliyeti.\nmedium/Çevre ülkeler: Büyük örneklerin çevresinde yer alır.\nhard/Su alışverişi: Dar geçitten giren ve çıkan su ilişkisi.\nhard/Buharlaşma: Suyun yüzeyden havaya geçmesi ve tuzluluk düzeyine etkisi.\nhard/Kıta arası: Marmara gibi örneklerde iki kara kütlesi arasında oluş.\nhard/Çökelti: Tabanda biriken taşınmış malzeme.\nhard/Kıyı çizgisi: Kara ile su arasındaki uzun sınır.\nhard/Gemi yükü: Su yolundan taşınan ticari mal.\nhard/Su seviyesi: Bağlantı ve buharlaşmayla değişebilir.\nhard/Dip suyu: Yüzeyden farklı özellikte derin katman.\nhard/Geçiş bölgesi: İki daha büyük su alanı arasında bulunabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "da49f648b3023c41f3d7401307ba9c0267c512fc65595253c827ce8b0180c1a5",
+    "batch_id": "c-760b9913c8ef-medium-b0001",
+    "runtime": {
+      "word": "Takımada",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kara parçaları",
+          "Deniz",
+          "Tekne",
+          "Harita",
+          "Kıyı",
+          "Vapur",
+          "Yerleşim",
+          "Deniz feneri",
+          "Liman"
+        ],
+        "medium": [
+          "Kümelenme",
+          "Volkanik köken",
+          "Mercan",
+          "Boğazlar",
+          "Ulaşım ağı",
+          "Uçak",
+          "Yalıtılmış türler",
+          "İskele",
+          "Balıkçı tekneleri"
+        ],
+        "hard": [
+          "Galapagos",
+          "Ege",
+          "Pasifik",
+          "Endemik canlı",
+          "Deniz mesafesi",
+          "Dağılmış yerleşim",
+          "Deniz kuşları",
+          "Jeolojik dizi",
+          "Göç yolu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0001 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:39:45.101442+00:00",
+      "rationale": "Takımada: Birbirine yakın çok sayıda adadan oluşan coğrafi bütün. Medium: tek adadan daha özel; ulaşım, ekoloji, deniz, yerleşim ve jeolojiyle hintability HIGH.\neasy/Kara parçaları: Birbirinden suyla ayrılmış çoklu yüzeyler.\neasy/Deniz: Kara parçalarının çevresindeki su.\neasy/Tekne: Adalar arasında ulaşım aracı.\neasy/Harita: Dağılımın görüldüğü araç.\neasy/Kıyı: Her adanın suyla sınırı.\neasy/Vapur: Yerleşimli adalara ulaşım sağlayabilir.\neasy/Yerleşim: Parçalardan bazılarında kurulabilen yaşam alanı.\neasy/Deniz feneri: Dağılmış kara parçaları arasında gemilere yol gösteren yapı.\neasy/Liman: Deniz ulaşımının durak noktası.\nmedium/Kümelenme: Çok sayıda kara parçasının yakın durması.\nmedium/Volkanik köken: Bazı dizilerin oluşum nedeni.\nmedium/Mercan: Bazı küçük adaların yapı malzemesi.\nmedium/Boğazlar: Kara parçaları arasındaki su geçitleri.\nmedium/Ulaşım ağı: Dağılmış yerleşimleri bağlama ihtiyacı.\nmedium/Uçak: Uzak kara parçaları arasında hava ulaşımı sağlayabilir.\nmedium/Yalıtılmış türler: Ayrı kara parçalarında gelişebilir.\nmedium/İskele: Ayrı kara parçalarına tekneyle ulaşırken yolcuların indiği kıyı yapısı; genel deniz olayından daha güçlü ulaşım ilişkisi.\nmedium/Balıkçı tekneleri: Adalar çevresinde çalışır.\nhard/Galapagos: Ünlü ada grubunun adı.\nhard/Ege: Çok sayıda adanın bulunduğu deniz.\nhard/Pasifik: Büyük ada gruplarının bulunduğu okyanus.\nhard/Endemik canlı: Yalıtılmış parçaların özgün türü.\nhard/Deniz mesafesi: Adalar arasındaki ulaşımı belirler.\nhard/Dağılmış yerleşim: Nüfusun farklı kara parçalarına yayılması.\nhard/Deniz kuşları: Adaları yuvalanma alanı olarak kullanabilen canlılar.\nhard/Jeolojik dizi: Adaların ortak oluşum sırası.\nhard/Göç yolu: Su üstündeki parçalar göçmen kuşlara durak olur."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "de8256f5cf7a098ae1e64d5f2fb4ec9ceff34a61d011d828c1728fb1408df4c6",
+    "batch_id": "c-760b9913c8ef-medium-b0001",
+    "runtime": {
+      "word": "Fay hattı",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Deprem",
+          "Yer kabuğu",
+          "Çatlak",
+          "Kırılma",
+          "Bina",
+          "Harita",
+          "Zemin",
+          "Afet",
+          "Levha"
+        ],
+        "medium": [
+          "Gerilim",
+          "Kayma",
+          "Artçı",
+          "Kayaç",
+          "Sismolog",
+          "Yüzey izi",
+          "Risk bölgesi",
+          "Derinlik",
+          "Ölçüm istasyonu"
+        ],
+        "hard": [
+          "Yatay atım",
+          "Düşey atım",
+          "Sismik boşluk",
+          "Doğrusal vadi",
+          "Eski deprem izi",
+          "GPS ölçümü",
+          "Anadolu levhası",
+          "Çöküntü ovası",
+          "Enerji boşalımı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0001 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:39:45.101485+00:00",
+      "rationale": "Fay hattı: Yer kabuğunda hareketin gerçekleştiği kırık kuşağı. Medium: yaygın deprem bilgisini yer şekline bağlar; yapı, yer hareketi, ölçüm ve riskle hintability HIGH.\neasy/Deprem: Bu kırık boyunca oluşabilen sarsıntı.\neasy/Yer kabuğu: Kırığın bulunduğu katman.\neasy/Çatlak: Yüzeyde görülebilen iz.\neasy/Kırılma: Gerilimin boşaldığı hareket.\neasy/Bina: Kırığa yakın yerde etkilenebilen yapı.\neasy/Harita: Riskli çizginin gösterildiği araç.\neasy/Zemin: Üzerinde yapılar bulunan ve sarsılan yüzey.\neasy/Afet: Büyük sarsıntının toplumsal sonucu.\neasy/Levha: Yer kabuğundaki büyük hareketli parça.\nmedium/Gerilim: Kayaçlarda biriken kuvvet.\nmedium/Kayma: İki yanın birbirine göre hareketi.\nmedium/Artçı: Ana kırılmadan sonra görülen sarsıntı.\nmedium/Kayaç: Kırığın geçtiği katı malzeme.\nmedium/Sismolog: Kırılma ve sarsıntıyı inceleyen uzman.\nmedium/Yüzey izi: Kırığın arazideki görünür belirtisi.\nmedium/Risk bölgesi: Yakın yerleşimlerin konumu.\nmedium/Derinlik: Kırılmanın yeraltındaki konumu.\nmedium/Ölçüm istasyonu: Sarsıntı hareketini kaydeder.\nhard/Yatay atım: İki yanın yan yana yer değiştirme biçimi.\nhard/Düşey atım: İki yanın yukarı aşağı yer değiştirme biçimi.\nhard/Sismik boşluk: Uzun süre kırılmamış gerilimli kesim.\nhard/Doğrusal vadi: Yer kabuğundaki kırık boyunca gelişebilen uzun çukur yer şekli.\nhard/Eski deprem izi: Geçmiş kırılmaların arazide bıraktığı belirti.\nhard/GPS ölçümü: Yavaş yer hareketini saptar.\nhard/Anadolu levhası: Türkiye'deki kırıkların bağlı olduğu büyük parça.\nhard/Çöküntü ovası: İki kırık arasında oluşabilen alçak alan.\nhard/Enerji boşalımı: Biriken gerilimin sarsıntıyla açığa çıkması."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d5e241025e443e7106e319ffe8cab09b6ff2016a8416dd78cc3d7b4bafcec628",
+    "batch_id": "c-760b9913c8ef-medium-b0001",
+    "runtime": {
+      "word": "Krater gölü",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Su",
+          "Çukur",
+          "Dağ",
+          "Yanardağ",
+          "Manzara",
+          "Kıyı",
+          "Harita",
+          "Doğa yürüyüşü",
+          "Derinlik"
+        ],
+        "medium": [
+          "Patlama",
+          "Yağmur",
+          "Kar erimesi",
+          "Dairesel kıyı",
+          "Yüksek rakım",
+          "Volkan konisi",
+          "Mineral",
+          "İç yamaç",
+          "Dip çamuru"
+        ],
+        "hard": [
+          "Maar",
+          "Kaldera",
+          "Nemrut",
+          "Gaz çıkışı",
+          "Kapalı drenaj",
+          "Buharlaşma",
+          "Kül tabakası",
+          "Çökme",
+          "Asidik su"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0001 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:39:45.101529+00:00",
+      "rationale": "Krater gölü: Patlama/çökme çukurunda biriken su kütlesi. Medium: göl kavramının özel oluşumunu gerektirir; jeoloji, su, görüntü, iklim ve geziyle hintability HIGH.\neasy/Su: Çukurun içinde biriken madde.\neasy/Çukur: Suyun toplandığı yer şekli.\neasy/Dağ: Bu oluşumun yüksek çevresi olabilir.\neasy/Yanardağ: Patlama sonrası çukurun olası kaynağı.\neasy/Manzara: Yüksek çevrede görülen görüntü.\neasy/Kıyı: Suyun kara ile buluştuğu kenar.\neasy/Harita: Yerin işaretlendiği araç.\neasy/Doğa yürüyüşü: Çevresinde yapılan etkinlik.\neasy/Derinlik: Çukurdaki suyun düşey ölçüsü.\nmedium/Patlama: Çukurun oluşumuna yol açabilir.\nmedium/Yağmur: Çukura su sağlayan kaynak.\nmedium/Kar erimesi: Yükseklerde su biriktirebilir.\nmedium/Dairesel kıyı: Çukurun çevresindeki biçim.\nmedium/Yüksek rakım: Dağ tepelerindeki örneklerin konumu.\nmedium/Volkan konisi: Çukurun çevresindeki eski yapı.\nmedium/Mineral: Suyun içeriğini etkileyebilir.\nmedium/İç yamaç: Çukurun suya doğru inen eğimli kenarı.\nmedium/Dip çamuru: Çukurun alt kısmında biriken ince malzeme.\nhard/Maar: Patlamayla açılan çukur türü.\nhard/Kaldera: Büyük çökmeyle oluşan geniş çukur.\nhard/Nemrut: Türkiye'deki bilinen örneklerden biri.\nhard/Gaz çıkışı: Bazı oluşumlarda sürebilen etkinlik.\nhard/Kapalı drenaj: Suyun dışarı akmadığı düzen.\nhard/Buharlaşma: Su seviyesini etkileyen süreç.\nhard/Kül tabakası: Patlama geçmişinin jeolojik izi.\nhard/Çökme: Büyük çukurun oluşmasına yol açabilen yer hareketi.\nhard/Asidik su: Bazı etkin oluşumlarda görülebilen özellik."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0329b8b7128744443190b88a5a50cc1055be01ab5caba02eada6597ccb0fbf84",
+    "batch_id": "c-760b9913c8ef-medium-b0001",
+    "runtime": {
+      "word": "Tropikal yağmur ormanı",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ağaç",
+          "Yağış",
+          "Sıcak",
+          "Nem",
+          "Yeşil",
+          "Maymun",
+          "Papağan",
+          "Amazon",
+          "Yaprak"
+        ],
+        "medium": [
+          "Orkide",
+          "Böcek çeşitliliği",
+          "Gölgelik",
+          "Alacakaranlık",
+          "Nehir kolu",
+          "Toprak nemi",
+          "Biyoçeşitlilik",
+          "Kurbağa sesi",
+          "Sarmaşık"
+        ],
+        "hard": [
+          "Ekvator kuşağı",
+          "Terleme",
+          "Katmanlı örtü",
+          "Epifit",
+          "Karbon deposu",
+          "Ağaç kesimi",
+          "Yüzey akışı",
+          "Kök rekabeti",
+          "Çürüme hızı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0001 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:39:45.101573+00:00",
+      "rationale": "Tropikal yağmur ormanı: Sıcak ve bol yağışlı kuşakta yoğun bitki örtüsü. Medium: tekil ormandan daha özgül ekosistem; canlılar, iklim, katmanlar, çevre ve deneyimle hintability HIGH.\neasy/Ağaç: Örtünün temel bitkisi.\neasy/Yağış: Yıl boyunca bol görülen hava olayı.\neasy/Sıcak: Bulunduğu kuşağın iklim özelliği.\neasy/Nem: Havadaki yüksek su miktarı.\neasy/Yeşil: Bitki örtüsünün baskın rengi.\neasy/Maymun: Bu bölgede yaşayan tanınan canlı.\neasy/Papağan: Bu bölgede yaşayan renkli kuş.\neasy/Amazon: Dünyadaki en bilinen örnek.\neasy/Yaprak: Yoğun bitki örtüsünün görünen parçası.\nmedium/Orkide: Bazı türleri ağaçların üzerinde büyüyen çiçek.\nmedium/Böcek çeşitliliği: Çok sayıdaki küçük canlı türü.\nmedium/Gölgelik: Ağaç tepelerinin oluşturduğu üst katman.\nmedium/Alacakaranlık: Yoğun örtünün altındaki düşük ışık.\nmedium/Nehir kolu: Bol yağışla beslenen akış.\nmedium/Toprak nemi: Sürekli yağışın zemindeki sonucu.\nmedium/Biyoçeşitlilik: Çok sayıda türün birlikte yaşaması.\nmedium/Kurbağa sesi: Nemli ekosistemde duyulabilen hayvan çağrısı.\nmedium/Sarmaşık: Ağaçlara tırmanan bitki.\nhard/Ekvator kuşağı: Bu örtünün yoğun bulunduğu enlem.\nhard/Terleme: Bitkilerin havaya su bırakması.\nhard/Katmanlı örtü: Bitkilerin farklı yüksekliklerde büyümesi.\nhard/Epifit: Ağaç üzerinde yaşayan bitki.\nhard/Karbon deposu: Büyük bitki kütlesinin iklim işlevi.\nhard/Ağaç kesimi: Bu alanları tehdit eden insan etkisi.\nhard/Yüzey akışı: Yoğun sağanakta toprağın üstünden akan su.\nhard/Kök rekabeti: Bitkilerin besine ulaşma yarışı.\nhard/Çürüme hızı: Sıcak ve nemli koşullarda artan süreç."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "record_sha256": null,
+      "reviewer": null,
+      "notes": []
+    }
+  }
+]

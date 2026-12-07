@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "6968683b37983b480e91c27a5b2277d7bc46b2457ae18c129e42ac1dac984a2d",
+    "batch_id": "c-f7922ec83b99-hard-b0008",
+    "runtime": {
+      "word": "Transfer yasağı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "FIFA",
+          "Kulüp",
+          "Ceza",
+          "Futbolcu",
+          "İmza",
+          "Lisans",
+          "Sezon",
+          "Disiplin",
+          "Tescil"
+        ],
+        "medium": [
+          "Borç",
+          "İtiraz",
+          "Sözleşme",
+          "Ödenmeyen maaş",
+          "Dar kadro",
+          "Uluslararası karar",
+          "Menajer",
+          "Dosya numarası",
+          "Bekleme süresi"
+        ],
+        "hard": [
+          "Ödeme dekontu",
+          "Tazminat",
+          "Geçici tedbir",
+          "Federasyon yazısı",
+          "Dava dosyası",
+          "Kış penceresi",
+          "Tahkim",
+          "Yetiştirme bedeli",
+          "Bonservis dosyası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0008 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:01.452703+00:00",
+      "rationale": "hard: Transfer yasağı, genel kültürde tanınan fakat spor organizasyonu, kural veya uygulama bağlamı gerektiren kavram.\nhintability HIGH/MEDIUM: kulübün yeni oyuncu tescil edememesi; kişi, araç, mekân, karar ve sonuç eksenlerinde farklı çağrışım üretilebilir.\neasy/FIFA: FIFA ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Kulüp: Kulüp ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Ceza: Ceza ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Futbolcu: Futbolcu ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/İmza: İmza ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Lisans: Lisans ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Sezon: Sezon ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Disiplin: Disiplin ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Tescil: Tescil ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Borç: Borç ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/İtiraz: İtiraz ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Sözleşme: Sözleşme ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Ödenmeyen maaş: Oyuncuya ödenmeyen alacak yaptırımın gerekçesi olabilir.\nmedium/Dar kadro: Dar kadro ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Uluslararası karar: Uluslararası karar ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Serbest oyuncu: Serbest oyuncu ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Dosya numarası: Disiplin veya itiraz dosyası resmî kimlikle izlenir.\nmedium/Bekleme süresi: Bekleme süresi ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Ödeme dekontu: Ödenen borcun belgesi yaptırımın kaldırılması sürecinde sunulabilir.\nhard/Tazminat: Tazminat ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Geçici tedbir: Geçici tedbir ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Federasyon yazısı: Federasyon yazısı ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Dava dosyası: Uyuşmazlık yaptırıma yol açan hukukî dosyada izlenebilir.\nhard/Kış penceresi: Kış penceresi ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Tahkim: Tahkim ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Yetiştirme bedeli: Yetiştirme bedeli ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Kadronun korunması: Kadronun korunması ipucu, kulübün yeni oyuncu tescil edememesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nHedefli revizyon medium/Serbest oyuncu→Menajer: Kulübe yeni oyuncu katma görüşmelerinde menajerin rolü kısıtlamadan etkilenir.\nHedefli revizyon hard/Kadronun korunması→Bonservis dosyası: Yeni tescile konu olan bonservis dosyası yaptırım sürecinde işleme konamaz."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "27715c72bdad4590f2e64174a2573f2720d4e52aa3b0be1b382807b020c2bdd4",
+    "batch_id": "c-f7922ec83b99-hard-b0008",
+    "runtime": {
+      "word": "Lig fikstürü",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Eşleşmeler",
+          "Karşılaşma",
+          "Sezon",
+          "Hafta",
+          "Rakip",
+          "Tarih",
+          "Deplasman",
+          "Ev sahibi",
+          "Açılış maçı"
+        ],
+        "medium": [
+          "Kura",
+          "Boş hafta",
+          "Derbi",
+          "Erteleme",
+          "Televizyon",
+          "Yolculuk",
+          "Saha",
+          "Bayram",
+          "Saat"
+        ],
+        "hard": [
+          "Milli ara",
+          "Güvenlik toplantısı",
+          "Stadyum kullanımı",
+          "Hava durumu",
+          "Çakışan etkinlik",
+          "Dinlenme aralığı",
+          "Hafta içi akşamı",
+          "Ulaşım planı",
+          "Yeniden düzenleme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0008 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:01.452703+00:00",
+      "rationale": "hard: Lig fikstürü, genel kültürde tanınan fakat spor organizasyonu, kural veya uygulama bağlamı gerektiren kavram.\nhintability HIGH/MEDIUM: sezon karşılaşmalarının tarih ve rakip planı; kişi, araç, mekân, karar ve sonuç eksenlerinde farklı çağrışım üretilebilir.\neasy/Takvim: Takvim ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Karşılaşma: Karşılaşma ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Sezon: Sezon ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Hafta: Hafta ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Rakip: Rakip ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Tarih: Tarih ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Deplasman: Deplasman ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Ev sahibi: Ev sahibi ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Açılış maçı: Ligin ilk karşılaşması takvimde ayrı bir olaydır.\nmedium/Kura: Kura ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Boş hafta: Boş hafta ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Derbi: Derbi ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Erteleme: Erteleme ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Televizyon: Televizyon ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Yolculuk: Yolculuk ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Saha: Saha ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Bayram: Bayram ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Saat: Saat ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Milli ara: Milli ara ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Güvenlik toplantısı: Güvenlik toplantısı ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Stadyum kullanımı: Stadyum kullanımı ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Hava durumu: Hava durumu ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Çakışan etkinlik: Çakışan etkinlik ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Dinlenme aralığı: Dinlenme aralığı ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Hafta içi akşamı: Hafta içi akşamı ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Ulaşım planı: Ulaşım planı ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Yeniden düzenleme: Yeniden düzenleme ipucu, sezon karşılaşmalarının tarih ve rakip planı bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nHedefli revizyon easy/Takvim→Eşleşmeler: Sezonda hangi iki kulübün karşılaşacağı planlanmış eşleşmelerde görünür."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e0ec24265323c4b9f00ffa2273338454f34bd9d3c68882bd673198db8b5cec8a",
+    "batch_id": "c-f7922ec83b99-hard-b0008",
+    "runtime": {
+      "word": "Olimpiyat yemini",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Açılış töreni",
+          "Sporcu",
+          "Hakem",
+          "Bayrak",
+          "Mikrofon",
+          "Tribün",
+          "Dürüstlük",
+          "Kürsü",
+          "Protokol"
+        ],
+        "medium": [
+          "Ev sahibi ülke",
+          "Temsilci",
+          "Ezber",
+          "Kurallara bağlılık",
+          "El kaldırma",
+          "Tercüme",
+          "Kafile",
+          "Tören metni",
+          "Sahne"
+        ],
+        "hard": [
+          "Organizatör",
+          "Sessizlik",
+          "Doping",
+          "IOC",
+          "Görevli",
+          "Anons",
+          "Kamera yakın planı",
+          "Metin okuma",
+          "Açılış sırası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0008 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:01.452703+00:00",
+      "rationale": "hard: Olimpiyat yemini, genel kültürde tanınan fakat spor organizasyonu, kural veya uygulama bağlamı gerektiren kavram.\nhintability HIGH/MEDIUM: açılışta sporcu ve görevlilerin etik taahhüdü; kişi, araç, mekân, karar ve sonuç eksenlerinde farklı çağrışım üretilebilir.\neasy/Açılış töreni: Açılış töreni ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Sporcu: Sporcu ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Hakem: Hakem ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Bayrak: Bayrak ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Mikrofon: Mikrofon ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Tribün: Tribün ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Dürüstlük: Dürüstlük ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Kürsü: Kürsü ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Protokol: Protokol ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Ev sahibi ülke: Ev sahibi ülke ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Temsilci: Temsilci ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Ezber: Temsilci tören sözlerini ezberden okuyabilir.\nmedium/Kurallara bağlılık: Kurallara bağlılık ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/El kaldırma: El kaldırma ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Tercüme: Tercüme ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Kafile: Kafile ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Tören metni: Tören metni ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Sahne: Sahne ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Organizatör: Organizatör ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Fair play: Fair play ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Doping: Etik sözün konusu olabilen belirli bir kural ihlalidir.\nhard/IOC: Olimpiyat törenini düzenleyen uluslararası komitedir.\nhard/Görevli: Görevli ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Anons: Anons ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Kamera yakın planı: Kamera yakın planı ipucu, açılışta sporcu ve görevlilerin etik taahhüdü bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Metin okuma: Temsilci hazırlanan sözleri topluluk önünde okur.\nhard/Açılış sırası: Söz verme tören akışındaki belirli bir aşamadır.\nHedefli revizyon hard/Fair play→Sessizlik: Açılışta temsilci taahhüt metnini okurken stadyumda dinleme sessizliği oluşabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5e6a8294460c12b7272624f1fed0765a12e210620e95c851c21ce2a205d0b151",
+    "batch_id": "c-f7922ec83b99-hard-b0008",
+    "runtime": {
+      "word": "Maç ertelemesi",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Yağmur",
+          "Kar",
+          "Fırtına",
+          "Tarih",
+          "Stadyum",
+          "Hakem",
+          "Takvim",
+          "Yeni gün",
+          "Duyuru"
+        ],
+        "medium": [
+          "Saha zemini",
+          "Elektrik kesintisi",
+          "Güvenlik",
+          "Ulaşım aksaması",
+          "Seyirci bileti",
+          "Federasyon kararı",
+          "Saha denetimi",
+          "Televizyon akışı",
+          "Bilet değişimi"
+        ],
+        "hard": [
+          "Drenaj",
+          "Hava tahmini",
+          "Acil toplantı",
+          "Yol kapanması",
+          "Konaklama uzaması",
+          "Çift maç haftası",
+          "Resmî tebligat",
+          "Müsait saha",
+          "Telafi haftası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0008 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:01.452703+00:00",
+      "rationale": "hard: Maç ertelemesi, genel kültürde tanınan fakat spor organizasyonu, kural veya uygulama bağlamı gerektiren kavram.\nhintability HIGH/MEDIUM: karşılaşmanın planlanan gün yerine başka güne alınması; kişi, araç, mekân, karar ve sonuç eksenlerinde farklı çağrışım üretilebilir.\neasy/Yağmur: Yağmur ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Kar: Kar ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Fırtına: Fırtına ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Tarih: Tarih ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Stadyum: Stadyum ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Hakem: Hakem ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Takvim: Takvim ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Yeni gün: Yeni gün ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Duyuru: Duyuru ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Saha zemini: Saha zemini ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Elektrik kesintisi: Elektrik kesintisi ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Güvenlik: Güvenlik ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Ulaşım aksaması: Ulaşım aksaması ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Seyirci bileti: Seyirci bileti ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Federasyon kararı: Federasyon kararı ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Saha denetimi: Görevliler oynanabilirliği denetleyerek tarih değişimine yol açabilir.\nmedium/Televizyon akışı: Televizyon akışı ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Bilet değişimi: Yeni tarihte seyirci bilet işlemini yenileyebilir.\nhard/Drenaj: Drenaj ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Hava tahmini: Hava tahmini ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Acil toplantı: Acil toplantı ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Yol kapanması: Yol kapanması ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Konaklama uzaması: Konaklama uzaması ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Çift maç haftası: Çift maç haftası ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Resmî tebligat: Resmî tebligat ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Müsait saha: Müsait saha ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Telafi haftası: Telafi haftası ipucu, karşılaşmanın planlanan gün yerine başka güne alınması bağlamında açıklanabilir bir öğe veya sonucu işaret eder."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f3158a2a84dd5e8b72be961ccc8464fd3f5aecf3622ff10a390baaab43d43e60",
+    "batch_id": "c-f7922ec83b99-hard-b0008",
+    "runtime": {
+      "word": "Sıralama turu",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Derece",
+          "Hız",
+          "Kronometre",
+          "Derece tablosu",
+          "Yarış",
+          "Zaman farkı",
+          "Final",
+          "Rakip",
+          "Eleme"
+        ],
+        "medium": [
+          "Sektör süresi",
+          "Seri başı",
+          "Garaj çıkışı",
+          "Kulvar",
+          "Tur zamanı",
+          "Baraj",
+          "Rekor",
+          "Kırmızı bayrak",
+          "Pist"
+        ],
+        "hard": [
+          "Isınma turu",
+          "Lastik ısısı",
+          "Hava koşulu",
+          "Başlangıç pozisyonu",
+          "Sarı bayrak",
+          "En hızlı tur",
+          "Trafik",
+          "Ölçüm sensörü",
+          "Eşit süre"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0008 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:01.452703+00:00",
+      "rationale": "hard: Sıralama turu, genel kültürde tanınan fakat spor organizasyonu, kural veya uygulama bağlamı gerektiren kavram.\nhintability HIGH/MEDIUM: dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme; kişi, araç, mekân, karar ve sonuç eksenlerinde farklı çağrışım üretilebilir.\neasy/Derece: Derece ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Hız: Hız ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Kronometre: Kronometre ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Derece tablosu: Ölçülen sonuçlar sıralama halinde görünür.\neasy/Yarış: Yarış ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Zaman farkı: Katılımcıların dereceleri arasındaki ayrım sıralamayı etkiler.\neasy/Final: Final ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Rakip: Rakip ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Eleme: Eleme ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Sektör süresi: Motor sporunda turun bölümleri ayrı ölçülür.\nmedium/Seri başı: Seri başı ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Garaj çıkışı: Pilot hızlı tur için garajdan piste çıkar.\nmedium/Kulvar: Kulvar ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Tur zamanı: Tur zamanı ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Baraj: Baraj ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Rekor: Rekor ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Kırmızı bayrak: Pist seansı güvenlik nedeniyle durdurulabilir.\nmedium/Pist: Pist ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Isınma turu: Isınma turu ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Yakıt yükü: Yakıt yükü ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Hava koşulu: Hava koşulu ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Başlangıç pozisyonu: Başlangıç pozisyonu ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/İkinci hak: İkinci hak ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/En hızlı tur: En hızlı tur ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Trafik: Trafik ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Ölçüm sensörü: Ölçüm sensörü ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Eşit süre: Eşit süre ipucu, dereceye göre sonraki yarış yeri veya başlangıç sırası belirleme bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nHedefli revizyon hard/Yakıt yükü→Lastik ısısı: Motor sporlarında lastiklerin çalışma sıcaklığı tek turun derecesini etkiler.\nHedefli revizyon hard/İkinci hak→Sarı bayrak: Motor sporu elemesinde sarı bayrak koşulu sürücünün hızlı turunu etkileyebilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b18b69d7fd53aa4c942543d6ae134296b39d57e2308b5eda669778d5c7ee88f5",
+    "batch_id": "c-f7922ec83b99-hard-b0008",
+    "runtime": {
+      "word": "Kadro rotasyonu",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Forma şansı",
+          "Yedek",
+          "Antrenör",
+          "Dinlenme",
+          "Yoğun takvim",
+          "İlk on bir",
+          "Sakatlık",
+          "Maç",
+          "Kupa maçı"
+        ],
+        "medium": [
+          "Kulübe",
+          "Yorgunluk",
+          "Genç oyuncu",
+          "Taktik",
+          "Hafta içi",
+          "Deplasman",
+          "Süre yönetimi",
+          "Form durumu",
+          "As oyuncu"
+        ],
+        "hard": [
+          "Dakika sınırlaması",
+          "Üç günde bir",
+          "Risk azaltma",
+          "Geniş havuz",
+          "Sonraki rakip",
+          "Mevki denemesi",
+          "Yük paylaşımı",
+          "Oyuncu sağlığı",
+          "Hazırlık planı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0008 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:01.452703+00:00",
+      "rationale": "hard: Kadro rotasyonu, genel kültürde tanınan fakat spor organizasyonu, kural veya uygulama bağlamı gerektiren kavram.\nhintability HIGH/MEDIUM: yoğun takvimde oyuncuların dönüşümlü kullanılması; kişi, araç, mekân, karar ve sonuç eksenlerinde farklı çağrışım üretilebilir.\neasy/Dinlenen yıldız: Yoğun takvimde önemli oyuncu bir sonraki maç için dinlendirilebilir.\neasy/Yedek: Yedek ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Antrenör: Antrenör ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Dinlenme: Dinlenme ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Yoğun takvim: Yoğun takvim ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/İlk on bir: İlk on bir ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Sakatlık: Sakatlık ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Maç: Maç ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Kupa maçı: Yaklaşan kupa karşılaşması ligde farklı oyuncuların seçilmesine neden olabilir.\nmedium/Kulübe: Kulübe ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Yorgunluk: Yorgunluk ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Genç oyuncu: Genç oyuncu ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Taktik: Taktik ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Hafta içi: Hafta içi ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Deplasman: Deplasman ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Süre yönetimi: Süre yönetimi ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Form durumu: Form durumu ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/As oyuncu: As oyuncu ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Dakika sınırlaması: Dakika sınırlaması ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Üç günde bir: Üç günde bir ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Risk azaltma: Risk azaltma ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Geniş havuz: Geniş havuz ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Sonraki rakip: Sonraki rakip ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Mevki denemesi: Mevki denemesi ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Yük paylaşımı: Yük paylaşımı ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Oyuncu sağlığı: Oyuncu sağlığı ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Hazırlık planı: Hazırlık planı ipucu, yoğun takvimde oyuncuların dönüşümlü kullanılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nHedefli revizyon easy/Dinlenen yıldız→Forma şansı: İlk on birde sıra alan diğer oyuncular için sahaya çıkma fırsatı doğar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "89a928b1e2476cbb0890eea2b7d34c12447794d24331d16acb0de69c90904f7c",
+    "batch_id": "c-f7922ec83b99-hard-b0008",
+    "runtime": {
+      "word": "Sakatlık raporu",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Doktor",
+          "Oyuncu",
+          "Hastane",
+          "Muayene",
+          "Tedavi",
+          "Dinlenme",
+          "Antrenman",
+          "Kas",
+          "Ağrı"
+        ],
+        "medium": [
+          "MR görüntüsü",
+          "Fizyoterapi",
+          "Geri dönüş",
+          "Kulüp açıklaması",
+          "Maç kadrosu",
+          "İyileşme süresi",
+          "Darbe",
+          "Bandaj",
+          "Diz"
+        ],
+        "hard": [
+          "Sağlık kurulu",
+          "Kontrol muayenesi",
+          "Ödem",
+          "Rehabilitasyon",
+          "Yük testi",
+          "Doku hasarı",
+          "Doktor imzası",
+          "Risk değerlendirmesi",
+          "Takvim revizyonu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0008 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:01.452703+00:00",
+      "rationale": "hard: Sakatlık raporu, genel kültürde tanınan fakat spor organizasyonu, kural veya uygulama bağlamı gerektiren kavram.\nhintability HIGH/MEDIUM: oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi; kişi, araç, mekân, karar ve sonuç eksenlerinde farklı çağrışım üretilebilir.\neasy/Doktor: Doktor ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Oyuncu: Oyuncu ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Hastane: Hastane ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Muayene: Muayene ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Tedavi: Tedavi ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Dinlenme: Dinlenme ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Antrenman: Antrenman ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Kas: Kas ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Ağrı: Ağrı ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/MR görüntüsü: MR görüntüsü ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Fizyoterapi: Fizyoterapi ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Geri dönüş: Geri dönüş ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Kulüp açıklaması: Kulüp açıklaması ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Maç kadrosu: Maç kadrosu ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/İyileşme süresi: İyileşme süresi ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Darbe: Darbe ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Bandaj: Bandaj ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Diz: Diz ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Sağlık kurulu: Sağlık kurulu ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Kontrol muayenesi: Kontrol muayenesi ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Ödem: Ödem ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Rehabilitasyon: Rehabilitasyon ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Yük testi: Yük testi ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Doku hasarı: Doku hasarı ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Doktor imzası: Tıbbi değerlendirme yetkili hekim tarafından imzalanır.\nhard/Risk değerlendirmesi: Risk değerlendirmesi ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Takvim revizyonu: Takvim revizyonu ipucu, oyuncunun sağlık durumu ve dönüş süresinin değerlendirilmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b6302328ff72a703befdc89dfa718440a7291201ad08241726314a07dd74b153",
+    "batch_id": "c-f7922ec83b99-hard-b0008",
+    "runtime": {
+      "word": "Rekor denemesi",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kronometre",
+          "Hedef",
+          "Atlet",
+          "Hız",
+          "Mesafe",
+          "Taraftar",
+          "Yarış",
+          "Ölçüm",
+          "Alkış"
+        ],
+        "medium": [
+          "Rüzgâr sınırı",
+          "Hakem",
+          "Rüzgâr",
+          "Pist",
+          "Önceki derece",
+          "Antrenör",
+          "Hazırlık",
+          "İkinci atış",
+          "Bitiş şeridi"
+        ],
+        "hard": [
+          "Foto finiş",
+          "Resmî onay",
+          "Doping testi",
+          "Rüzgâr ölçeri",
+          "Tempo lideri",
+          "Son metre",
+          "Zaman tabelası",
+          "Dünya listesi",
+          "Gözlemci"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0008 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:01.452703+00:00",
+      "rationale": "hard: Rekor denemesi, genel kültürde tanınan fakat spor organizasyonu, kural veya uygulama bağlamı gerektiren kavram.\nhintability HIGH/MEDIUM: önceki en iyi derecenin geçilmeye çalışılması; kişi, araç, mekân, karar ve sonuç eksenlerinde farklı çağrışım üretilebilir.\neasy/Kronometre: Kronometre ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Hedef: Hedef ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Atlet: Atlet ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Hız: Hız ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Mesafe: Mesafe ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Taraftar: Taraftar ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Yarış: Yarış ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Ölçüm: Ölçüm ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Alkış: Alkış ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Rüzgâr sınırı: Atletizmde bazı derecelerin geçerliliği rüzgâr hızına bağlıdır.\nmedium/Hakem: Hakem ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Rüzgâr: Rüzgâr ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Pist: Pist ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Önceki derece: Önceki derece ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Antrenör: Antrenör ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Hazırlık: Hazırlık ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/İkinci atış: Atlama veya atma yarışında başka deneme hakkı kullanılabilir.\nmedium/Bitiş şeridi: Koşuda derece bu doğal bitiş işaretine göre ölçülür.\nhard/Foto finiş: Foto finiş ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Resmî onay: Resmî onay ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Doping testi: Doping testi ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Rüzgâr ölçeri: Rüzgâr ölçeri ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Tempo lideri: Tempo lideri ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Son metre: Son metre ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Zaman tabelası: Zaman tabelası ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Dünya listesi: Uluslararası en iyi dereceler yeni girişimle karşılaştırılır.\nhard/Gözlemci: Gözlemci ipucu, önceki en iyi derecenin geçilmeye çalışılması bağlamında açıklanabilir bir öğe veya sonucu işaret eder."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ee83981e817579db460179274938b1a13ccb2c539b3550e043f5287658b8b8b5",
+    "batch_id": "c-f7922ec83b99-hard-b0008",
+    "runtime": {
+      "word": "Milli takım kadrosu",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Forma",
+          "Bayrak",
+          "Teknik direktör",
+          "Oyuncu",
+          "Ülke",
+          "Turnuva",
+          "Antrenman",
+          "Stadyum",
+          "Taraftar"
+        ],
+        "medium": [
+          "Aday listesi",
+          "Sakatlık",
+          "Kamp",
+          "Çağrı",
+          "Yedek",
+          "Kaptan",
+          "Elemeler",
+          "Kulüp izni",
+          "Yolculuk"
+        ],
+        "hard": [
+          "Pasaport",
+          "Federasyon",
+          "Hazırlık karşılaşması",
+          "Nihai seçim",
+          "Turnuva kotası",
+          "Uyum sorunu",
+          "Gurbetçi oyuncu",
+          "Basın toplantısı",
+          "Mevki dengesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0008 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:01.452703+00:00",
+      "rationale": "hard: Milli takım kadrosu, genel kültürde tanınan fakat spor organizasyonu, kural veya uygulama bağlamı gerektiren kavram.\nhintability HIGH/MEDIUM: ülkeyi temsil etmek üzere seçilen oyuncu grubu; kişi, araç, mekân, karar ve sonuç eksenlerinde farklı çağrışım üretilebilir.\neasy/Forma: Forma ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Bayrak: Bayrak ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Teknik direktör: Teknik direktör ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Oyuncu: Oyuncu ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Ülke: Ülke ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Turnuva: Turnuva ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Antrenman: Antrenman ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Stadyum: Stadyum ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Taraftar: Taraftar ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Aday listesi: Aday listesi ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Sakatlık: Sakatlık ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Kamp: Kamp ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Çağrı: Çağrı ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Yedek: Yedek ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Kaptan: Kaptan ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Elemeler: Elemeler ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Kulüp izni: Kulüp izni ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Yolculuk: Yolculuk ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Pasaport: Pasaport ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Federasyon: Federasyon ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Hazırlık karşılaşması: Hazırlık karşılaşması ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Nihai seçim: Nihai seçim ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Turnuva kotası: Turnuva kotası ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Uyum sorunu: Uyum sorunu ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Gurbetçi oyuncu: Gurbetçi oyuncu ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Basın toplantısı: Basın toplantısı ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Mevki dengesi: Mevki dengesi ipucu, ülkeyi temsil etmek üzere seçilen oyuncu grubu bağlamında açıklanabilir bir öğe veya sonucu işaret eder."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e992b5bba10dc5f2dabdfabaaf59aec19978826d20f7123a9aeab6321fcca6ba",
+    "batch_id": "c-f7922ec83b99-hard-b0008",
+    "runtime": {
+      "word": "Yayın hakkı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Televizyon",
+          "Canlı sinyal",
+          "Kanal",
+          "İzleyici",
+          "Maç",
+          "Ekran",
+          "Kamera",
+          "Canlı anlatım",
+          "Para"
+        ],
+        "medium": [
+          "Sözleşme",
+          "İhale",
+          "Kulüp geliri",
+          "Şifreli kanal",
+          "Reklam",
+          "Platform",
+          "Özet paketleri",
+          "Tekrar gösterimi",
+          "Bölge"
+        ],
+        "hard": [
+          "Teklif dosyası",
+          "Yabancı dil anlatımı",
+          "Uydu bağlantısı",
+          "Reji",
+          "Abone sayısı",
+          "Paket satışı",
+          "Uluslararası pazar",
+          "Gecikmeli gösterim",
+          "Gelir paylaşımı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0008 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-04T11:00:01.452703+00:00",
+      "rationale": "hard: Yayın hakkı, genel kültürde tanınan fakat spor organizasyonu, kural veya uygulama bağlamı gerektiren kavram.\nhintability HIGH/MEDIUM: spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi; kişi, araç, mekân, karar ve sonuç eksenlerinde farklı çağrışım üretilebilir.\neasy/Televizyon: Televizyon ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Canlı sinyal: Karşılaşmanın görüntü akışı yayın yetkisine konu olur.\neasy/Kanal: Kanal ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/İzleyici: İzleyici ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Maç: Maç ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Ekran: Ekran ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Kamera: Kamera ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Canlı anlatım: Canlı anlatım ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\neasy/Para: Para ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Sözleşme: Sözleşme ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/İhale: İhale ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Kulüp geliri: Kulüp geliri ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Şifreli kanal: Şifreli kanal ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Reklam: Reklam ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Platform: Platform ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Özet paketleri: Kısa maç görüntülerinin dağıtımı hak sözleşmesinin ayrı kalemi olabilir.\nmedium/Tekrar gösterimi: Tekrar gösterimi ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nmedium/Bölge: Bölge ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Teklif dosyası: Teklif dosyası ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Yabancı dil anlatımı: Yabancı dil anlatımı ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Uydu bağlantısı: Uydu bağlantısı ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Reji: Reji ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Abone sayısı: Abone sayısı ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Paket satışı: Paket satışı ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Uluslararası pazar: Uluslararası pazar ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Gecikmeli gösterim: Gecikmeli gösterim ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder.\nhard/Gelir paylaşımı: Gelir paylaşımı ipucu, spor karşılaşmasını ekranda gösterme yetkisinin sözleşmesi bağlamında açıklanabilir bir öğe veya sonucu işaret eder."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  }
+]

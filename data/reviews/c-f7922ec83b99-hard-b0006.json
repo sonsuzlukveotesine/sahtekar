@@ -1,0 +1,1767 @@
+{
+  "batch_id": "c-f7922ec83b99-hard-b0006",
+  "checkpoint_sha256": "77bcb2f59e8119032bb06f7dce17fd48f7090ef8308d78939b0e9a934b33f345",
+  "reviewer": "native-independent-quality-sport-hard-b0006-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpointte 10 hard kelime ve 270 ipucunun tamamı bağımsız incelendi; iki yeni ipucu ve 268 korunan ipucu birlikte değerlendirildi. Birleşik deterministik validator 915 kelime/0 hata."
+  },
+  "hesitations": [
+    "Üçüncülük maçı/Final bileti kaçtı yarı final sonucunu anlatır; Madalya hesabı ile aynı çağrışım değildir.",
+    "Wild card/Sıralama barajı katılım eşiğini, Sıralama puanı ise puan birikimini anlatır; nitel olarak ilişkili ama aynı kavram değil."
+  ],
+  "records": [
+    {
+      "record_id": "ad7c2444aa87fee59585c6e3494086c194b19a73460c612886942cc3a4394f27",
+      "record_sha256": "73ab015e3fd0f9249a164eeff86e2220092d4cd4bddcab2194ebc25af7a2dc19",
+      "decision": "PASS",
+      "word": "Disk atma",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Disk atma Spor kategorisine uygun, genel kültürde tanınabilir hard kavramdır; zorluk ve hintability ayrı incelendi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Atletizm",
+          "decision": "PASS",
+          "reason": "Atletizm, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Daire",
+          "decision": "PASS",
+          "reason": "Daire, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Metal",
+          "decision": "PASS",
+          "reason": "Metal, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Savurma",
+          "decision": "PASS",
+          "reason": "Savurma, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mesafe",
+          "decision": "PASS",
+          "reason": "Mesafe, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ölçüm",
+          "decision": "PASS",
+          "reason": "Ölçüm, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dönüş",
+          "decision": "PASS",
+          "reason": "Dönüş, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uçuş",
+          "decision": "PASS",
+          "reason": "Uçuş, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ağırlık",
+          "decision": "PASS",
+          "reason": "Ağırlık, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sektör",
+          "decision": "PASS",
+          "reason": "Sektör, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rüzgâr",
+          "decision": "PASS",
+          "reason": "Rüzgâr, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tutuş",
+          "decision": "PASS",
+          "reason": "Tutuş, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Atış sırası",
+          "decision": "PASS",
+          "reason": "Atış sırası, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem bayrağı",
+          "decision": "PASS",
+          "reason": "Hakem bayrağı, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilek açısı",
+          "decision": "PASS",
+          "reason": "Bilek açısı, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İniş izi",
+          "decision": "PASS",
+          "reason": "İniş izi, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kanat etkisi",
+          "decision": "PASS",
+          "reason": "Kanat etkisi, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Serbest bırakma",
+          "decision": "PASS",
+          "reason": "Serbest bırakma, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yatay uçuş",
+          "decision": "PASS",
+          "reason": "Yatay uçuş, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dairesel kenar",
+          "decision": "PASS",
+          "reason": "Atılan cismin fiziksel çeperi uçuş biçimini etkiler."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gövde rotasyonu",
+          "decision": "PASS",
+          "reason": "Gövde rotasyonu, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uçuş açısı",
+          "decision": "PASS",
+          "reason": "Uçuş açısı, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Derece tablosu",
+          "decision": "PASS",
+          "reason": "Ölçülen atış sonuçları sıralama tablosuna işlenir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Olimpiyat stadı",
+          "decision": "PASS",
+          "reason": "Olimpiyat stadı, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Denge, atletin daireden dairesel cismi belirlenen sektöre fırlatması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "f734c8ac34db43fdc9eb64b5fddd32882b1ba116444c31fa2db5f269574a08d3",
+      "record_sha256": "3b7d87667849b5fec1c01d6a34c9ec93de7b5de23c19a09a1203c368c3acbb47",
+      "decision": "PASS",
+      "word": "Hükmen galibiyet",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Hükmen galibiyet Spor kategorisine uygun, genel kültürde tanınabilir hard kavramdır; zorluk ve hintability ayrı incelendi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Karar",
+          "decision": "PASS",
+          "reason": "Karar, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Federasyon",
+          "decision": "PASS",
+          "reason": "Federasyon, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Skor",
+          "decision": "PASS",
+          "reason": "Skor, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ceza",
+          "decision": "PASS",
+          "reason": "Ceza, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sonuç",
+          "decision": "PASS",
+          "reason": "Sonuç, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İhlal",
+          "decision": "PASS",
+          "reason": "İhlal, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eksik kadro",
+          "decision": "PASS",
+          "reason": "Eksik kadro, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çekilme",
+          "decision": "PASS",
+          "reason": "Çekilme, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Disiplin",
+          "decision": "PASS",
+          "reason": "Disiplin, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lisans",
+          "decision": "PASS",
+          "reason": "Lisans, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kural",
+          "decision": "PASS",
+          "reason": "Kural, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fikstür",
+          "decision": "PASS",
+          "reason": "Fikstür, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İtiraz",
+          "decision": "PASS",
+          "reason": "İtiraz, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulüp",
+          "decision": "PASS",
+          "reason": "Kulüp, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Usulsüz oyuncu",
+          "decision": "PASS",
+          "reason": "Usulsüz oyuncu, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hakem raporu",
+          "decision": "PASS",
+          "reason": "Hakem raporu, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Resmî skor",
+          "decision": "PASS",
+          "reason": "Resmî skor, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Puan tablosu",
+          "decision": "PASS",
+          "reason": "Puan tablosu, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Başlamayan maç",
+          "decision": "PASS",
+          "reason": "Başlamayan maç, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Talimatname",
+          "decision": "PASS",
+          "reason": "Talimatname, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Temyiz",
+          "decision": "PASS",
+          "reason": "Temyiz, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yaptırım",
+          "decision": "PASS",
+          "reason": "Yaptırım, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kadro bildirimi",
+          "decision": "PASS",
+          "reason": "Kadro bildirimi, oynanmayan ya da kural ihlalli maçın resmî kararla bir taraf lehine yazılması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e29fcf07fbb4e1753e3e05907906a1313df6c1a9b7cba516f5f0a1d7da157f02",
+      "record_sha256": "2b60e514b7c24e73cf90ae44f6cb82a295db0fb7ac6ab1f65158d4ae736e5710",
+      "decision": "PASS",
+      "word": "En değerli oyuncu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "En değerli oyuncu Spor kategorisine uygun, genel kültürde tanınabilir hard kavramdır; zorluk ve hintability ayrı incelendi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Ödül",
+          "decision": "PASS",
+          "reason": "Ödül, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yıldız",
+          "decision": "PASS",
+          "reason": "Yıldız, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sporcu",
+          "decision": "PASS",
+          "reason": "Sporcu, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Performans",
+          "decision": "PASS",
+          "reason": "Performans, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alkış",
+          "decision": "PASS",
+          "reason": "Alkış, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sezon",
+          "decision": "PASS",
+          "reason": "Sezon, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kupa",
+          "decision": "PASS",
+          "reason": "Kupa, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Oylama",
+          "decision": "PASS",
+          "reason": "Oylama, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Jüri",
+          "decision": "PASS",
+          "reason": "Jüri, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İstatistik",
+          "decision": "PASS",
+          "reason": "İstatistik, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Liderlik",
+          "decision": "PASS",
+          "reason": "Liderlik, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kritik sayı",
+          "decision": "PASS",
+          "reason": "Kritik sayı, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Takım başarısı",
+          "decision": "PASS",
+          "reason": "Takım başarısı, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Plaket",
+          "decision": "PASS",
+          "reason": "Plaket, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Basın toplantısı",
+          "decision": "PASS",
+          "reason": "Basın toplantısı, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Final",
+          "decision": "PASS",
+          "reason": "Final, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çok yönlülük",
+          "decision": "PASS",
+          "reason": "Çok yönlülük, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Savunma katkısı",
+          "decision": "PASS",
+          "reason": "Savunma katkısı, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Maç sonu anonsu",
+          "decision": "PASS",
+          "reason": "Maç sonu anonsu, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ödül konuşması",
+          "decision": "PASS",
+          "reason": "Seçilen sporcunun ödül sonrası konuşması ayrı tören anıdır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Taraftar oylaması",
+          "decision": "PASS",
+          "reason": "Taraftar oylaması, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Oy pusulası",
+          "decision": "PASS",
+          "reason": "Oy kullananların seçimini kaydeden belge, taraftar oylamasıyla aynı şey değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Oyun kurma",
+          "decision": "PASS",
+          "reason": "Takımın hücumunu yönlendirme üstün katkının somut örneğidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Öne çıkan asist",
+          "decision": "PASS",
+          "reason": "Öne çıkan asist, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sezon sonu",
+          "decision": "PASS",
+          "reason": "Sezon sonu, takım veya turnuvada üstün katkı sağlayana verilen bireysel ödül bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5536d37d8a01d750f6364748c96cdf1c96560e1d3ee8918c315db47c110304b2",
+      "record_sha256": "81e47b651341edbb99447c77e77d010b8b8be56ee12bf89cf322ad5879c87e3a",
+      "decision": "PASS",
+      "word": "Sportif direktör",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Sportif direktör Spor kategorisine uygun, genel kültürde tanınabilir hard kavramdır; zorluk ve hintability ayrı incelendi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kulüp",
+          "decision": "PASS",
+          "reason": "Kulüp, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Transfer",
+          "decision": "PASS",
+          "reason": "Transfer, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yönetim",
+          "decision": "PASS",
+          "reason": "Yönetim, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kadro",
+          "decision": "PASS",
+          "reason": "Kadro, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Teknik ekip",
+          "decision": "PASS",
+          "reason": "Teknik ekip, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Başkan",
+          "decision": "PASS",
+          "reason": "Başkan, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İmza",
+          "decision": "PASS",
+          "reason": "İmza, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İzleme ağı",
+          "decision": "PASS",
+          "reason": "İzleme ağı, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bütçe",
+          "decision": "PASS",
+          "reason": "Bütçe, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Menajer",
+          "decision": "PASS",
+          "reason": "Menajer, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sözleşme",
+          "decision": "PASS",
+          "reason": "Sözleşme, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Altyapı",
+          "decision": "PASS",
+          "reason": "Altyapı, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sezon planı",
+          "decision": "PASS",
+          "reason": "Sezon planı, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Teknik direktör",
+          "decision": "PASS",
+          "reason": "Teknik direktör, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Piyasa",
+          "decision": "PASS",
+          "reason": "Piyasa, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Transfer masası",
+          "decision": "PASS",
+          "reason": "Kulüp içindeki oyuncu alım görüşmelerini yöneten rolüne doğrudan bağlanır."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Scouting",
+          "decision": "PASS",
+          "reason": "Scouting, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Oyuncu profili",
+          "decision": "PASS",
+          "reason": "Oyuncu profili, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uzun vadeli plan",
+          "decision": "PASS",
+          "reason": "Uzun vadeli plan, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Maaş bütçesi",
+          "decision": "PASS",
+          "reason": "Maaş bütçesi, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İkna görüşmesi",
+          "decision": "PASS",
+          "reason": "İkna görüşmesi, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sözleşme uzatma",
+          "decision": "PASS",
+          "reason": "Sözleşme uzatma, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kiralık oyuncu",
+          "decision": "PASS",
+          "reason": "Kiralık oyuncu, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yabancı kontenjanı",
+          "decision": "PASS",
+          "reason": "Yabancı kontenjanı, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Takım felsefesi",
+          "decision": "PASS",
+          "reason": "Takım felsefesi, kulübün kadro planlama ve transfer çalışmalarını yöneten görevli bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "413f4cfadd6c636f28616448ecd1505cc024002ef7a7ad1bfe78c134dd976f1e",
+      "record_sha256": "5967a5c61be67294c0fa84561ac4a10b3dc5b0892fd0f11da44a6610539f1c94",
+      "decision": "PASS",
+      "word": "Sporcu lisansı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Sporcu lisansı Spor kategorisine uygun, genel kültürde tanınabilir hard kavramdır; zorluk ve hintability ayrı incelendi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Belge",
+          "decision": "PASS",
+          "reason": "Belge, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kayıt numarası",
+          "decision": "PASS",
+          "reason": "Resmî branş kaydını kimliklendiren numaradır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulüp",
+          "decision": "PASS",
+          "reason": "Kulüp, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Federasyon",
+          "decision": "PASS",
+          "reason": "Federasyon, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Başvuru",
+          "decision": "PASS",
+          "reason": "Başvuru, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarışma",
+          "decision": "PASS",
+          "reason": "Yarışma, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İzin",
+          "decision": "PASS",
+          "reason": "İzin, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kimlik",
+          "decision": "PASS",
+          "reason": "Kimlik, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sezon",
+          "decision": "PASS",
+          "reason": "Sezon, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tescil",
+          "decision": "PASS",
+          "reason": "Tescil, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sağlık raporu",
+          "decision": "PASS",
+          "reason": "Sağlık raporu, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Vize",
+          "decision": "PASS",
+          "reason": "Vize, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yenileme",
+          "decision": "PASS",
+          "reason": "Yenileme, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yaş grubu",
+          "decision": "PASS",
+          "reason": "Yaş grubu, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Transfer",
+          "decision": "PASS",
+          "reason": "Transfer, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Branş",
+          "decision": "PASS",
+          "reason": "Branş, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İmza",
+          "decision": "PASS",
+          "reason": "İmza, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fotoğraf",
+          "decision": "PASS",
+          "reason": "Fotoğraf, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Askıya alma",
+          "decision": "PASS",
+          "reason": "Askıya alma, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Geçerlilik tarihi",
+          "decision": "PASS",
+          "reason": "Geçerlilik tarihi, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çevrim içi portal",
+          "decision": "PASS",
+          "reason": "Çevrim içi portal, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kadro listesi",
+          "decision": "PASS",
+          "reason": "Kadro listesi, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yabancı statüsü",
+          "decision": "PASS",
+          "reason": "Yabancı statüsü, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Disiplin",
+          "decision": "PASS",
+          "reason": "Disiplin, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kategori değişimi",
+          "decision": "PASS",
+          "reason": "Kategori değişimi, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Maç önü kontrol",
+          "decision": "PASS",
+          "reason": "Oyuncunun o karşılaşmaya kayıtlı olup olmadığı maç öncesinde denetlenebilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Numaralı kart",
+          "decision": "PASS",
+          "reason": "Numaralı kart, sporcunun branşa ve yarışmaya resmî kaydını gösteren belge bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "85a739fd2e87e2829ec66dc8ff3a4fba30cee4b8dc54ba9dd3950ef3f82f92d1",
+      "record_sha256": "dcf71603e2833edbd52191770f17f710e0332c3c65ad60cdd93d31bea1de5be2",
+      "decision": "PASS",
+      "word": "Sponsorluk anlaşması",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Sponsorluk anlaşması Spor kategorisine uygun, genel kültürde tanınabilir hard kavramdır; zorluk ve hintability ayrı incelendi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Logo",
+          "decision": "PASS",
+          "reason": "Logo, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Marka",
+          "decision": "PASS",
+          "reason": "Marka, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Para",
+          "decision": "PASS",
+          "reason": "Para, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulüp",
+          "decision": "PASS",
+          "reason": "Kulüp, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Reklam",
+          "decision": "PASS",
+          "reason": "Reklam, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İmza",
+          "decision": "PASS",
+          "reason": "İmza, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Destek",
+          "decision": "PASS",
+          "reason": "Destek, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şirket",
+          "decision": "PASS",
+          "reason": "Destek ve görünürlük karşılığı sağlayan ticari taraftır."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Reklam panosu",
+          "decision": "PASS",
+          "reason": "Reklam panosu, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İsim hakkı",
+          "decision": "PASS",
+          "reason": "İsim hakkı, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bütçe",
+          "decision": "PASS",
+          "reason": "Bütçe, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Basın toplantısı",
+          "decision": "PASS",
+          "reason": "Basın toplantısı, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sezon",
+          "decision": "PASS",
+          "reason": "Sezon, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yıl sayısı",
+          "decision": "PASS",
+          "reason": "Yıl sayısı, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ürün tanıtımı",
+          "decision": "PASS",
+          "reason": "Ürün tanıtımı, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Görünürlük",
+          "decision": "PASS",
+          "reason": "Görünürlük, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Münhasırlık",
+          "decision": "PASS",
+          "reason": "Münhasırlık, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sektör çatışması",
+          "decision": "PASS",
+          "reason": "Sektör çatışması, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Aktivasyon",
+          "decision": "PASS",
+          "reason": "Aktivasyon, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Forma göğsü",
+          "decision": "PASS",
+          "reason": "Forma göğsü, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Karşılıklı yükümlülük",
+          "decision": "PASS",
+          "reason": "Karşılıklı yükümlülük, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Performans primi",
+          "decision": "PASS",
+          "reason": "Performans primi, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Stadyum tabelası",
+          "decision": "PASS",
+          "reason": "Stadyum tabelası, marka ile spor kulübü arasındaki destek ve görünürlük ilişkisi bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dijital kampanya",
+          "decision": "PASS",
+          "reason": "Sponsorun görünürlüğü sosyal medya kampanyasıyla sağlanabilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Taraftar etkinliği",
+          "decision": "PASS",
+          "reason": "Sponsor taraftara yönelik etkinlikle görünürlük kazanabilir."
+        }
+      ]
+    },
+    {
+      "record_id": "8d49511bb0b865e3a9af6c79e7595f9febdc921d1e2fc0691b959450a553e317",
+      "record_sha256": "3e040e6f3dd636dd5d7a75c4f2bcee3c01206a4bdb77cfc9477cfaf3b3f26f7a",
+      "decision": "PASS",
+      "word": "Transfer ücreti",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Transfer ücreti Spor kategorisine uygun, genel kültürde tanınabilir hard kavramdır; zorluk ve hintability ayrı incelendi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulüp",
+          "decision": "PASS",
+          "reason": "Kulüp, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Para",
+          "decision": "PASS",
+          "reason": "Para, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İmza",
+          "decision": "PASS",
+          "reason": "İmza, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Piyasa",
+          "decision": "PASS",
+          "reason": "Piyasa, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Banka havalesi",
+          "decision": "PASS",
+          "reason": "Kulüpler arası bedelin aktarılma yöntemidir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sözleşme",
+          "decision": "PASS",
+          "reason": "Sözleşme, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Satış",
+          "decision": "PASS",
+          "reason": "Satış, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alış",
+          "decision": "PASS",
+          "reason": "Alış, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pazarlık",
+          "decision": "PASS",
+          "reason": "Pazarlık, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taksit",
+          "decision": "PASS",
+          "reason": "Taksit, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sözleşme süresi",
+          "decision": "PASS",
+          "reason": "Oyuncunun mevcut sözleşmesindeki kalan süre pazarlık bedelini etkileyebilir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Menajer",
+          "decision": "PASS",
+          "reason": "Menajer, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Serbest kalma",
+          "decision": "PASS",
+          "reason": "Serbest kalma, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Teklif",
+          "decision": "PASS",
+          "reason": "Teklif, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulüp kasası",
+          "decision": "PASS",
+          "reason": "Kulüp kasası, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Vergi",
+          "decision": "PASS",
+          "reason": "Vergi, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yüzde payı",
+          "decision": "PASS",
+          "reason": "Yüzde payı, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sonraki satış",
+          "decision": "PASS",
+          "reason": "Sonraki satış, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sabit bedel",
+          "decision": "PASS",
+          "reason": "Sabit bedel, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Performans bonusu",
+          "decision": "PASS",
+          "reason": "Performans bonusu, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Döviz kuru",
+          "decision": "PASS",
+          "reason": "Döviz kuru, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Resmî açıklama",
+          "decision": "PASS",
+          "reason": "Resmî açıklama, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Finansal fair play",
+          "decision": "PASS",
+          "reason": "Finansal fair play, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bedelsiz ayrılık",
+          "decision": "PASS",
+          "reason": "Bedelsiz ayrılık, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Banka garantisi",
+          "decision": "PASS",
+          "reason": "Banka garantisi, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kiralama opsiyonu",
+          "decision": "PASS",
+          "reason": "Kiralama opsiyonu, oyuncunun kulüp değiştirmesi için kulüpler arasında ödenen bedel bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "849a9e2ef6c84ecf030cd45d87f111ec775328cdf1f04a967aa7c977906e3a70",
+      "record_sha256": "a470f81b6bb17635635462946d3b9dd4adaa1a89127adf3913b7416b00443294",
+      "decision": "PASS",
+      "word": "Üçüncülük maçı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Üçüncülük maçı Spor kategorisine uygun, genel kültürde tanınabilir hard kavramdır; zorluk ve hintability ayrı incelendi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Turnuva",
+          "decision": "PASS",
+          "reason": "Turnuva, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İki takım",
+          "decision": "PASS",
+          "reason": "İki takım, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ödül",
+          "decision": "PASS",
+          "reason": "Ödül, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Final",
+          "decision": "PASS",
+          "reason": "Final, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kaybedenler",
+          "decision": "PASS",
+          "reason": "Kaybedenler, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Madalya",
+          "decision": "PASS",
+          "reason": "Madalya, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Düdük",
+          "decision": "PASS",
+          "reason": "Karşılaşmanın başlaması ve bitişi hakem sesiyle işaretlenir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kürsü",
+          "decision": "PASS",
+          "reason": "Kürsü, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yarı final",
+          "decision": "PASS",
+          "reason": "Yarı final, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Teselli",
+          "decision": "PASS",
+          "reason": "Teselli, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Madalya hesabı",
+          "decision": "PASS",
+          "reason": "Kaybeden yarı finalistlerin hâlâ bronz madalya kazanma ihtimalidir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kupa",
+          "decision": "PASS",
+          "reason": "Kupa, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kapanış günü",
+          "decision": "PASS",
+          "reason": "Kapanış günü, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Takvim",
+          "decision": "PASS",
+          "reason": "Takvim, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İkinci şans",
+          "decision": "PASS",
+          "reason": "İkinci şans, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ödül töreni",
+          "decision": "PASS",
+          "reason": "Ödül töreni, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dördüncülük",
+          "decision": "PASS",
+          "reason": "Dördüncülük, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Final bileti kaçtı",
+          "decision": "PASS",
+          "reason": "Yarı final kaybından sonra final yerine üçüncülük maçına çıkma durumu; madalya hesabından ayrı turnuva yolu."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dünya Kupası",
+          "decision": "PASS",
+          "reason": "Dünya Kupası, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bronz serisi",
+          "decision": "PASS",
+          "reason": "Bronz serisi, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Finalden önce",
+          "decision": "PASS",
+          "reason": "Finalden önce, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Moral",
+          "decision": "PASS",
+          "reason": "Moral, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son düdük",
+          "decision": "PASS",
+          "reason": "Son düdük, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Podyum",
+          "decision": "PASS",
+          "reason": "Podyum, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eleme ağacı",
+          "decision": "PASS",
+          "reason": "Eleme ağacı, yarı final kaybedenlerinin bronz veya üçüncü sıra için karşılaşması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "9aca44e739643a1f9e579dc5d0bff1e08d73c4f772fa75e90251c0c1554e004c",
+      "record_sha256": "1673c24268c6b0ffa24ee2777bb82d58e1655762087c6562537d2424ac565fe2",
+      "decision": "PASS",
+      "word": "Sezon öncesi kamp",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Sezon öncesi kamp Spor kategorisine uygun, genel kültürde tanınabilir hard kavramdır; zorluk ve hintability ayrı incelendi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tatil dönüşü",
+          "decision": "PASS",
+          "reason": "Sporcular yaz tatili ardından hazırlık topluluğuna katılır."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Otel",
+          "decision": "PASS",
+          "reason": "Otel, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Teknik direktör",
+          "decision": "PASS",
+          "reason": "Teknik direktör, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hazırlık",
+          "decision": "PASS",
+          "reason": "Hazırlık, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha",
+          "decision": "PASS",
+          "reason": "Saha, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kondisyon",
+          "decision": "PASS",
+          "reason": "Kondisyon, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hazırlık maçı",
+          "decision": "PASS",
+          "reason": "Hazırlık maçı, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yükleme",
+          "decision": "PASS",
+          "reason": "Yükleme, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Taktik",
+          "decision": "PASS",
+          "reason": "Taktik, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fitness testi",
+          "decision": "PASS",
+          "reason": "Fitness testi, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kadro seçimi",
+          "decision": "PASS",
+          "reason": "Kadro seçimi, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dinlenme",
+          "decision": "PASS",
+          "reason": "Dinlenme, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Beslenme",
+          "decision": "PASS",
+          "reason": "Beslenme, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yurt dışı",
+          "decision": "PASS",
+          "reason": "Yurt dışı, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sabah koşusu",
+          "decision": "PASS",
+          "reason": "Sabah koşusu, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çift idman",
+          "decision": "PASS",
+          "reason": "Çift idman, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rakım",
+          "decision": "PASS",
+          "reason": "Rakım, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Laktat",
+          "decision": "PASS",
+          "reason": "Laktat, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Oda arkadaşı",
+          "decision": "PASS",
+          "reason": "Oda arkadaşı, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Uyku düzeni",
+          "decision": "PASS",
+          "reason": "Uyku düzeni, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Takım kaynaşması",
+          "decision": "PASS",
+          "reason": "Birlikte geçirilen hazırlık dönemi oyuncuların uyumunu güçlendirir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Basın ziyareti",
+          "decision": "PASS",
+          "reason": "Basın ziyareti, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Takım otobüsü",
+          "decision": "PASS",
+          "reason": "Takım otobüsü, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sakatlık riski",
+          "decision": "PASS",
+          "reason": "Sakatlık riski, takımın yarışma dönemi başlamadan birlikte hazırlanması bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "600af920e9de66d607da0f2a9c026022e329cfe79e013439a3164496306ab8e3",
+      "record_sha256": "d823148ba6ff3b0c1db6a8fc256a9baddecbd9a1f5e84b32470921cde98b35f9",
+      "decision": "PASS",
+      "word": "Wild card",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Wild card Spor kategorisine uygun, genel kültürde tanınabilir hard kavramdır; zorluk ve hintability ayrı incelendi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Davet",
+          "decision": "PASS",
+          "reason": "Davet, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Turnuva",
+          "decision": "PASS",
+          "reason": "Turnuva, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sıralama",
+          "decision": "PASS",
+          "reason": "Sıralama, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Organizasyon",
+          "decision": "PASS",
+          "reason": "Organizasyon, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Katılım",
+          "decision": "PASS",
+          "reason": "Katılım, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tenis",
+          "decision": "PASS",
+          "reason": "Tenis, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Elemeler",
+          "decision": "PASS",
+          "reason": "Elemeler, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İstisna",
+          "decision": "PASS",
+          "reason": "İstisna, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ana tablo",
+          "decision": "PASS",
+          "reason": "Ana tablo, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kontenjan",
+          "decision": "PASS",
+          "reason": "Kontenjan, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yerel sporcu",
+          "decision": "PASS",
+          "reason": "Yerel sporcu, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Genç yetenek",
+          "decision": "PASS",
+          "reason": "Genç yetenek, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Başvuru",
+          "decision": "PASS",
+          "reason": "Başvuru, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Organizasyon kararı",
+          "decision": "PASS",
+          "reason": "Organizasyon kararı, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Liste",
+          "decision": "PASS",
+          "reason": "Liste, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Doğrudan giriş",
+          "decision": "PASS",
+          "reason": "Doğrudan giriş, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şans",
+          "decision": "PASS",
+          "reason": "Şans, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sıralama puanı",
+          "decision": "PASS",
+          "reason": "Sıralama puanı, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ev sahibi hakkı",
+          "decision": "PASS",
+          "reason": "Ev sahibi hakkı, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sakatlıktan dönüş",
+          "decision": "PASS",
+          "reason": "Sakatlıktan dönüş, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kort",
+          "decision": "PASS",
+          "reason": "Kort, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eski şampiyon",
+          "decision": "PASS",
+          "reason": "Sıralaması düşmüş eski turnuva şampiyonuna özel katılım hakkı verilebilir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sıralama barajı",
+          "decision": "PASS",
+          "reason": "Normal katılım için gereken sıralama eşiğinin dışından davetle giriş; sıralama puanının kendisinden farklı eşik ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Turnuva direktörü",
+          "decision": "PASS",
+          "reason": "Özel katılım daveti için organizasyon kararında yetkili kişidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Davet mektubu",
+          "decision": "PASS",
+          "reason": "Davet mektubu, organizatörün sıralama dışından verdiği özel turnuva katılım hakkı bağlamında ayrı bir nesne, kişi, süreç veya sonuç ilişkisi kurar; diğer ipuçlarıyla gerçek anlam tekrarı oluşturmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Federasyon önerisi",
+          "decision": "PASS",
+          "reason": "Ulusal spor kurumu özel katılım için aday önerebilir."
+        }
+      ]
+    }
+  ]
+}

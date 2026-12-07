@@ -1,0 +1,1767 @@
+{
+  "batch_id": "c-f7922ec83b99-easy-b0007",
+  "checkpoint_sha256": "735b6c66578790dcc12ddd08145afcd624d838fae81abbe0e517465ac37bd4ac",
+  "reviewer": "native-independent-quality-sport-easy-b0007-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpointte 10 easy kelime ve 270 ipucunun tam bağımsız yeniden incelemesi; üç yeni ipucu ile 267 korunan ipucu birlikte değerlendirildi. Birleşik deterministik validator 945 kelime/0 hata."
+  },
+  "hesitations": [
+    "Başlama vuruşu/Gol sonrası tekrar olayın kendisidir; Gol yemiş takım aynı olayda başlatma hakkını alan aktördür. Yalnız ilişkili olmaları tekrar değildir.",
+    "Bitiş çizgisi/Sonuç ekranı finişten sonra sıralamanın ilanını anlatır; Foto finiş veya Sensör ölçüm tekniğinin tekrar ifadesi değildir."
+  ],
+  "records": [
+    {
+      "record_id": "9cf872e96b1ab9f4b88714c4649c764d010701ed0cb778983340bcb381311418",
+      "record_sha256": "68bd98b1bf11e9f7fc1ee9f4d74dc6ce6406b38b586b18e203146a859b46a63a",
+      "decision": "PASS",
+      "word": "Atlama ipi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Atlama ipi, Spor kategorisine uygun tanınabilir easy kavramdır; ipucu üretilebilirliği en az MEDIUM, kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Sap",
+          "decision": "PASS",
+          "reason": "Sap, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Zıplama",
+          "decision": "PASS",
+          "reason": "Zıplama, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bilek",
+          "decision": "PASS",
+          "reason": "Bilek, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ritim",
+          "decision": "PASS",
+          "reason": "Ritim, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çocuk oyunu",
+          "decision": "PASS",
+          "reason": "Çocuk oyunu, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kondisyon",
+          "decision": "PASS",
+          "reason": "Kondisyon, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sayma",
+          "decision": "PASS",
+          "reason": "Sayma, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Isınma",
+          "decision": "PASS",
+          "reason": "Isınma, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayak ucu",
+          "decision": "PASS",
+          "reason": "Ayak ucu, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Uzunluk ayarı",
+          "decision": "PASS",
+          "reason": "Uzunluk ayarı, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tek ayak",
+          "decision": "PASS",
+          "reason": "Tek ayak, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çapraz kol",
+          "decision": "PASS",
+          "reason": "Çapraz kol, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Zemine değme",
+          "decision": "PASS",
+          "reason": "Zemine değme, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nabız",
+          "decision": "PASS",
+          "reason": "Nabız, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Omuz gevşetme",
+          "decision": "PASS",
+          "reason": "Omuz gevşetme, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hızlanma",
+          "decision": "PASS",
+          "reason": "Hızlanma, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koordinasyon",
+          "decision": "PASS",
+          "reason": "Koordinasyon, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Açık alan",
+          "decision": "PASS",
+          "reason": "Açık alan, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çift tur",
+          "decision": "PASS",
+          "reason": "Çift tur, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Boksa hazırlık",
+          "decision": "PASS",
+          "reason": "Boksa hazırlık, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Baldır kası",
+          "decision": "PASS",
+          "reason": "Baldır kası, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "El değiştirme",
+          "decision": "PASS",
+          "reason": "El değiştirme, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Plastik boncuk",
+          "decision": "PASS",
+          "reason": "Plastik boncuk, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sürtünme sesi",
+          "decision": "PASS",
+          "reason": "Sürtünme sesi, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Diz çekme",
+          "decision": "PASS",
+          "reason": "Diz çekme, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Seri sayısı",
+          "decision": "PASS",
+          "reason": "Seri sayısı, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tavan yüksekliği",
+          "decision": "PASS",
+          "reason": "Tavan yüksekliği, elin çevirdiği ipin ritmine uyarak yapılan sıçrama egzersizi bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "8b32669d0f555f1e57ecfc7c90656efb521cc5716338060a8c31318564219182",
+      "record_sha256": "26bc7d136754199b4c8b04e28604f26d1ff2f86a310e8461e7d8f438727e63fb",
+      "decision": "PASS",
+      "word": "Eşofman",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Eşofman, Spor kategorisine uygun tanınabilir easy kavramdır; ipucu üretilebilirliği en az MEDIUM, kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Spor",
+          "decision": "PASS",
+          "reason": "Spor, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kumaş",
+          "decision": "PASS",
+          "reason": "Kumaş, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Fermuar",
+          "decision": "PASS",
+          "reason": "Fermuar, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Cep",
+          "decision": "PASS",
+          "reason": "Cep, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "Koşu, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rahatlık",
+          "decision": "PASS",
+          "reason": "Rahatlık, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ter",
+          "decision": "PASS",
+          "reason": "Ter, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Üst",
+          "decision": "PASS",
+          "reason": "Üst, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alt",
+          "decision": "PASS",
+          "reason": "Alt, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lastik bel",
+          "decision": "PASS",
+          "reason": "Lastik bel, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kapüşon",
+          "decision": "PASS",
+          "reason": "Kapüşon, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ribana",
+          "decision": "PASS",
+          "reason": "Ribana, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şerit",
+          "decision": "PASS",
+          "reason": "Şerit, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Polyester",
+          "decision": "PASS",
+          "reason": "Polyester, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Soyunma odası",
+          "decision": "PASS",
+          "reason": "Soyunma odası, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Takım logosu",
+          "decision": "PASS",
+          "reason": "Takım logosu, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bel bağı",
+          "decision": "PASS",
+          "reason": "Bel bağı, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ter emici",
+          "decision": "PASS",
+          "reason": "Ter emici, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Beden tablosu",
+          "decision": "PASS",
+          "reason": "Beden tablosu, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kumaş çekmesi",
+          "decision": "PASS",
+          "reason": "Kumaş çekmesi, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kış antrenmanı",
+          "decision": "PASS",
+          "reason": "Kış antrenmanı, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İç astar",
+          "decision": "PASS",
+          "reason": "İç astar, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulüp rengi",
+          "decision": "PASS",
+          "reason": "Kulüp rengi, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çamaşır makinesi",
+          "decision": "PASS",
+          "reason": "Çamaşır makinesi, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dikiş söküğü",
+          "decision": "PASS",
+          "reason": "Dikiş söküğü, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ödül töreni",
+          "decision": "PASS",
+          "reason": "Ödül töreni, spor veya antrenmanda giyilen rahat üst-alt kıyafet bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "e646f0805363d9ca00aff730188a43d3d50ba34a9d1cedad400406859d063e0d",
+      "record_sha256": "a38396d1ba89ab83d36669cc6de2fb23c00e29ef472fa2ce34edcc2f994265f7",
+      "decision": "PASS",
+      "word": "Spor çantası",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Spor çantası, Spor kategorisine uygun tanınabilir easy kavramdır; ipucu üretilebilirliği en az MEDIUM, kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Fermuar",
+          "decision": "PASS",
+          "reason": "Fermuar, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Havlu",
+          "decision": "PASS",
+          "reason": "Havlu, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayakkabı",
+          "decision": "PASS",
+          "reason": "Ayakkabı, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Omuz",
+          "decision": "PASS",
+          "reason": "Omuz, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su şişesi",
+          "decision": "PASS",
+          "reason": "Su şişesi, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Soyunma odası",
+          "decision": "PASS",
+          "reason": "Soyunma odası, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eşya",
+          "decision": "PASS",
+          "reason": "Eşya, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ayrı bölme",
+          "decision": "PASS",
+          "reason": "Ayrı bölme, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Islak kıyafet",
+          "decision": "PASS",
+          "reason": "Islak kıyafet, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Askı",
+          "decision": "PASS",
+          "reason": "Askı, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İç cep",
+          "decision": "PASS",
+          "reason": "İç cep, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kirli çamaşır",
+          "decision": "PASS",
+          "reason": "Kirli çamaşır, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yedek tişört",
+          "decision": "PASS",
+          "reason": "Yedek tişört, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dolap",
+          "decision": "PASS",
+          "reason": "Dolap, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "Deplasman, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dip bölme",
+          "decision": "PASS",
+          "reason": "Dip bölme, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Koku",
+          "decision": "PASS",
+          "reason": "Koku, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İsim etiketi",
+          "decision": "PASS",
+          "reason": "İsim etiketi, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ayakkabı torbası",
+          "decision": "PASS",
+          "reason": "Ayakkabı torbası, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Duş jeli",
+          "decision": "PASS",
+          "reason": "Duş jeli, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Duş sonrası",
+          "decision": "PASS",
+          "reason": "Duş sonrası, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ağırlık dağılımı",
+          "decision": "PASS",
+          "reason": "Ağırlık dağılımı, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Takım arması",
+          "decision": "PASS",
+          "reason": "Takım arması, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su geçirmez taban",
+          "decision": "PASS",
+          "reason": "Su geçirmez taban, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kirli taban",
+          "decision": "PASS",
+          "reason": "Kirli taban, antrenman kıyafeti ve ekipmanı taşıyan çanta bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "15f12e9e5b59b0d09004876c1cfa320cbfe8872b47c9797cf2cc8e31a604ced4",
+      "record_sha256": "8b305be351dac78ab9924230926d0c45f69be39fc268c662d9d5f9a1bde371f6",
+      "decision": "PASS",
+      "word": "Kaleci eldiveni",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kaleci eldiveni, Spor kategorisine uygun tanınabilir easy kavramdır; ipucu üretilebilirliği en az MEDIUM, kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Ağ",
+          "decision": "PASS",
+          "reason": "Ağ, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yumruk",
+          "decision": "PASS",
+          "reason": "Yumruk, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kurtarış",
+          "decision": "PASS",
+          "reason": "Kurtarış, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şut",
+          "decision": "PASS",
+          "reason": "Şut, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Parmak",
+          "decision": "PASS",
+          "reason": "Parmak, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Avuç",
+          "decision": "PASS",
+          "reason": "Avuç, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çim",
+          "decision": "PASS",
+          "reason": "Çim, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilek bandı",
+          "decision": "PASS",
+          "reason": "Bilek bandı, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Lateks",
+          "decision": "PASS",
+          "reason": "Lateks, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yağmur",
+          "decision": "PASS",
+          "reason": "Yağmur, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Penaltı",
+          "decision": "PASS",
+          "reason": "Penaltı, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yüksek top",
+          "decision": "PASS",
+          "reason": "Yüksek top, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tutuş",
+          "decision": "PASS",
+          "reason": "Tutuş, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Beden ölçüsü",
+          "decision": "PASS",
+          "reason": "Beden ölçüsü, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yapışkan yüzey",
+          "decision": "PASS",
+          "reason": "Yapışkan yüzey, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Islak zemin",
+          "decision": "PASS",
+          "reason": "Islak zemin, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Parmak koruması",
+          "decision": "PASS",
+          "reason": "Parmak koruması, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Avuç aşınması",
+          "decision": "PASS",
+          "reason": "Avuç aşınması, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Maç öncesi nemlendirme",
+          "decision": "PASS",
+          "reason": "Maç öncesi nemlendirme, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Maç sonrası kurutma",
+          "decision": "PASS",
+          "reason": "Maç sonrası kurutma, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Refleks",
+          "decision": "PASS",
+          "reason": "Refleks, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Elden kaçırma",
+          "decision": "PASS",
+          "reason": "Elden kaçırma, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yedek çift",
+          "decision": "PASS",
+          "reason": "Yedek çift, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Köpük katmanı",
+          "decision": "PASS",
+          "reason": "Köpük katmanı, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İçe dönük dikiş",
+          "decision": "PASS",
+          "reason": "İçe dönük dikiş, kalecinin topu tutmak ve ellerini korumak için kullandığı ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "0c0ac4d114dd3e81a44ee237b7f498d35ccb8f7ace508ee6148b53171e94fa2d",
+      "record_sha256": "2c5e98ab7c056a5e414cbfc9611b746ceb83f5ecbd11296795a795132e8ffc55",
+      "decision": "PASS",
+      "word": "Dalış maskesi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Dalış maskesi, Spor kategorisine uygun tanınabilir easy kavramdır; ipucu üretilebilirliği en az MEDIUM, kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Deniz",
+          "decision": "PASS",
+          "reason": "Deniz, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Balık",
+          "decision": "PASS",
+          "reason": "Balık, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Göz",
+          "decision": "PASS",
+          "reason": "Göz, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yüz",
+          "decision": "PASS",
+          "reason": "Yüz, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Cam",
+          "decision": "PASS",
+          "reason": "Cam, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Su, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Görmek",
+          "decision": "PASS",
+          "reason": "Görmek, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Burun",
+          "decision": "PASS",
+          "reason": "Burun, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Mercan",
+          "decision": "PASS",
+          "reason": "Mercan, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sızdırmazlık",
+          "decision": "PASS",
+          "reason": "Sızdırmazlık, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Buğu",
+          "decision": "PASS",
+          "reason": "Buğu, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kayış",
+          "decision": "PASS",
+          "reason": "Kayış, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Basınç",
+          "decision": "PASS",
+          "reason": "Basınç, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şnorkel",
+          "decision": "PASS",
+          "reason": "Şnorkel, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Silikon",
+          "decision": "PASS",
+          "reason": "Silikon, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Görüş alanı",
+          "decision": "PASS",
+          "reason": "Görüş alanı, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tuz",
+          "decision": "PASS",
+          "reason": "Tuz, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Derinlik",
+          "decision": "PASS",
+          "reason": "Derinlik, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Burun cebi",
+          "decision": "PASS",
+          "reason": "Burun cebi, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İç hacim",
+          "decision": "PASS",
+          "reason": "İç hacim, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Temperli cam",
+          "decision": "PASS",
+          "reason": "Temperli cam, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yüz contası",
+          "decision": "PASS",
+          "reason": "Yüz contası, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Işık kırılması",
+          "decision": "PASS",
+          "reason": "Işık kırılması, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eşitleme",
+          "decision": "PASS",
+          "reason": "Eşitleme, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hava üfleme",
+          "decision": "PASS",
+          "reason": "Hava üfleme, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çizik",
+          "decision": "PASS",
+          "reason": "Çizik, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Batık",
+          "decision": "PASS",
+          "reason": "Batık, su altında görmeyi sağlayan ve yüze oturan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "4392cd5f0b6f1c24105db3f2c90984b69b0b7b67504536ee64fdb0a91ec3882b",
+      "record_sha256": "802169d8847b18e57a3da2ba1c307d3d114f2e9435cbdb04a0ddbc741125e439",
+      "decision": "PASS",
+      "word": "Yüzme gözlüğü",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yüzme gözlüğü, Spor kategorisine uygun tanınabilir easy kavramdır; ipucu üretilebilirliği en az MEDIUM, kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Havuz",
+          "decision": "PASS",
+          "reason": "Havuz, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulaç",
+          "decision": "PASS",
+          "reason": "Kulaç, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Klor",
+          "decision": "PASS",
+          "reason": "Klor, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulvar",
+          "decision": "PASS",
+          "reason": "Kulvar, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Cam",
+          "decision": "PASS",
+          "reason": "Cam, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kayış",
+          "decision": "PASS",
+          "reason": "Kayış, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Su sıçraması",
+          "decision": "PASS",
+          "reason": "Su sıçraması, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Görüş",
+          "decision": "PASS",
+          "reason": "Görüş, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Burun köprüsü",
+          "decision": "PASS",
+          "reason": "Burun köprüsü, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çift cam",
+          "decision": "PASS",
+          "reason": "Çift cam, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sızdırmazlık",
+          "decision": "PASS",
+          "reason": "Sızdırmazlık, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Buğu önleyici",
+          "decision": "PASS",
+          "reason": "Buğu önleyici, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Açık su",
+          "decision": "PASS",
+          "reason": "Açık su, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yarış bonesi",
+          "decision": "PASS",
+          "reason": "Yarış bonesi, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ayarlama klipsi",
+          "decision": "PASS",
+          "reason": "Ayarlama klipsi, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dönüş",
+          "decision": "PASS",
+          "reason": "Dönüş, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Başlangıç atlayışı",
+          "decision": "PASS",
+          "reason": "Başlangıç atlayışı, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Lens rengi",
+          "decision": "PASS",
+          "reason": "Lens rengi, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güneş parlaması",
+          "decision": "PASS",
+          "reason": "Güneş parlaması, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulvar çizgisi",
+          "decision": "PASS",
+          "reason": "Kulvar çizgisi, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yan görüş",
+          "decision": "PASS",
+          "reason": "Yan görüş, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Silikon conta",
+          "decision": "PASS",
+          "reason": "Silikon conta, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Basınç izi",
+          "decision": "PASS",
+          "reason": "Basınç izi, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Polarize kaplama",
+          "decision": "PASS",
+          "reason": "Polarize kaplama, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Havuz tabanı",
+          "decision": "PASS",
+          "reason": "Havuz tabanı, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kılıf",
+          "decision": "PASS",
+          "reason": "Kılıf, yüzücünün su altında gözünü koruyan ekipman bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "4fcdc1343896283a0ecc5a7118aae340c4b095d6aa45c2111f7f5660db345725",
+      "record_sha256": "ceb22056c6b5d730cc6f16446a0f890d37938bf82888d1787e24452ec4a2c43c",
+      "decision": "PASS",
+      "word": "Bitiş çizgisi",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Bitiş çizgisi, Spor kategorisine uygun tanınabilir easy kavramdır; ipucu üretilebilirliği en az MEDIUM, kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yarış",
+          "decision": "PASS",
+          "reason": "Yarış, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "Koşu, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Son tur",
+          "decision": "PASS",
+          "reason": "Son tur, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kronometre",
+          "decision": "PASS",
+          "reason": "Kronometre, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kazanan",
+          "decision": "PASS",
+          "reason": "Kazanan, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Son adım",
+          "decision": "PASS",
+          "reason": "Son adım, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şerit",
+          "decision": "PASS",
+          "reason": "Şerit, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alkış",
+          "decision": "PASS",
+          "reason": "Alkış, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Foto finiş",
+          "decision": "PASS",
+          "reason": "Foto finiş, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Göğüs",
+          "decision": "PASS",
+          "reason": "Göğüs, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Önce geçme",
+          "decision": "PASS",
+          "reason": "Önce geçme, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Baş farkı",
+          "decision": "PASS",
+          "reason": "Baş farkı, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Parkur",
+          "decision": "PASS",
+          "reason": "Parkur, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kulvar",
+          "decision": "PASS",
+          "reason": "Kulvar, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yorgunluk",
+          "decision": "PASS",
+          "reason": "Yorgunluk, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nefes",
+          "decision": "PASS",
+          "reason": "Nefes, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sensör",
+          "decision": "PASS",
+          "reason": "Sensör, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Milisaniye",
+          "decision": "PASS",
+          "reason": "Milisaniye, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yarış numarası",
+          "decision": "PASS",
+          "reason": "Yarış numarası, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kamera açısı",
+          "decision": "PASS",
+          "reason": "Kamera açısı, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kollar havada",
+          "decision": "PASS",
+          "reason": "Kollar havada, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sonuç ekranı",
+          "decision": "PASS",
+          "reason": "Bitişten sonra derece ve sıralama elektronik ekranda açıklanır; çizgideki ölçüm aracı veya madalya ödülünden ayrı sonuç gösterimidir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Madalyalar",
+          "decision": "PASS",
+          "reason": "Madalyalar, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çip zamanı",
+          "decision": "PASS",
+          "reason": "Çip zamanı, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İtiraz",
+          "decision": "PASS",
+          "reason": "İtiraz, yarışın tamamlandığı işaretli sınır bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "254d6ee598731a0890f0ea1d2d79b529c73864595f3d20f909354095250e0e30",
+      "record_sha256": "061aef211f09b37c7995ba3904228fc114cc33871f883b8a3c1556ec2e116c58",
+      "decision": "PASS",
+      "word": "Gol sevinci",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Gol sevinci, Spor kategorisine uygun tanınabilir easy kavramdır; ipucu üretilebilirliği en az MEDIUM, kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kucaklaşma",
+          "decision": "PASS",
+          "reason": "Kucaklaşma, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bağırma",
+          "decision": "PASS",
+          "reason": "Bağırma, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşma",
+          "decision": "PASS",
+          "reason": "Koşma, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "Tribün, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alkış",
+          "decision": "PASS",
+          "reason": "Alkış, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Dans",
+          "decision": "PASS",
+          "reason": "Dans, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Diz kayma",
+          "decision": "PASS",
+          "reason": "Diz kayma, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Köşe bayrağı",
+          "decision": "PASS",
+          "reason": "Köşe bayrağı, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yumruk havaya",
+          "decision": "PASS",
+          "reason": "Yumruk havaya, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fotoğraf",
+          "decision": "PASS",
+          "reason": "Fotoğraf, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yedek kulübesi",
+          "decision": "PASS",
+          "reason": "Yedek kulübesi, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pankart",
+          "decision": "PASS",
+          "reason": "Pankart, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaptan",
+          "decision": "PASS",
+          "reason": "Kaptan, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Anons",
+          "decision": "PASS",
+          "reason": "Anons, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Takla",
+          "decision": "PASS",
+          "reason": "Takla, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sarı kart",
+          "decision": "PASS",
+          "reason": "Sarı kart, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Mesajlı tişört",
+          "decision": "PASS",
+          "reason": "Mesajlı tişört, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yayın tekrarı",
+          "decision": "PASS",
+          "reason": "Yayın tekrarı, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Aileye selam",
+          "decision": "PASS",
+          "reason": "Aileye selam, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son dakika",
+          "decision": "PASS",
+          "reason": "Son dakika, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Deplasman sessizliği",
+          "decision": "PASS",
+          "reason": "Deplasman sessizliği, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Spiker",
+          "decision": "PASS",
+          "reason": "Spiker, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çocuk doğumu",
+          "decision": "PASS",
+          "reason": "Çocuk doğumu, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tribün koreografisi",
+          "decision": "PASS",
+          "reason": "Tribün koreografisi, gol sonrası oyuncu ve taraftarın gösterdiği kutlama bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "da72c0a455e58b1171775c297c9c3344675e9b68ff26d232035cee30c8e6bfcb",
+      "record_sha256": "1b7a246fcaa1b6373cedc8629cb355776d9505e534c780b66900f85718c898a1",
+      "decision": "PASS",
+      "word": "Başlama vuruşu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Başlama vuruşu, Spor kategorisine uygun tanınabilir easy kavramdır; ipucu üretilebilirliği en az MEDIUM, kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Düdük",
+          "decision": "PASS",
+          "reason": "Düdük, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Orta nokta",
+          "decision": "PASS",
+          "reason": "Orta nokta, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Pas",
+          "decision": "PASS",
+          "reason": "Pas, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saat",
+          "decision": "PASS",
+          "reason": "Saat, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "İki takım",
+          "decision": "PASS",
+          "reason": "İki takım, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çim",
+          "decision": "PASS",
+          "reason": "Çim, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yazı tura",
+          "decision": "PASS",
+          "reason": "Yazı tura, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Saha seçimi",
+          "decision": "PASS",
+          "reason": "Saha seçimi, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Orta yuvarlak",
+          "decision": "PASS",
+          "reason": "Orta yuvarlak, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Rakip yarı",
+          "decision": "PASS",
+          "reason": "Rakip yarı, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İkinci yarı",
+          "decision": "PASS",
+          "reason": "İkinci yarı, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Oyuncu dizilişi",
+          "decision": "PASS",
+          "reason": "Oyuncu dizilişi, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Duran top",
+          "decision": "PASS",
+          "reason": "Duran top, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Geri sayım",
+          "decision": "PASS",
+          "reason": "Geri sayım, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İlk temas",
+          "decision": "PASS",
+          "reason": "İlk temas, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Topun sabitlenmesi",
+          "decision": "PASS",
+          "reason": "Topun sabitlenmesi, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gol sonrası tekrar",
+          "decision": "PASS",
+          "reason": "Gol sonrası tekrar, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rakip mesafesi",
+          "decision": "PASS",
+          "reason": "Rakip mesafesi, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "0-0",
+          "decision": "PASS",
+          "reason": "Maçın ilk başlama vuruşunda skorun açılmamış olması doğal başlangıç durumudur; Saat ipucunun tekrarı değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Anons sesi",
+          "decision": "PASS",
+          "reason": "Anons sesi, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hakem kolu",
+          "decision": "PASS",
+          "reason": "Hakem kolu, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gol yemiş takım",
+          "decision": "PASS",
+          "reason": "Gol sonrası oyunu başlatan takımın kimliğini anlatır; Gol sonrası tekrar ipucu yeniden başlatma olayını anlattığından farklı aktör ilişkisi kurar."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Savunma yerleşimi",
+          "decision": "PASS",
+          "reason": "Savunma yerleşimi, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Orta saha",
+          "decision": "PASS",
+          "reason": "Orta saha, futbol maçında oyunun orta noktadan başlatılması bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        }
+      ]
+    },
+    {
+      "record_id": "923a34b8d9de1eac0cbb33ce4bb19e20625f3bb923baeb65e39f0b0646e9dc27",
+      "record_sha256": "f84395c4e59eab50c04f665d5d37ce5f0a0bfcc8a76c91669097cf7e3247b41f",
+      "decision": "PASS",
+      "word": "Tribün tezahüratı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Tribün tezahüratı, Spor kategorisine uygun tanınabilir easy kavramdır; ipucu üretilebilirliği en az MEDIUM, kelime zorluğundan ayrı değerlendirildi."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Taraftar",
+          "decision": "PASS",
+          "reason": "Taraftar, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Alkış",
+          "decision": "PASS",
+          "reason": "Alkış, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bağırma",
+          "decision": "PASS",
+          "reason": "Bağırma, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Marş",
+          "decision": "PASS",
+          "reason": "Marş, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Stadyum",
+          "decision": "PASS",
+          "reason": "Stadyum, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kalabalık",
+          "decision": "PASS",
+          "reason": "Kalabalık, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ses",
+          "decision": "PASS",
+          "reason": "Ses, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ritim",
+          "decision": "PASS",
+          "reason": "Ritim, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Beste",
+          "decision": "PASS",
+          "reason": "Beste, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Davul",
+          "decision": "PASS",
+          "reason": "Davul, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Koreografi",
+          "decision": "PASS",
+          "reason": "Koreografi, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bayrak",
+          "decision": "PASS",
+          "reason": "Bayrak, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Karşılıklı söyleme",
+          "decision": "PASS",
+          "reason": "Karşılıklı söyleme, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Megafon",
+          "decision": "PASS",
+          "reason": "Megafon, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Nakarat",
+          "decision": "PASS",
+          "reason": "Nakarat, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Amigo",
+          "decision": "PASS",
+          "reason": "Amigo, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Deplasman",
+          "decision": "PASS",
+          "reason": "Deplasman, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Desibel",
+          "decision": "PASS",
+          "reason": "Desibel, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Akustik",
+          "decision": "PASS",
+          "reason": "Akustik, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulak tıkacı",
+          "decision": "PASS",
+          "reason": "Kulak tıkacı, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Protesto",
+          "decision": "PASS",
+          "reason": "Protesto, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Düdüğü bastırma",
+          "decision": "PASS",
+          "reason": "Düdüğü bastırma, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yankı",
+          "decision": "PASS",
+          "reason": "Yankı, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ses kısılması",
+          "decision": "PASS",
+          "reason": "Ses kısılması, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "El hareketi",
+          "decision": "PASS",
+          "reason": "El hareketi, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Söz ezberi",
+          "decision": "PASS",
+          "reason": "Söz ezberi, taraftarların karşılıklı veya birlikte söylediği destek sesleri bağlamında farklı bir ekipman, eylem, kişi, yer, özellik veya sonuç çağrışımıdır; cevap kökü ve eş anlamlı tekrar değildir."
+        }
+      ]
+    }
+  ]
+}

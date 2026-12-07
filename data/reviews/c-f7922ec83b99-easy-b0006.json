@@ -1,0 +1,1767 @@
+{
+  "batch_id": "c-f7922ec83b99-easy-b0006",
+  "checkpoint_sha256": "31bfc3091c1f315b7691f89a9022a6cf116f7def0b476c87327bab4be0cf10b2",
+  "reviewer": "native-independent-sport-easy-b0006-final",
+  "decision": "PASS",
+  "summary": {
+    "words": {
+      "PASS": 10,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "hints": {
+      "PASS": 270,
+      "REVISE": 0,
+      "REJECT": 0
+    },
+    "problem_words": [],
+    "problem_hints": [],
+    "scope": "Güncel checkpointte 10 kelime ve 270 ipucu bağımsız tam yeniden incelendi; 5 yeni ipucu ayrı değerlendirildi, 265 korunan güncel bağlamda karşılaştırıldı. Birleşik deterministik validator 915 kelime/0 hata."
+  },
+  "hesitations": [
+    "Minder/Tatami, matın Japon dövüş sporlarında kullanılan özel türü; cevabın salt eş anlamlısı sayılmadı.",
+    "Kırmızı kart ile Sarı kart farklı disiplin sonuçlarıdır; oyun kelimesi düzeyinde tekrar değildir."
+  ],
+  "records": [
+    {
+      "record_id": "a18f9478fdea2e2c53e315d3dd38c13e35555164e9b15f74fb22e8b80a1826e3",
+      "record_sha256": "edb81085722cde4c953a3294c6fd7e466bfdb4bf127607323e35d3d802f11f5a",
+      "decision": "PASS",
+      "word": "Yarış pisti",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yarış pisti Spor kategorisinde yaygın tanınan easy kavramdır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Motor",
+          "decision": "PASS",
+          "reason": "Motor, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tur",
+          "decision": "PASS",
+          "reason": "Tur, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Viraj",
+          "decision": "PASS",
+          "reason": "Viraj, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Start",
+          "decision": "PASS",
+          "reason": "Start, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Finiş",
+          "decision": "PASS",
+          "reason": "Finiş, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tribün",
+          "decision": "PASS",
+          "reason": "Tribün, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Asfalt",
+          "decision": "PASS",
+          "reason": "Asfalt, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Araç",
+          "decision": "PASS",
+          "reason": "Araç, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hız",
+          "decision": "PASS",
+          "reason": "Hız, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şikan",
+          "decision": "PASS",
+          "reason": "Şikan, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Şerit",
+          "decision": "PASS",
+          "reason": "Şerit, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bariyer",
+          "decision": "PASS",
+          "reason": "Bariyer, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kronometre",
+          "decision": "PASS",
+          "reason": "Kronometre, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Grid",
+          "decision": "PASS",
+          "reason": "Grid, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çıkış ışığı",
+          "decision": "PASS",
+          "reason": "Çıkış ışığı, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Pit alanı",
+          "decision": "PASS",
+          "reason": "Pit alanı, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Direksiyon",
+          "decision": "PASS",
+          "reason": "Direksiyon, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sıralama",
+          "decision": "PASS",
+          "reason": "Sıralama, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Apeks",
+          "decision": "PASS",
+          "reason": "Apeks, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Güvenlik aracı",
+          "decision": "PASS",
+          "reason": "Güvenlik aracı, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çakıl havuzu",
+          "decision": "PASS",
+          "reason": "Çakıl havuzu, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kerb",
+          "decision": "PASS",
+          "reason": "Kerb, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yakıt stratejisi",
+          "decision": "PASS",
+          "reason": "Yakıt stratejisi, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yağmur lastiği",
+          "decision": "PASS",
+          "reason": "Yağmur lastiği, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sarı bayrak",
+          "decision": "PASS",
+          "reason": "Sarı bayrak, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tur rekoru",
+          "decision": "PASS",
+          "reason": "Tur rekoru, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sıralama seansı",
+          "decision": "PASS",
+          "reason": "Sıralama seansı, Yarış pisti ile motorlu yarış alanının zemini, düzeni veya etkinliği bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "47ba08bf8d5d5f8b57c2c37bf4c8f6489c547e1a4e75cfeb22c153b365d35300",
+      "record_sha256": "be4a83a4c565056ba1e0ee28d4fd0ae41e9d3574fe8dbc570ba9fcfc3ecd2e05",
+      "decision": "PASS",
+      "word": "Yüzme havuzu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yüzme havuzu Spor kategorisinde yaygın tanınan easy kavramdır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Su",
+          "decision": "PASS",
+          "reason": "Su, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulvar",
+          "decision": "PASS",
+          "reason": "Kulvar, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Klor",
+          "decision": "PASS",
+          "reason": "Klor, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bone",
+          "decision": "PASS",
+          "reason": "Bone, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gözlük",
+          "decision": "PASS",
+          "reason": "Gözlük, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kulaç",
+          "decision": "PASS",
+          "reason": "Kulaç, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Atlama",
+          "decision": "PASS",
+          "reason": "Atlama, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Derinlik",
+          "decision": "PASS",
+          "reason": "Derinlik, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Havlu",
+          "decision": "PASS",
+          "reason": "Havlu, Yüzme havuzu ile havuz tesisi bakımından açıklanabilir farklı nesne, hareket, parça veya deneyim bağı kuruyor; cevap kökünü doğrudan vermiyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Serbest stil",
+          "decision": "PASS",
+          "reason": "Serbest stil, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sırtüstü",
+          "decision": "PASS",
+          "reason": "Sırtüstü, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dönüş",
+          "decision": "PASS",
+          "reason": "Dönüş, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Duvar",
+          "decision": "PASS",
+          "reason": "Duvar, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Start takozu",
+          "decision": "PASS",
+          "reason": "Start takozu, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Cankurtaran",
+          "decision": "PASS",
+          "reason": "Cankurtaran, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dalga",
+          "decision": "PASS",
+          "reason": "Dalga, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Seramik",
+          "decision": "PASS",
+          "reason": "Seramik, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çıkış merdiveni",
+          "decision": "PASS",
+          "reason": "Çıkış merdiveni, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kulvar ipi",
+          "decision": "PASS",
+          "reason": "Kulvar ipi, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kenar oluğu",
+          "decision": "PASS",
+          "reason": "Kenar oluğu, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su sıcaklığı",
+          "decision": "PASS",
+          "reason": "Su sıcaklığı, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Filtre",
+          "decision": "PASS",
+          "reason": "Filtre, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dezenfeksiyon",
+          "decision": "PASS",
+          "reason": "Dezenfeksiyon, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "25 metre",
+          "decision": "PASS",
+          "reason": "25 metre, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "50 metre",
+          "decision": "PASS",
+          "reason": "50 metre, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Derin uç",
+          "decision": "PASS",
+          "reason": "Derin uç, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su seviyesi",
+          "decision": "PASS",
+          "reason": "Su seviyesi, Yüzme havuzu ile su yarışına uygun tesis ve donanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "8bb265eeabe7137206ab6125cdefd4ec1d99fe941f6f62b7129942d6c71df2e9",
+      "record_sha256": "623206978851397043fd3e956681d6eed70e049860fe4f78473cca4ace206990",
+      "decision": "PASS",
+      "word": "Spor salonu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Spor salonu Spor kategorisinde yaygın tanınan easy kavramdır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Egzersiz",
+          "decision": "PASS",
+          "reason": "Egzersiz, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşu bandı",
+          "decision": "PASS",
+          "reason": "Koşu bandı, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ağırlık",
+          "decision": "PASS",
+          "reason": "Ağırlık, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ter",
+          "decision": "PASS",
+          "reason": "Ter, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Minder",
+          "decision": "PASS",
+          "reason": "Minder, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Üyelik",
+          "decision": "PASS",
+          "reason": "Üyelik, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ayna",
+          "decision": "PASS",
+          "reason": "Ayna, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Duş",
+          "decision": "PASS",
+          "reason": "Duş, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Eğitmen",
+          "decision": "PASS",
+          "reason": "Eğitmen, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Turnike",
+          "decision": "PASS",
+          "reason": "Turnike, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Isınma",
+          "decision": "PASS",
+          "reason": "Isınma, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Program",
+          "decision": "PASS",
+          "reason": "Program, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Set",
+          "decision": "PASS",
+          "reason": "Set, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Soyunma odası",
+          "decision": "PASS",
+          "reason": "Soyunma odası, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dambıl",
+          "decision": "PASS",
+          "reason": "Dambıl, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Esneme",
+          "decision": "PASS",
+          "reason": "Esneme, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Müzik",
+          "decision": "PASS",
+          "reason": "Müzik, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hava dolaşımı",
+          "decision": "PASS",
+          "reason": "Hava dolaşımı, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ekipman sırası",
+          "decision": "PASS",
+          "reason": "Ekipman sırası, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hijyen spreyi",
+          "decision": "PASS",
+          "reason": "Hijyen spreyi, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Su sebili",
+          "decision": "PASS",
+          "reason": "Su sebili, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ağırlık rafı",
+          "decision": "PASS",
+          "reason": "Ağırlık rafı, Spor salonu ile egzersiz tesisi bakımından açıklanabilir farklı nesne, hareket, parça veya deneyim bağı kuruyor; cevap kökünü doğrudan vermiyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dolap kilidi",
+          "decision": "PASS",
+          "reason": "Dolap kilidi, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zemin kauçuğu",
+          "decision": "PASS",
+          "reason": "Zemin kauçuğu, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Akşam yoğunluğu",
+          "decision": "PASS",
+          "reason": "Akşam yoğunluğu, Spor salonu ile egzersiz tesisi bakımından açıklanabilir farklı nesne, hareket, parça veya deneyim bağı kuruyor; cevap kökünü doğrudan vermiyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Grup dersi",
+          "decision": "PASS",
+          "reason": "Grup dersi, Spor salonu ile iç mekân egzersiz tesisi ve kullanımı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "88324a982198eecf1afb54489cd310cb8883064f9eaf5d63c234dbccb4b58766",
+      "record_sha256": "59be01c5c9b16f0033c96b9289c1cf7c51923d3ec6e69d2ad07958c68148da39",
+      "decision": "PASS",
+      "word": "Spor ayakkabısı",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Spor ayakkabısı Spor kategorisinde yaygın tanınan easy kavramdır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Bağcık",
+          "decision": "PASS",
+          "reason": "Bağcık, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Taban",
+          "decision": "PASS",
+          "reason": "Taban, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koşu",
+          "decision": "PASS",
+          "reason": "Koşu, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Adım",
+          "decision": "PASS",
+          "reason": "Adım, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çorap",
+          "decision": "PASS",
+          "reason": "Çorap, Spor ayakkabısı ile spor için ayak giysisi bakımından açıklanabilir farklı nesne, hareket, parça veya deneyim bağı kuruyor; cevap kökünü doğrudan vermiyor."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kauçuk",
+          "decision": "PASS",
+          "reason": "Kauçuk, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rahatlık",
+          "decision": "PASS",
+          "reason": "Rahatlık, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kumaş",
+          "decision": "PASS",
+          "reason": "Kumaş, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çift",
+          "decision": "PASS",
+          "reason": "Çift, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yastıklama",
+          "decision": "PASS",
+          "reason": "Yastıklama, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Topuk",
+          "decision": "PASS",
+          "reason": "Topuk, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilek",
+          "decision": "PASS",
+          "reason": "Bilek, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Diş",
+          "decision": "PASS",
+          "reason": "Diş, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Numara",
+          "decision": "PASS",
+          "reason": "Numara, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Tutuş",
+          "decision": "PASS",
+          "reason": "Tutuş, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Esneklik",
+          "decision": "PASS",
+          "reason": "Esneklik, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "File kumaş",
+          "decision": "PASS",
+          "reason": "File kumaş, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İç taban",
+          "decision": "PASS",
+          "reason": "İç taban, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Aşınma izi",
+          "decision": "PASS",
+          "reason": "Aşınma izi, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dikiş hattı",
+          "decision": "PASS",
+          "reason": "Dikiş hattı, Spor ayakkabısı ile spor için ayak giysisi bakımından açıklanabilir farklı nesne, hareket, parça veya deneyim bağı kuruyor; cevap kökünü doğrudan vermiyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Reflektör şerit",
+          "decision": "PASS",
+          "reason": "Gece koşusunda görünürlüğü artıran ayakkabı parçasıdır; topuk ya da taban özelliğinin yeniden ifadesi değildir."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ayak kemeri",
+          "decision": "PASS",
+          "reason": "Ayak kemeri, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Pronasyon",
+          "decision": "PASS",
+          "reason": "Pronasyon, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yedek çift",
+          "decision": "PASS",
+          "reason": "Yedek çift, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Terleme",
+          "decision": "PASS",
+          "reason": "Terleme, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bağcık düğümü",
+          "decision": "PASS",
+          "reason": "Bağcık düğümü, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yol koşusu",
+          "decision": "PASS",
+          "reason": "Yol koşusu, Spor ayakkabısı ile hareket için tasarlanan ayak giysisi ve fiziksel özellikleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "ac4b77646a6cd659277c85c9d1ceb70f2f37043d91c57d79bca86eee912e1f11",
+      "record_sha256": "325e9510c3f6addbb219f264d87fc36660e8c4577f52c3ef54253e8a1b476b1a",
+      "decision": "PASS",
+      "word": "Minder",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Minder Spor kategorisinde yaygın tanınan easy kavramdır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yumuşak",
+          "decision": "PASS",
+          "reason": "Yumuşak, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Düşüş",
+          "decision": "PASS",
+          "reason": "Düşüş, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Güreş",
+          "decision": "PASS",
+          "reason": "Güreş, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Jimnastik",
+          "decision": "PASS",
+          "reason": "Jimnastik, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Yer",
+          "decision": "PASS",
+          "reason": "Yer, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Denge",
+          "decision": "PASS",
+          "reason": "Denge, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Zıplama",
+          "decision": "PASS",
+          "reason": "Zıplama, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kalınlık",
+          "decision": "PASS",
+          "reason": "Kalınlık, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Köpük",
+          "decision": "PASS",
+          "reason": "Köpük, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kaplama",
+          "decision": "PASS",
+          "reason": "Kaplama, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kayma",
+          "decision": "PASS",
+          "reason": "Kayma, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Katlanma",
+          "decision": "PASS",
+          "reason": "Katlanma, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dikiş",
+          "decision": "PASS",
+          "reason": "Dikiş, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Esneme",
+          "decision": "PASS",
+          "reason": "Esneme, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çocuk sporları",
+          "decision": "PASS",
+          "reason": "Çocuk sporları, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çıplak ayak",
+          "decision": "PASS",
+          "reason": "Çıplak ayak, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Darbe emme",
+          "decision": "PASS",
+          "reason": "Darbe emme, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yüzey sürtünmesi",
+          "decision": "PASS",
+          "reason": "Yüzey sürtünmesi, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Baş koruma",
+          "decision": "PASS",
+          "reason": "Baş koruma, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Düşme tekniği",
+          "decision": "PASS",
+          "reason": "Düşme tekniği, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Eklem yükü",
+          "decision": "PASS",
+          "reason": "Eklem yükü, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Modüler parça",
+          "decision": "PASS",
+          "reason": "Modüler parça, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Islak bez",
+          "decision": "PASS",
+          "reason": "Islak bez, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Salon zemini",
+          "decision": "PASS",
+          "reason": "Salon zemini, Minder ile yumuşak spor zemini ve koruyucu işlevi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Tatami",
+          "decision": "PASS",
+          "reason": "Tatami, Minder ile koruyucu spor zemini bakımından açıklanabilir farklı nesne, hareket, parça veya deneyim bağı kuruyor; cevap kökünü doğrudan vermiyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Judo",
+          "decision": "PASS",
+          "reason": "Judo, Minder ile koruyucu spor zemini bakımından açıklanabilir farklı nesne, hareket, parça veya deneyim bağı kuruyor; cevap kökünü doğrudan vermiyor."
+        }
+      ]
+    },
+    {
+      "record_id": "78a5465468800a954a85255c4f7776cfc5157058d2b043c44e94f98c3820b43c",
+      "record_sha256": "c5e4626141f3191f974b9cfe09c2237e409f0fca20a09e23b43b498af0c647df",
+      "decision": "PASS",
+      "word": "Kale direği",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kale direği Spor kategorisinde yaygın tanınan easy kavramdır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kaleci",
+          "decision": "PASS",
+          "reason": "Kaleci, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Şut",
+          "decision": "PASS",
+          "reason": "Şut, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Top",
+          "decision": "PASS",
+          "reason": "Top, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Gol",
+          "decision": "PASS",
+          "reason": "Gol, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ağ",
+          "decision": "PASS",
+          "reason": "Ağ, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çerçeve",
+          "decision": "PASS",
+          "reason": "Çerçeve, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Beyaz",
+          "decision": "PASS",
+          "reason": "Beyaz, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çizgi",
+          "decision": "PASS",
+          "reason": "Çizgi, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Üst köşe",
+          "decision": "PASS",
+          "reason": "Üst köşe, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Metal",
+          "decision": "PASS",
+          "reason": "Metal, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sekme",
+          "decision": "PASS",
+          "reason": "Sekme, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ölçü",
+          "decision": "PASS",
+          "reason": "Ölçü, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çim",
+          "decision": "PASS",
+          "reason": "Çim, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Montaj",
+          "decision": "PASS",
+          "reason": "Montaj, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çapraz vuruş",
+          "decision": "PASS",
+          "reason": "Çapraz vuruş, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Penaltı",
+          "decision": "PASS",
+          "reason": "Penaltı, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çatala vurmak",
+          "decision": "PASS",
+          "reason": "Çatala vurmak, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Üçgen destek",
+          "decision": "PASS",
+          "reason": "Üçgen destek, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Çelik boru",
+          "decision": "PASS",
+          "reason": "Çelik boru, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Üst çıta",
+          "decision": "PASS",
+          "reason": "Üst çıta, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Topun dönüşü",
+          "decision": "PASS",
+          "reason": "Topun dönüşü, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "File bağlantısı",
+          "decision": "PASS",
+          "reason": "File bağlantısı, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sert çarpma",
+          "decision": "PASS",
+          "reason": "Sert çarpma, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Gölge",
+          "decision": "PASS",
+          "reason": "Gölge, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kamera açısı",
+          "decision": "PASS",
+          "reason": "Kamera açısı, Kale direği ile futbol hedefinin fiziksel parçası ve vuruş ilişkisi bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Paslanma",
+          "decision": "PASS",
+          "reason": "Paslanma, Kale direği ile futbol kale yapısı bakımından açıklanabilir farklı nesne, hareket, parça veya deneyim bağı kuruyor; cevap kökünü doğrudan vermiyor."
+        }
+      ]
+    },
+    {
+      "record_id": "4d4332c23f27a48e80b4a3bce630212cd59387c488e40e958499660fa48559fc",
+      "record_sha256": "80331fd82960cb3ea94a4a2abf3782f71c7a1b6af58b44fa8e9767a7ae2c8da2",
+      "decision": "PASS",
+      "word": "Boks eldiveni",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Boks eldiveni Spor kategorisinde yaygın tanınan easy kavramdır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Yumruk",
+          "decision": "PASS",
+          "reason": "Yumruk, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ring",
+          "decision": "PASS",
+          "reason": "Ring, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Rakip",
+          "decision": "PASS",
+          "reason": "Rakip, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tur",
+          "decision": "PASS",
+          "reason": "Tur, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Eller",
+          "decision": "PASS",
+          "reason": "Eller, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Darbe",
+          "decision": "PASS",
+          "reason": "Darbe, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenman",
+          "decision": "PASS",
+          "reason": "Antrenman, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Deri",
+          "decision": "PASS",
+          "reason": "Deri, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Dolgu",
+          "decision": "PASS",
+          "reason": "Dolgu, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Bilek bağı",
+          "decision": "PASS",
+          "reason": "Bilek bağı, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Parmak kapatma",
+          "decision": "PASS",
+          "reason": "Parmak kapatma, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ons",
+          "decision": "PASS",
+          "reason": "Ons, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ter",
+          "decision": "PASS",
+          "reason": "Ter, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İç astar",
+          "decision": "PASS",
+          "reason": "İç astar, Boks eldiveni ile boks el koruması bakımından açıklanabilir farklı nesne, hareket, parça veya deneyim bağı kuruyor; cevap kökünü doğrudan vermiyor."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Antrenman torbası",
+          "decision": "PASS",
+          "reason": "Antrenman torbası, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çene koruması",
+          "decision": "PASS",
+          "reason": "Çene koruması, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sert vuruş",
+          "decision": "PASS",
+          "reason": "Sert vuruş, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Köpük katman",
+          "decision": "PASS",
+          "reason": "Köpük katman, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Cırt cırt",
+          "decision": "PASS",
+          "reason": "Cırt cırt, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Başlık",
+          "decision": "PASS",
+          "reason": "Başlık, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Maç öncesi sarma",
+          "decision": "PASS",
+          "reason": "Maç öncesi sarma, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Kavrama çubuğu",
+          "decision": "PASS",
+          "reason": "Kavrama çubuğu, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Farklı ağırlıklar",
+          "decision": "PASS",
+          "reason": "Farklı ağırlıklar, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sakatlık önleme",
+          "decision": "PASS",
+          "reason": "Sakatlık önleme, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bilek hizası",
+          "decision": "PASS",
+          "reason": "Bilek hizası, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dış kaplama",
+          "decision": "PASS",
+          "reason": "Dış kaplama, Boks eldiveni ile ringde kullanılan el koruması ve yapısı bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "107aa44e23ac7615efd531a48f4d1305ebed94a51aa3888ad238f74a14aa46ad",
+      "record_sha256": "55809ab63d072864fc16cd5f7b246aa4c1a754e9e67309ab65c5ec5ff20d5c06",
+      "decision": "PASS",
+      "word": "Yedek oyuncu",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Yedek oyuncu Spor kategorisinde yaygın tanınan easy kavramdır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Kulübe",
+          "decision": "PASS",
+          "reason": "Kulübe, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bekleme",
+          "decision": "PASS",
+          "reason": "Bekleme, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Forma",
+          "decision": "PASS",
+          "reason": "Forma, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Maç",
+          "decision": "PASS",
+          "reason": "Maç, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Takım",
+          "decision": "PASS",
+          "reason": "Takım, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Antrenör",
+          "decision": "PASS",
+          "reason": "Antrenör, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Değişiklik",
+          "decision": "PASS",
+          "reason": "Değişiklik, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Isınma",
+          "decision": "PASS",
+          "reason": "Isınma, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Saha kenarı",
+          "decision": "PASS",
+          "reason": "Saha kenarı, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İlk on bir",
+          "decision": "PASS",
+          "reason": "İlk on bir, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sonradan giriş",
+          "decision": "PASS",
+          "reason": "Sonradan giriş, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Numara tabelası",
+          "decision": "PASS",
+          "reason": "Numara tabelası, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Yorgunluk",
+          "decision": "PASS",
+          "reason": "Yorgunluk, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Sakatlık",
+          "decision": "PASS",
+          "reason": "Sakatlık, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Görev",
+          "decision": "PASS",
+          "reason": "Görev, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Maç kadrosu",
+          "decision": "PASS",
+          "reason": "Maç kadrosu, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Devre arası",
+          "decision": "PASS",
+          "reason": "Devre arası, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Fırsat",
+          "decision": "PASS",
+          "reason": "Fırsat, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Hamle",
+          "decision": "PASS",
+          "reason": "Hamle, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Zamanlama",
+          "decision": "PASS",
+          "reason": "Zamanlama, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son dakika",
+          "decision": "PASS",
+          "reason": "Son dakika, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rotasyon",
+          "decision": "PASS",
+          "reason": "Rotasyon, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Süre kazanma",
+          "decision": "PASS",
+          "reason": "Süre kazanma, Yedek oyuncu ile takım kadrosunda sonradan oyuna giren kişi bakımından açıklanabilir farklı nesne, hareket, parça veya deneyim bağı kuruyor; cevap kökünü doğrudan vermiyor."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Soğuyan kaslar",
+          "decision": "PASS",
+          "reason": "Soğuyan kaslar, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "İkinci yarı",
+          "decision": "PASS",
+          "reason": "İkinci yarı, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sürpriz katkı",
+          "decision": "PASS",
+          "reason": "Sürpriz katkı, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ek süre",
+          "decision": "PASS",
+          "reason": "Ek süre, Yedek oyuncu ile maça sonradan girebilen takım üyesinin rolü bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "4df236174341927d706914218d95f9e9875e517980db9ca8738ad3f20681e69a",
+      "record_sha256": "509f88235402b66ba65a6b8334f16271f162623f2d4b6cf4203f8ce083597abd",
+      "decision": "PASS",
+      "word": "Kask",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kask Spor kategorisinde yaygın tanınan easy kavramdır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Baş",
+          "decision": "PASS",
+          "reason": "Baş, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Koruma",
+          "decision": "PASS",
+          "reason": "Koruma, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Bisiklet",
+          "decision": "PASS",
+          "reason": "Bisiklet, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Motor",
+          "decision": "PASS",
+          "reason": "Motor, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Düşüş",
+          "decision": "PASS",
+          "reason": "Düşüş, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kayış",
+          "decision": "PASS",
+          "reason": "Kayış, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Kabuk",
+          "decision": "PASS",
+          "reason": "Kabuk, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Çarpma",
+          "decision": "PASS",
+          "reason": "Çarpma, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Güvenlik",
+          "decision": "PASS",
+          "reason": "Güvenlik, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kafa travması",
+          "decision": "PASS",
+          "reason": "Kaskın temel işlevi düşme ve darbede kafa yaralanması riskini azaltmaktır; ölçü veya genel ekipman niteliği değildir."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İç köpük",
+          "decision": "PASS",
+          "reason": "İç köpük, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Havalandırma",
+          "decision": "PASS",
+          "reason": "Havalandırma, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ayarlama",
+          "decision": "PASS",
+          "reason": "Ayarlama, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Vizör",
+          "decision": "PASS",
+          "reason": "Vizör, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Beden",
+          "decision": "PASS",
+          "reason": "Beden, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Çatlak",
+          "decision": "PASS",
+          "reason": "Çatlak, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Ter",
+          "decision": "PASS",
+          "reason": "Ter, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Takmak",
+          "decision": "PASS",
+          "reason": "Takmak, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Darbe testi",
+          "decision": "PASS",
+          "reason": "Darbe testi, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Ense ayarı",
+          "decision": "PASS",
+          "reason": "Ense ayarı, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sertifika etiketi",
+          "decision": "PASS",
+          "reason": "Sertifika etiketi, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yedek ped",
+          "decision": "PASS",
+          "reason": "Yedek ped, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Baş çevresi",
+          "decision": "PASS",
+          "reason": "Baş çevresi, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Sert plastik",
+          "decision": "PASS",
+          "reason": "Sert plastik, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Düşen taş",
+          "decision": "PASS",
+          "reason": "Düşen taş, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Toka sesi",
+          "decision": "PASS",
+          "reason": "Toka sesi, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Değiştirme zamanı",
+          "decision": "PASS",
+          "reason": "Değiştirme zamanı, Kask ile başı koruyan spor ekipmanı ve parçaları bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        }
+      ]
+    },
+    {
+      "record_id": "352766c7403a2be722c66f910df7574d09f1b5ad7d4a3a11b730e4bcc93ddabb",
+      "record_sha256": "aa225c77845d24d341cb8fe34a2caea7b86c10c966faa3c082293202dd4e3068",
+      "decision": "PASS",
+      "word": "Kırmızı kart",
+      "word_review": {
+        "decision": "PASS",
+        "reason": "Kırmızı kart Spor kategorisinde yaygın tanınır ve easy düzeyine uygundur. Kırmızı kart ile Sarı kart farklı yaptırımlardır."
+      },
+      "hint_reviews": [
+        {
+          "difficulty": "easy",
+          "hint": "Hakem",
+          "decision": "PASS",
+          "reason": "Hakem, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Ceza",
+          "decision": "PASS",
+          "reason": "Ceza, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyun dışı",
+          "decision": "PASS",
+          "reason": "Oyun dışı, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Futbol",
+          "decision": "PASS",
+          "reason": "Futbol, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Faul",
+          "decision": "PASS",
+          "reason": "Faul, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Cep",
+          "decision": "PASS",
+          "reason": "Cep, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Oyuncu",
+          "decision": "PASS",
+          "reason": "Oyuncu, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Tükürme",
+          "decision": "PASS",
+          "reason": "Futbolda tükürme eylemi doğrudan ihraç gerekçesi olabilir; diğer sert müdahale ve hakaret ipuçlarından ayrı ihlaldir."
+        },
+        {
+          "difficulty": "easy",
+          "hint": "Sert müdahale",
+          "decision": "PASS",
+          "reason": "Sert müdahale, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "İkinci sarı",
+          "decision": "PASS",
+          "reason": "İkinci sarı, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Direkt gösterme",
+          "decision": "PASS",
+          "reason": "Direkt gösterme, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Soyunma odası",
+          "decision": "PASS",
+          "reason": "İhraç edilen oyuncunun oyun alanını terk ederek gittiği yerle doğal bağ kurar; sonraki maç cezasını tekrar etmez."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "On kişi",
+          "decision": "PASS",
+          "reason": "On kişi, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Disiplin",
+          "decision": "PASS",
+          "reason": "Disiplin, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Kavga",
+          "decision": "PASS",
+          "reason": "Kavga, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Hakaret",
+          "decision": "PASS",
+          "reason": "Hakaret, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Protesto",
+          "decision": "PASS",
+          "reason": "Protesto, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "medium",
+          "hint": "Teknik alan",
+          "decision": "PASS",
+          "reason": "Teknik alan, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Son adam",
+          "decision": "PASS",
+          "reason": "Son adam, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Bariz gol şansı",
+          "decision": "PASS",
+          "reason": "Bariz gol şansı, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Dirsek",
+          "decision": "PASS",
+          "reason": "Dirsek, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Şiddetli hareket",
+          "decision": "PASS",
+          "reason": "Şiddetli hareket, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Cezalı duruma düşme",
+          "decision": "PASS",
+          "reason": "Cezalı duruma düşme, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "VAR incelemesi",
+          "decision": "PASS",
+          "reason": "VAR incelemesi, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Rapor",
+          "decision": "PASS",
+          "reason": "Rapor, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "PFDK",
+          "decision": "PASS",
+          "reason": "Türkiye futbolunda ihraç ve disiplin olaylarının görüşüldüğü kuruldur; oyuncunun tribüne gitmesi gerektiği gibi yanlış koşul içermez."
+        },
+        {
+          "difficulty": "hard",
+          "hint": "Yedek kulübesi",
+          "decision": "PASS",
+          "reason": "Yedek kulübesi, Kırmızı kart ile hakemin oyundan çıkarma yaptırımı ve gerekçeleri bakımından açıklanabilir ayrı bir nesne, olay, ölçü veya deneyim çağrışımıdır; cevabı doğrudan adlandırmaz."
+        }
+      ]
+    }
+  ]
+}

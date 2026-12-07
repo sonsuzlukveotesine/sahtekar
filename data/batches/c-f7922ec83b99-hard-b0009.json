@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "8ac36cb098971998804c3caa2114bcea6d9c2bd0c298afe354b0d49a6e2a128a",
+    "batch_id": "c-f7922ec83b99-hard-b0009",
+    "runtime": {
+      "word": "Alan savunması",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Basketbol",
+          "Pota",
+          "Boyalı bölge",
+          "Beşli diziliş",
+          "Rakip",
+          "Pas yolu",
+          "Blok",
+          "Hücum",
+          "Takım"
+        ],
+        "medium": [
+          "Kayma",
+          "Yardım",
+          "Eşleşme",
+          "Köşe üçlüğü",
+          "Boşluk",
+          "Perde",
+          "Rotasyon",
+          "Dış şut",
+          "Ribaund"
+        ],
+        "hard": [
+          "2-3 düzeni",
+          "Zayıf taraf",
+          "Şutör",
+          "Çapraz pas",
+          "Dip çizgi",
+          "Topun yönü",
+          "Kapanan koridor",
+          "Görev paylaşımı",
+          "Çember koruması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0009 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:19:12.567044+00:00",
+      "rationale": "hard: Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik; günlük sözcüklerden oluşsa da oyun bilgisi gerektirir.\nhintability HIGH: Alan savunması için kişi, yer, olay, kural ve sonuç alanlarından 27 farklı kısa çağrışım kurulabilir.\neasy/Basketbol: Basketbol, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; easy çağrışımıdır.\neasy/Pota: Pota, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; easy çağrışımıdır.\neasy/Boyalı bölge: Boyalı bölge, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; easy çağrışımıdır.\neasy/Beşli diziliş: Beşli diziliş, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; easy çağrışımıdır.\neasy/Rakip: Rakip, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; easy çağrışımıdır.\neasy/Pas yolu: Pas yolu, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; easy çağrışımıdır.\neasy/Blok: Blok, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; easy çağrışımıdır.\neasy/Hücum: Hücum, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; easy çağrışımıdır.\neasy/Takım: Takım, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; easy çağrışımıdır.\nmedium/Kayma: Kayma, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; medium çağrışımıdır.\nmedium/Yardım: Yardım, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; medium çağrışımıdır.\nmedium/Eşleşme: Eşleşme, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; medium çağrışımıdır.\nmedium/Köşe üçlüğü: Köşe üçlüğü, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; medium çağrışımıdır.\nmedium/Boşluk: Boşluk, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; medium çağrışımıdır.\nmedium/Perde: Perde, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; medium çağrışımıdır.\nmedium/Rotasyon: Rotasyon, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; medium çağrışımıdır.\nmedium/Dış şut: Dış şut, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; medium çağrışımıdır.\nmedium/Ribaund: Ribaund, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; medium çağrışımıdır.\nhard/2-3 düzeni: 2-3 düzeni, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; hard çağrışımıdır.\nhard/Zayıf taraf: Zayıf taraf, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; hard çağrışımıdır.\nhard/Şutör: Şutör, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; hard çağrışımıdır.\nhard/Çapraz pas: Çapraz pas, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; hard çağrışımıdır.\nhard/Dip çizgi: Alan savunmasına karşı hücumun kullandığı saha kenarlarından biridir.\nhard/Topun yönü: Topun yönü, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; hard çağrışımıdır.\nhard/Kapanan koridor: Kapanan koridor, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; hard çağrışımıdır.\nhard/Görev paylaşımı: Görev paylaşımı, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; hard çağrışımıdır.\nhard/Çember koruması: Çember koruması, Alan savunması bağlamında Basketbol ve benzeri takım oyunlarında oyuncunun kişiden çok bölgeyi koruduğu taktik ile ilişkilidir; hard çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a6395fb76b7bc26be55d8dcb76a3eb364f8cbfee5ae9f9d4e2d862fd87d8f548",
+    "batch_id": "c-f7922ec83b99-hard-b0009",
+    "runtime": {
+      "word": "Ofsayt tuzağı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Futbol",
+          "Defans",
+          "Bayrak",
+          "Hücumcu",
+          "Pas",
+          "Çizgi",
+          "Gol",
+          "Koşu",
+          "Düdük"
+        ],
+        "medium": [
+          "Stoper",
+          "Aynı anda çıkış",
+          "Yardımcı hakem",
+          "Savunma arkası",
+          "Zamanlama",
+          "İleri adım",
+          "Boş koşu",
+          "Derin pas",
+          "Rakip forvet"
+        ],
+        "hard": [
+          "VAR çizgisi",
+          "Erken hareket",
+          "Öne çıkan hat",
+          "Omuz hizası",
+          "Topa dokunuş",
+          "Dar aralık",
+          "Son savunmacı",
+          "Kaleciyle karşı karşıya",
+          "Milimetrik karar"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0009 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:19:12.567705+00:00",
+      "rationale": "hard: Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği; zamanlama bilgisi gerektirir.\nhintability HIGH: Ofsayt tuzağı için kişi, yer, olay, kural ve sonuç alanlarından 27 farklı kısa çağrışım kurulabilir.\neasy/Futbol: Futbol, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; easy çağrışımıdır.\neasy/Defans: Defans, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; easy çağrışımıdır.\neasy/Bayrak: Bayrak, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; easy çağrışımıdır.\neasy/Hücumcu: Hücumcu, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; easy çağrışımıdır.\neasy/Pas: Pas, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; easy çağrışımıdır.\neasy/Çizgi: Çizgi, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; easy çağrışımıdır.\neasy/Gol: Gol, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; easy çağrışımıdır.\neasy/Koşu: Koşu, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; easy çağrışımıdır.\neasy/Düdük: Düdük, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; easy çağrışımıdır.\nmedium/Stoper: Stoper, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; medium çağrışımıdır.\nmedium/Aynı anda çıkış: Aynı anda çıkış, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; medium çağrışımıdır.\nmedium/Yardımcı hakem: Yardımcı hakem, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; medium çağrışımıdır.\nmedium/Savunma arkası: Savunma arkası, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; medium çağrışımıdır.\nmedium/Zamanlama: Zamanlama, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; medium çağrışımıdır.\nmedium/İleri adım: İleri adım, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; medium çağrışımıdır.\nmedium/Boş koşu: Boş koşu, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; medium çağrışımıdır.\nmedium/Derin pas: Derin pas, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; medium çağrışımıdır.\nmedium/Rakip forvet: Rakip forvet, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; medium çağrışımıdır.\nhard/VAR çizgisi: VAR çizgisi, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; hard çağrışımıdır.\nhard/Erken hareket: Erken hareket, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; hard çağrışımıdır.\nhard/Öne çıkan hat: Öne çıkan hat, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; hard çağrışımıdır.\nhard/Omuz hizası: Omuz hizası, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; hard çağrışımıdır.\nhard/Topa dokunuş: Topa dokunuş, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; hard çağrışımıdır.\nhard/Dar aralık: Dar aralık, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; hard çağrışımıdır.\nhard/Son savunmacı: Ofsayt konumu belirlenirken hücumcu son savunma oyuncusuyla karşılaştırılır.\nhard/Kaleciyle karşı karşıya: Kaleciyle karşı karşıya, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; hard çağrışımıdır.\nhard/Milimetrik karar: Milimetrik karar, Ofsayt tuzağı bağlamında Futbolda savunma hattının eşgüdümlü öne çıkışıyla rakibi kurala takma taktiği ile ilişkilidir; hard çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f48d021a4ccf1f7b01a70dd783928ab1901f4adbb3f77ec14bd170313449db1d",
+    "batch_id": "c-f7922ec83b99-hard-b0009",
+    "runtime": {
+      "word": "Hakem raporu",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Maç",
+          "Düdük",
+          "Karar",
+          "Futbol",
+          "Ceza",
+          "İtiraz",
+          "Oyuncu",
+          "Kırmızı kart",
+          "Federasyon"
+        ],
+        "medium": [
+          "Olay kaydı",
+          "Disiplin",
+          "İmza",
+          "Karşılaşma sonu",
+          "Şikâyet",
+          "Gözlemci",
+          "Tutanak",
+          "Gerekçe",
+          "İnceleme"
+        ],
+        "hard": [
+          "Ceza kurulu",
+          "Ek belge",
+          "Evrak numarası",
+          "Görüntü kaydı",
+          "Kurula sevk",
+          "Hak mahrumiyeti",
+          "İfade istemi",
+          "Saha olayları",
+          "Resmî teslim"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0009 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:19:12.567894+00:00",
+      "rationale": "hard: Karşılaşma sonrası olay ve kararların resmî kaydı; maç dışı disiplin süreci bilgisi gerektirir.\nhintability HIGH: Hakem raporu için kişi, yer, olay, kural ve sonuç alanlarından 27 farklı kısa çağrışım kurulabilir.\neasy/Maç: Maç, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; easy çağrışımıdır.\neasy/Düdük: Düdük, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; easy çağrışımıdır.\neasy/Karar: Karar, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; easy çağrışımıdır.\neasy/Futbol: Futbol, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; easy çağrışımıdır.\neasy/Ceza: Ceza, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; easy çağrışımıdır.\neasy/İtiraz: İtiraz, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; easy çağrışımıdır.\neasy/Oyuncu: Oyuncu, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; easy çağrışımıdır.\neasy/Kırmızı kart: Kırmızı kart, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; easy çağrışımıdır.\neasy/Federasyon: Federasyon, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; easy çağrışımıdır.\nmedium/Olay kaydı: Olay kaydı, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; medium çağrışımıdır.\nmedium/Disiplin: Disiplin, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; medium çağrışımıdır.\nmedium/İmza: İmza, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; medium çağrışımıdır.\nmedium/Karşılaşma sonu: Karşılaşma sonu, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; medium çağrışımıdır.\nmedium/Şikâyet: Şikâyet, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; medium çağrışımıdır.\nmedium/Gözlemci: Gözlemci, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; medium çağrışımıdır.\nmedium/Tutanak: Tutanak, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; medium çağrışımıdır.\nmedium/Gerekçe: Gerekçe, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; medium çağrışımıdır.\nmedium/İnceleme: İnceleme, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; medium çağrışımıdır.\nhard/Ceza kurulu: Hakemin yazılı olay kaydı disiplin kuruluna dayanak olabilir.\nhard/Ek belge: Ek belge, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; hard çağrışımıdır.\nhard/Evrak numarası: Evrak numarası, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; hard çağrışımıdır.\nhard/Görüntü kaydı: Görüntü kaydı, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; hard çağrışımıdır.\nhard/Kurula sevk: Kurula sevk, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; hard çağrışımıdır.\nhard/Hak mahrumiyeti: Hak mahrumiyeti, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; hard çağrışımıdır.\nhard/İfade istemi: İfade istemi, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; hard çağrışımıdır.\nhard/Saha olayları: Saha olayları, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; hard çağrışımıdır.\nhard/Resmî teslim: Resmî teslim, Hakem raporu bağlamında Karşılaşma sonrası olay ve kararların resmî kaydı ile ilişkilidir; hard çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5bed58111e196764c177ef8b6fe43574b787337a2a9edcf41ad2a15dbfc85f1d",
+    "batch_id": "c-f7922ec83b99-hard-b0009",
+    "runtime": {
+      "word": "Olimpiyat boykotu",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ülke",
+          "Oyunlar",
+          "Katılım",
+          "Sporcu",
+          "Protesto",
+          "Madalyalar",
+          "Tören",
+          "Bayrak",
+          "Delegasyon"
+        ],
+        "medium": [
+          "Siyasi karar",
+          "Diplomasi",
+          "Açıklama",
+          "Yokluk",
+          "Kafile",
+          "Uluslararası gerilim",
+          "Televizyon yayını",
+          "Alternatif yarış",
+          "Geri çekilme"
+        ],
+        "hard": [
+          "Moskova 1980",
+          "Los Angeles 1984",
+          "Afganistan işgali",
+          "Soğuk Savaş",
+          "Devlet başkanları",
+          "Siyasi yaptırım",
+          "Ulusal komite",
+          "Karşı blok",
+          "Dört yıllık bekleyiş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0009 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:19:12.568012+00:00",
+      "rationale": "hard: Siyasi nedenle oyunlara katılmama kararı; spor ve tarih bağlamını birleştirir.\nhintability HIGH: Olimpiyat boykotu için kişi, yer, olay, kural ve sonuç alanlarından 27 farklı kısa çağrışım kurulabilir.\neasy/Ülke: Ülke, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; easy çağrışımıdır.\neasy/Oyunlar: Oyunlar, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; easy çağrışımıdır.\neasy/Katılım: Katılım, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; easy çağrışımıdır.\neasy/Sporcu: Sporcu, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; easy çağrışımıdır.\neasy/Protesto: Protesto, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; easy çağrışımıdır.\neasy/Madalyalar: Madalyalar, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; easy çağrışımıdır.\neasy/Tören: Tören, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; easy çağrışımıdır.\neasy/Bayrak: Bayrak, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; easy çağrışımıdır.\neasy/Delegasyon: Delegasyon, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; easy çağrışımıdır.\nmedium/Siyasi karar: Siyasi karar, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; medium çağrışımıdır.\nmedium/Diplomasi: Diplomasi, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; medium çağrışımıdır.\nmedium/Açıklama: Açıklama, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; medium çağrışımıdır.\nmedium/Yokluk: Yokluk, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; medium çağrışımıdır.\nmedium/Kafile: Kafile, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; medium çağrışımıdır.\nmedium/Uluslararası gerilim: Uluslararası gerilim, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; medium çağrışımıdır.\nmedium/Televizyon yayını: Televizyon yayını, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; medium çağrışımıdır.\nmedium/Alternatif yarış: Alternatif yarış, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; medium çağrışımıdır.\nmedium/Geri çekilme: Geri çekilme, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; medium çağrışımıdır.\nhard/Moskova 1980: Moskova 1980, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; hard çağrışımıdır.\nhard/Los Angeles 1984: Los Angeles 1984, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; hard çağrışımıdır.\nhard/Afganistan işgali: 1980 Moskova Oyunları boykotunun tarihsel siyasi gerekçesidir.\nhard/Soğuk Savaş: Soğuk Savaş, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; hard çağrışımıdır.\nhard/Devlet başkanları: Oyunlara katılmama çağrısı devlet yönetiminden gelebilir.\nhard/Siyasi yaptırım: Katılmama kararı uluslararası siyasi baskı biçimi olarak uygulanabilir.\nhard/Ulusal komite: Ulusal komite, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; hard çağrışımıdır.\nhard/Karşı blok: Soğuk Savaş döneminde oyunlara katılım iki siyasi blok arasında gerilim konusu olmuştur.\nhard/Dört yıllık bekleyiş: Dört yıllık bekleyiş, Olimpiyat boykotu bağlamında Siyasi nedenle oyunlara katılmama kararı ile ilişkilidir; hard çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "51ba1fd5eae416ecc338ddc9fb387c0dd6cdeb4dc339dc8729566a359a900001",
+    "batch_id": "c-f7922ec83b99-hard-b0009",
+    "runtime": {
+      "word": "Dünya şampiyonası",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ülkeler",
+          "Final",
+          "Madalya",
+          "Sporcu",
+          "Yarışma",
+          "Kupa",
+          "Birincilik",
+          "Rekor",
+          "Milli takım"
+        ],
+        "medium": [
+          "Eleme",
+          "Ev sahibi",
+          "Kafile",
+          "Açılış",
+          "Branş",
+          "Bayrak",
+          "Yayın",
+          "Podyum",
+          "Sıralama"
+        ],
+        "hard": [
+          "Kıta kotası",
+          "Akreditasyon",
+          "Seri başı",
+          "Organizasyon komitesi",
+          "Ulusal marş",
+          "Federasyon takvimi",
+          "Basın merkezi",
+          "Son tur",
+          "Uluslararası jüri"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0009 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:19:12.568104+00:00",
+      "rationale": "hard: Farklı branşlardaki küresel unvan yarışması; kapsamı geniş olduğu için tek bir spora indirgenmez.\nhintability HIGH: Dünya şampiyonası için kişi, yer, olay, kural ve sonuç alanlarından 27 farklı kısa çağrışım kurulabilir.\neasy/Ülkeler: Ülkeler, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; easy çağrışımıdır.\neasy/Final: Final, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; easy çağrışımıdır.\neasy/Madalya: Madalya, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; easy çağrışımıdır.\neasy/Sporcu: Sporcu, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; easy çağrışımıdır.\neasy/Yarışma: Yarışma, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; easy çağrışımıdır.\neasy/Kupa: Kupa, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; easy çağrışımıdır.\neasy/Birincilik: Birincilik, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; easy çağrışımıdır.\neasy/Rekor: Rekor, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; easy çağrışımıdır.\neasy/Milli takım: Milli takım, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; easy çağrışımıdır.\nmedium/Eleme: Eleme, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; medium çağrışımıdır.\nmedium/Ev sahibi: Ev sahibi, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; medium çağrışımıdır.\nmedium/Kafile: Kafile, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; medium çağrışımıdır.\nmedium/Açılış: Açılış, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; medium çağrışımıdır.\nmedium/Branş: Branş, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; medium çağrışımıdır.\nmedium/Bayrak: Bayrak, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; medium çağrışımıdır.\nmedium/Yayın: Yayın, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; medium çağrışımıdır.\nmedium/Podyum: Podyum, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; medium çağrışımıdır.\nmedium/Sıralama: Sıralama, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; medium çağrışımıdır.\nhard/Kıta kotası: Kıta kotası, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; hard çağrışımıdır.\nhard/Akreditasyon: Akreditasyon, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; hard çağrışımıdır.\nhard/Seri başı: Turnuvanın eleme ağacında güçlü katılımcılar seri başı olabilir.\nhard/Organizasyon komitesi: Uluslararası büyük spor etkinliğinin düzenlenmesini bu kurul üstlenir.\nhard/Ulusal marş: Ulusal marş, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; hard çağrışımıdır.\nhard/Federasyon takvimi: Federasyon takvimi, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; hard çağrışımıdır.\nhard/Basın merkezi: Basın merkezi, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; hard çağrışımıdır.\nhard/Son tur: Son tur, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; hard çağrışımıdır.\nhard/Uluslararası jüri: Uluslararası jüri, Dünya şampiyonası bağlamında Farklı branşlardaki küresel unvan yarışması ile ilişkilidir; hard çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "696bd4c4eb51fc9d9d24ed3e676bcedfa5b56d800d2dd4a1403f5da501973a7e",
+    "batch_id": "c-f7922ec83b99-hard-b0009",
+    "runtime": {
+      "word": "Zaman cezası",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Süre",
+          "Kural",
+          "İhlal",
+          "Hakem",
+          "Kronometre",
+          "Yarış",
+          "Duraklama",
+          "Saniye",
+          "Sonuç"
+        ],
+        "medium": [
+          "Pit yolu",
+          "Bekleme",
+          "Sıralama kaybı",
+          "Karar tabelası",
+          "Motor sporları",
+          "Geç bitiş",
+          "Finiş sonrası karar",
+          "Tekrarlanan hata",
+          "Finiş çizgisi"
+        ],
+        "hard": [
+          "Stop-go",
+          "Güvenlik aracı",
+          "Yarış komiserleri",
+          "Sarı çizgi ihlali",
+          "Sarı bayrak",
+          "Son tur bildirimi",
+          "Dereceye ekleme",
+          "İtiraz süresi",
+          "Kural kitabı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0009 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:19:12.568206+00:00",
+      "rationale": "hard: Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım; teknik uygulamaları vardır.\nhintability HIGH: Zaman cezası için kişi, yer, olay, kural ve sonuç alanlarından 27 farklı kısa çağrışım kurulabilir.\neasy/Süre: Süre, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; easy çağrışımıdır.\neasy/Kural: Kural, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; easy çağrışımıdır.\neasy/İhlal: İhlal, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; easy çağrışımıdır.\neasy/Hakem: Hakem, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; easy çağrışımıdır.\neasy/Kronometre: Kronometre, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; easy çağrışımıdır.\neasy/Yarış: Yarış, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; easy çağrışımıdır.\neasy/Duraklama: Duraklama, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; easy çağrışımıdır.\neasy/Saniye: Saniye, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; easy çağrışımıdır.\neasy/Sonuç: Sonuç, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; easy çağrışımıdır.\nmedium/Pit yolu: Pit yolu, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; medium çağrışımıdır.\nmedium/Bekleme: Bekleme, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; medium çağrışımıdır.\nmedium/Sıralama kaybı: Sıralama kaybı, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; medium çağrışımıdır.\nmedium/Karar tabelası: Karar tabelası, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; medium çağrışımıdır.\nmedium/Motor sporları: Motor sporları, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; medium çağrışımıdır.\nmedium/Geç bitiş: Geç bitiş, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; medium çağrışımıdır.\nmedium/Finiş sonrası karar: Bazı yarışlarda süreye eklenen yaptırım finişten sonra kesinleşir.\nmedium/Tekrarlanan hata: Tekrarlanan hata, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; medium çağrışımıdır.\nmedium/Finiş çizgisi: Finiş çizgisi, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; medium çağrışımıdır.\nhard/Stop-go: Stop-go, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; hard çağrışımıdır.\nhard/Güvenlik aracı: Güvenlik aracı, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; hard çağrışımıdır.\nhard/Yarış komiserleri: Motor yarışında süre yaptırımına bu görevliler karar verebilir.\nhard/Sarı çizgi ihlali: Motor yarışında pit sınır çizgisini ihlal etmek süre yaptırımına yol açabilir.\nhard/Sarı bayrak: Sarı bayrak, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; hard çağrışımıdır.\nhard/Son tur bildirimi: Son tur bildirimi, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; hard çağrışımıdır.\nhard/Dereceye ekleme: Dereceye ekleme, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; hard çağrışımıdır.\nhard/İtiraz süresi: Yarışçı eklenen yaptırıma kararın ardından belirlenen süre içinde itiraz edebilir.\nhard/Kural kitabı: Kural kitabı, Zaman cezası bağlamında Özellikle yarış sporlarında süreye eklenen veya durarak çekilen yaptırım ile ilişkilidir; hard çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e934d4722e45e960afff67e27f1a8cf5e08b83a598a217949d5753a1da7896c0",
+    "batch_id": "c-f7922ec83b99-hard-b0009",
+    "runtime": {
+      "word": "Ev sahibi avantajı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Stadyum",
+          "Taraftar",
+          "Tanıdık saha",
+          "Rakip",
+          "Maç",
+          "Şehir",
+          "İç saha",
+          "Tribün",
+          "Ulaşım"
+        ],
+        "medium": [
+          "Rakım alışkanlığı",
+          "Soyunma odası",
+          "Kendi yatağı",
+          "Ses baskısı",
+          "Hava koşulları",
+          "Bilet kotası",
+          "Isınma saati",
+          "Alışılmış rota",
+          "Hakem baskısı"
+        ],
+        "hard": [
+          "Deplasman yorgunluğu",
+          "Antrenman tesisi",
+          "Kendi çimi",
+          "Sahaya ilk çıkış",
+          "Kısa yolculuk",
+          "Yerel medya",
+          "Saat farkı",
+          "Salon iklimi",
+          "Maç önü rutini"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0009 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:19:12.568305+00:00",
+      "rationale": "hard: Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük; spor bağlamında nitel bir kavramdır.\nhintability HIGH: Ev sahibi avantajı için kişi, yer, olay, kural ve sonuç alanlarından 27 farklı kısa çağrışım kurulabilir.\neasy/Stadyum: Stadyum, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; easy çağrışımıdır.\neasy/Taraftar: Taraftar, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; easy çağrışımıdır.\neasy/Tanıdık saha: Tanıdık saha, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; easy çağrışımıdır.\neasy/Rakip: Rakip, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; easy çağrışımıdır.\neasy/Maç: Maç, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; easy çağrışımıdır.\neasy/Şehir: Şehir, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; easy çağrışımıdır.\neasy/İç saha: Kendi sahasında oynama koşulu, olası üstünlüğün temel bağlamıdır.\neasy/Tribün: Tribün, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; easy çağrışımıdır.\neasy/Ulaşım: Ulaşım, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; easy çağrışımıdır.\nmedium/Rakım alışkanlığı: Yüksek rakımlı yerde yaşayan takımın o koşula alışması konuk ekibe karşı üstünlük sağlayabilir.\nmedium/Soyunma odası: Soyunma odası, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; medium çağrışımıdır.\nmedium/Kendi yatağı: Kendi yatağı, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; medium çağrışımıdır.\nmedium/Ses baskısı: Ses baskısı, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; medium çağrışımıdır.\nmedium/Hava koşulları: Hava koşulları, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; medium çağrışımıdır.\nmedium/Bilet kotası: Bilet kotası, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; medium çağrışımıdır.\nmedium/Isınma saati: Isınma saati, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; medium çağrışımıdır.\nmedium/Alışılmış rota: Alışılmış rota, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; medium çağrışımıdır.\nmedium/Hakem baskısı: Kalabalığın hakem üzerindeki etkisi iç sahada tartışılan ayrı bir etkendir.\nhard/Deplasman yorgunluğu: Deplasman yorgunluğu, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; hard çağrışımıdır.\nhard/Antrenman tesisi: Takımın kendi tesislerinde maç öncesi rutinini sürdürmesi hazırlık koşullarını kolaylaştırır.\nhard/Kendi çimi: Kendi çimi, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; hard çağrışımıdır.\nhard/Sahaya ilk çıkış: Sahaya ilk çıkış, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; hard çağrışımıdır.\nhard/Kısa yolculuk: Kısa yolculuk, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; hard çağrışımıdır.\nhard/Yerel medya: Yerel medya, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; hard çağrışımıdır.\nhard/Saat farkı: Konuk takımın uzun yolculukta yaşadığı saat farkı yerel takım lehine olabilir.\nhard/Salon iklimi: Salon iklimi, Ev sahibi avantajı bağlamında Takımın alışık olduğu mekân ve taraftar önünde yarışmasının sağladığı olası üstünlük ile ilişkilidir; hard çağrışımıdır.\nhard/Maç önü rutini: Takımın tanıdığı hazırlık düzeni iç sahadaki psikolojik rahatlığa katkı sağlar."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "68a6b8e01d9af93379906a65b8fa8988ed571174bf51b9e4058f663a361afdbe",
+    "batch_id": "c-f7922ec83b99-hard-b0009",
+    "runtime": {
+      "word": "Sakatlıktan dönüş",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Sporcu",
+          "Doktor",
+          "Tedavi",
+          "Antrenman",
+          "Maç",
+          "İyileşme",
+          "Fizik tedavi",
+          "Kadro",
+          "Kas"
+        ],
+        "medium": [
+          "Kontrollü yük",
+          "Yedek kulübesi",
+          "Sağlık raporu",
+          "İlk idman",
+          "Kısa süre",
+          "Taraftar alkışı",
+          "Buz uygulaması",
+          "Diz bağı",
+          "Ritme alışma"
+        ],
+        "hard": [
+          "Koruyucu bandaj",
+          "Temas korkusu",
+          "Tekrar riski",
+          "Kondisyon testi",
+          "Kademeli program",
+          "Tıbbi onay",
+          "Beslenme programı",
+          "İlk top teması",
+          "Aylar sonra"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0009 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:19:12.568443+00:00",
+      "rationale": "hard: Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması; süreç kavramıdır.\nhintability HIGH: Sakatlıktan dönüş için kişi, yer, olay, kural ve sonuç alanlarından 27 farklı kısa çağrışım kurulabilir.\neasy/Sporcu: Sporcu, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; easy çağrışımıdır.\neasy/Doktor: Doktor, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; easy çağrışımıdır.\neasy/Tedavi: Tedavi, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; easy çağrışımıdır.\neasy/Antrenman: Antrenman, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; easy çağrışımıdır.\neasy/Maç: Maç, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; easy çağrışımıdır.\neasy/İyileşme: İyileşme, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; easy çağrışımıdır.\neasy/Fizik tedavi: Fizik tedavi, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; easy çağrışımıdır.\neasy/Kadro: Kadro, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; easy çağrışımıdır.\neasy/Kas: Kas, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; easy çağrışımıdır.\nmedium/Kontrollü yük: Kontrollü yük, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Yedek kulübesi: Yedek kulübesi, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Sağlık raporu: Sağlık raporu, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; medium çağrışımıdır.\nmedium/İlk idman: İlk idman, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Kısa süre: Kısa süre, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Taraftar alkışı: Taraftar alkışı, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Buz uygulaması: Buz uygulaması, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Diz bağı: Diz bağı, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Ritme alışma: Ritme alışma, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; medium çağrışımıdır.\nhard/Koruyucu bandaj: İyileşen sporcunun yeniden oynarken kullandığı fiziksel destek olabilir.\nhard/Temas korkusu: Temas korkusu, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; hard çağrışımıdır.\nhard/Tekrar riski: Tekrar riski, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; hard çağrışımıdır.\nhard/Kondisyon testi: Kondisyon testi, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; hard çağrışımıdır.\nhard/Kademeli program: Kademeli program, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; hard çağrışımıdır.\nhard/Tıbbi onay: Tıbbi onay, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; hard çağrışımıdır.\nhard/Beslenme programı: İyileşme sonrası fiziksel toparlanma sürecinin ayrı bir parçası olabilir.\nhard/İlk top teması: İlk top teması, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; hard çağrışımıdır.\nhard/Aylar sonra: Aylar sonra, Sakatlıktan dönüş bağlamında Sporcunun tedavi ve kademeli hazırlık sonrası yarışa yeniden katılması ile ilişkilidir; hard çağrışımıdır."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "1f02fa0b6d8130091e0f4240717d2d72fe33967eea9329a08cf9b2f4e33678af",
+    "batch_id": "c-f7922ec83b99-hard-b0009",
+    "runtime": {
+      "word": "Bayrak taşıyıcı",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Olimpiyat",
+          "Açılış",
+          "Ülke",
+          "Kafile",
+          "Sporcu",
+          "Geçit",
+          "Stadyum",
+          "Tören",
+          "Renkler"
+        ],
+        "medium": [
+          "Önde yürüyüş",
+          "Direk",
+          "Ulusal simge",
+          "Kamera",
+          "Takım arkadaşları",
+          "Seçim",
+          "Büyük sahne",
+          "Yürüyüş sırası",
+          "Kıyafet"
+        ],
+        "hard": [
+          "Ulusal komite",
+          "Dört yıllık onur",
+          "Ağırlık dengesi",
+          "Ülke levhası",
+          "Tribün selamı",
+          "Alfabetik giriş",
+          "İsim anonsu",
+          "Uçuşan kumaş",
+          "Açılış provası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0009 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:19:12.568715+00:00",
+      "rationale": "hard: Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu; tören bilgisi gerekir.\nhintability HIGH: Bayrak taşıyıcı için kişi, yer, olay, kural ve sonuç alanlarından 27 farklı kısa çağrışım kurulabilir.\neasy/Olimpiyat: Olimpiyat, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; easy çağrışımıdır.\neasy/Açılış: Açılış, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; easy çağrışımıdır.\neasy/Ülke: Ülke, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; easy çağrışımıdır.\neasy/Kafile: Kafile, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; easy çağrışımıdır.\neasy/Sporcu: Sporcu, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; easy çağrışımıdır.\neasy/Geçit: Geçit, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; easy çağrışımıdır.\neasy/Stadyum: Stadyum, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; easy çağrışımıdır.\neasy/Tören: Tören, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; easy çağrışımıdır.\neasy/Renkler: Renkler, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; easy çağrışımıdır.\nmedium/Önde yürüyüş: Önde yürüyüş, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; medium çağrışımıdır.\nmedium/Direk: Direk, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; medium çağrışımıdır.\nmedium/Ulusal simge: Ulusal simge, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; medium çağrışımıdır.\nmedium/Kamera: Kamera, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; medium çağrışımıdır.\nmedium/Takım arkadaşları: Takım arkadaşları, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; medium çağrışımıdır.\nmedium/Seçim: Seçim, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; medium çağrışımıdır.\nmedium/Büyük sahne: Büyük sahne, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; medium çağrışımıdır.\nmedium/Yürüyüş sırası: Yürüyüş sırası, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; medium çağrışımıdır.\nmedium/Kıyafet: Kıyafet, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; medium çağrışımıdır.\nhard/Ulusal komite: Ulusal olimpiyat komitesi, kafilede bayrağı taşıyacak sporcunun belirlenmesinde rol alır.\nhard/Dört yıllık onur: Dört yıllık onur, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; hard çağrışımıdır.\nhard/Ağırlık dengesi: Ağırlık dengesi, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; hard çağrışımıdır.\nhard/Ülke levhası: Açılış geçidinde ülke adını gösteren levha, kafilenin bayrağıyla birlikte ilerler.\nhard/Tribün selamı: Tribün selamı, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; hard çağrışımıdır.\nhard/Alfabetik giriş: Alfabetik giriş, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; hard çağrışımıdır.\nhard/İsim anonsu: İsim anonsu, Bayrak taşıyıcı bağlamında Büyük spor töreninde ülke kafilesinin simgesini önde taşıyan sporcu ile ilişkilidir; hard çağrışımıdır.\nhard/Uçuşan kumaş: Yürüyüşte taşınan bayrağın hareketini çağrıştırır.\nhard/Açılış provası: Törendeki yürüyüş ve bayrağı taşıma düzeni önceden prova edilebilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "46e5470842c212e76f2ec2ff2ef402b7af030e7fa6fc754b90344c0c3260c758",
+    "batch_id": "c-f7922ec83b99-hard-b0009",
+    "runtime": {
+      "word": "Seyirci rekoru",
+      "category": "Spor",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Tribün",
+          "Kalabalık",
+          "Stadyum",
+          "Bilet",
+          "Maç",
+          "Taraftar",
+          "Kapasite",
+          "Sayım",
+          "Gişe"
+        ],
+        "medium": [
+          "Doluluk",
+          "Turnike",
+          "Salon",
+          "Rakam",
+          "Basın haberi",
+          "Ayakta izleme",
+          "Büyük final",
+          "Giriş kuyruğu",
+          "Ekran duyurusu"
+        ],
+        "hard": [
+          "Güvenlik limiti",
+          "Ek tribün",
+          "Kapı sayacı",
+          "Resmî istatistik",
+          "Bilet karaborsası",
+          "Tarihî gece",
+          "Ulaşım yoğunluğu",
+          "Açılan blok",
+          "Ek güvenlik görevlisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Spor hard b0009 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T07:19:12.568964+00:00",
+      "rationale": "hard: Bir spor etkinliğinde önceki katılım sayısının aşılması; istatistik ve organizasyon bağlamı gerektirir.\nhintability HIGH: Seyirci rekoru için kişi, yer, olay, kural ve sonuç alanlarından 27 farklı kısa çağrışım kurulabilir.\neasy/Tribün: Tribün, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; easy çağrışımıdır.\neasy/Kalabalık: Kalabalık, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; easy çağrışımıdır.\neasy/Stadyum: Stadyum, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; easy çağrışımıdır.\neasy/Bilet: Bilet, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; easy çağrışımıdır.\neasy/Maç: Maç, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; easy çağrışımıdır.\neasy/Taraftar: Taraftar, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; easy çağrışımıdır.\neasy/Kapasite: Kapasite, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; easy çağrışımıdır.\neasy/Sayım: Sayım, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; easy çağrışımıdır.\neasy/Gişe: Gişe, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; easy çağrışımıdır.\nmedium/Doluluk: Doluluk, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Turnike: Turnike, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Salon: Salon, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Rakam: Rakam, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Basın haberi: Basın haberi, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Ayakta izleme: Ayakta izleme, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Büyük final: Büyük final, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Giriş kuyruğu: Giriş kuyruğu, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; medium çağrışımıdır.\nmedium/Ekran duyurusu: Ekran duyurusu, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; medium çağrışımıdır.\nhard/Güvenlik limiti: Güvenlik limiti, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; hard çağrışımıdır.\nhard/Ek tribün: Ek tribün, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; hard çağrışımıdır.\nhard/Kapı sayacı: Kapı sayacı, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; hard çağrışımıdır.\nhard/Resmî istatistik: Resmî istatistik, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; hard çağrışımıdır.\nhard/Bilet karaborsası: Aşırı talep ve tükenen biletler büyük izleyici ilgisine dolaylı işaret eder.\nhard/Tarihî gece: Tarihî gece, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; hard çağrışımıdır.\nhard/Ulaşım yoğunluğu: Ulaşım yoğunluğu, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; hard çağrışımıdır.\nhard/Açılan blok: Açılan blok, Seyirci rekoru bağlamında Bir spor etkinliğinde önceki katılım sayısının aşılması ile ilişkilidir; hard çağrışımıdır.\nhard/Ek güvenlik görevlisi: Olağanüstü kalabalık için stadyumda daha fazla görevli bulundurulabilir."
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "record_sha256": null,
+      "notes": []
+    }
+  }
+]

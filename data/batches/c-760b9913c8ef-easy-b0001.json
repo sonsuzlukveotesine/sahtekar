@@ -1,0 +1,602 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "57a5f5cd6bf2a164cf8068394c667e59ad39e1109348d8b6b7e4325f40641af4",
+    "batch_id": "c-760b9913c8ef-easy-b0001",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0001 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:37:12.339844+00:00",
+      "rationale": "Kelime zorluğu easy: Yaygın düz arazi adı; harita, tarım ve yerleşim çağrışımları tanınır. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Tarla: sık kullanım alanı.\neasy/Düzlük: temel yüzey biçimi.\neasy/Buğday: yetiştirilen ürün.\neasy/Traktör: işleme aracı.\neasy/Köy: yakın yerleşim.\neasy/Ufuk: geniş alanda görünür.\neasy/Çiftçi: toprağı işler.\neasy/Nehir: alanı sulayabilir.\neasy/Toprak: yüzey malzemesi.\nmedium/Tarım: başlıca ekonomik faaliyet.\nmedium/Sulama: su sağlama yöntemi.\nmedium/Hasat: ürün toplama dönemi.\nmedium/Alüvyon: akarsuyun taşıdığı birikinti.\nmedium/Yerleşim: düz alanı kullanır.\nmedium/Pazar: tarım ürünlerinin ulaştırıldığı ticaret yeri.\nmedium/Verimlilik: toprak niteliği.\nmedium/Taşkın: alçak düzlükte yaşanabilir.\nmedium/Yol: düz zeminde uzanır.\nhard/Yükselti: genellikle çevresine göre düşüktür.\nhard/Havza: bazı düzlükleri çevreler.\nhard/Taban suyu: tarım arazisinde önem taşır.\nhard/Menderes: düz zeminde kıvrılabilir.\nhard/Çöküntü: oluşum biçimlerinden biri.\nhard/Birikim: sedimanla oluşabilir.\nhard/Nüfus yoğunluğu: elverişli yerde artabilir.\nhard/Geniş görüş: açık arazinin özelliği.\nhard/Kanal: sulama için açılır."
+    },
+    "runtime": {
+      "word": "Ova",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Tarla",
+          "Düzlük",
+          "Buğday",
+          "Traktör",
+          "Köy",
+          "Ufuk",
+          "Çiftçi",
+          "Nehir",
+          "Toprak"
+        ],
+        "medium": [
+          "Tarım",
+          "Sulama",
+          "Hasat",
+          "Alüvyon",
+          "Yerleşim",
+          "Pazar",
+          "Verimlilik",
+          "Taşkın",
+          "Yol"
+        ],
+        "hard": [
+          "Yükselti",
+          "Havza",
+          "Taban suyu",
+          "Menderes",
+          "Çöküntü",
+          "Birikim",
+          "Nüfus yoğunluğu",
+          "Geniş görüş",
+          "Kanal"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f8a084c322ca4d2588f5aeb2ce90b52920527c4c4140ddfeddd05d47940bcec3",
+    "batch_id": "c-760b9913c8ef-easy-b0001",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0001 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:37:12.339844+00:00",
+      "rationale": "Kelime zorluğu easy: Okul coğrafyasında herkesin öğrendiği büyük kara birimi. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Dünya: üzerinde bulunur.\neasy/Harita: sınırları gösterilir.\neasy/Asya: bir örneği.\neasy/Avrupa: bir örneği.\neasy/Afrika: bir örneği.\neasy/Okyanus: aralarında uzanır.\neasy/Ülke: içinde yer alır.\neasy/Kara: temel niteliği.\neasy/Yolculuk: arasında yapılabilir.\nmedium/Antarktika: buzlarla kaplı örneği.\nmedium/Amerika: iki büyük bölüme ayrılan örneği.\nmedium/Avustralya: bir örneği.\nmedium/Uzun uçuş: iki büyük kara alanını bağlar.\nmedium/Tektonik levha: hareketiyle ilişkilidir.\nmedium/Nüfus: üzerinde dağılır.\nmedium/Göç: arasında gerçekleşir.\nmedium/İklim kuşağı: geniş alanlarında değişir.\nmedium/Zaman dilimi: geniş kara alanı boyunca birden fazla olabilir.\nhard/Pangea: eski birleşik kara tasarımı.\nhard/Buzul geçmişi: bazılarının biçimini tarihsel buz örtüsü etkilemiştir.\nhard/Sürüklenme kuramı: kara kütlelerinin ayrılmasını açıklar.\nhard/Boğaz geçişi: iki kara bölgesini bağlayabilir.\nhard/Ekvator: bazılarından geçer.\nhard/Yarımküre: konumlandırma birimi.\nhard/Jeolojik geçmiş: ayrılmayı açıklar.\nhard/Dağ sırası: üzerinde uzanır.\nhard/Yüzölçümü: alan karşılaştırmasında belirgindir."
+    },
+    "runtime": {
+      "word": "Kıta",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Dünya",
+          "Harita",
+          "Asya",
+          "Avrupa",
+          "Afrika",
+          "Okyanus",
+          "Ülke",
+          "Kara",
+          "Yolculuk"
+        ],
+        "medium": [
+          "Antarktika",
+          "Amerika",
+          "Avustralya",
+          "Uzun uçuş",
+          "Tektonik levha",
+          "Nüfus",
+          "Göç",
+          "İklim kuşağı",
+          "Zaman dilimi"
+        ],
+        "hard": [
+          "Pangea",
+          "Buzul geçmişi",
+          "Sürüklenme kuramı",
+          "Boğaz geçişi",
+          "Ekvator",
+          "Yarımküre",
+          "Jeolojik geçmiş",
+          "Dağ sırası",
+          "Yüzölçümü"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "62ae208b3b4679474b703d928066b8735ba12ba90ba603b20551f67aecf36e1a",
+    "batch_id": "c-760b9913c8ef-easy-b0001",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0001 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:37:12.339844+00:00",
+      "rationale": "Kelime zorluğu easy: Dünya haritasında görülen çok büyük su kütlesi. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Su: temel maddesi.\neasy/Gemi: üzerinde yol alır.\neasy/Dalga: yüzey hareketi.\neasy/Balık: yaşayan canlı.\neasy/Kıyı: kara ile buluşur.\neasy/Mavi: yaygın görsel çağrışım.\neasy/Derinlik: çok büyük olabilir.\neasy/Dünya: geniş bölümünü kaplar.\neasy/Ada: içinde bulunabilir.\nmedium/Atlas: adlandırılmış örneği.\nmedium/Pasifik: en büyük örneği.\nmedium/Tuz: suyun özelliği.\nmedium/Akıntı: büyük ölçekli su hareketi.\nmedium/Fırtına: üzerinde oluşabilir.\nmedium/Denizaltı: içinde hareket eder.\nmedium/Liman: gemi ulaşım noktası.\nmedium/Gelgit: su düzeyi değişimi.\nmedium/Mercan: bazı bölgelerdeki canlı yapı.\nhard/Çukur: çok derin taban bölgesi.\nhard/Açık su: kıyıdan uzak bölüm.\nhard/Küresel dolaşım: ısı taşıyan akıntı sistemi.\nhard/Su döngüsü: buharlaşmaya katılır.\nhard/Plankton: suda yaşayan küçük canlılar.\nhard/Taban sırtı: sualtı yükseltisi.\nhard/Fener: gemilere yol gösterir.\nhard/Ufuk çizgisi: açık su manzarası.\nhard/Mavi balina: büyük canlı örneği."
+    },
+    "runtime": {
+      "word": "Okyanus",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Su",
+          "Gemi",
+          "Dalga",
+          "Balık",
+          "Kıyı",
+          "Mavi",
+          "Derinlik",
+          "Dünya",
+          "Ada"
+        ],
+        "medium": [
+          "Atlas",
+          "Pasifik",
+          "Tuz",
+          "Akıntı",
+          "Fırtına",
+          "Denizaltı",
+          "Liman",
+          "Gelgit",
+          "Mercan"
+        ],
+        "hard": [
+          "Çukur",
+          "Açık su",
+          "Küresel dolaşım",
+          "Su döngüsü",
+          "Plankton",
+          "Taban sırtı",
+          "Fener",
+          "Ufuk çizgisi",
+          "Mavi balina"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7adeb436d25d407905c05276ec7a5639ce575a0a91f43cf5b7177ea3fc36229b",
+    "batch_id": "c-760b9913c8ef-easy-b0001",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0001 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:37:12.339844+00:00",
+      "rationale": "Kelime zorluğu easy: Gündelik dilde bilinen küçük yükselti. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Yokuş: üzerine çıkarken aşılır.\neasy/Zirve: en yüksek noktası.\neasy/Manzara: üstünden izlenir.\neasy/Yürüyüş: üzerine yapılır.\neasy/Çimen: yüzeyini kaplayabilir.\neasy/Ağaç: üzerinde yetişebilir.\neasy/Köy: yamacında kurulabilir.\neasy/Toprak: yüzeyi oluşturur.\neasy/Güneş: yüksekten daha açık görülür.\nmedium/Yamaç: yan yüzü.\nmedium/Rakım: yükseklik ölçüsü.\nmedium/Etek: alt bölümü.\nmedium/Patika: üzerine çıkar.\nmedium/Rüzgâr: üstte hissedilir.\nmedium/Seyir noktası: manzara için kurulur.\nmedium/Bayrak: yükseğe dikilebilir.\nmedium/Çıkış: zirveye hareket.\nmedium/İniş: geri dönüş hareketi.\nhard/Sırt: uzanan yüksek çizgi.\nhard/Eğim: yamacın dikliği.\nhard/Silüet: uzaktan görünümü.\nhard/Gözlem: yüksek konumun yararı.\nhard/Vadi: arasında uzanabilir.\nhard/Doğal sınır: yerleşimler arasında olabilir.\nhard/Topografya: arazi biçimi incelemesi.\nhard/Görüş alanı: yüksekte genişler.\nhard/Drenaj: su aşağı doğru akar."
+    },
+    "runtime": {
+      "word": "Tepe",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yokuş",
+          "Zirve",
+          "Manzara",
+          "Yürüyüş",
+          "Çimen",
+          "Ağaç",
+          "Köy",
+          "Toprak",
+          "Güneş"
+        ],
+        "medium": [
+          "Yamaç",
+          "Rakım",
+          "Etek",
+          "Patika",
+          "Rüzgâr",
+          "Seyir noktası",
+          "Bayrak",
+          "Çıkış",
+          "İniş"
+        ],
+        "hard": [
+          "Sırt",
+          "Eğim",
+          "Silüet",
+          "Gözlem",
+          "Vadi",
+          "Doğal sınır",
+          "Topografya",
+          "Görüş alanı",
+          "Drenaj"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e60f4f609ed7511c2e632c9b098727b6ddb59303bf28d431d1cafa29c09f0040",
+    "batch_id": "c-760b9913c8ef-easy-b0001",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0001 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:37:12.339844+00:00",
+      "rationale": "Kelime zorluğu easy: Kara ile suyun buluştuğu gündelik coğrafya kavramı. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Deniz: komşu su kütlesi.\neasy/Kum: bazı bölümlerinde bulunur.\neasy/Dalga: üzerine vurur.\neasy/Plaj: insanların kullandığı alan.\neasy/Güneşlenme: yapılan etkinlik.\neasy/Tekne: yaklaşır.\neasy/Balıkçı: orada çalışabilir.\neasy/Yaz: turizm dönemi.\neasy/Martı: sık görülen kuş.\nmedium/Sahil yolu: boyunca uzanabilir.\nmedium/Fener: gemiye yön verir.\nmedium/Liman: ulaşım yapısı.\nmedium/Erozyon: dalgalarla şekillenme.\nmedium/Gelgit: su çizgisini değiştirir.\nmedium/Kayalık: zemin türü.\nmedium/Koy: içe girinti oluşturur.\nmedium/İskele: suya uzanır.\nmedium/Tuzlu esinti: hissedilen hava.\nhard/Gelgit havuzu: su çekildiğinde kayalar arasında kalabilir.\nhard/Falez: dik yüzey biçimi.\nhard/Delta: akarsu ağzında oluşur.\nhard/Kum seti: dalga ve akıntıların oluşturabileceği şekil.\nhard/Tsunami: üstüne ulaşabilir.\nhard/Su seviyesi: konumunu etkiler.\nhard/Dalgakıran: limanı korur.\nhard/Yengeç: bazı sahillerde yaşayan canlı.\nhard/Yalı: yakınında konut türü."
+    },
+    "runtime": {
+      "word": "Kıyı",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Deniz",
+          "Kum",
+          "Dalga",
+          "Plaj",
+          "Güneşlenme",
+          "Tekne",
+          "Balıkçı",
+          "Yaz",
+          "Martı"
+        ],
+        "medium": [
+          "Sahil yolu",
+          "Fener",
+          "Liman",
+          "Erozyon",
+          "Gelgit",
+          "Kayalık",
+          "Koy",
+          "İskele",
+          "Tuzlu esinti"
+        ],
+        "hard": [
+          "Gelgit havuzu",
+          "Falez",
+          "Delta",
+          "Kum seti",
+          "Tsunami",
+          "Su seviyesi",
+          "Dalgakıran",
+          "Yengeç",
+          "Yalı"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a11da927209cebe8e68c1117d56a08fb1e90546c8de75c01f78ebebb4229ae51",
+    "batch_id": "c-760b9913c8ef-easy-b0001",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0001 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:37:12.339844+00:00",
+      "rationale": "Kelime zorluğu easy: Haritada ve günlük denizcilik haberlerinde tanınan büyük kıyı girintisi. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Deniz: içeri uzanan su kütlesi.\neasy/Kara: çevresini sarar.\neasy/Kıyı: çevresindeki çizgi.\neasy/Gemi: içine girebilir.\neasy/Liman: korunaklı yer seçebilir.\neasy/Harita: biçimi görünür.\neasy/Balıkçı: sularından yararlanır.\neasy/Şehir: çevresinde kurulabilir.\neasy/Dalga: içeride zayıflayabilir.\nmedium/İzmir: adıyla anılan örnek.\nmedium/Antalya: adıyla anılan örnek.\nmedium/Girinti: temel şekli.\nmedium/Korunak: gemiler için sağlayabilir.\nmedium/Burun: girişini sınırlayabilir.\nmedium/Tersane: korunaklı sularda kurulabilir.\nmedium/Ticaret: limanlarla gelişir.\nmedium/Koy: daha küçük akraba biçim.\nmedium/Köprü: bazılarında geçiş sağlayabilir.\nhard/Dar ağız: bazılarının açık denize bağlanan giriş biçimi.\nhard/Su derinliği: gemi girişini etkiler.\nhard/Basra: adıyla anılan örnek.\nhard/Yarımada: yanında bulunabilir.\nhard/Sığlık: gemi seyrini etkileyen taban özelliği.\nhard/Rüzgâr gölgesi: iç kesimde oluşabilir.\nhard/Kıyı yerleşimi: çevresinde yoğunlaşabilir.\nhard/Açık deniz: giriş yönünde uzanır.\nhard/Demirleme: korunaklı bölümünde yapılır."
+    },
+    "runtime": {
+      "word": "Körfez",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Deniz",
+          "Kara",
+          "Kıyı",
+          "Gemi",
+          "Liman",
+          "Harita",
+          "Balıkçı",
+          "Şehir",
+          "Dalga"
+        ],
+        "medium": [
+          "İzmir",
+          "Antalya",
+          "Girinti",
+          "Korunak",
+          "Burun",
+          "Tersane",
+          "Ticaret",
+          "Koy",
+          "Köprü"
+        ],
+        "hard": [
+          "Dar ağız",
+          "Su derinliği",
+          "Basra",
+          "Yarımada",
+          "Sığlık",
+          "Rüzgâr gölgesi",
+          "Kıyı yerleşimi",
+          "Açık deniz",
+          "Demirleme"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "265955bf029282acbf658ed7021ca333b062309e03dfc2eb7537b26625c32877",
+    "batch_id": "c-760b9913c8ef-easy-b0001",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0001 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:37:12.339844+00:00",
+      "rationale": "Kelime zorluğu easy: Duman, lav ve patlamayla kolay tanınan coğrafi yer şekli. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Lav: dışarı çıkan eriyik.\neasy/Patlama: oluşan olay.\neasy/Duman: görülebilen bulut.\neasy/Dağ: yüksek yer şekli.\neasy/Ateş: görsel çağrışım.\neasy/Kül: etrafa yayılır.\neasy/Sıcaklık: yüksektir.\neasy/Krater: tepe açıklığı.\neasy/Taş: parçalar saçılabilir.\nmedium/Magma: yer altındaki eriyik.\nmedium/Yer kabuğu: çatlaklardan çıkış olur.\nmedium/Deprem: tektonik ortamla ilişkili.\nmedium/İtalya: ünlü örneklerin ülkesi.\nmedium/Pompeii: tarihsel yıkım örneği.\nmedium/Gaz: püskürür.\nmedium/Ada: bazısı oluşturur.\nmedium/Tehlike: yakın yerleşimleri etkiler.\nmedium/Yamaç: akışın geçtiği yüzey.\nhard/Basınç: püskürmeyi tetikleyebilir.\nhard/Obsidyen: soğumuş malzeme türü.\nhard/Bazalt: donmuş akış kayası.\nhard/Koni: sık görülen biçim.\nhard/Levha sınırı: çoğunun oluştuğu kuşak.\nhard/Kızıl parıltı: gece görülebilir.\nhard/Tahliye: riskte alınan önlem.\nhard/Lav tüneli: akıntının soğumasıyla oluşabilen boşluk.\nhard/Kül bulutu: hava ulaşımını etkiler."
+    },
+    "runtime": {
+      "word": "Yanardağ",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Lav",
+          "Patlama",
+          "Duman",
+          "Dağ",
+          "Ateş",
+          "Kül",
+          "Sıcaklık",
+          "Krater",
+          "Taş"
+        ],
+        "medium": [
+          "Magma",
+          "Yer kabuğu",
+          "Deprem",
+          "İtalya",
+          "Pompeii",
+          "Gaz",
+          "Ada",
+          "Tehlike",
+          "Yamaç"
+        ],
+        "hard": [
+          "Basınç",
+          "Obsidyen",
+          "Bazalt",
+          "Koni",
+          "Levha sınırı",
+          "Kızıl parıltı",
+          "Tahliye",
+          "Lav tüneli",
+          "Kül bulutu"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a7e4450689da4581fdd76d8a7dc5708b5bdc3afade46b502807e2c285d09de9d",
+    "batch_id": "c-760b9913c8ef-easy-b0001",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0001 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:37:12.339844+00:00",
+      "rationale": "Kelime zorluğu easy: Yol bulma ve okul coğrafyasında kullanılan yaygın gösterim. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Yol: üzerinde gösterilir.\neasy/Şehir: konumu bulunur.\neasy/Ülke: sınırı çizilir.\neasy/Kağıt: basılı malzeme.\neasy/Yön: bulmaya yardımcı olur.\neasy/Okul: coğrafya dersinde kullanılır.\neasy/Dünya: tümünü gösterebilir.\neasy/Renk: alanları ayırır.\neasy/Telefon: dijital biçimi bulunur.\nmedium/Ölçek: uzaklığı küçültme oranı.\nmedium/Lejant: işaretleri açıklar.\nmedium/Pusula: yön okumaya yardımcı.\nmedium/Sembol: yerleri temsil eder.\nmedium/Koordinat: konum belirtir.\nmedium/Rota: üzerine çizilir.\nmedium/Kuzey oku: yön gösterir.\nmedium/Atlas: birçok örneğini içerir.\nmedium/Sınır: idari ayrımı gösterir.\nhard/Enlem: konum çizgisi.\nhard/Boylam: konum çizgisi.\nhard/İzdüşüm: küresel yüzeyi düzleme aktarır.\nhard/Topografya: yükselti ayrıntısı.\nhard/İzohips: eş yükselti çizgisi.\nhard/Kroki: ölçeksiz yakın gösterim.\nhard/Uydu verisi: dijital üretim kaynağı.\nhard/Kareleme: alanı bölme yöntemi.\nhard/Uzaklık hesabı: ölçeğin kullanım amacı."
+    },
+    "runtime": {
+      "word": "Harita",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yol",
+          "Şehir",
+          "Ülke",
+          "Kağıt",
+          "Yön",
+          "Okul",
+          "Dünya",
+          "Renk",
+          "Telefon"
+        ],
+        "medium": [
+          "Ölçek",
+          "Lejant",
+          "Pusula",
+          "Sembol",
+          "Koordinat",
+          "Rota",
+          "Kuzey oku",
+          "Atlas",
+          "Sınır"
+        ],
+        "hard": [
+          "Enlem",
+          "Boylam",
+          "İzdüşüm",
+          "Topografya",
+          "İzohips",
+          "Kroki",
+          "Uydu verisi",
+          "Kareleme",
+          "Uzaklık hesabı"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c9762639c1fbb10fe600d3bc7032ceb2460de30b2cbeb3d92abed2e8b5c55bbb",
+    "batch_id": "c-760b9913c8ef-easy-b0001",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0001 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:37:12.339844+00:00",
+      "rationale": "Kelime zorluğu easy: Dünyanın en kuzey ve güney uçları olarak tanınır. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Buz: yaygın yüzey görüntüsü.\neasy/Soğuk: iklim özelliği.\neasy/Kar: yağış biçimi.\neasy/Penguen: güneyde görülen hayvan.\neasy/Ayı: kuzeyde görülen hayvan.\neasy/Dünya: uç konumları.\neasy/Kuzey: bir yönü.\neasy/Güney: diğer yönü.\neasy/Gece: uzun sürebilir.\nmedium/Antarktika: güney uç bölgesi.\nmedium/Arktik: kuzey uç bölgesi.\nmedium/Buzul: yakınında bulunur.\nmedium/Pusula: manyetik yönle ilişkilidir.\nmedium/Araştırma üssü: bilim insanları çalışır.\nmedium/Gündüz: uzun sürebilir.\nmedium/Enlem: yüksek değere çıkar.\nmedium/Deniz buzu: kuzeyde yaygındır.\nmedium/Fok: bazı bölgelerde yaşar.\nhard/Eksen: dönüş noktalarından geçer.\nhard/Yıldızla yön bulma: kuzey doğrultusu belirlenir.\nhard/Aurora: yüksek enlemlerde görülebilir.\nhard/Manyetik alan: bir başka uç tanımlar.\nhard/Buz tabakası: güneyde geniş alan kaplar.\nhard/Güneş açısı: çok alçak kalabilir.\nhard/Uzun kış: mevsimsel özellik.\nhard/90 derece: enlem değeri.\nhard/Keşif seferi: ulaşma amacı taşır."
+    },
+    "runtime": {
+      "word": "Kutup",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Buz",
+          "Soğuk",
+          "Kar",
+          "Penguen",
+          "Ayı",
+          "Dünya",
+          "Kuzey",
+          "Güney",
+          "Gece"
+        ],
+        "medium": [
+          "Antarktika",
+          "Arktik",
+          "Buzul",
+          "Pusula",
+          "Araştırma üssü",
+          "Gündüz",
+          "Enlem",
+          "Deniz buzu",
+          "Fok"
+        ],
+        "hard": [
+          "Eksen",
+          "Yıldızla yön bulma",
+          "Aurora",
+          "Manyetik alan",
+          "Buz tabakası",
+          "Güneş açısı",
+          "Uzun kış",
+          "90 derece",
+          "Keşif seferi"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2a04c176f7288ac319144aab017bb231ac3564928a558343bf1428c906d3b345",
+    "batch_id": "c-760b9913c8ef-easy-b0001",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0001 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PENDING",
+      "reviewer": null,
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:37:12.339844+00:00",
+      "rationale": "Kelime zorluğu easy: Bir yerin uzun dönem hava özellikleri olarak okulda bilinir. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Hava: günlük koşullarla ilişkisi.\neasy/Sıcaklık: temel ölçülen özellik.\neasy/Yağmur: yağış türü.\neasy/Kar: soğuk dönemde görülebilir.\neasy/Güneş: ısı kaynağı.\neasy/Rüzgâr: atmosfer hareketi.\neasy/Mevsim: yıl içi değişim.\neasy/Kuraklık: az yağış sonucu.\neasy/Bitki: koşullardan etkilenir.\nmedium/Yıllık ortalama: uzun dönem ölçüsü.\nmedium/Konut mimarisi: uzun dönem hava koşullarına uyum gösterebilir.\nmedium/Nem: havadaki su miktarı.\nmedium/Çöl: kurak örnek bölge.\nmedium/Tropik: sıcak ve nemli kuşak.\nmedium/Tarım: ürün seçimini etkiler.\nmedium/Kutup: soğuk bölge örneği.\nmedium/Enlem: güneşlenmeyi belirler.\nmedium/Deniz etkisi: sıcaklık aralığını azaltır.\nhard/Köppen: sınıflandırma sistemi.\nhard/Karasallık: denizden uzaklık etkisi.\nhard/Muson: mevsimsel yağış düzeni.\nhard/Yağış rejimi: yıl içi dağılım.\nhard/Isı dengesi: enerji giriş çıkışı.\nhard/Uzun gözlem: tanımlamak için gerekir.\nhard/Okyanus akıntısı: bölgeyi ısıtabilir.\nhard/Yükselti: sıcaklığı değiştirir.\nhard/Mikroklima: küçük alan farklılığı."
+    },
+    "runtime": {
+      "word": "İklim",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Hava",
+          "Sıcaklık",
+          "Yağmur",
+          "Kar",
+          "Güneş",
+          "Rüzgâr",
+          "Mevsim",
+          "Kuraklık",
+          "Bitki"
+        ],
+        "medium": [
+          "Yıllık ortalama",
+          "Konut mimarisi",
+          "Nem",
+          "Çöl",
+          "Tropik",
+          "Tarım",
+          "Kutup",
+          "Enlem",
+          "Deniz etkisi"
+        ],
+        "hard": [
+          "Köppen",
+          "Karasallık",
+          "Muson",
+          "Yağış rejimi",
+          "Isı dengesi",
+          "Uzun gözlem",
+          "Okyanus akıntısı",
+          "Yükselti",
+          "Mikroklima"
+        ]
+      }
+    }
+  }
+]
