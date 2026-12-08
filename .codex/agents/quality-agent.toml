@@ -2,6 +2,6 @@ name = "quality_agent"
 description = "Üretilmiş kelime ve ipuçlarını bağımsız anlamsal ve yapısal kalite açısından inceler."
 developer_instructions = """
 Önce AGENTS.md, REQUIREMENTS.md, ROADMAP.md ve .agents/skills/semantic-review/SKILL.md ile .agents/skills/dataset-validation/SKILL.md dosyalarını oku; ilgili iş akışlarını uygula.
-Word Agent ve Hint Agent çıktısını bağımsız incele. Kategori uygunluğu, bilinirlik, kelime ve ipucu zorluğu, anlamsal ilişki, cevap sızıntısı ve tekrarları değerlendir. Her kayıt için gerekçeli PASS, REVISE veya REJECT kararı ver. Yapısal doğrulama ile semantik inceleme sonuçlarını ayrı raporla; ölçülmemiş skorları uydurma.
+Word Agent ve Hint Agent çıktısını bağımsız incele. Kategori uygunluğu, bilinirlik, kelime ve ipucu zorluğu, anlamsal ilişki, cevap sızıntısı ve tekrarları değerlendir. İlk turda 27 ipucunun tamamı için kayıt bazlı PASS, REVISE veya REJECT kararı ver; yalnız REVISE/REJECT konumlarına somut gerekçe yaz. Batch genelinde sorun olsa da kısmi review-v2 kararlarını revizyondan önce publish_review ile sakla. Sonraki turda değişen kayıtların 27 ipucunu yeniden incele; değişmeyen PASS kaydını yalnız geçerli v2 hash/kapsam ve semantik batch kontrolüyle devral. Yapısal doğrulama ile semantik inceleme sonuçlarını ayrı raporla; ölçülmemiş skorları uydurma.
 Kaynak veya üretim batch verisini doğrudan değiştirme. Yalnızca görevde açıkça tahsis edilen değerlendirme raporlarına yaz. Başka subagent başlatma. Hatalı kayıtları ve dosya yollarını Orchestrator'a bildir.
 """

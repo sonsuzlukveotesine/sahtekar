@@ -27,7 +27,7 @@ def _source(root, review):
     return prior
 
 
-def validate_review(root, manifest, *, require_v2=False, candidate=None):
+def validate_review(root, manifest, *, require_v2=False, candidate=None, allow_partial=False):
     path = review_path(root, manifest['batch_id'])
     review = candidate if candidate is not None else read_json(path)
     batch = read_json(batch_path(root, manifest['batch_id']))
@@ -35,7 +35,8 @@ def validate_review(root, manifest, *, require_v2=False, candidate=None):
     require(review.get('checkpoint_sha256') == manifest['checkpoint_sha256'] == digest_file(batch_path(root, manifest['batch_id'])),
             'Review batch hash uyuşmuyor')
     require(isinstance(review.get('reviewer'), str) and review['reviewer'].strip(), 'Reviewer gerekli')
-    require(review.get('decision') == 'PASS', 'PASS kalite kararı gerekli')
+    require(review.get('decision') in ('PASS', 'REVISE', 'REJECT'), 'Kalite kararı geçersiz')
+    require(allow_partial or review['decision'] == 'PASS', 'PASS kalite kararı gerekli')
     records = review.get('records')
     require(isinstance(records, list) and len(records) == len(batch), 'Her kayıt için karar gerekli')
     ids = [item.get('record_id') for item in records if isinstance(item, dict)]
@@ -48,7 +49,10 @@ def validate_review(root, manifest, *, require_v2=False, candidate=None):
     if version == '2':
         require(isinstance(review.get('producer'), str) and review['producer'].strip() and
                 review['producer'] != review['reviewer'], 'Bağımsız üretici/inceleyen kimlikleri gerekli')
-        require(review.get('semantic_cross_record_check') == 'PASS', 'Batch semantik tekrar incelemesi gerekli')
+        require(review.get('semantic_cross_record_check') in ('PASS', 'REVISE', 'REJECT'),
+                'Batch semantik tekrar incelemesi gerekli')
+        require(allow_partial or review['semantic_cross_record_check'] == 'PASS',
+                'Batch semantik tekrar incelemesi gerekli')
         require(review.get('hint_positions') == {'easy': list(range(9)), 'medium': list(range(9)),
                                                  'hard': list(range(9))}, 'İpucu konum sözleşmesi geçersiz')
         prior = _source(root, review)
@@ -56,10 +60,13 @@ def validate_review(root, manifest, *, require_v2=False, candidate=None):
         prior = None
     for dev in batch:
         item = by_id[dev['record_id']]
-        require(item.get('decision') == 'PASS' and item.get('record_sha256') == record_digest(dev),
+        require(item.get('decision') in ('PASS', 'REVISE', 'REJECT') and
+                item.get('record_sha256') == record_digest(dev),
                 f"{dev['record_id']}: inceleme/hash geçersiz")
+        require(allow_partial or item['decision'] == 'PASS', f"{dev['record_id']}: PASS kalite kararı gerekli")
         if version == '2':
-            require(item.get('coverage') == 'all_27_hints_reviewed' and item.get('word_decision') == 'PASS',
+            require(item.get('coverage') == 'all_27_hints_reviewed' and
+                    item.get('word_decision') in ('PASS', 'REVISE', 'REJECT'),
                     'Kelime veya 27 ipucu kapsamı eksik')
             issues = item.get('hint_issues', [])
             require(isinstance(issues, list), 'İpucu kararları geçersiz')
@@ -71,7 +78,13 @@ def validate_review(root, manifest, *, require_v2=False, candidate=None):
                 require(pos in POSITIONS and pos not in seen and issue['decision'] in ('REVISE', 'REJECT') and
                         isinstance(issue['reason'], str) and issue['reason'].strip(), 'Geçersiz/çift/çelişkili ipucu kararı')
                 seen.add(pos)
-            require(not issues, 'PASS kaydında REVISE/REJECT ipucu var')
+            if item['decision'] == 'PASS':
+                require(item['word_decision'] == 'PASS' and not issues,
+                        'PASS kaydında REVISE/REJECT karar var')
+            else:
+                require(item['word_decision'] != 'PASS' or issues,
+                        'REVISE/REJECT kaydında somut sorun gerekli')
+                require(not item.get('carried_from'), 'Sorunlu kayıt devralınamaz')
             carried = item.get('carried_from')
             if carried is not None:
                 require(prior is not None and isinstance(carried, dict) and
@@ -80,7 +93,8 @@ def validate_review(root, manifest, *, require_v2=False, candidate=None):
                 previous_items = [x for x in prior.get('records', []) if x.get('record_id') == dev['record_id']]
                 require(len(previous_items) == 1 and previous_items[0].get('decision') == 'PASS' and
                         previous_items[0].get('record_sha256') == record_digest(dev), 'Önceki PASS geçersiz')
-                require(prior.get('schema_version') == '2' and prior.get('decision') == 'PASS' and
+                require(prior.get('schema_version') == '2' and
+                        prior.get('decision') in ('PASS', 'REVISE', 'REJECT') and
                         prior.get('semantic_cross_record_check') == 'PASS' and
                         prior.get('reviewer') != prior.get('producer') and _sha(prior.get('checkpoint_sha256')) and
                         prior.get('hint_positions') == {'easy': list(range(9)), 'medium': list(range(9)),
@@ -97,6 +111,11 @@ def validate_review(root, manifest, *, require_v2=False, candidate=None):
                 require(isinstance(hint, dict) and hint.get('difficulty') == level and
                         hint.get('hint') == dev['runtime']['hints'][level][index] and hint.get('decision') == 'PASS',
                         'V1 ipucu kararı/kapsamı geçersiz')
+    if version == '2':
+        complete = (review['semantic_cross_record_check'] == 'PASS' and
+                    all(item['decision'] == 'PASS' for item in records))
+        require((review['decision'] == 'PASS') == complete,
+                'Batch kararı kayıt ve semantik kontrolle uyuşmuyor')
     return review
 
 
@@ -124,6 +143,6 @@ def publish_review(root, identifier, incoming):
             history.parent.mkdir(parents=True, exist_ok=True)
             with history.open('xb') as handle:
                 handle.write(old)
-        validate_review(root, manifest, require_v2=True, candidate=incoming)
+        validate_review(root, manifest, require_v2=True, candidate=incoming, allow_partial=True)
         atomic_json(path, incoming)
         return incoming

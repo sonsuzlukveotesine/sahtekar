@@ -505,6 +505,66 @@ class ReviewV2Tests(unittest.TestCase):
         with self.assertRaises(common.PipelineError):
             publish_review(self.root, identifier, bad)
 
+    def test_partial_review_targeted_carry_and_merge_gate(self):
+        from review_contract import publish_review
+        identifier, batch = self.prepared(target=2)
+        path = common.review_path(self.root, identifier)
+        path.unlink()  # The first independent review has no predecessor.
+        manifest_path = common.manifest_path(self.root, identifier)
+        manifest = common.read_json(manifest_path)
+        manifest['status'] = 'UNDER_REVIEW'
+        common.atomic_json(manifest_path, manifest)
+        partial = self.review(identifier, batch)
+        partial['decision'] = 'REVISE'
+        partial['records'][0]['decision'] = 'REVISE'
+        partial['records'][0]['hint_issues'] = [
+            {'difficulty': 'easy', 'index': 0, 'decision': 'REVISE', 'reason': 'Somut anlamsal sorun'}]
+        misleading = deepcopy(partial)
+        misleading['decision'] = 'PASS'
+        with self.assertRaises(common.PipelineError):
+            publish_review(self.root, identifier, misleading)
+        publish_review(self.root, identifier, partial)
+        with self.assertRaises(common.PipelineError):
+            bm.advance(self.root, identifier, 'APPROVED')
+        with self.assertRaises(common.PipelineError):
+            merge_dataset.merge(self.root, identifier, dry_run=True)
+
+        old_bytes = path.read_bytes()
+        old_hash = common.digest_bytes(old_bytes)
+        bm.advance(self.root, identifier, 'REVISION_REQUIRED')
+        revised = deepcopy(batch)
+        revised[0]['runtime']['hints']['easy'][0] = 'Düzeltilmiş ipucu'
+        bm.claim(self.root, identifier, 'hint-agent')
+        updated = bm.write_batch(self.root, identifier, revised, owner='hint-agent',
+                                 target_state='HINTS_GENERATED',
+                                 expected_hash=manifest['checkpoint_sha256'])
+        bm.release(self.root, identifier, 'hint-agent')
+        bm.advance(self.root, identifier, 'UNDER_REVIEW')
+        final = self.review(identifier, revised)
+        final['previous_review'] = {'path': f'data/review_history/{identifier}/{old_hash}.json',
+                                    'sha256': old_hash}
+        final['changed_record_cross_check'] = 'PASS'
+        final['records'][1]['carried_from'] = {
+            'record_id': revised[1]['record_id'],
+            'record_sha256': common.record_digest(revised[1])}
+        bad = deepcopy(final)
+        bad['records'][0]['carried_from'] = {
+            'record_id': revised[0]['record_id'],
+            'record_sha256': common.record_digest(revised[0])}
+        with self.assertRaises(common.PipelineError):
+            publish_review(self.root, identifier, bad)
+        no_cross_check = deepcopy(final)
+        no_cross_check.pop('changed_record_cross_check')
+        with self.assertRaises(common.PipelineError):
+            publish_review(self.root, identifier, no_cross_check)
+        publish_review(self.root, identifier, final)
+        self.assertEqual((self.root / final['previous_review']['path']).read_bytes(), old_bytes)
+        self.assertEqual(updated['checkpoint_sha256'], final['checkpoint_sha256'])
+        bm.advance(self.root, identifier, 'APPROVED')
+        bm.advance(self.root, identifier, 'VALIDATED')
+        self.assertTrue(merge_dataset.merge(self.root, identifier, dry_run=True)['dry_run'])
+        self.assertEqual(merge_dataset.merge(self.root, identifier)['records'], 2)
+
     def test_runtime_mutations_invalidate_pass(self):
         identifier, batch = self.prepared()
         original = common.read_json(common.batch_path(self.root, identifier))
