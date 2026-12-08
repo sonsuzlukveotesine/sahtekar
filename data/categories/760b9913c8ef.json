@@ -7318,5 +7318,3665 @@
       "record_sha256": "080db2027ba660cd5b6459e7e1b2fd2f39d9c1b1af6b1dea81c74edcd5bd1550",
       "notes": []
     }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e824404630aaf6d58a5986cde57807b2ffd42d054996c1a27cdb91d4eaeb3858",
+    "batch_id": "c-760b9913c8ef-medium-b0005",
+    "runtime": {
+      "word": "Step",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Otlak",
+          "Çayır",
+          "Kuraklık",
+          "Ot",
+          "Ağaçsız alan",
+          "Ova",
+          "Rüzgâr",
+          "Kara iklimi",
+          "Hayvan otlatma"
+        ],
+        "medium": [
+          "Preri",
+          "Pampa",
+          "Orta Asya",
+          "Az yağış",
+          "Tahıl",
+          "Toprak",
+          "At sürüsü",
+          "Geniş düzlük",
+          "Göçebe"
+        ],
+        "hard": [
+          "Kısa ot",
+          "Yarı kurak",
+          "Kara içi",
+          "Lös",
+          "Seyrek çalı",
+          "Kış soğuğu",
+          "Yaz sıcağı",
+          "Çimen örtüsü",
+          "Ufuk çizgisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.792679+00:00",
+      "rationale": "medium: Coğrafyada bilinen bozkır bitki örtüsüdür; HIGH: kuraklık, ot, hayvancılık, iklim ve kıta bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_followup",
+      "record_sha256": "2da01c9bc9a3031e7fac408e88027142a7e9601a0015e23965ffe81b6dcee167",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e5abdca38965cfa20ab1745d8c5fad6689db21c2ef788d2d55f5e1921acbc50c",
+    "batch_id": "c-760b9913c8ef-medium-b0005",
+    "runtime": {
+      "word": "Savan",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Afrika",
+          "Aslan",
+          "Zürafa",
+          "Fil",
+          "Ot",
+          "Ağaç",
+          "Sıcak iklim",
+          "Safari",
+          "Kurak mevsim"
+        ],
+        "medium": [
+          "Akasiya",
+          "Antilop",
+          "Zebra",
+          "Muson",
+          "Yağışlı mevsim",
+          "Açık arazi",
+          "Sürü",
+          "Serengeti",
+          "Yangın"
+        ],
+        "hard": [
+          "Baobab",
+          "Termit yuvası",
+          "Mevsimsel göç",
+          "Yüksek ot",
+          "Tropikal kuşak",
+          "Seyrek gölge",
+          "Su çukuru",
+          "Gnu",
+          "Toprak yol"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.792692+00:00",
+      "rationale": "medium: Afrika iklimi ve yaban hayatıyla bilinen alan; HIGH: otlak, ağaç, yağmur, hayvan ve mevsim bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_followup",
+      "record_sha256": "dd5e74c1aaeb18889b7b59006ed00acbec4c43d7f206e06677466044578a1a76",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "72af3f63948edce2f29c363efc1e13176e2d201f2b39c845a39fe616ee256e13",
+    "batch_id": "c-760b9913c8ef-medium-b0005",
+    "runtime": {
+      "word": "Gobi Çölü",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Moğolistan",
+          "Çin",
+          "Çöl",
+          "Kum",
+          "Kuraklık",
+          "Deve",
+          "Asya",
+          "Geniş alan",
+          "Sıcaklık farkı"
+        ],
+        "medium": [
+          "Dinozor fosili",
+          "İpek Yolu",
+          "Taşlık zemin",
+          "Soğuk kış",
+          "İç kesim",
+          "Göçebe",
+          "Bozkır sınırı",
+          "Rüzgâr",
+          "Vaha"
+        ],
+        "hard": [
+          "Dunhuang",
+          "Güney Sibirya",
+          "Kum fırtınası",
+          "Güney Moğolistan",
+          "Çakıllı düzlük",
+          "Fosil yumurtası",
+          "Kara iklimi",
+          "Alashan",
+          "Kızıl kayalık"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.792696+00:00",
+      "rationale": "medium: Genel kültürde bilinen Asya çölü; HIGH: Moğolistan, Çin, kum, iklim, İpek Yolu bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_followup",
+      "record_sha256": "03801d76df36d371b2e7d0d3e0b2377fb37ef140f9e15e220b6d55e8dcf77863",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "41aeeb8f03f4e05718d46290bbda243dc1dc0728c7f16caf07ecb3e1357b232c",
+    "batch_id": "c-760b9913c8ef-medium-b0005",
+    "runtime": {
+      "word": "İndus Nehri",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Pakistan",
+          "Hindistan",
+          "Nehir",
+          "Akarsu",
+          "Sulama",
+          "Delta",
+          "Tarım",
+          "Asya",
+          "Taşkın"
+        ],
+        "medium": [
+          "Himalaya",
+          "Sind",
+          "Pencap",
+          "Karaçi",
+          "Antik uygarlık",
+          "Havza",
+          "Baraj",
+          "Kar erimesi",
+          "Tibet"
+        ],
+        "hard": [
+          "Harappa",
+          "Mohenjo-daro",
+          "Arabistan Denizi",
+          "Beş nehir",
+          "İndus Vadisi",
+          "Güney Asya",
+          "Gilgit",
+          "Ladakh",
+          "Alüvyon"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.792699+00:00",
+      "rationale": "medium: Güney Asya tarihiyle bilinen büyük nehir; HIGH: Pakistan, sulama, uygarlık, delta ve dağ bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_followup",
+      "record_sha256": "4596287cdc5b94d2ff49e50df531c12be39bd0937b63975ef8917c9e013957cf",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a11111f7e6c924ef6b3a57c2366462365f8df3bc2aa3b7e5968728ed604c2575",
+    "batch_id": "c-760b9913c8ef-medium-b0005",
+    "runtime": {
+      "word": "Baltık Denizi",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "İsveç",
+          "Finlandiya",
+          "Estonya",
+          "Letonya",
+          "Litvanya",
+          "Polonya",
+          "Almanya",
+          "Kuzey Avrupa",
+          "Liman"
+        ],
+        "medium": [
+          "Helsinki",
+          "Tallinn",
+          "Riga",
+          "Gdansk",
+          "Kiel",
+          "Gotland",
+          "Deniz ticareti",
+          "Kış buzu",
+          "Düşük tuzluluk"
+        ],
+        "hard": [
+          "Botni Körfezi",
+          "Finlandiya Körfezi",
+          "Öresund",
+          "Åland",
+          "Visby",
+          "Klaipeda",
+          "Hanse Birliği",
+          "Kıyı feribotu",
+          "Sığ su"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.792703+00:00",
+      "rationale": "medium: Avrupa haritasında bilinen deniz; HIGH: kıyı ülkeleri, liman, soğuk iklim, ticaret bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_followup",
+      "record_sha256": "818bea91a0e355cbb8e66a26f7c1da001d663e9c264162d41426e3b86333489d",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5863e909466f3cc51960c309f189e8baab6fcebb1dc58c52f267a6197b61166c",
+    "batch_id": "c-760b9913c8ef-medium-b0005",
+    "runtime": {
+      "word": "Ural Dağları",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Rusya",
+          "Asya",
+          "Avrupa",
+          "Dağ sırası",
+          "Sınır",
+          "Taş",
+          "Kar",
+          "Uzun kuşak",
+          "Maden"
+        ],
+        "medium": [
+          "Sibirya",
+          "Kazakistan",
+          "Kuzey-güney hattı",
+          "Yekaterinburg",
+          "Orman",
+          "Demir cevheri",
+          "Kış",
+          "Zirve",
+          "Jeolojik yaş"
+        ],
+        "hard": [
+          "Perm",
+          "Pechora",
+          "Magnitogorsk",
+          "Kutupsal kesim",
+          "Batı Sibirya",
+          "Avrupa yakası",
+          "Tundra",
+          "Bakır",
+          "Eski kıvrım"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.792706+00:00",
+      "rationale": "medium: Avrupa ile Asya sınırıyla bilinir; HIGH: sınır, dağ, Rusya, maden ve coğrafya bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_followup",
+      "record_sha256": "97d176a4df4fe8d7efe9cb0a6c68ac3f0cb97da9d5fc4a7510d7d65fa45e0f60",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "def465f4f6dcdf2df372c37860e67850fbd4f89c22435e0f4a01801ec75bbeec",
+    "batch_id": "c-760b9913c8ef-medium-b0005",
+    "runtime": {
+      "word": "Kafkas Dağları",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Gürcistan",
+          "Rusya",
+          "Azerbaycan",
+          "Ermenistan",
+          "Zirve",
+          "Kar",
+          "Dağ sırası",
+          "Karadeniz",
+          "Hazar Denizi"
+        ],
+        "medium": [
+          "Elbruz",
+          "Tiflis",
+          "Kuzey-güney geçidi",
+          "Vadi",
+          "Buzul",
+          "Çerkesler",
+          "Dağıstan",
+          "Köy",
+          "Tırmanış"
+        ],
+        "hard": [
+          "Darial Geçidi",
+          "Svaneti",
+          "Kazbek",
+          "Osetya",
+          "Lazlar",
+          "Alp orojenezi",
+          "Dağ eteği",
+          "Sarp yamaç",
+          "Kafkasya"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.792710+00:00",
+      "rationale": "medium: Bölge ve yüksek zirveleriyle tanınır; HIGH: dağ, Karadeniz, kültür, ülkeler ve geçitler bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_followup",
+      "record_sha256": "68ac5567b90b849d205956e8b33ebeaa68bf298e978fa6009e7bff33d224a4e4",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fe3648f847d59f03c7f0bd64999d42a0c87e8f11af91833579e966771cab2565",
+    "batch_id": "c-760b9913c8ef-medium-b0005",
+    "runtime": {
+      "word": "Orta Asya",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kazakistan",
+          "Özbekistan",
+          "Kırgızistan",
+          "Türkmenistan",
+          "Tacikistan",
+          "Bozkır",
+          "İpek Yolu",
+          "Göçebe",
+          "Türk dilleri"
+        ],
+        "medium": [
+          "Semerkant",
+          "Taşkent",
+          "Bişkek",
+          "Tanrı Dağları",
+          "Pamir",
+          "Hazar doğusu",
+          "At kültürü",
+          "Çadır",
+          "Kara iklimi"
+        ],
+        "hard": [
+          "Maveraünnehir",
+          "Fergana Vadisi",
+          "Aral Gölü",
+          "Kaşgar",
+          "Ceyhun",
+          "Seyhun",
+          "Yurt çadırı",
+          "Hanlıklar",
+          "Kervansaray"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.792713+00:00",
+      "rationale": "medium: Türk kültürü ve bozkır coğrafyasıyla bilinir; HIGH: tarih, ülkeler, iklim, ipek yolu ve yer şekli bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_followup",
+      "record_sha256": "493b8d3d08eb8cb41f5076987f18e29261860a5317ed29c6880f544a47772763",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "219c9cc222d3c4216ba207e8a3076ccb49ba04e213f43f1432db4b4009c0c99b",
+    "batch_id": "c-760b9913c8ef-medium-b0005",
+    "runtime": {
+      "word": "Büyük Göller",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kanada",
+          "ABD",
+          "Tatlı su",
+          "Beş göl",
+          "Sınır",
+          "Kuzey Amerika",
+          "Gemi",
+          "Kıyı şehirleri",
+          "Nehir"
+        ],
+        "medium": [
+          "Superior",
+          "Michigan",
+          "Huron",
+          "Erie",
+          "Ontario",
+          "Chicago",
+          "Detroit",
+          "Niagara",
+          "Su yolu"
+        ],
+        "hard": [
+          "St Lawrence",
+          "Soo Locks",
+          "Sault Ste. Marie",
+          "Buzul kökeni",
+          "İç deniz",
+          "Buffalo",
+          "Duluth",
+          "Göl taşımacılığı",
+          "Kıyı sanayisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.792717+00:00",
+      "rationale": "medium: Kuzey Amerika göller grubu; HIGH: tatlı su, sınır, ulaşım, kentler ve göl adları bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_followup",
+      "record_sha256": "9d7a2a67c547d9da85035b222b0179190e5aa2ac95439a88d3eace73acc2966f",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d7bc23b23317c3c2059d81f9343d26220c3ee99fac0b7e7e2200cf940c433c3a",
+    "batch_id": "c-760b9913c8ef-medium-b0005",
+    "runtime": {
+      "word": "Okyanusya",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Avustralya",
+          "Yeni Zelanda",
+          "Pasifik",
+          "Adalar",
+          "Kıta",
+          "Deniz",
+          "Mercan",
+          "Güney yarımküre",
+          "Kanguru"
+        ],
+        "medium": [
+          "Fiji",
+          "Papua Yeni Gine",
+          "Samoa",
+          "Tonga",
+          "Melanezya",
+          "Polinezya",
+          "Mikronezya",
+          "Ada ülkeleri",
+          "Mercan Denizi"
+        ],
+        "hard": [
+          "Vanuatu",
+          "Kiribati",
+          "Solomon Adaları",
+          "Tuvalu",
+          "Maori",
+          "Aborjin",
+          "Büyük Set Resifi",
+          "Atol",
+          "Volkanik ada"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.792720+00:00",
+      "rationale": "medium: Kıtalar ve adalar bağlamında bilinen bölge; HIGH: Pasifik, ada ülkeleri, mercan, deniz ve kültür bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_followup",
+      "record_sha256": "47eb545c9d5ec999f41e3dac182e008e466d2e1ec3affac64f16b150cf12ee68",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "232c708160217905196586165dacdcb5916b9af5c10300513f3f2ef5c2da5f42",
+    "batch_id": "c-760b9913c8ef-easy-b0005",
+    "runtime": {
+      "word": "Güney Amerika",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Brezilya",
+          "Arjantin",
+          "And Dağları",
+          "Amazon Nehri",
+          "Samba",
+          "Karnaval",
+          "Kıtalar",
+          "Ekvator",
+          "Pasifik kıyısı"
+        ],
+        "medium": [
+          "Şili",
+          "Peru",
+          "Patagonya",
+          "Tropik orman",
+          "İnka",
+          "Atlantik kıyısı",
+          "İspanyolca",
+          "Portekizce",
+          "Futbol"
+        ],
+        "hard": [
+          "Atacama",
+          "Tango",
+          "Machu Picchu",
+          "Lama",
+          "Kahve üretimi",
+          "Yağmur ormanı",
+          "Güney yarımküre",
+          "Kondor",
+          "Pampalar"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.740931+00:00",
+      "rationale": "easy: Kıta ve ülkeleri futbol, Amazon ve Andlar üzerinden yaygın bilinir; HIGH: tropik orman, dağ, kent ve spor bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "ec8bec7f35ead225caf77d2c27c44e42d9f1428412862583bc88e77cbbb4369a",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c6f134da6809be153c070cc0e6fd7eaa4c0195226c277e4c18289d2779aee494",
+    "batch_id": "c-760b9913c8ef-easy-b0005",
+    "runtime": {
+      "word": "Kuzey Amerika",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kanada",
+          "Meksika",
+          "ABD",
+          "Kıtalar",
+          "New York",
+          "Büyük Göller",
+          "Akçaağaç",
+          "Rocky Dağları",
+          "Pasifik kıyısı"
+        ],
+        "medium": [
+          "Alaska",
+          "Grönland",
+          "Mississippi",
+          "Teksas",
+          "Karayipler",
+          "Atlantik kıyısı",
+          "İngilizce",
+          "Sınır komşuları",
+          "Buz hokeyi"
+        ],
+        "hard": [
+          "Yukon",
+          "Hudson Körfezi",
+          "Appalaşlar",
+          "Navajo",
+          "Maya uygarlığı",
+          "Preri",
+          "Sekoya",
+          "Aztekler",
+          "Panama kıstağı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.741047+00:00",
+      "rationale": "easy: Kıta olarak yaygın tanınır; HIGH: okyanuslar, dağlar, büyük göller, iklim ve şehir bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "420e86c5a9f5878cb3bff06a5a6d8825f9f6044dee198a71becfe14b60946938",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7d341be323f4af63fc30a9682802283d1223647426c6f86567f7128a55e48186",
+    "batch_id": "c-760b9913c8ef-easy-b0005",
+    "runtime": {
+      "word": "Marmara Bölgesi",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "İstanbul",
+          "Bursa",
+          "Trakya",
+          "Çanakkale",
+          "Boğaz",
+          "İki kıta",
+          "Sanayi",
+          "Deniz",
+          "Nüfus"
+        ],
+        "medium": [
+          "Kocaeli",
+          "Balıkesir",
+          "Tekirdağ",
+          "Yalova",
+          "Edirne",
+          "Feribot",
+          "Uludağ",
+          "İzmit Körfezi",
+          "Zeytin"
+        ],
+        "hard": [
+          "Ergene",
+          "Kapıdağ",
+          "Gelibolu",
+          "Susurluk",
+          "Manyas",
+          "İğneada",
+          "Karabiga",
+          "Biga",
+          "Samanlı Dağları"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.741054+00:00",
+      "rationale": "easy: Türkiye coğrafyasında yaygın bilinir; HIGH: deniz, sanayi, boğazlar, şehirler ve iklim bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "89236654c7a2bfc98beffc1486e2ba8279cb3e4d32acd65db134b94facc0bacd",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e2bd201b5b187bf946e64314bdf33bbe0c01b17a746f05ff44b36fe92b3777a8",
+    "batch_id": "c-760b9913c8ef-easy-b0005",
+    "runtime": {
+      "word": "Karadeniz Bölgesi",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Rize",
+          "Trabzon",
+          "Çay",
+          "Fındık",
+          "Yağmur",
+          "Yayla",
+          "Dağ",
+          "Kıyı",
+          "Orman"
+        ],
+        "medium": [
+          "Samsun",
+          "Ordu",
+          "Giresun",
+          "Sinop",
+          "Artvin",
+          "Horon",
+          "Kemençe",
+          "Hamsi",
+          "Kaçkarlar"
+        ],
+        "hard": [
+          "Kızılırmak deltası",
+          "Küre Dağları",
+          "Yeşilırmak",
+          "Fırtına Vadisi",
+          "Çoruh",
+          "Sis",
+          "Ahşap ev",
+          "Doğu-batı uzanışı",
+          "Dağ eteği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.741059+00:00",
+      "rationale": "easy: Türkiye coğrafyasında yaygın bilinir; HIGH: kıyı, yağmur, orman, çay, yayla ve şehir bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "1578bc0fb233128ab1127223b7812a6eb83ceb086c69a25e18c4d0ce3f94e837",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "90e5a7f741e0532abbd8a9157fb4040082b797bc78522cf15d4c7bbb137fddd9",
+    "batch_id": "c-760b9913c8ef-easy-b0005",
+    "runtime": {
+      "word": "Ege Bölgesi",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "İzmir",
+          "Zeytin",
+          "Deniz",
+          "Kıyı",
+          "Turizm",
+          "Aydın",
+          "Manisa",
+          "Yazlık",
+          "Antik kent"
+        ],
+        "medium": [
+          "Muğla",
+          "Denizli",
+          "Afyonkarahisar",
+          "Uşak",
+          "Pamukkale",
+          "Efes",
+          "İncir",
+          "Üzüm",
+          "Koy"
+        ],
+        "hard": [
+          "Büyük Menderes",
+          "Gediz",
+          "Küçük Menderes",
+          "Horst",
+          "Graben",
+          "Bergama",
+          "Sığacık",
+          "Kaz Dağları",
+          "Zeytinyağı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.741063+00:00",
+      "rationale": "easy: Türkiye coğrafyasında yaygın bilinir; HIGH: kıyı, zeytin, antik kentler, turizm ve şehir bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "a64dde6f01364bdb573c8864569b2dd05b30a2e7cfba2bc999ffbe7d0afb401d",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fd74559bfa54ceb4b6b9b899fc6318b41efe8ac924a543d2892c5697e30991cb",
+    "batch_id": "c-760b9913c8ef-easy-b0005",
+    "runtime": {
+      "word": "İç Anadolu Bölgesi",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ankara",
+          "Konya",
+          "Bozkır",
+          "Buğday",
+          "Plato",
+          "Tuz Gölü",
+          "Kapadokya",
+          "Kuru iklim",
+          "Tarla"
+        ],
+        "medium": [
+          "Eskişehir",
+          "Kayseri",
+          "Sivas",
+          "Kırıkkale",
+          "Çankırı",
+          "Aksaray",
+          "Nevşehir",
+          "Yozgat",
+          "Kırşehir"
+        ],
+        "hard": [
+          "Obruk",
+          "Hasan Dağı",
+          "Kızılırmak",
+          "Haymana",
+          "Ereğli Ovası",
+          "Polatlı",
+          "Çatalhöyük",
+          "Kulu",
+          "Tahıl ambarı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.741068+00:00",
+      "rationale": "easy: Türkiye coğrafyasında yaygın bilinir; HIGH: bozkır, başkent, tahıl, iklim ve kent bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "6f67c1ebfeb7c785abf6086a8acfdd82f9f17d677d711944ff59161f15a3948c",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b0f129d42a1fa424f79fdc1a379e38702961469d5963fbdfc321a3edcff8ae05",
+    "batch_id": "c-760b9913c8ef-easy-b0005",
+    "runtime": {
+      "word": "Hint Okyanusu",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Hindistan",
+          "Deniz",
+          "Asya",
+          "Afrika",
+          "Avustralya",
+          "Ada",
+          "Muson",
+          "Gemi",
+          "Tropik su"
+        ],
+        "medium": [
+          "Madagaskar",
+          "Sri Lanka",
+          "Maldivler",
+          "Seyşeller",
+          "Arap Denizi",
+          "Bengal Körfezi",
+          "Ticaret rotası",
+          "Mercan resifi",
+          "Doğu Afrika"
+        ],
+        "hard": [
+          "Sokotra",
+          "Andaman",
+          "Mascarene",
+          "Mozambik Kanalı",
+          "Çagos",
+          "Diego Garcia",
+          "Somali akıntısı",
+          "Agulhas",
+          "Umman kıyısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.741072+00:00",
+      "rationale": "easy: Üç büyük okyanustan biri olarak tanınır; HIGH: kıtalar, adalar, deniz ticareti, muson ve canlı bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "5e299c60c7627b9445d0ca137ef9a77cc362b74cbd10c3d41ef1ed66c40150e6",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b23137a07e16ef4d77759724dcdb6c8a5ee31894f1bb3e679c81a3072ee4903b",
+    "batch_id": "c-760b9913c8ef-easy-b0005",
+    "runtime": {
+      "word": "Erciyes Dağı",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kayseri",
+          "Kayak",
+          "Zirve",
+          "Kar",
+          "Volkan",
+          "Kış turizmi",
+          "Teleferik",
+          "Yükseklik",
+          "İç Anadolu"
+        ],
+        "medium": [
+          "Develi",
+          "Kapadokya",
+          "Sönmüş yanardağ",
+          "Krater",
+          "Telesiyej",
+          "Lav",
+          "Dağ oteli",
+          "Soğuk hava",
+          "Yamaç"
+        ],
+        "hard": [
+          "Kül örtüsü",
+          "Tekir Yaylası",
+          "Mimar Sinan kenti",
+          "Buzul izi",
+          "Stratovolkan",
+          "Sultan Sazlığı",
+          "Hacılar ilçesi",
+          "Volkan konisi",
+          "Kar tutma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.741076+00:00",
+      "rationale": "easy: Kayseri ve kayakla tanınan dağdır; HIGH: volkan, zirve, kar, turizm ve yerel mutfak bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "8db3dba42698855b0f0e5d5c9554f2990c1194f5322e50fdab083dd96d86a9a1",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0d6f7ce94f04aed7e6947e880928fbf936c8021d7eeee06b91092579194ffe21",
+    "batch_id": "c-760b9913c8ef-easy-b0005",
+    "runtime": {
+      "word": "Sapanca Gölü",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Sakarya",
+          "Su",
+          "Göl kıyısı",
+          "Piknik",
+          "İstanbul'a yakın",
+          "Hafta sonu",
+          "Doğa",
+          "Tekne",
+          "Kamp"
+        ],
+        "medium": [
+          "Maşukiye",
+          "Kocaeli",
+          "Serdivan",
+          "Tatlı su",
+          "Göl manzarası",
+          "Bungalov",
+          "Yürüyüş yolu",
+          "Kıyı restoranı",
+          "Kuş gözlemi"
+        ],
+        "hard": [
+          "Kırkpınar",
+          "Uzunkum",
+          "Çark Deresi",
+          "Doğu Marmara",
+          "Samanlı Dağları",
+          "Tektonik çukur",
+          "Su temini",
+          "Sazlık",
+          "Kıyı yerleşimi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.741080+00:00",
+      "rationale": "easy: İstanbul çevresinden bilinen göl ve gezi yeridir; HIGH: tatil, su, orman, ulaşım ve şehir bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "2479218fff8cf7be99eedcf458a1bd54a6a5c272f507bf873491f3ab4accf2e0",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c254a45221ad00aa69c49910f0036b08c569f092739f39f216dbd1a28ecb48c0",
+    "batch_id": "c-760b9913c8ef-easy-b0005",
+    "runtime": {
+      "word": "Niagara Şelalesi",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kanada",
+          "ABD",
+          "Şelale",
+          "Su",
+          "Turist",
+          "Gürültü",
+          "Sınır",
+          "Nehir",
+          "Tekne"
+        ],
+        "medium": [
+          "Ontario",
+          "New York eyaleti",
+          "Gökkuşağı",
+          "Seyir terası",
+          "Buhar bulutu",
+          "Büyük Göller",
+          "Hidroelektrik",
+          "At nalı",
+          "Su perdesi"
+        ],
+        "hard": [
+          "Erie Gölü",
+          "Ontario Gölü",
+          "Keçi Adası",
+          "Mağara turu",
+          "Sınır köprüsü",
+          "Buz kütlesi",
+          "Akıntı",
+          "Gece ışıkları",
+          "Yüksek debi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.741084+00:00",
+      "rationale": "easy: Dünyaca bilinen şelaledir; HIGH: sınır, su, turizm, hidroelektrik ve görüntü bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "72eacfb1d5d545ecdbf00d514f783bc65a36bc8767492620e9f532dc4f410357",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e91793803bdf88f796fa18404f35b1b0b1ac16370dfd90b8992e5c4b3bb954ba",
+    "batch_id": "c-760b9913c8ef-hard-b0005",
+    "runtime": {
+      "word": "Baykal Gölü",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Sibirya",
+          "Rusya",
+          "Tatlı su",
+          "Göl",
+          "Derinlik",
+          "Soğuk",
+          "Buz",
+          "Dağ",
+          "Doğa"
+        ],
+        "medium": [
+          "İrkutsk",
+          "Endemik tür",
+          "Berrak su",
+          "Kışın donma",
+          "Tektonik çukur",
+          "Su altı keşfi",
+          "Tayga",
+          "Asya içi",
+          "Su rezervi"
+        ],
+        "hard": [
+          "Nerpa",
+          "Angara Nehri",
+          "Olkhon Adası",
+          "Listvyanka",
+          "Buryatya",
+          "Rift vadisi",
+          "Selenga Nehri",
+          "Şaman Kayası",
+          "Buz çatlağı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.814319+00:00",
+      "rationale": "hard: Sibirya derin gölü olarak genel kültürde bilinir; HIGH: tatlı su, derinlik, don, Rusya ve doğa bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "f11bc4c1f945abe51d51a6e7c2781df6e12cef5ccf5e53951a187edf3a93c07d",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "eb57c6a16dc8f318936dc93e0da708a7423e672b5d07cb46eb94af8fa77514b1",
+    "batch_id": "c-760b9913c8ef-hard-b0005",
+    "runtime": {
+      "word": "Mekong Nehri",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Güneydoğu Asya",
+          "Vietnam",
+          "Kamboçya",
+          "Laos",
+          "Tayland",
+          "Nehir",
+          "Delta",
+          "Pirinç",
+          "Balıkçılık"
+        ],
+        "medium": [
+          "Çin",
+          "Myanmar",
+          "Sulama",
+          "Tekne pazarı",
+          "Muson",
+          "Sınır aşan su",
+          "Tropik iklim",
+          "Taşkın",
+          "Kıyı köyü"
+        ],
+        "hard": [
+          "Tonle Sap",
+          "Ho Chi Minh",
+          "Altın Üçgen",
+          "Lancang",
+          "Khon Şelalesi",
+          "Balık göçü",
+          "Tibet platosu",
+          "Alüvyon",
+          "Pirinç tarlası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.814328+00:00",
+      "rationale": "hard: Güneydoğu Asya büyük nehri; HIGH: ülkeler, delta, pirinç, balıkçılık ve taşkın bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "b643d62c6b5d0ea5f65e75c9391b5d9c97fbd98b39be903d2889ae70857c139c",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0524853e94a4e94e14aa82c2bd9b32912cda6c079eb382a2ca6ad2b7f7fb3e5c",
+    "batch_id": "c-760b9913c8ef-hard-b0005",
+    "runtime": {
+      "word": "Namib Çölü",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Namibya",
+          "Afrika",
+          "Kum",
+          "Çöl",
+          "Atlas Okyanusu",
+          "Kumul",
+          "Kuraklık",
+          "Turuncu manzara",
+          "Kıyı"
+        ],
+        "medium": [
+          "Sossusvlei",
+          "Sis",
+          "Benguela akıntısı",
+          "Ölü ağaçlar",
+          "Deadvlei",
+          "Sıcak kum",
+          "Kıyı rüzgârı",
+          "Vaha",
+          "Gün doğumu"
+        ],
+        "hard": [
+          "İskelet Sahili",
+          "Walvis Bay",
+          "Swakopmund",
+          "Welwitschia",
+          "Sesriem",
+          "Atlantik sisi",
+          "Tuz düzlüğü",
+          "Dune 45",
+          "Oryx"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.814333+00:00",
+      "rationale": "hard: Atlantik kıyısındaki tanınır çöl; HIGH: kumul, sis, kıyı, yaban hayatı ve Namibya bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "c804e2918c882144493ff5293c28cbfd2c2279f3a1fcaad124fddbb9c4131695",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f57af1cda093e68f56af48d868cc11d6fb85417b72f2bd33334fbdb8e6ea4b8d",
+    "batch_id": "c-760b9913c8ef-hard-b0005",
+    "runtime": {
+      "word": "Kalahari Çölü",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Botsvana",
+          "Afrika",
+          "Kum",
+          "Kuraklık",
+          "Sıcak",
+          "Güneş",
+          "Antilop",
+          "Geniş düzlük",
+          "Çöl"
+        ],
+        "medium": [
+          "Namibya",
+          "Güney Afrika",
+          "Kızıl kum",
+          "San halkı",
+          "Çalı örtüsü",
+          "Yağış mevsimi",
+          "Yaban hayatı",
+          "Susuzluk",
+          "Safari"
+        ],
+        "hard": [
+          "Okavango sınırı",
+          "Makgadikgadi",
+          "Meerkat",
+          "Akasiya",
+          "Kum havzası",
+          "Tswana",
+          "Yarı kurak",
+          "Çöl aslanı",
+          "Yeraltı suyu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.814340+00:00",
+      "rationale": "hard: Güney Afrika coğrafyasındaki bilinen çöl; HIGH: savan, Botsvana, hayvanlar, kuraklık ve halk bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "30cc467e736b9969561dcb068ceadedcc2263d10a38be0165db0d35b3ea6f27c",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "52d4ffe171251feec7c2d7846846a743ad5d2427393e4937399d2b0673497078",
+    "batch_id": "c-760b9913c8ef-hard-b0005",
+    "runtime": {
+      "word": "Yucatan Yarımadası",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Meksika",
+          "Maya",
+          "Karayipler",
+          "Kıyı",
+          "Tropik iklim",
+          "Cancun",
+          "Turizm",
+          "Deniz",
+          "Mağara"
+        ],
+        "medium": [
+          "Cenote",
+          "Chichen Itza",
+          "Tulum",
+          "Kireç taşı",
+          "Guatemala",
+          "Belize",
+          "Meksika Körfezi",
+          "Plaj",
+          "Yeraltı suyu"
+        ],
+        "hard": [
+          "Uxmal",
+          "Merida",
+          "Quintana Roo",
+          "Campeche",
+          "Karst",
+          "Düden",
+          "Mayapan",
+          "Riviera Maya",
+          "Bacalar"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.814345+00:00",
+      "rationale": "hard: Maya ve Meksika coğrafyasıyla bilinir; HIGH: kıyı, kireçtaşı, mağara, tarih ve turizm bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "b538dc3c898477e1c933a48e17d227703b3fd545af5ca907031eda3cef3078e9",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6881e4495781559554a95842f0269dbe9f937443d45e8d371686f5da47238c24",
+    "batch_id": "c-760b9913c8ef-hard-b0005",
+    "runtime": {
+      "word": "Amazon Havzası",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Brezilya",
+          "Yağmur ormanı",
+          "Nehir",
+          "Güney Amerika",
+          "Tropik iklim",
+          "Yaban hayatı",
+          "Sel",
+          "Ağaçlar",
+          "Su"
+        ],
+        "medium": [
+          "Peru",
+          "Kolombiya",
+          "Ekvador",
+          "Biyoçeşitlilik",
+          "Kollar",
+          "Nemli hava",
+          "Yerel halk",
+          "Balık türleri",
+          "Ormansızlaşma"
+        ],
+        "hard": [
+          "Manaus",
+          "Negro Nehri",
+          "Madeira Nehri",
+          "Várzea",
+          "Taşkın ovası",
+          "Ekvator çizgisi",
+          "Yağış rejimi",
+          "Karbon deposu",
+          "Pembe yunus"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.814349+00:00",
+      "rationale": "hard: Yağmur ormanı ve nehir sistemiyle bilinir; HIGH: iklim, biyoçeşitlilik, ülkeler, su ve çevre bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "eafb13e07db6f366b9c59dc522102f0afdc5305e9274236c94c9a8d988bb285b",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "318a7ba9b608f926832116d8c611b30ed185e1c9521845c67e5901afb00ac35f",
+    "batch_id": "c-760b9913c8ef-hard-b0005",
+    "runtime": {
+      "word": "Angel Şelalesi",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Venezuela",
+          "Şelale",
+          "Su",
+          "Yükseklik",
+          "Uçurum",
+          "Güney Amerika",
+          "Turizm",
+          "Orman",
+          "Akarsu"
+        ],
+        "medium": [
+          "Canaima",
+          "Tepui",
+          "Düşüş",
+          "Tropik yağmur",
+          "Kaya duvarı",
+          "Uçakla keşif",
+          "Sis",
+          "Milli park",
+          "Uzak bölge"
+        ],
+        "hard": [
+          "Auyantepui",
+          "Churun Nehri",
+          "Jimmie Angel",
+          "Kerepakupai Merú",
+          "Guyana Kalkanı",
+          "Pemon halkı",
+          "Dikey düşüş",
+          "Buhar",
+          "Orinoco havzası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.814352+00:00",
+      "rationale": "hard: Dünyanın yüksek şelalesi olarak bilinir; HIGH: Venezuela, orman, uçurum, su ve turizm bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "59d7c68132e4722aea76893e3b519e230fc239bf0b3b234136d059abaf4547ba",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7ae453b17bf7adb3285ffb2e67081c12d9b19cc72cc02eeab5dd1ba7ca513d52",
+    "batch_id": "c-760b9913c8ef-hard-b0005",
+    "runtime": {
+      "word": "Kamçatka Yarımadası",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Rusya",
+          "Volkan",
+          "Pasifik",
+          "Doğu Asya",
+          "Ayı",
+          "Soğuk",
+          "Deprem",
+          "Kıyı",
+          "Dağ"
+        ],
+        "medium": [
+          "Sibirya'nın doğusu",
+          "Gayzer",
+          "Lav",
+          "Krater",
+          "Bering Denizi",
+          "Kül",
+          "Balık",
+          "Vahşi doğa",
+          "Jeotermal"
+        ],
+        "hard": [
+          "Petropavlovsk",
+          "Klyuchevskaya",
+          "Kuril hattı",
+          "Avacha Körfezi",
+          "Kronotski",
+          "Somon göçü",
+          "Kuzey Pasifik",
+          "Tektonik yay",
+          "Kükürt"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.814356+00:00",
+      "rationale": "hard: Rusya volkanlarıyla bilinen yarımada; HIGH: Pasifik, yanardağ, deprem, ayı ve soğuk iklim bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "28411b556c45b94edf341b945bebb8096bc582dfb09aac1149e214795ac472a6",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a62d2c60de78525144d29b56cbb1a2dbb6d4f667c36267bd33dc51deb07e89d3",
+    "batch_id": "c-760b9913c8ef-hard-b0005",
+    "runtime": {
+      "word": "Karstik arazi",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kireç taşı",
+          "Mağara",
+          "Obruk",
+          "Yeraltı suyu",
+          "Düden",
+          "Çözünme",
+          "Kayalık",
+          "Su",
+          "Jeoloji"
+        ],
+        "medium": [
+          "Traverten",
+          "Sarkıt",
+          "Dikit",
+          "Dolomit",
+          "Çatlak",
+          "Yeraltı nehri",
+          "Çukur",
+          "Su sızıntısı",
+          "Yağmur suyu"
+        ],
+        "hard": [
+          "Polye",
+          "Uvala",
+          "Lapya",
+          "Kalsiyum karbonat",
+          "Kimyasal aşınma",
+          "Su yutağı",
+          "Damlataş",
+          "Toroslar",
+          "Gözenek"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.814362+00:00",
+      "rationale": "hard: Mağara ve obruklarla bilinen yer şekli; HIGH: kireçtaşı, su, çözünme, mağara ve ova bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "aae8dda9a461725d173d38641fca4b7f252ab3c2fa35dd44f834ceecccec1f13",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e2d64d03c2376fdab533549da6c69a81ffdaabd8f2034c716ef9236fb4a5fffe",
+    "batch_id": "c-760b9913c8ef-hard-b0005",
+    "runtime": {
+      "word": "Victoria Gölü",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Afrika",
+          "Tatlı su",
+          "Göl",
+          "Uganda",
+          "Tanzanya",
+          "Kenya",
+          "Balıkçılık",
+          "Kıyı",
+          "Ada"
+        ],
+        "medium": [
+          "Nil Nehri",
+          "Ekvator",
+          "Doğu Afrika",
+          "Kampala",
+          "Kisumu",
+          "Entebbe",
+          "Tekne",
+          "Su havzası",
+          "Tropik iklim"
+        ],
+        "hard": [
+          "Jinja",
+          "Nyanza",
+          "Ssese Adaları",
+          "Kagera Nehri",
+          "Nil levreği",
+          "Mwanza",
+          "Rift platosu",
+          "Göl taşımacılığı",
+          "Kıyı sazlığı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:51:24.814366+00:00",
+      "rationale": "hard: Afrika büyük gölü ve Nil ile bağlantısı bilinir; HIGH: kıyı ülkeleri, balık, ulaşım ve su bağları."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0005_final",
+      "record_sha256": "53715bfc9af7d46763f01a334896b28cecbda9e8cfe0d285ceaca9525a4be930",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "739beef9500dada041fb815bcb4af8c61093dee5a7d20a8ca92a57773bfc7702",
+    "batch_id": "c-760b9913c8ef-easy-b0006",
+    "runtime": {
+      "word": "Anadolu",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Türkiye",
+          "Asya",
+          "Yarımada",
+          "İstanbul Boğazı",
+          "Dağ",
+          "Ova",
+          "Tarih",
+          "Köy",
+          "Kültür"
+        ],
+        "medium": [
+          "Hititler",
+          "Selçuklular",
+          "Kapadokya",
+          "Ege kıyısı",
+          "İç kesimler",
+          "Göç yolu",
+          "Tarım",
+          "Kervan",
+          "Plato"
+        ],
+        "hard": [
+          "Çatalhöyük",
+          "Frigya",
+          "Likya",
+          "Mezopotamya komşuluğu",
+          "Lidya",
+          "Kızılırmak",
+          "Tuz Gölü",
+          "Toroslar",
+          "Beylikler"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906065+00:00",
+      "rationale": "easy: Türkiye coğrafyasının gündelik adı; HIGH: tarih, yarımada, şehirler, iklim ve kültür."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "db01554ca3495eddea8f572586e73811cc1569c3aebac9f3bc4495080c7e0098",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d5de910db008fb902371f95bef81097e862e6653e4d31811e964503c418857b5",
+    "batch_id": "c-760b9913c8ef-easy-b0006",
+    "runtime": {
+      "word": "Trakya",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Edirne",
+          "Tekirdağ",
+          "Kırklareli",
+          "Avrupa",
+          "Türkiye",
+          "Yunanistan",
+          "Bulgaristan",
+          "Tarla",
+          "Ayçiçeği"
+        ],
+        "medium": [
+          "Meriç",
+          "İpsala",
+          "Kırkpınar",
+          "İğneada",
+          "Ergene",
+          "Keşan",
+          "Gelibolu",
+          "Köfte",
+          "Sınır kapısı"
+        ],
+        "hard": [
+          "Istranca",
+          "Enez",
+          "Vize",
+          "Saros Körfezi",
+          "Uzunköprü",
+          "Kıyıköy",
+          "Lalapaşa",
+          "Pınarhisar",
+          "Çatalca"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906173+00:00",
+      "rationale": "easy: Türkiye batısı olarak yaygın bilinir; HIGH: Balkanlar, şehirler, sınırlar, tarım ve denizler."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "35ab412245af511d7f54bd6cb66c86552af297049b4adb8da982634bb3f1a0c4",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9044e34562332b8483f36fd051b38b8986964abf85cc3baf0c636b011371d636",
+    "batch_id": "c-760b9913c8ef-easy-b0006",
+    "runtime": {
+      "word": "Akdeniz Bölgesi",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Antalya",
+          "Mersin",
+          "Adana",
+          "Deniz",
+          "Sıcak yaz",
+          "Turizm",
+          "Toroslar",
+          "Portakal",
+          "Sahil"
+        ],
+        "medium": [
+          "Hatay",
+          "Isparta",
+          "Burdur",
+          "Osmaniye",
+          "Kahramanmaraş",
+          "Seracılık",
+          "Yazlık",
+          "Kumsal",
+          "Limon"
+        ],
+        "hard": [
+          "Çukurova",
+          "Teke Yarımadası",
+          "Taşeli Platosu",
+          "Düden Şelalesi",
+          "Göksu Deltası",
+          "Fethiye Körfezi",
+          "Amik Ovası",
+          "Ceyhan Nehri",
+          "Karst"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906181+00:00",
+      "rationale": "easy: Türkiye bölgelerinden yaygın bilinen; HIGH: kıyı, turizm, sıcaklık, tarım ve kentler."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "0dacb023dc100cb40c425a383ea5665bdda2fbee79ba8026a029befe1f5fefba",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ef9b2b3a6af878757c07c9f92767c9a08c84b6ce3a33c82f9d4bcbaf4b70f194",
+    "batch_id": "c-760b9913c8ef-easy-b0006",
+    "runtime": {
+      "word": "Doğu Anadolu Bölgesi",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Erzurum",
+          "Van",
+          "Kars",
+          "Dağ",
+          "Kar",
+          "Soğuk",
+          "Göl",
+          "Yüksek rakım",
+          "Kış"
+        ],
+        "medium": [
+          "Ağrı",
+          "Malatya",
+          "Elazığ",
+          "Erzincan",
+          "Iğdır",
+          "Muş",
+          "Bitlis",
+          "Bingöl",
+          "Ardahan"
+        ],
+        "hard": [
+          "Palandöken",
+          "Munzur",
+          "Çıldır Gölü",
+          "Fırat'ın kaynakları",
+          "Volkanik plato",
+          "Nemrut Krateri",
+          "Aras Vadisi",
+          "Erciş",
+          "Karasal iklim"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906188+00:00",
+      "rationale": "easy: Türkiye bölgelerinden yaygın bilinen; HIGH: dağlar, kış, sınır, kentler ve göller."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "ca01929adb0af447c20d301179c2070e85c2f368ac3475847bc0f369d47f0bbf",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "582ff5463e852c8316adb7e575280a6cf9920c23f878a6f90f92f056724195da",
+    "batch_id": "c-760b9913c8ef-easy-b0006",
+    "runtime": {
+      "word": "Güneydoğu Anadolu Bölgesi",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Diyarbakır",
+          "Şanlıurfa",
+          "Gaziantep",
+          "Mardin",
+          "Sıcak yaz",
+          "Mezopotamya",
+          "Fırat",
+          "Dicle",
+          "Tarih"
+        ],
+        "medium": [
+          "Batman",
+          "Adıyaman",
+          "Siirt",
+          "Şırnak",
+          "Kilis",
+          "Sıra gecesi",
+          "Taş ev",
+          "Sulama",
+          "Pamuk"
+        ],
+        "hard": [
+          "GAP",
+          "Halfeti",
+          "Hasankeyf",
+          "Harran Ovası",
+          "Nemrut heykelleri",
+          "Karaköprü",
+          "Nusaybin",
+          "Birecik",
+          "Suruç Ovası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906195+00:00",
+      "rationale": "easy: Türkiye bölgelerinden yaygın bilinen; HIGH: nehirler, tarih, yemek, iklim ve kentler."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "45b6f624f6b814fcaca76a95291f0f66061db025ad00c9948301a668402ddb57",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f215df2cda2515b5711741a3d5ceab1c10bdfd941869490811e5f2711906a3f1",
+    "batch_id": "c-760b9913c8ef-easy-b0006",
+    "runtime": {
+      "word": "Sakarya Nehri",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Türkiye",
+          "Nehir",
+          "Akarsu",
+          "Karadeniz",
+          "Köprü",
+          "Su",
+          "Kıyı",
+          "Havza",
+          "Tarım"
+        ],
+        "medium": [
+          "Eskişehir",
+          "Ankara",
+          "Bilecik",
+          "Adapazarı",
+          "Kollar",
+          "Menderes",
+          "Taşkın",
+          "Baraj",
+          "Ova"
+        ],
+        "hard": [
+          "Porsuk Çayı",
+          "Göksu Çayı",
+          "Karasu",
+          "Polatlı",
+          "Geyve Boğazı",
+          "Mihalıççık",
+          "Sarıyar Barajı",
+          "Söğüt",
+          "Kızılırmak komşuluğu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906200+00:00",
+      "rationale": "easy: Türkiye okul coğrafyasında tanınan akarsu; HIGH: kaynak, kent, ova, tarım ve denize dökülüş."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "1db5073797e16d834351cb1056ff3caa62660746e110d5e17e865dbace1ecb95",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f7f356c193aebe7ad4b068a1ecce81374a4f5327f02f2955497ba0943a485261",
+    "batch_id": "c-760b9913c8ef-easy-b0006",
+    "runtime": {
+      "word": "Abant Gölü",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Bolu",
+          "Göl",
+          "Orman",
+          "Piknik",
+          "Doğa",
+          "Kış",
+          "Kar",
+          "Yürüyüş",
+          "Turizm"
+        ],
+        "medium": [
+          "Mudurnu",
+          "Milli park",
+          "Tatlı su",
+          "Dağ gölü",
+          "Çam ağaçları",
+          "Kamp",
+          "Göl kıyısı",
+          "Bungalov",
+          "At gezisi"
+        ],
+        "hard": [
+          "Heyelan seti",
+          "Kayın ormanı",
+          "Nilüfer",
+          "Göl manzarası",
+          "Kıyı patikası",
+          "Bolu Dağı",
+          "Kartalkaya yakınlığı",
+          "Sazlık",
+          "Fotoğraf gezisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906206+00:00",
+      "rationale": "easy: Bolu gezi yeri olarak tanınan göl; HIGH: orman, tatil, doğa, kıyı ve iklim."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "a3cdbc428f5a4c7de7e909eb292c6b0a18e1a7a28b68b694ec48f62975a8fa28",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "aa2ea31230757809721c099a58a8fd71d5f2274286e8503debe11aa2e178d6a6",
+    "batch_id": "c-760b9913c8ef-easy-b0006",
+    "runtime": {
+      "word": "Salda Gölü",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Burdur",
+          "Göl",
+          "Beyaz kum",
+          "Turkuaz su",
+          "Plaj",
+          "Turizm",
+          "Türkiye",
+          "Kıyı",
+          "Doğa"
+        ],
+        "medium": [
+          "Yeşilova",
+          "Magnezyum",
+          "Berrak su",
+          "Krater benzeri görünüm",
+          "Yüzme",
+          "Çevre koruma",
+          "Derinlik",
+          "Kamp",
+          "Su sıcaklığı"
+        ],
+        "hard": [
+          "Hidromanyezit",
+          "Mars benzetmesi",
+          "Mikrobiyalit",
+          "Kapalı havza",
+          "Yüksek alkalinite",
+          "Göl çanağı",
+          "Kıyı kısıtlaması",
+          "Kalkerli çevre",
+          "Mavi-yeşil ton"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906211+00:00",
+      "rationale": "easy: Beyaz kıyılarıyla tanınan göl; HIGH: Burdur, turizm, koruma, renk ve göl özellikleri."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "63b195526940060b540185b63f1eeb68a674b91644fb89ed62a2d28f95e007b6",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "bd0baf2339b7d24fa543a91324e08438030c115d7ed2bf73c79e4cea6ba282ce",
+    "batch_id": "c-760b9913c8ef-easy-b0006",
+    "runtime": {
+      "word": "Nemrut Dağı",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Adıyaman",
+          "Heykel",
+          "Güneş doğuşu",
+          "Dağ",
+          "Zirve",
+          "Turist",
+          "Tarih",
+          "Doğu",
+          "Krallık"
+        ],
+        "medium": [
+          "Kommagene",
+          "Antiochos",
+          "Dev taş başlar",
+          "Tümülüs",
+          "UNESCO",
+          "Gün batımı",
+          "Taş teras",
+          "Mezar anıtı",
+          "Kahta"
+        ],
+        "hard": [
+          "Kartal heykeli",
+          "Aslan heykeli",
+          "Helenistik dönem",
+          "Pers etkisi",
+          "Doğu terası",
+          "Batı terası",
+          "Karakuş Tümülüsü",
+          "Arsameia",
+          "Tanrı heykelleri"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906217+00:00",
+      "rationale": "easy: Heykeller ve gün doğumuyla bilinen dağ; HIGH: Adıyaman, tarih, zirve, turizm ve manzara."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "5ea316ea9826c37010852bf8e7b11e44ee627ac9eb20b0d58de00caa7d876721",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "75808fafcb973146cdea716cabc8dafe7c47f7333ba4d926a885e9d4946cacce",
+    "batch_id": "c-760b9913c8ef-easy-b0006",
+    "runtime": {
+      "word": "Tuna Nehri",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Avrupa",
+          "Nehir",
+          "Akarsu",
+          "Almanya",
+          "Avusturya",
+          "Macaristan",
+          "Sırbistan",
+          "Romanya",
+          "Karadeniz"
+        ],
+        "medium": [
+          "Viyana",
+          "Budapeşte",
+          "Belgrad",
+          "Bratislava",
+          "Köprü",
+          "Tekne",
+          "Delta",
+          "Sınır",
+          "Sulama"
+        ],
+        "hard": [
+          "Kara Orman",
+          "Demirkapı",
+          "Passau",
+          "Ulm",
+          "Vah nehri",
+          "Drava",
+          "Sava",
+          "Bulgaristan kıyısı",
+          "Sulak alan"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906222+00:00",
+      "rationale": "easy: Avrupa büyük nehri olarak tanınır; HIGH: ülkeler, başkentler, müzik, köprü ve ticaret."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "b90e76899eaf58fcb924ba282dbe240d36633b18275ed073bfec364fdab8571e",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4069a17d001595ecf14f811d0efb682e4bdc3da09ebbe1d49d0103d9b3aa116e",
+    "batch_id": "c-760b9913c8ef-medium-b0006",
+    "runtime": {
+      "word": "Ren Nehri",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Almanya",
+          "Fransa",
+          "İsviçre",
+          "Hollanda",
+          "Nehir",
+          "Avrupa",
+          "Gemi",
+          "Köprü",
+          "Ticaret"
+        ],
+        "medium": [
+          "Köln",
+          "Düsseldorf",
+          "Strazburg",
+          "Basel",
+          "Rotterdam",
+          "Şarap bağları",
+          "Kale",
+          "Kıyı kasabası",
+          "Kuzey Denizi"
+        ],
+        "hard": [
+          "Lorelei",
+          "Bingen",
+          "Koblenz",
+          "Mainz",
+          "Mosel",
+          "Main",
+          "Alp kaynakları",
+          "Nijmegen",
+          "Nehir taşımacılığı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906585+00:00",
+      "rationale": "medium: Avrupa coğrafyasında bilinen akarsu; HIGH: ülkeler, kentler, taşımacılık, vadi ve sanayi."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "bcb7704b409081615ed1788bb8516301e11dcca4970fe56864af65a2c88635ad",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9521c91ef69eb582363f760eeafd42ee4bde9016b5dad12ba6900a5fac9e5271",
+    "batch_id": "c-760b9913c8ef-medium-b0006",
+    "runtime": {
+      "word": "Mississippi Nehri",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "ABD",
+          "Nehir",
+          "Amerika",
+          "Akarsu",
+          "Uzun yol",
+          "Köprü",
+          "Tekne",
+          "Delta",
+          "Kıyı şehirleri"
+        ],
+        "medium": [
+          "New Orleans",
+          "St. Louis",
+          "Memphis",
+          "Minnesota",
+          "Louisiana",
+          "Meksika Körfezi",
+          "Buharlı gemi",
+          "Taşkın",
+          "Tarım"
+        ],
+        "hard": [
+          "Mark Twain",
+          "Missouri birleşimi",
+          "İllinois",
+          "Baton Rouge",
+          "Minneapolis",
+          "Deltanın tortusu",
+          "Bayou",
+          "Caz",
+          "İç su yolu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906591+00:00",
+      "rationale": "medium: ABD büyük nehri; HIGH: delta, kentler, taşkın, ticaret ve tarih."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "2eeb48f9b7c8a3bb86851261a27360510e4cc3ad2acb9438b1069880025e1b2b",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2cd8278a9c6e04000132d24d5aa5509f50a1d40029741c133e885465ceb38148",
+    "batch_id": "c-760b9913c8ef-medium-b0006",
+    "runtime": {
+      "word": "Meksika Körfezi",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Meksika",
+          "ABD",
+          "Deniz",
+          "Kıyı",
+          "Petrol",
+          "Küba",
+          "Sıcak su",
+          "Fırtına",
+          "Balıkçılık"
+        ],
+        "medium": [
+          "Florida",
+          "Teksas",
+          "Louisiana",
+          "Yucatán",
+          "Mississippi deltası",
+          "Karayip komşuluğu",
+          "Liman",
+          "Tropik kasırga",
+          "Açık deniz platformu"
+        ],
+        "hard": [
+          "Campeche",
+          "Veracruz",
+          "Tampa",
+          "New Orleans kıyısı",
+          "Körfez Akıntısı",
+          "Hidrokarbon",
+          "Sığ kıta sahanlığı",
+          "Kıyı bataklığı",
+          "Rio Grande ağzı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906597+00:00",
+      "rationale": "medium: Kuzey Amerika kıyı körfezi; HIGH: petrol, fırtına, kıyılar, akıntılar ve deniz yaşamı."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "502bbadfe3f798526fdba44b02c859a3788dab34d193a92dc98df50fbaffc9a9",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2e7dbe2fa1c182db279ed817fd0a124ae16be3f8013a2412611b21d68b5c7514",
+    "batch_id": "c-760b9913c8ef-medium-b0006",
+    "runtime": {
+      "word": "Arap Yarımadası",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Suudi Arabistan",
+          "Çöl",
+          "Asya",
+          "Sıcak",
+          "Mekke",
+          "Medine",
+          "Petrol",
+          "Kızıldeniz",
+          "Basra Körfezi"
+        ],
+        "medium": [
+          "Yemen",
+          "Umman",
+          "Birleşik Arap Emirlikleri",
+          "Katar",
+          "Kuveyt",
+          "Bahreyn",
+          "Deve",
+          "Vaha",
+          "Hac"
+        ],
+        "hard": [
+          "Rubülhali",
+          "Hicaz",
+          "Hadramut",
+          "Bedevi",
+          "Aden Körfezi",
+          "Maskat",
+          "Riyad",
+          "Tütsü yolu",
+          "Arabistan Denizi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906603+00:00",
+      "rationale": "medium: Genel haritalarda bilinen büyük yarımada; HIGH: çöl, denizler, ülkeler, petrol ve ticaret."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "570f769d3a058cae9f19d342fe710c271254efe094cf2dacaef84935ab9ac82a",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7e2eb64712894cb8b53fc76260c75e6d829fcc6f374e42435c966c301e31c65e",
+    "batch_id": "c-760b9913c8ef-medium-b0006",
+    "runtime": {
+      "word": "İber Yarımadası",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "İspanya",
+          "Portekiz",
+          "Avrupa",
+          "Atlantik",
+          "Akdeniz",
+          "Madrid",
+          "Lizbon",
+          "Futbol",
+          "Kıyı"
+        ],
+        "medium": [
+          "Pirene Dağları",
+          "Endülüs",
+          "Cebelitarık",
+          "Katalonya",
+          "Tajo Nehri",
+          "Meseta",
+          "Şarap",
+          "Flamenko",
+          "Sınır"
+        ],
+        "hard": [
+          "Algarve",
+          "Galiçya",
+          "Ebro",
+          "Duero",
+          "Bask Bölgesi",
+          "Kastilya",
+          "Sierra Nevada",
+          "Tarifa",
+          "Reconquista"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906609+00:00",
+      "rationale": "medium: İspanya ve Portekiz ile bilinen yarımada; HIGH: dağlar, okyanus, tarih, kent ve iklim."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "26731e4f9129f750153633ef4309daa6ac51880b7be8b93d4291c6b407597ccd",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f3e2fa4a6b60bb5c59ffb59dc57f35ad255ae310555a0b6c0bec228b29a32b6c",
+    "batch_id": "c-760b9913c8ef-medium-b0006",
+    "runtime": {
+      "word": "Kongo Nehri",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Afrika",
+          "Nehir",
+          "Akarsu",
+          "Orman",
+          "Ekvator",
+          "Tekne",
+          "Su",
+          "Yağmur",
+          "Havza"
+        ],
+        "medium": [
+          "Kinşasa",
+          "Brazzaville",
+          "Atlantik",
+          "Tropik iklim",
+          "Güçlü akıntı",
+          "Hidroelektrik",
+          "Kıyı köyleri",
+          "Balıkçılık",
+          "Kollar"
+        ],
+        "hard": [
+          "Inga Barajı",
+          "Kisangani",
+          "Boyoma Şelaleleri",
+          "Ubangi",
+          "Lualaba",
+          "Livingstone Şelaleleri",
+          "Malebo Havuzu",
+          "Matadi",
+          "Orman içi ulaşım"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906614+00:00",
+      "rationale": "medium: Orta Afrika büyük nehri; HIGH: yağmur ormanı, havza, akış, ülkeler ve ulaşım."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "951ea21510d98429cad1318dfec2913ea6b6ee686bced58d6690370b49377478",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2a29943e964d5f7dfa3dfbe0723e2edebcd6985ac5343146cff89cf21bf4c5b9",
+    "batch_id": "c-760b9913c8ef-medium-b0006",
+    "runtime": {
+      "word": "Beyşehir Gölü",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Konya",
+          "Göl",
+          "Tatlı su",
+          "İç Anadolu",
+          "Kıyı",
+          "Balık",
+          "Türkiye",
+          "Tekne",
+          "Doğa"
+        ],
+        "medium": [
+          "Isparta",
+          "Milli park",
+          "Sulama",
+          "Ada",
+          "Sazlık",
+          "Göl manzarası",
+          "Kuş",
+          "Gün batımı",
+          "Yerleşim"
+        ],
+        "hard": [
+          "Eşrefoğlu Camii",
+          "Anamas Dağları",
+          "Kızıldağ Milli Parkı",
+          "Yenişarbademli",
+          "Göl çıkışı",
+          "Kıyı ovası",
+          "Kerevit",
+          "Su seviyesi",
+          "Taş köprü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906620+00:00",
+      "rationale": "medium: Türkiye büyük göllerinden biri; HIGH: Konya, balıkçılık, adalar, millî park ve sulama."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "cb570f2a2811ccdef7ff95a2a1e1da326a40f2ecb187a63ba96fc1365a8c7521",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "54d93a9436cb02a7c2f2de79b1ab3ce896bffba4dde9cdc375608713a2eb031d",
+    "batch_id": "c-760b9913c8ef-medium-b0006",
+    "runtime": {
+      "word": "Manyas Gölü",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Balıkesir",
+          "Göl",
+          "Kuşlar",
+          "Tatlı su",
+          "Kıyı",
+          "Doğa",
+          "Sulak alan",
+          "Balıkçılık",
+          "Türkiye"
+        ],
+        "medium": [
+          "Kuş Cenneti",
+          "Göç yolu",
+          "Sazlık",
+          "Pelikan",
+          "Bandırma",
+          "Milli park",
+          "Su seviyesi",
+          "Kuş gözlemi",
+          "Kuluçka"
+        ],
+        "hard": [
+          "Karacabey",
+          "Susurluk havzası",
+          "Flamingo",
+          "Turna",
+          "Kıyı bataklığı",
+          "Tatlı su deltası",
+          "Mevsimsel taşkın",
+          "Balıkçı teknesi",
+          "Kuş yuvası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906626+00:00",
+      "rationale": "medium: Kuş cennetiyle tanınan göl; HIGH: Balıkesir, sazlık, göç, koruma ve balıkçılık."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "8ece95aa7167ea3a72f91b44bea461645cef9feceec522a45d6a8c95d97ac834",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9e0f34466d5c80456a09f688606186bb40f03eb9ee48df9f9d1deace567f9580",
+    "batch_id": "c-760b9913c8ef-medium-b0006",
+    "runtime": {
+      "word": "Kaz Dağları",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Balıkesir",
+          "Çanakkale",
+          "Dağ",
+          "Orman",
+          "Zeytin",
+          "Doğa",
+          "Kamp",
+          "Yürüyüş",
+          "Ege"
+        ],
+        "medium": [
+          "Edremit",
+          "Altınoluk",
+          "Milli park",
+          "Şelale",
+          "Çam",
+          "Temiz hava",
+          "Köy",
+          "Pınar",
+          "Körfez"
+        ],
+        "hard": [
+          "Zeus sunağı",
+          "Sarıkız efsanesi",
+          "Homeros",
+          "Şahindere Kanyonu",
+          "Zeytinlik yamaç",
+          "Endemik bitki",
+          "Tahtakuşlar",
+          "Ayvacık",
+          "Antik Troya yakınlığı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906631+00:00",
+      "rationale": "medium: Ege ve Marmara sınırındaki tanınan dağ; HIGH: orman, mitoloji, oksijen, köy ve turizm."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "56dfd0e9a915bfcf128af45161f3b7e89272cb6c2d6bf440dbcc2141fddc18a0",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "005b2096963960ce0d77e5f0b31c16c012a9d8caf0465549002f5e6b1e33885e",
+    "batch_id": "c-760b9913c8ef-medium-b0006",
+    "runtime": {
+      "word": "Colorado Nehri",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "ABD",
+          "Nehir",
+          "Kanyon",
+          "Akarsu",
+          "Baraj",
+          "Çöl",
+          "Su",
+          "Kaya",
+          "Turizm"
+        ],
+        "medium": [
+          "Arizona",
+          "Utah",
+          "Nevada",
+          "Kaliforniya",
+          "Meksika",
+          "Grand Canyon",
+          "Hoover Barajı",
+          "Rafting",
+          "Sulama"
+        ],
+        "hard": [
+          "Lake Mead",
+          "Glen Canyon",
+          "Lake Powell",
+          "Kaliforniya Körfezi",
+          "Yuma",
+          "Havasu",
+          "Navajo Köprüsü",
+          "Kızıl kaya",
+          "Kurak havza"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906636+00:00",
+      "rationale": "medium: ABD batısının bilinen nehri; HIGH: kanyon, baraj, çöl, eyaletler ve su paylaşımı."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "dd2516e49a3093570ae8f8e9d90777937fafc928ddd34e952f048996176c6f1f",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4885398729e63cc5f51b39a1f696fde379cb98459fa662be4311bccd9f7bfc5c",
+    "batch_id": "c-760b9913c8ef-hard-b0006",
+    "runtime": {
+      "word": "Titicaca Gölü",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Peru",
+          "Bolivya",
+          "Göl",
+          "Güney Amerika",
+          "Yükseklik",
+          "Tekne",
+          "Ada",
+          "Dağ",
+          "Tatlı su"
+        ],
+        "medium": [
+          "Andlar",
+          "Puno",
+          "La Paz",
+          "Sınır",
+          "İnka",
+          "Sazdan tekne",
+          "Kıyı köyü",
+          "Soğuk su",
+          "Turizm"
+        ],
+        "hard": [
+          "Uros Adaları",
+          "Taquile",
+          "Isla del Sol",
+          "Aymara",
+          "Altiplano",
+          "Totoralar",
+          "Copacabana",
+          "Desaguadero",
+          "İnka efsanesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906843+00:00",
+      "rationale": "hard: Andlar yüksek rakımlı ünlü gölü; HIGH: Peru, Bolivya, ada, kültür ve su."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "f0f68cbdd3041d179c6c15b9f6c9f794315725c32c298fbbd2676f20db5bdf34",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "37782807539d5ff3f339ff6980a2472d67b1a7e1990b758e4a26d60e5483d693",
+    "batch_id": "c-760b9913c8ef-hard-b0006",
+    "runtime": {
+      "word": "Atacama Çölü",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Şili",
+          "Çöl",
+          "Güney Amerika",
+          "Kuraklık",
+          "Kum",
+          "Tuz",
+          "Güneş",
+          "Dağ",
+          "Yıldızlar"
+        ],
+        "medium": [
+          "Astronomi",
+          "Andlar",
+          "Pasifik",
+          "Bakır",
+          "Tuz düzlüğü",
+          "San Pedro",
+          "Gece göğü",
+          "Az yağış",
+          "Kızıl kaya"
+        ],
+        "hard": [
+          "ALMA teleskopları",
+          "Valle de la Luna",
+          "El Tatio",
+          "Calama",
+          "Lityum",
+          "Humboldt akıntısı",
+          "Sis",
+          "Tuz kabuğu",
+          "Yüksek plato"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906850+00:00",
+      "rationale": "hard: Güney Amerika kurak çölü; HIGH: Şili, astronomi, tuz, dağ ve kuraklık."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "dc938c53620641547a4faf949a077f22e6f886d3b9b4159c340da838727eb1f4",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ca854065e9ee928835433563071be3ea38508e725ea69e405911b779903efd87",
+    "batch_id": "c-760b9913c8ef-hard-b0006",
+    "runtime": {
+      "word": "Taklamakan Çölü",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Çin",
+          "Çöl",
+          "Asya",
+          "Kum",
+          "Kuraklık",
+          "İpek Yolu",
+          "Vaha",
+          "Deve",
+          "Sıcak"
+        ],
+        "medium": [
+          "Sincan",
+          "Tarım Havzası",
+          "Uygurlar",
+          "Kaşgar",
+          "Çöl yolu",
+          "Kum fırtınası",
+          "Kuru iç bölge",
+          "Kervan",
+          "Tuzlu göl"
+        ],
+        "hard": [
+          "Hotan",
+          "Lop Nur",
+          "Tarım Nehri",
+          "Kunlun Dağları",
+          "Tanrı Dağları",
+          "Çöl kenarı kentleri",
+          "Yer değiştiren kumullar",
+          "Turfan",
+          "Yeşim taşı yolu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906856+00:00",
+      "rationale": "hard: Orta Asya büyük çölü; MEDIUM: Çin, İpek Yolu, kum, havza ve iklim; ipucu ön elemesi gerekli olabilir."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "d05a700bbcdbebbcf8386d7ab5971693df1272aafdaaac8fd9c806d5ce087fd3",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5276c49df8b39242812d2c9de616bbd6d7318bf973d6a5e8d9d0183cfdb09784",
+    "batch_id": "c-760b9913c8ef-hard-b0006",
+    "runtime": {
+      "word": "Hudson Körfezi",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kanada",
+          "Körfez",
+          "Kuzey Amerika",
+          "Soğuk",
+          "Buz",
+          "Deniz",
+          "Kutup ayısı",
+          "Kıyı",
+          "Gemi"
+        ],
+        "medium": [
+          "Churchill",
+          "Manitoba",
+          "Ontario",
+          "Quebec",
+          "Arktik iklim",
+          "Kış",
+          "Tundra",
+          "Gelgit",
+          "Kuzey Atlantik"
+        ],
+        "hard": [
+          "James Körfezi",
+          "Nunavut",
+          "Kürk ticareti",
+          "Beluga",
+          "Deniz buzu",
+          "Kuzeybatı Geçidi",
+          "York Factory",
+          "Ungava komşuluğu",
+          "Cree halkı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906862+00:00",
+      "rationale": "hard: Kanada büyük körfezi; HIGH: Arktik, buz, ticaret, kıyı ve fauna."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "d83577fb79e4a96ff64f091c9bb1b0e4942e47c79c84a49536f5d32fa4ca69f5",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4cb16d05cb6916ca928c39c9c7ff991912e82d40300c11c1855cb16abd5c80a6",
+    "batch_id": "c-760b9913c8ef-hard-b0006",
+    "runtime": {
+      "word": "Zambezi Nehri",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Afrika",
+          "Nehir",
+          "Şelale",
+          "Akarsu",
+          "Zambiya",
+          "Zimbabve",
+          "Su",
+          "Balık",
+          "Sınır"
+        ],
+        "medium": [
+          "Victoria Şelalesi",
+          "Mozambik",
+          "Baraj",
+          "Tekne",
+          "Timsah",
+          "Sulama",
+          "Delta",
+          "Güneydoğu Afrika",
+          "Tropik iklim"
+        ],
+        "hard": [
+          "Kariba Barajı",
+          "Cahora Bassa",
+          "Livingstone",
+          "Lusaka yakınlığı",
+          "Mana Pools",
+          "Luangwa",
+          "Shire Nehri",
+          "Hint Okyanusu",
+          "Batoka Boğazı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906868+00:00",
+      "rationale": "hard: Afrika büyük nehri; HIGH: Victoria Şelalesi, baraj, ülkeler, safari ve akış."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "e79fa454ee239a7a401bef5d54d859e3d43c7268db88a2f71aaebe018e6a53f6",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5b071362ece2c641410b5535a9e16dbe5f1a1311fa406d8825356b0dbd7c0c18",
+    "batch_id": "c-760b9913c8ef-hard-b0006",
+    "runtime": {
+      "word": "Nijer Nehri",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Afrika",
+          "Nehir",
+          "Akarsu",
+          "Batı Afrika",
+          "Nijerya",
+          "Mali",
+          "Su",
+          "Tarım",
+          "Balıkçılık"
+        ],
+        "medium": [
+          "Timbuktu",
+          "Niamey",
+          "Gine",
+          "Delta",
+          "Sahel",
+          "Taşkın",
+          "Sulama",
+          "Sahra kenarı",
+          "Tekne"
+        ],
+        "hard": [
+          "İç delta",
+          "Bamako",
+          "Onitsha",
+          "Benue birleşimi",
+          "Gine Körfezi",
+          "Segou",
+          "Kainji Barajı",
+          "Djenne",
+          "Pirinç tarlası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906873+00:00",
+      "rationale": "hard: Batı Afrika büyük nehri; HIGH: delta, ülkeler, çöl çevresi, balıkçılık ve ulaşım."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "d98821a1c3f18850a13758d2d43cdad8304a52d10c39a725c2963b06dcd3419d",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8ffa23594dbb3f58ae01216b682a7512ec1578c46d1b98855612fc7e92e2cfbf",
+    "batch_id": "c-760b9913c8ef-hard-b0006",
+    "runtime": {
+      "word": "Biskay Körfezi",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "İspanya",
+          "Fransa",
+          "Atlantik",
+          "Körfez",
+          "Deniz",
+          "Kıyı",
+          "Dalgalar",
+          "Balıkçılık",
+          "Gemi"
+        ],
+        "medium": [
+          "Bask kıyısı",
+          "Bordeaux",
+          "San Sebastián",
+          "Gaskonya",
+          "Fırtına",
+          "Kuzey İspanya",
+          "Batı Fransa",
+          "Liman",
+          "Sörf"
+        ],
+        "hard": [
+          "Bilbao",
+          "La Rochelle",
+          "Gironde ağzı",
+          "Cantabria",
+          "Bretonya güneyi",
+          "Deniz akıntısı",
+          "Kıyı rüzgârı",
+          "Okyanus kabarması",
+          "Sığ kıta sahanlığı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906878+00:00",
+      "rationale": "hard: Avrupa Atlantik kıyısında bilinen körfez; MEDIUM: Fransa, İspanya, dalga, liman ve balıkçılık; ipucu ön elemesi gerekli olabilir."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "0d73955abf6f1917113163201f53e596f1039bf1e345c04ef772d97e42d452c4",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "88e810fc326cafeff2bbea8df96862879438f5ec6c25ce410cadbdd8b4c32786",
+    "batch_id": "c-760b9913c8ef-hard-b0006",
+    "runtime": {
+      "word": "Alaska Yarımadası",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "ABD",
+          "Uzak kuzey",
+          "Pasifik",
+          "Kuzey Amerika",
+          "Soğuk",
+          "Ayı",
+          "Volkan",
+          "Kıyı",
+          "Balıkçılık"
+        ],
+        "medium": [
+          "Aleut Adaları",
+          "Bering Denizi",
+          "Somon",
+          "Deprem",
+          "Tundra",
+          "Kış",
+          "Dağ",
+          "İzole yerleşim",
+          "Deniz kuşları"
+        ],
+        "hard": [
+          "Katmai",
+          "Kodiak yakınlığı",
+          "Aniakchak",
+          "Bristol Körfezi",
+          "Tektonik yay",
+          "Kül bulutu",
+          "Kızıl somon",
+          "Sand Point",
+          "Çetin hava"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906885+00:00",
+      "rationale": "hard: Kuzey Pasifik volkanik yarımada; HIGH: Alaska, Aleutlar, balıkçılık, deniz ve volkan."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "48d37d1587c6faaf4fbaa1ccf85bd8b723296b32d7cf40bb09973e99d43355f1",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3c69a740953173b2bd0bb9c9eac808407934008ff2f9ca6d2f493bffbd0d90c4",
+    "batch_id": "c-760b9913c8ef-hard-b0006",
+    "runtime": {
+      "word": "Kongo Havzası",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Afrika",
+          "Yağmur ormanı",
+          "Nehir",
+          "Tropik iklim",
+          "Ekvator",
+          "Goril",
+          "Ağaç",
+          "Su",
+          "Biyoçeşitlilik"
+        ],
+        "medium": [
+          "Kinşasa",
+          "Kamerun",
+          "Gabon",
+          "Orta Afrika",
+          "Tropik yağış",
+          "Ormansızlaşma",
+          "Bataklık",
+          "Akarsu kolları",
+          "Yerel halk"
+        ],
+        "hard": [
+          "Turba",
+          "Bonobo",
+          "Okapi",
+          "Sangha",
+          "Lualaba",
+          "Karbon deposu",
+          "Orman fili",
+          "Cuvette Centrale",
+          "Ekvator kuşağı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906890+00:00",
+      "rationale": "hard: Afrika yağmur ormanı havzası; HIGH: nehir, orman, iklim, ülkeler ve biyoçeşitlilik."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "8304404eb8d8b432ffd29f740d0575b606e82d57087da092c15ea0aef157fa42",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "25156b2a1471e23e9a5047c74e262b2539c0ccbdf0c464c118119271893951d0",
+    "batch_id": "c-760b9913c8ef-hard-b0006",
+    "runtime": {
+      "word": "Çad Gölü",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Afrika",
+          "Göl",
+          "Çad",
+          "Nijerya",
+          "Nijer",
+          "Kamerun",
+          "Su",
+          "Kuraklık",
+          "Balıkçılık"
+        ],
+        "medium": [
+          "Sahel",
+          "Kıyı köyü",
+          "Su çekilmesi",
+          "Sulama",
+          "Sazlık",
+          "Sığ su",
+          "Göç",
+          "Havza",
+          "Mevsimsel değişim"
+        ],
+        "hard": [
+          "Logone Nehri",
+          "Chari Nehri",
+          "Borno",
+          "Kapalı havza",
+          "Kum setleri",
+          "Taşkın ovası",
+          "Kanem",
+          "Su seviyesi",
+          "Çöl sınırı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T08:58:14.906896+00:00",
+      "rationale": "hard: Sahel bölgesinde bilinen göl; HIGH: kuraklık, sınırlar, su seviyesi, balıkçılık ve tarım."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_agent_b0006_followup",
+      "record_sha256": "8c35c8fc679227149dfee82246944ed8b36b3b4e5a0dd0f0a05b17f16831f77e",
+      "notes": []
+    }
   }
 ]

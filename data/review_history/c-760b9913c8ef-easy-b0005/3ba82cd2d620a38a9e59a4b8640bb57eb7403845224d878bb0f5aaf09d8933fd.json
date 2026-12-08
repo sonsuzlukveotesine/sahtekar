@@ -1,0 +1,174 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-easy-b0005",
+  "checkpoint_sha256": "864dd0342094adb7c895df55ada2edceab7291fbeb3f8245215dcb072f0ce335",
+  "reviewer": "quality_agent_b0005_followup",
+  "producer": "hint_agent_b0005",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-760b9913c8ef-easy-b0005/1552cc4190b26e62fa44c4e09b0018f50c4770079a156ff2b686cf8c31a38a37.json",
+    "sha256": "1552cc4190b26e62fa44c4e09b0018f50c4770079a156ff2b686cf8c31a38a37"
+  },
+  "records": [
+    {
+      "record_id": "232c708160217905196586165dacdcb5916b9af5c10300513f3f2ef5c2da5f42",
+      "record_sha256": "ec8bec7f35ead225caf77d2c27c44e42d9f1428412862583bc88e77cbbb4369a",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "232c708160217905196586165dacdcb5916b9af5c10300513f3f2ef5c2da5f42",
+        "record_sha256": "ec8bec7f35ead225caf77d2c27c44e42d9f1428412862583bc88e77cbbb4369a"
+      }
+    },
+    {
+      "record_id": "c6f134da6809be153c070cc0e6fd7eaa4c0195226c277e4c18289d2779aee494",
+      "record_sha256": "282351401687fa4f888e5b8372c44b59b1bb13ac5de79f9c9e70833e74f1b00c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Kızılçam, Kuzey Amerika için ayırt edici bir coğrafi çağrışım değil; bölgedeki yerli türlerle de güçlü bağ kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7d341be323f4af63fc30a9682802283d1223647426c6f86567f7128a55e48186",
+      "record_sha256": "89236654c7a2bfc98beffc1486e2ba8279cb3e4d32acd65db134b94facc0bacd",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "7d341be323f4af63fc30a9682802283d1223647426c6f86567f7128a55e48186",
+        "record_sha256": "89236654c7a2bfc98beffc1486e2ba8279cb3e4d32acd65db134b94facc0bacd"
+      }
+    },
+    {
+      "record_id": "e2bd201b5b187bf946e64314bdf33bbe0c01b17a746f05ff44b36fe92b3777a8",
+      "record_sha256": "1578bc0fb233128ab1127223b7812a6eb83ceb086c69a25e18c4d0ce3f94e837",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "e2bd201b5b187bf946e64314bdf33bbe0c01b17a746f05ff44b36fe92b3777a8",
+        "record_sha256": "1578bc0fb233128ab1127223b7812a6eb83ceb086c69a25e18c4d0ce3f94e837"
+      }
+    },
+    {
+      "record_id": "90e5a7f741e0532abbd8a9157fb4040082b797bc78522cf15d4c7bbb137fddd9",
+      "record_sha256": "a64dde6f01364bdb573c8864569b2dd05b30a2e7cfba2bc999ffbe7d0afb401d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "90e5a7f741e0532abbd8a9157fb4040082b797bc78522cf15d4c7bbb137fddd9",
+        "record_sha256": "a64dde6f01364bdb573c8864569b2dd05b30a2e7cfba2bc999ffbe7d0afb401d"
+      }
+    },
+    {
+      "record_id": "fd74559bfa54ceb4b6b9b899fc6318b41efe8ac924a543d2892c5697e30991cb",
+      "record_sha256": "6f67c1ebfeb7c785abf6086a8acfdd82f9f17d677d711944ff59161f15a3948c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "fd74559bfa54ceb4b6b9b899fc6318b41efe8ac924a543d2892c5697e30991cb",
+        "record_sha256": "6f67c1ebfeb7c785abf6086a8acfdd82f9f17d677d711944ff59161f15a3948c"
+      }
+    },
+    {
+      "record_id": "b0f129d42a1fa424f79fdc1a379e38702961469d5963fbdfc321a3edcff8ae05",
+      "record_sha256": "5e299c60c7627b9445d0ca137ef9a77cc362b74cbd10c3d41ef1ed66c40150e6",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "b0f129d42a1fa424f79fdc1a379e38702961469d5963fbdfc321a3edcff8ae05",
+        "record_sha256": "5e299c60c7627b9445d0ca137ef9a77cc362b74cbd10c3d41ef1ed66c40150e6"
+      }
+    },
+    {
+      "record_id": "b23137a07e16ef4d77759724dcdb6c8a5ee31894f1bb3e679c81a3072ee4903b",
+      "record_sha256": "8db3dba42698855b0f0e5d5c9554f2990c1194f5322e50fdab083dd96d86a9a1",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "b23137a07e16ef4d77759724dcdb6c8a5ee31894f1bb3e679c81a3072ee4903b",
+        "record_sha256": "8db3dba42698855b0f0e5d5c9554f2990c1194f5322e50fdab083dd96d86a9a1"
+      }
+    },
+    {
+      "record_id": "0d6f7ce94f04aed7e6947e880928fbf936c8021d7eeee06b91092579194ffe21",
+      "record_sha256": "2479218fff8cf7be99eedcf458a1bd54a6a5c272f507bf873491f3ab4accf2e0",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "0d6f7ce94f04aed7e6947e880928fbf936c8021d7eeee06b91092579194ffe21",
+        "record_sha256": "2479218fff8cf7be99eedcf458a1bd54a6a5c272f507bf873491f3ab4accf2e0"
+      }
+    },
+    {
+      "record_id": "c254a45221ad00aa69c49910f0036b08c569f092739f39f216dbd1a28ecb48c0",
+      "record_sha256": "72eacfb1d5d545ecdbf00d514f783bc65a36bc8767492620e9f532dc4f410357",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "c254a45221ad00aa69c49910f0036b08c569f092739f39f216dbd1a28ecb48c0",
+        "record_sha256": "72eacfb1d5d545ecdbf00d514f783bc65a36bc8767492620e9f532dc4f410357"
+      }
+    }
+  ]
+}
