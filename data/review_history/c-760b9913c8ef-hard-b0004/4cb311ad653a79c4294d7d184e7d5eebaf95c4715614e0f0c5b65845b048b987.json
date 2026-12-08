@@ -1,0 +1,249 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-hard-b0004",
+  "checkpoint_sha256": "a3a019bafff730afed6d4f88ab54efde985d8ff4880bde23ddb24b224f0670ce",
+  "reviewer": "qa_hard",
+  "producer": "hint_hard",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "e620778029fe593177140b76bf82ca4849aa9129e20f87935cf3b901376dd6ae",
+      "record_sha256": "e5231b9eb12bf0ff45ea92ce6ad375589d8b5617806fbaebde81726f48a88f66",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "En derin nokta, Derinlik ipucunun aynı ilişkisini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Batı Pasifik, Pasifik ipucunun yakın tekrarı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Işık yokluğu, Karanlık ipucunun eş anlamlı tekrarı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Ezici yük, Basınç ipucunun yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "1950’ler keşfi ifadesi çukurun keşif tarihini yanlış çağrıştırıyor; bu dönemde derinlik ölçümleri yapıldı."
+        }
+      ]
+    },
+    {
+      "record_id": "4a05b4e8f98f5123ac8a9bac9b3f1ef116e44d4b4e9f8c1347aa9ccfbb007721",
+      "record_sha256": "17f099a224a01f652dc7807dfd127341943683e7202f7a30464ddcbcb251cbfa",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Deniz iguanası, İguana ipucunu tür adıyla tekrarlıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2ec80bd8ec4f818899e1f170e75f77b062a9c7df61591eec040611f9c52f63e5",
+      "record_sha256": "bba3b2328af253b8da1e1151128c2cdf18704c2e96c85ed8f67015e02a73494c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Şelale, cevap adındaki kelimenin aynısı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Buhar gibi serpinti, Sis bulutu ipucunu yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "c02b34ae777a3f395413a5262f5b671880e9af63d82d06fea29662bb58ebe5f3",
+      "record_sha256": "cb87adfe1c6c65a9142a730133f833ae8d5731ba938335dc51e2db54b739fdc0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Resif balığı, cevap adındaki resif kelimesini doğrudan içeriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "6b1573976d83f5b033e75e942ca8cf5201ee41d6933f3b1c7159db021d0e894a",
+      "record_sha256": "49397ddfc5cc8848aeb9ab6a04a115be26c0174de495acee77f3f71b8cd3006b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Kanyon, cevap adındaki kelimenin aynısı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Büyük vadi, Derin vadi ipucuyla aynı görsel çağrışımı tekrarlıyor ve cevap adını Türkçeye yaklaştırıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e8fce262af58d25f770652030ab64bebe9a581bf5c507cc01692770edc272237",
+      "record_sha256": "6817b8de777a9371135a1452d441eb8460fe7612de4291796a0c389d25051751",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Dağ sırası, cevap adındaki dağ kökünü doğrudan taşıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kıvrım dağları, cevap adındaki dağ kökünü doğrudan taşıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "24d2aa24314ce46ef3314cacc2666a5dda156fb83cf336c3236d580be3015dd5",
+      "record_sha256": "5a1e5853694d259ec643ee4b1609dd53ab2daaa5d8e1921c140e4d3d15645f21",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "559fb9469f333500d2416547bc6fb18694069bf837b63220b534fb8e74b58341",
+      "record_sha256": "6308deda50bd79ee067f4b8e1a1c010472d656b936a852c2aae61a825409fc42",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Okyanus, cevap adındaki kelimenin aynısı."
+        },
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Donmuş su, Deniz buzu ipucunun yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Buz örtüsü, Buz ve Deniz buzu ipuçlarıyla aynı çağrışımı tekrarlıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "55ed5a35e07ab38d004a5b6755982a9e69958ead1248d4a29be23b7a49a78b14",
+      "record_sha256": "18e910d7f068bff259b63d5b6c5e679e14314762a7dca9c59ccffd9b6162848f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Sönmüş volkan ifadesi yanıltıcı; Kibo sönmüş değil, uykudadır."
+        }
+      ]
+    },
+    {
+      "record_id": "ad44272645fcc49c2a66cc3ed88b50088231949f176b78de91452526acda43f7",
+      "record_sha256": "58615a90633977128b910d29ee9af7d893fa5d399eea99d3c857dfad587f4efe",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Nehir, cevap adındaki kelimenin aynısı."
+        },
+        {
+          "difficulty": "easy",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Uzun akarsu, Su yolu ve Nehir ipuçlarının aynı genel çağrışımını tekrarlıyor."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-easy-b0004",
+  "checkpoint_sha256": "a5667e9b8dd537a2f95d1c03d861d8c15a5045d1f4bd3c0ee5ed362fc220f26b",
+  "reviewer": "quality_agent_easy_b0004",
+  "producer": "hint_easy",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "a51c99b97a0d5c55f7aad03c3356e35fc4a18fd0cf0b2d89951e4353df476c6e",
+      "record_sha256": "5adb79d1abe185ef735548bd288bbce8356a0270c3e7bbb42044885152f8e9e9",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "6c7e670af08e1059e8176cee44ba337ce94155690d4efa11ee1e737ba94fcf07",
+      "record_sha256": "c17fe54c185fb6cc0ee8fb69e49afa930d44e478775145233605ff81f119830f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "4229335cf95412829fc4583934f29c64f87032af23f917cbf3e142c0c3b0688f",
+      "record_sha256": "3a84fa9094d40df6b2a3233b852dcaaf9b65501292c127e5ed7042ce6572f2d5",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Cevap sözcüğü Ege doğrudan ipucunda geçiyor."
+        }
+      ]
+    },
+    {
+      "record_id": "8d128ca492438c74b6bc2e6bb443e25a05471375220b14377714c688279d1ac3",
+      "record_sha256": "d3bb911a02c5de3ca261fbd76b0187790c77be94926ac16a08b39536d095dfd2",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Atlantik, Atlas Okyanusu için doğrudan alternatif addır; cevabı açığa çıkarır."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Kuzey deniz geçidi Arktik rota çağrıştırır; Atlas Okyanusu ile özgül bağı zayıf."
+        }
+      ]
+    },
+    {
+      "record_id": "23a5242b1d3e336efe8f919f559d8b28a18df1705fe65de01e6d8509884c8288",
+      "record_sha256": "44f71630031b6326b9cdf2bcd8c968edbf30ba606be340d5567915a629e8e617",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "68c327e71e13e0b292e40089623121185207c0b9e249c261214bd88187fe57ba",
+      "record_sha256": "319a9c94e4311f60af0ef723c3ce4b71fe4f0f8e71d9efbce7561909469f32ad",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "46c7893843a91ce1c9305f306280c5698ca52dee7b1813216937fda5fcc48279",
+      "record_sha256": "f880813df1ab09a1226c2b8ce4047d452ced7965056114a2c11ce7dfba0b69cc",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "5e261354966f3667a012ea26bf29c573bc893f2dc690274afad9bb031752c24a",
+      "record_sha256": "a9e973738379888033117a007a1ec94198b0120270322c72ea442e157d84959f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "236b92ac7e27047718b82af7ce03996e929ca0b5650b87661e60349e8f7b6c72",
+      "record_sha256": "b0f74417e966b3720bbddbb6aafeb6eb80ade4dba0cf7d4faecc0e242cabbc6e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Pasifik, Büyük Okyanus için doğrudan alternatif addır; cevabı açığa çıkarır."
+        }
+      ]
+    },
+    {
+      "record_id": "d530166eb389efb64d9b5bb43df1cb6cb9e7bcfaf7b0efcb72fe0efd1a860df1",
+      "record_sha256": "075417e36bec40417d68eebc46a7be75aee1608b4b23aef8fd2180f2686b3ffb",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Meksika Körfezi komşuluğu Karayip Denizi için coğrafi olarak yanıltıcıdır; denizler Yucatán Boğazı üzerinden bağlanır."
+        }
+      ]
+    }
+  ]
+}

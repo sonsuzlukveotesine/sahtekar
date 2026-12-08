@@ -1,0 +1,186 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-medium-b0004",
+  "checkpoint_sha256": "edd48ace1816984e0181229b59a30eaddb980702d4dc422b382c2b59ec72aedb",
+  "reviewer": "qa_medium",
+  "producer": "hint_medium",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "75bab78badcd5d8d71efce1352b65c8cb78b39a5900fb888028c1450d8ac844f",
+      "record_sha256": "5d50e15a19da982aeb31009fdc3ade99ca65e7efe3c95a604159023344a12bc0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Saros Körfezi Ege Denizi kıyısındadır; Marmara ile doğrudan coğrafi bağlantı çağrışımı yanlış."
+        }
+      ]
+    },
+    {
+      "record_id": "0087dd89e126bac18374de0b30afec3d00fc9a0d992989d437b7081932833ebb",
+      "record_sha256": "cff4c0091809f87aa61dbd40d1117256fac4a581691ea594cbfae6b3da9f5266",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1a3009d181466f77c9ef4125b34bc241f67043aeae8c69061dcccb067538dd71",
+      "record_sha256": "2c376712766791837c28409e054576e2f0a2df557624cd62b07c42be26985408",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "ce5055e48f88ef11611c3f06ff539064312da6a702b553729f0263e43de6c31b",
+      "record_sha256": "b1cbbd18c10eb643e68fa5e678038a73377ee91d7815fa0e31986bde14346d12",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "a3d1d6794f238db9300ea17df6c97e80fc0517bf258a89a8fe817cd502bd603c",
+      "record_sha256": "c99a5523752980d87340a9c25d8050d56cb2c5ac6b38994a2415e5688a779f8c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Trans Sibirya ipucu cevap sözcüğünü aynen içererek kelimeyi açık ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Donmuş toprak, medium/Permafrost ile aynı kavramın Türkçe karşılığı; anlamsal tekrar."
+        }
+      ]
+    },
+    {
+      "record_id": "ca3b7cb836c5580a4d6a379d339aad4e82ac161397a9379d32bd0cab9bf86698",
+      "record_sha256": "500f2e64b3f3dd11ff94071e5ef84fdfc42c7a48a18f4adcc5617f15a3362c9a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Nehir kıyısı, cevabın Nehri bileşenini içeriyor ve konuma özgü bir çağrışım sağlamıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "6c4b53dc02a8374a8bd9d418f47464f324bdd7ec3d4b606c75ae87d9120ab9b1",
+      "record_sha256": "49759ef33ed47a4a0c6e5c15cb96dbd5a5665beaedb74775d28a68c74949a4a2",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Alp çayırı, Alpler cevabının Alp kökünü içererek cevabı açık ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7d76fae3abdf27f854500441362496501202d84a7b114893751ac3a815204172",
+      "record_sha256": "e865fd85ca39cbf04481ae7d9e6cc8ec31e19366c1137a0cd138b3100117c69f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Kavşak, Kızılırmak ile belirgin coğrafi ya da kültürel bağı olmayan genel bir sözcük."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Yeşilırmak komşuluğu yapay bir ifade; iki akarsuyun havzaları farklı ve ilişki doğrudan açıklanmıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kapalı kavis doğal bir coğrafya terimi değil; Kızılırmak ile ayırt edilebilir ilişki kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "8d0288391d04ed0a8eb5eb42fd386347754b850d84c36e170d209796b63c99e3",
+      "record_sha256": "4500c444005b58b0e6117c6176a9be576828b06233c8d2cb869d6bc27f7be01e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "55f546e7e335ba3abd2971d73343b8a44c640348ab0d884874671aa4f894f541",
+      "record_sha256": "dbe9d96a64377f0f430a3935a2a025339c4d73f67b66607f004264a2438da06b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "İravadi Nehri Andaman Denizi’ne dökülür; körfeze doğrudan dökülüyormuş çağrışımı yanıltıcı."
+        }
+      ]
+    }
+  ]
+}
