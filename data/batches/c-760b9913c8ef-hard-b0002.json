@@ -26,7 +26,7 @@
           "Rüzgâr zayıflaması",
           "Balık azalması",
           "Taşkın",
-          "Mevsimsel anomali",
+          "Düzensiz döngü",
           "Uydu görüntüsü",
           "Kıyı ekonomisi"
         ],
@@ -51,7 +51,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:25.785587+00:00",
-      "rationale": "hard: Pasifik okyanus-atmosfer salınımının sıcak evresini tanımak, genel hava bilgisinden daha özel küresel iklim bilgisini gerektirir.\nhintability HIGH: Pasifik, su sıcaklığı, yağış, balıkçılık ve tahmin ilişkileri çeşitlidir.\neasy/Pasifik: Olayın geliştiği okyanus.\neasy/Sıcak su: Yüzeydeki olağanüstü ısınma.\neasy/Yağmur: Bazı bölgelerde artabilen hava olayı.\neasy/Kuraklık: Bazı uzak bölgelerde görülebilen karşı sonuç.\neasy/İklim: Olayın etkilediği uzun dönemli hava düzeni.\neasy/Balıkçı: Denizdeki değişimden etkilenebilen kişi.\neasy/Buharlaşma: Isınan deniz yüzeyinden havaya su geçişi artabilir.\neasy/Hava tahmini: Değişim gözlenip öngörülmeye çalışılır.\neasy/Güney Amerika: Doğu Pasifik kıyı bağlamı.\nmedium/Peru: Doğu Pasifik kıyısındaki ülke.\nmedium/Ekvator: Olayın yoğun izlendiği enlem çevresi.\nmedium/Deniz termometresi: Sıcaklık anomalisini izlemeye yarayan ölçüm aracı.\nmedium/Rüzgâr zayıflaması: Normal tropikal hava akışındaki değişim.\nmedium/Balık azalması: Besin taşınımı bozulunca olası sonuç.\nmedium/Taşkın: Bazı kıyılarda artan yağışın etkisi.\nmedium/Mevsimsel anomali: Alışılmış hava düzeninden sapma.\nmedium/Uydu görüntüsü: Deniz sıcaklığını izleme yolu.\nmedium/Kıyı ekonomisi: Balıkçılık değişiminin insan etkisi.\nhard/ENSO: Okyanus-atmosfer salınımının kısaltması.\nhard/Doğuya kayan su: Tropik Pasifik’te sıcak yüzey suyunun olağan konumundan doğuya yer değiştirmesi.\nhard/Yükselim azalması: Soğuk besinli derin suyun yüzeye çıkışındaki azalma.\nhard/Doğu Pasifik: Isınmanın belirginleşebildiği okyanus kesimi.\nhard/Noel dönemi: Olayın adlandırılmasında etkili olan yıl sonu mevsimi.\nhard/Telebağlantı: Uzak bölgelerin havasına etkilerin aktarılması.\nhard/Termoklin: Sıcak ve soğuk su ayrım tabakasının değişimi.\nhard/Basınç salınımı: Atmosferin eşlik eden büyük ölçekli değişimi.\nhard/Mercan stresi: Anormal sıcak suyun deniz canlılarına etkisi."
+      "rationale": "hard: Pasifik okyanus-atmosfer salınımının sıcak evresini tanımak, genel hava bilgisinden daha özel küresel iklim bilgisini gerektirir.\nhintability HIGH: Pasifik, su sıcaklığı, yağış, balıkçılık ve tahmin ilişkileri çeşitlidir.\neasy/Pasifik: Olayın geliştiği okyanus.\neasy/Sıcak su: Yüzeydeki olağanüstü ısınma.\neasy/Yağmur: Bazı bölgelerde artabilen hava olayı.\neasy/Kuraklık: Bazı uzak bölgelerde görülebilen karşı sonuç.\neasy/İklim: Olayın etkilediği uzun dönemli hava düzeni.\neasy/Balıkçı: Denizdeki değişimden etkilenebilen kişi.\neasy/Buharlaşma: Isınan deniz yüzeyinden havaya su geçişi artabilir.\neasy/Hava tahmini: Değişim gözlenip öngörülmeye çalışılır.\neasy/Güney Amerika: Doğu Pasifik kıyı bağlamı.\nmedium/Peru: Doğu Pasifik kıyısındaki ülke.\nmedium/Ekvator: Olayın yoğun izlendiği enlem çevresi.\nmedium/Deniz termometresi: Sıcaklık anomalisini izlemeye yarayan ölçüm aracı.\nmedium/Rüzgâr zayıflaması: Normal tropikal hava akışındaki değişim.\nmedium/Balık azalması: Besin taşınımı bozulunca olası sonuç.\nmedium/Taşkın: Bazı kıyılarda artan yağışın etkisi.\nmedium/Düzensiz döngü: Olayın birkaç yılda bir, düzensiz aralıklarla yinelenmesi.\nmedium/Uydu görüntüsü: Deniz sıcaklığını izleme yolu.\nmedium/Kıyı ekonomisi: Balıkçılık değişiminin insan etkisi.\nhard/ENSO: Okyanus-atmosfer salınımının kısaltması.\nhard/Doğuya kayan su: Tropik Pasifik’te sıcak yüzey suyunun olağan konumundan doğuya yer değiştirmesi.\nhard/Yükselim azalması: Soğuk besinli derin suyun yüzeye çıkışındaki azalma.\nhard/Doğu Pasifik: Isınmanın belirginleşebildiği okyanus kesimi.\nhard/Noel dönemi: Olayın adlandırılmasında etkili olan yıl sonu mevsimi.\nhard/Telebağlantı: Uzak bölgelerin havasına etkilerin aktarılması.\nhard/Termoklin: Sıcak ve soğuk su ayrım tabakasının değişimi.\nhard/Basınç salınımı: Atmosferin eşlik eden büyük ölçekli değişimi.\nhard/Mercan stresi: Anormal sıcak suyun deniz canlılarına etkisi."
     },
     "quality": {
       "decision": "PENDING",
@@ -158,7 +158,7 @@
           "Küresel lojistik",
           "Darboğaz",
           "Römorkör",
-          "Atlantik-Pasifik yolu",
+          "Geçiş ücreti",
           "Culebra Yarması",
           "Su tasarruf havuzu",
           "Yüksek göl"
@@ -173,7 +173,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:25.785587+00:00",
-      "rationale": "hard: Atlantik ve Pasifik arasındaki yapay geçişin kilitli yapısını ve Orta Amerika konumunu bilmek özel coğrafya bilgisidir.\nhintability HIGH: okyanuslar, tropik orman, gemi, havuz, ticaret ve kıstak alanları çeşitlidir.\neasy/Gemi: Yapay su yolundan geçen taşıt.\neasy/Atlantik: Geçidin bir tarafındaki okyanus.\neasy/Pasifik: Diğer taraftaki okyanus.\neasy/Orta Amerika: Geçidin bulunduğu coğrafi bölge.\neasy/Ticaret: Kısalan nakliye yolunun işlevi.\neasy/Su yolu: Karalar arasından açılan geçiş.\neasy/Harita: İki okyanusun bağlandığını gösterir.\neasy/Konteyner: Gemilerde taşınan yük türü.\neasy/Tropik orman: Geçidin çevresindeki bitki örtüsü.\nmedium/Kıstak: Okyanusları ayıran dar kara parçası.\nmedium/Havuz: Geminin su seviyesini değiştirdiği yapı.\nmedium/Kapak: Havuzdaki suyu tutan kapı.\nmedium/Gatun Gölü: Geçiş güzergâhındaki yapay göl.\nmedium/Deniz trafiği: Geçidi kullanan gemi hareketi.\nmedium/Kısa rota: Güney Amerika çevresindeki uzun yola göre avantaj.\nmedium/Yağmur suyu: Kilit havuzlarının çalışmasına kaynak sağlayan su.\nmedium/Yükselme: Gemi havuzda suyla yukarı taşınır.\nmedium/İnme: Gemi havuzda suyla aşağı taşınır.\nhard/Kilit sistemi: Farklı su düzeyleri arasında gemi taşıyan düzen.\nhard/Gatun seti: Gölü oluşturan su yapısı.\nhard/Küresel lojistik: Deniz yüklerinin dünya ölçeğindeki akışı.\nhard/Darboğaz: Yoğun gemi geçişinde oluşabilen kapasite sorunu.\nhard/Römorkör: Büyük gemiye dar geçitte yardımcı araç.\nhard/Atlantik-Pasifik yolu: İki okyanusu bağlayan deniz güzergâhı.\nhard/Culebra Yarması: Gemi geçişi için kıstaktaki tepelerin kesildiği bölüm.\nhard/Su tasarruf havuzu: Bazı kilitlerde su kullanımını azaltan düzen.\nhard/Yüksek göl: Geçişte gemilerin yükseldiği göl düzeyini çağrıştırır."
+      "rationale": "hard: Atlantik ve Pasifik arasındaki yapay geçişin kilitli yapısını ve Orta Amerika konumunu bilmek özel coğrafya bilgisidir.\nhintability HIGH: okyanuslar, tropik orman, gemi, havuz, ticaret ve kıstak alanları çeşitlidir.\neasy/Gemi: Yapay su yolundan geçen taşıt.\neasy/Atlantik: Geçidin bir tarafındaki okyanus.\neasy/Pasifik: Diğer taraftaki okyanus.\neasy/Orta Amerika: Geçidin bulunduğu coğrafi bölge.\neasy/Ticaret: Kısalan nakliye yolunun işlevi.\neasy/Su yolu: Karalar arasından açılan geçiş.\neasy/Harita: İki okyanusun bağlandığını gösterir.\neasy/Konteyner: Gemilerde taşınan yük türü.\neasy/Tropik orman: Geçidin çevresindeki bitki örtüsü.\nmedium/Kıstak: Okyanusları ayıran dar kara parçası.\nmedium/Havuz: Geminin su seviyesini değiştirdiği yapı.\nmedium/Kapak: Havuzdaki suyu tutan kapı.\nmedium/Gatun Gölü: Geçiş güzergâhındaki yapay göl.\nmedium/Deniz trafiği: Geçidi kullanan gemi hareketi.\nmedium/Kısa rota: Güney Amerika çevresindeki uzun yola göre avantaj.\nmedium/Yağmur suyu: Kilit havuzlarının çalışmasına kaynak sağlayan su.\nmedium/Yükselme: Gemi havuzda suyla yukarı taşınır.\nmedium/İnme: Gemi havuzda suyla aşağı taşınır.\nhard/Kilit sistemi: Farklı su düzeyleri arasında gemi taşıyan düzen.\nhard/Gatun seti: Gölü oluşturan su yapısı.\nhard/Küresel lojistik: Deniz yüklerinin dünya ölçeğindeki akışı.\nhard/Darboğaz: Yoğun gemi geçişinde oluşabilen kapasite sorunu.\nhard/Römorkör: Büyük gemiye dar geçitte yardımcı araç.\nhard/Geçiş ücreti: Gemilerin kanaldan geçişi için ödenen bedel.\nhard/Culebra Yarması: Gemi geçişi için kıstaktaki tepelerin kesildiği bölüm.\nhard/Su tasarruf havuzu: Bazı kilitlerde su kullanımını azaltan düzen.\nhard/Yüksek göl: Geçişte gemilerin yükseldiği göl düzeyini çağrıştırır."
     },
     "quality": {
       "decision": "PENDING",
@@ -211,7 +211,7 @@
           "Volkanik dağ",
           "Doğu Afrika gölleri",
           "Uzun hat",
-          "Safariler"
+          "Deprem kuşağı"
         ],
         "hard": [
           "Ayrılma sınırı",
@@ -234,7 +234,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:25.785587+00:00",
-      "rationale": "hard: Doğu Afrika boyunca uzanan büyük ayrılma kuşağını göller, kırıklar ve yükseltilerle birlikte konumlandırmak özel jeomorfoloji bilgisidir.\nhintability HIGH: kıta, göl, yarılma, volkan, yaban hayatı ve insan geçmişi ilişkileri geniştir.\neasy/Afrika: Büyük yer şeklinin bulunduğu kıta.\neasy/Uzun çukur: Ayrılma boyunca oluşan belirgin arazi biçimi.\neasy/Göl: Çukur bölümlerde biriken su.\neasy/Dağ: Çevresindeki yüksek arazi.\neasy/Yanardağ: Bazı kesimlerinde görülen etkin yer şekli.\neasy/Harita: Kıta boyunca izlenen uzanışı gösterir.\neasy/Kenya: Doğu Afrika ülke örneği.\neasy/Doğu: Kıtanın ilgili yönü.\neasy/Yaban hayatı: Çevre ekosisteminin tanınan unsuru.\nmedium/Etiyopya: Kuzeydeki geniş ayrılma alanı.\nmedium/Tanzanya: Güney uzantısı çevresindeki ülke.\nmedium/Yer kabuğu: Ayrılmanın yaşandığı sert dış katman.\nmedium/Kırılma: Kabuğun uzamayla parçalanması.\nmedium/Çöküntü: Aradaki alanın aşağı inmesi.\nmedium/Volkanik dağ: Açılma çevresinde gelişebilen yükselti.\nmedium/Doğu Afrika gölleri: Yarık boyunca sıralanan büyük su alanları.\nmedium/Uzun hat: Arazideki doğrusal uzanış.\nmedium/Safariler: Çevredeki doğa turizmi etkinliği.\nhard/Ayrılma sınırı: Kabuk parçalarının birbirinden uzaklaştığı bölge.\nhard/Sıcak su kaynakları: Kabuk incelmesi ve volkanik ısıyla ilişkili yüzey suları.\nhard/Dik yamaç: Kırık boyunca oluşan sarp kenar.\nhard/Kilimanjaro: Bölge çevresindeki tanınmış yüksek dağ.\nhard/Turkana Gölü: Kuzeydeki büyük su alanı örneği.\nhard/İnsan fosili: Doğu Afrika’daki eski insan bulgularıyla bağlantı.\nhard/Magma yükselişi: Kabuk incelmesiyle ilişkili derin süreç.\nhard/İki kabuk parçası: Açılma hareketindeki karşılıklı kütleler.\nhard/Kıta içi yarılma: Okyanus oluşmadan önce karadaki ayrılma biçimi."
+      "rationale": "hard: Doğu Afrika boyunca uzanan büyük ayrılma kuşağını göller, kırıklar ve yükseltilerle birlikte konumlandırmak özel jeomorfoloji bilgisidir.\nhintability HIGH: kıta, göl, yarılma, volkan, yaban hayatı ve insan geçmişi ilişkileri geniştir.\neasy/Afrika: Büyük yer şeklinin bulunduğu kıta.\neasy/Uzun çukur: Ayrılma boyunca oluşan belirgin arazi biçimi.\neasy/Göl: Çukur bölümlerde biriken su.\neasy/Dağ: Çevresindeki yüksek arazi.\neasy/Yanardağ: Bazı kesimlerinde görülen etkin yer şekli.\neasy/Harita: Kıta boyunca izlenen uzanışı gösterir.\neasy/Kenya: Doğu Afrika ülke örneği.\neasy/Doğu: Kıtanın ilgili yönü.\neasy/Yaban hayatı: Çevre ekosisteminin tanınan unsuru.\nmedium/Etiyopya: Kuzeydeki geniş ayrılma alanı.\nmedium/Tanzanya: Güney uzantısı çevresindeki ülke.\nmedium/Yer kabuğu: Ayrılmanın yaşandığı sert dış katman.\nmedium/Kırılma: Kabuğun uzamayla parçalanması.\nmedium/Çöküntü: Aradaki alanın aşağı inmesi.\nmedium/Volkanik dağ: Açılma çevresinde gelişebilen yükselti.\nmedium/Doğu Afrika gölleri: Yarık boyunca sıralanan büyük su alanları.\nmedium/Uzun hat: Arazideki doğrusal uzanış.\nmedium/Deprem kuşağı: Kıtasal yarılma hattındaki sismik etkinlik.\nhard/Ayrılma sınırı: Kabuk parçalarının birbirinden uzaklaştığı bölge.\nhard/Sıcak su kaynakları: Kabuk incelmesi ve volkanik ısıyla ilişkili yüzey suları.\nhard/Dik yamaç: Kırık boyunca oluşan sarp kenar.\nhard/Kilimanjaro: Bölge çevresindeki tanınmış yüksek dağ.\nhard/Turkana Gölü: Kuzeydeki büyük su alanı örneği.\nhard/İnsan fosili: Doğu Afrika’daki eski insan bulgularıyla bağlantı.\nhard/Magma yükselişi: Kabuk incelmesiyle ilişkili derin süreç.\nhard/İki kabuk parçası: Açılma hareketindeki karşılıklı kütleler.\nhard/Kıta içi yarılma: Okyanus oluşmadan önce karadaki ayrılma biçimi."
     },
     "quality": {
       "decision": "PENDING",
@@ -281,7 +281,7 @@
           "Avrasya levhası",
           "Yağış gölgesi",
           "Ganj Nehri",
-          "Buzul nehri",
+          "Brahmaputra",
           "Yüksek irtifa",
           "Dağ sırası"
         ]
@@ -295,7 +295,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:25.785587+00:00",
-      "rationale": "hard: Kıta çarpışmasıyla oluşan yüksek sıradağın ülkeler, zirveler ve iklim üzerindeki konumunu birleştirmek özel harita bilgisi gerektirir.\nhintability HIGH: zirve, tırmanış, kar, ülkeler, plato ve muson ilişkileri çeşitlidir.\neasy/Everest: Sıradağın en çok bilinen zirvesi.\neasy/Asya: Bulunduğu kıta.\neasy/Kar: Yükseklerde görülen örtü.\neasy/Tırmanış: Zirvelere ulaşma etkinliği.\neasy/Nepal: Güney yamaçtaki ülke.\neasy/Yükseklik: Sıradağın ayırt edici niteliği.\neasy/Dağcı: Zirvelere çıkan kişi.\neasy/Buzul: Yüksek kesimlerdeki donmuş kütle.\neasy/Zirve: Dağ kütlesinin en üst noktası.\nmedium/Tibet: Kuzeyindeki yüksek plato bölgesi.\nmedium/Hindistan: Güneyindeki büyük ülke.\nmedium/Kıtaların çarpışması: Yükselmenin jeolojik kökeni.\nmedium/Oksijen azlığı: Yüksek irtifada insan bedeninin yaşadığı koşul.\nmedium/Muson: Güney yamaç yağışını etkileyen hava düzeni.\nmedium/Ana kamp: Tırmanış öncesi kurulan yerleşim.\nmedium/Kar çizgisi: Yüksekte kalıcı karın sınırı.\nmedium/Geçit: Sıradağın aşılabilen alçak noktası.\nmedium/Şerpa: Yüksek dağ yolculuğuyla anılan topluluk.\nhard/Sekiz binlik: Zirve yüksekliği grubunun adı.\nhard/Annapurna: Sıradağın ayrı ve tanınan yüksek zirvesi.\nhard/Hint levhası: Dağ oluşumunda kuzeye hareket eden kabuk parçası.\nhard/Avrasya levhası: Karşısındaki büyük kabuk parçası.\nhard/Yağış gölgesi: Sıradağın kuzeyindeki daha kurak alanla ilişki.\nhard/Ganj Nehri: Dağlardaki kar ve buzul sularıyla beslenen büyük akarsu.\nhard/Buzul nehri: Dağ buzlarından beslenen akarsu.\nhard/Yüksek irtifa: Tırmanışın bedensel güçlüğünü oluşturan ortam.\nhard/Dağ sırası: Tek zirve değil uzun yükselti dizisi olması."
+      "rationale": "hard: Kıta çarpışmasıyla oluşan yüksek sıradağın ülkeler, zirveler ve iklim üzerindeki konumunu birleştirmek özel harita bilgisi gerektirir.\nhintability HIGH: zirve, tırmanış, kar, ülkeler, plato ve muson ilişkileri çeşitlidir.\neasy/Everest: Sıradağın en çok bilinen zirvesi.\neasy/Asya: Bulunduğu kıta.\neasy/Kar: Yükseklerde görülen örtü.\neasy/Tırmanış: Zirvelere ulaşma etkinliği.\neasy/Nepal: Güney yamaçtaki ülke.\neasy/Yükseklik: Sıradağın ayırt edici niteliği.\neasy/Dağcı: Zirvelere çıkan kişi.\neasy/Buzul: Yüksek kesimlerdeki donmuş kütle.\neasy/Zirve: Dağ kütlesinin en üst noktası.\nmedium/Tibet: Kuzeyindeki yüksek plato bölgesi.\nmedium/Hindistan: Güneyindeki büyük ülke.\nmedium/Kıtaların çarpışması: Yükselmenin jeolojik kökeni.\nmedium/Oksijen azlığı: Yüksek irtifada insan bedeninin yaşadığı koşul.\nmedium/Muson: Güney yamaç yağışını etkileyen hava düzeni.\nmedium/Ana kamp: Tırmanış öncesi kurulan yerleşim.\nmedium/Kar çizgisi: Yüksekte kalıcı karın sınırı.\nmedium/Geçit: Sıradağın aşılabilen alçak noktası.\nmedium/Şerpa: Yüksek dağ yolculuğuyla anılan topluluk.\nhard/Sekiz binlik: Zirve yüksekliği grubunun adı.\nhard/Annapurna: Sıradağın ayrı ve tanınan yüksek zirvesi.\nhard/Hint levhası: Dağ oluşumunda kuzeye hareket eden kabuk parçası.\nhard/Avrasya levhası: Karşısındaki büyük kabuk parçası.\nhard/Yağış gölgesi: Sıradağın kuzeyindeki daha kurak alanla ilişki.\nhard/Ganj Nehri: Dağlardaki kar ve buzul sularıyla beslenen büyük akarsu.\nhard/Brahmaputra: Himalaya çevresindeki büyük akarsu.\nhard/Yüksek irtifa: Tırmanışın bedensel güçlüğünü oluşturan ortam.\nhard/Dağ sırası: Tek zirve değil uzun yükselti dizisi olması."
     },
     "quality": {
       "decision": "PENDING",
@@ -332,7 +332,7 @@
           "Kapalı havza",
           "Mineral",
           "Çamur banyosu",
-          "Az balık",
+          "Balıksız su",
           "Sıcak hava"
         ],
         "hard": [
@@ -356,7 +356,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:25.785587+00:00",
-      "rationale": "hard: Ortadoğu’daki çok tuzlu kapalı su kütlesinin konumu ve deniz seviyesinin altındaki yeri özel coğrafya bilgisidir.\nhintability HIGH: tuz, yüzme, kıyı ülkeleri, çöküntü, kuraklık ve maden çeşitlidir.\neasy/Tuz: Suyun belirgin mineral içeriği.\neasy/Yüzmek: Yoğun suda kolaylaşan etkinlik.\neasy/Ortadoğu: Bulunduğu geniş bölge.\neasy/Göl: Adına rağmen kapalı su kütlesinin türü.\neasy/Kıyı: Çevresindeki kara-su sınırı.\neasy/Çöl: Çevredeki kurak manzara.\neasy/Su: Kapalı havzadaki temel madde.\neasy/Harita: Ülkeler arasındaki konumu gösterir.\neasy/Beyaz kıyı: Tuz birikimlerinin görünümü.\nmedium/Ürdün: Doğu kıyısındaki ülke.\nmedium/İsrail: Batı kıyısıyla ilişkili ülke.\nmedium/Yüksek yoğunluk: Yüzmeyi kolaylaştıran su özelliği.\nmedium/Deniz seviyesinin altı: Bulunduğu çöküntünün yükselti niteliği.\nmedium/Kapalı havza: Dışa akışsız su sistemi.\nmedium/Mineral: Suda yoğun bulunan madde türü.\nmedium/Çamur banyosu: Kıyıdaki turistik deneyim.\nmedium/Az balık: Yoğun tuzluluğun canlı yaşamını kısıtlaması.\nmedium/Sıcak hava: Kurak bölgenin iklim deneyimi.\nhard/Ürdün Nehri: Kapalı su kütlesini besleyen akarsu.\nhard/Buharlaşma: Suyun dışa akmadan azalabildiği yol.\nhard/Rift çöküntüsü: Su kütlesinin bulunduğu jeolojik oluk.\nhard/Tuz kristali: Kıyıda oluşan katı mineral biçimi.\nhard/Su çekilmesi: Kapalı su kütlesinin seviyesindeki düşüş.\nhard/Çökme çukuru: Çekilen suyla açığa çıkan bölgede gelişebilen yer şekli.\nhard/Potasyum: Tuzlu sudan çıkarılabilen mineral.\nhard/Tuz üretimi: Yoğun mineralli sudan yapılan ekonomik etkinlik.\nhard/Sınır kıyısı: Karşılıklı ülkelerin paylaştığı su kenarı."
+      "rationale": "hard: Ortadoğu’daki çok tuzlu kapalı su kütlesinin konumu ve deniz seviyesinin altındaki yeri özel coğrafya bilgisidir.\nhintability HIGH: tuz, yüzme, kıyı ülkeleri, çöküntü, kuraklık ve maden çeşitlidir.\neasy/Tuz: Suyun belirgin mineral içeriği.\neasy/Yüzmek: Yoğun suda kolaylaşan etkinlik.\neasy/Ortadoğu: Bulunduğu geniş bölge.\neasy/Göl: Adına rağmen kapalı su kütlesinin türü.\neasy/Kıyı: Çevresindeki kara-su sınırı.\neasy/Çöl: Çevredeki kurak manzara.\neasy/Su: Kapalı havzadaki temel madde.\neasy/Harita: Ülkeler arasındaki konumu gösterir.\neasy/Beyaz kıyı: Tuz birikimlerinin görünümü.\nmedium/Ürdün: Doğu kıyısındaki ülke.\nmedium/İsrail: Batı kıyısıyla ilişkili ülke.\nmedium/Yüksek yoğunluk: Yüzmeyi kolaylaştıran su özelliği.\nmedium/Deniz seviyesinin altı: Bulunduğu çöküntünün yükselti niteliği.\nmedium/Kapalı havza: Dışa akışsız su sistemi.\nmedium/Mineral: Suda yoğun bulunan madde türü.\nmedium/Çamur banyosu: Kıyıdaki turistik deneyim.\nmedium/Balıksız su: Yüksek tuzluluk balık yaşamını engeller.\nmedium/Sıcak hava: Kurak bölgenin iklim deneyimi.\nhard/Ürdün Nehri: Kapalı su kütlesini besleyen akarsu.\nhard/Buharlaşma: Suyun dışa akmadan azalabildiği yol.\nhard/Rift çöküntüsü: Su kütlesinin bulunduğu jeolojik oluk.\nhard/Tuz kristali: Kıyıda oluşan katı mineral biçimi.\nhard/Su çekilmesi: Kapalı su kütlesinin seviyesindeki düşüş.\nhard/Çökme çukuru: Çekilen suyla açığa çıkan bölgede gelişebilen yer şekli.\nhard/Potasyum: Tuzlu sudan çıkarılabilen mineral.\nhard/Tuz üretimi: Yoğun mineralli sudan yapılan ekonomik etkinlik.\nhard/Sınır kıyısı: Karşılıklı ülkelerin paylaştığı su kenarı."
     },
     "quality": {
       "decision": "PENDING",
@@ -390,7 +390,7 @@
           "Resif",
           "Pasifik adaları",
           "Sığ su",
-          "Dalgakıran",
+          "Fırtına dalgası",
           "Turkuaz",
           "Kumsal",
           "Tekne",
@@ -400,7 +400,7 @@
           "Volkanik çekirdek",
           "Çökme",
           "Dış resif",
-          "İç su",
+          "Gelgit akıntısı",
           "Deniz seviyesi",
           "Kireçtaşı",
           "Ada zinciri",
@@ -417,7 +417,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:25.785587+00:00",
-      "rationale": "hard: Halka biçimli tropik adanın resif gelişimi ve ortadaki lagünle ilişkisini bilmek, sıradan ada bilgisinden özel coğrafyaya geçer.\nhintability HIGH: mercan canlıları, ada, lagün, halka, okyanus, dalga ve turizm alanları farklıdır.\neasy/Ada: Denizdeki kara parçası.\neasy/Deniz canlısı: Kireçli iskelet kurarak yapıyı oluşturan organizma.\neasy/Mavi su: Tropik okyanus görünümü.\neasy/Kum: Adanın birikmiş yüzey malzemesi.\neasy/Palmiye: Tropik kara örtüsü örneği.\neasy/Balık: Çevre sularındaki canlı.\neasy/Dalış: Resif çevresinde yapılan etkinlik.\neasy/Okyanus: Oluştuğu geniş su alanı.\neasy/Halka: Haritadaki genel biçim.\nmedium/Lagün: Halkanın içinde kalan sakin su.\nmedium/Resif: Mercanların kurduğu sualtı yapı.\nmedium/Pasifik adaları: Yaygın örneklerin bulunduğu bölge.\nmedium/Sığ su: Mercan gelişimine elverişli deniz kesimi.\nmedium/Dalgakıran: Resif kenarının dalga enerjisini azaltan işlevi.\nmedium/Turkuaz: Sığ lagün suyunun rengi.\nmedium/Kumsal: Halka üzerindeki kıyı yüzeyi.\nmedium/Tekne: Adalara ulaşmada kullanılan taşıt.\nmedium/Deniz kuşu: Küçük adalarda görülebilen canlı.\nhard/Volkanik çekirdek: İlk resiflerin çevresinde geliştiği eski ada.\nhard/Çökme: Eski volkanik adanın zamanla alçalması.\nhard/Dış resif: Halkanın dalgaya bakan kenarı.\nhard/İç su: Lagünün adalarla çevrili konumu.\nhard/Deniz seviyesi: Yapının büyümesinde değişimi izlenen sınır.\nhard/Kireçtaşı: Mercan iskeletinden oluşan kaya.\nhard/Ada zinciri: Halka üzerinde dizilebilen küçük kara parçaları.\nhard/Okyanus dalgası: Dış kenarı sürekli etkileyen hareket.\nhard/Sığ geçit: Halkadaki adacıklar arasındaki su bağlantısı."
+      "rationale": "hard: Halka biçimli tropik adanın resif gelişimi ve ortadaki lagünle ilişkisini bilmek, sıradan ada bilgisinden özel coğrafyaya geçer.\nhintability HIGH: mercan canlıları, ada, lagün, halka, okyanus, dalga ve turizm alanları farklıdır.\neasy/Ada: Denizdeki kara parçası.\neasy/Deniz canlısı: Kireçli iskelet kurarak yapıyı oluşturan organizma.\neasy/Mavi su: Tropik okyanus görünümü.\neasy/Kum: Adanın birikmiş yüzey malzemesi.\neasy/Palmiye: Tropik kara örtüsü örneği.\neasy/Balık: Çevre sularındaki canlı.\neasy/Dalış: Resif çevresinde yapılan etkinlik.\neasy/Okyanus: Oluştuğu geniş su alanı.\neasy/Halka: Haritadaki genel biçim.\nmedium/Lagün: Halkanın içinde kalan sakin su.\nmedium/Resif: Mercanların kurduğu sualtı yapı.\nmedium/Pasifik adaları: Yaygın örneklerin bulunduğu bölge.\nmedium/Sığ su: Mercan gelişimine elverişli deniz kesimi.\nmedium/Fırtına dalgası: Dış resif dalga enerjisini azaltır.\nmedium/Turkuaz: Sığ lagün suyunun rengi.\nmedium/Kumsal: Halka üzerindeki kıyı yüzeyi.\nmedium/Tekne: Adalara ulaşmada kullanılan taşıt.\nmedium/Deniz kuşu: Küçük adalarda görülebilen canlı.\nhard/Volkanik çekirdek: İlk resiflerin çevresinde geliştiği eski ada.\nhard/Çökme: Eski volkanik adanın zamanla alçalması.\nhard/Dış resif: Halkanın dalgaya bakan kenarı.\nhard/Gelgit akıntısı: Lagün ile açık deniz arasındaki geçitlerde su hareketi.\nhard/Deniz seviyesi: Yapının büyümesinde değişimi izlenen sınır.\nhard/Kireçtaşı: Mercan iskeletinden oluşan kaya.\nhard/Ada zinciri: Halka üzerinde dizilebilen küçük kara parçaları.\nhard/Okyanus dalgası: Dış kenarı sürekli etkileyen hareket.\nhard/Sığ geçit: Halkadaki adacıklar arasındaki su bağlantısı."
     },
     "quality": {
       "decision": "PENDING",
@@ -437,7 +437,7 @@
       "hints": {
         "easy": [
           "Dağ",
-          "Rüzgâr",
+          "Kayak merkezi",
           "Sıcaklık",
           "Kuru hava",
           "Yamaç",
@@ -461,11 +461,11 @@
           "Adyabatik",
           "Basınç artışı",
           "Yağışlı yamaç",
-          "Gölge taraf",
+          "Yağış gölgesi",
           "Dağ eteği",
           "Nem kaybı",
           "Erime çizgisi",
-          "Hızlı kuruma",
+          "Mikroiklim",
           "Bulutsuz gökyüzü"
         ]
       }
@@ -478,7 +478,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:25.785587+00:00",
-      "rationale": "hard: Dağ aşan havanın alçalırken ısınıp kurumasını anlatan özel yerel rüzgâr mekanizmasıdır; basit rüzgâr bilgisinden daha zordur.\nhintability HIGH: dağ, yamaç, ısı, kuruluk, kar erimesi ve bitki etkileri geniştir.\neasy/Dağ: Havanın aştığı yer şekli.\neasy/Rüzgâr: Hareketli hava olayı.\neasy/Sıcaklık: Alçalırken değişen hava özelliği.\neasy/Kuru hava: İnen kütlenin niteliği.\neasy/Yamaç: Dağın iki tarafındaki eğimli alan.\neasy/Kar erimesi: Sıcak havanın karlı zemine etkisi.\neasy/Bulut: Yükselen taraftaki yağış öncesi oluşum.\neasy/Vadi: İnen havanın ulaştığı alçak alan.\neasy/Esinti: Hissedilen hava hareketi.\nmedium/Dağ geçidi: Havanın aşabildiği alçak bölüm.\nmedium/Rüzgâr altı: Isınmış havanın indiği taraf.\nmedium/Yağış bırakma: Nemli havanın yükselirken kaybı.\nmedium/Alçalma: Isınmayı başlatan dikey hareket.\nmedium/Isınma: Havanın inerken sıcaklık kazanması.\nmedium/Kuruyan çamaşır: Sıcak ve kuru esintinin gündelik görünür etkisi.\nmedium/Çığ tehlikesi: Hızlı ısınmanın kar örtüsüne etkisi.\nmedium/Orman yangını: Sıcak ve kuru havanın artırabildiği risk.\nmedium/Yerel iklim: Dağ çevresinde yarattığı hava farkı.\nhard/Adyabatik: Hava inerken basınçla ısınma sürecinin niteliği.\nhard/Basınç artışı: Alçalan havanın karşılaştığı koşul.\nhard/Yağışlı yamaç: Dağı aşmadan önceki nem kaybı alanı.\nhard/Gölge taraf: Dağın karşı yanındaki kurak alan.\nhard/Dağ eteği: Isınmış havanın alçalarak ulaştığı yer.\nhard/Nem kaybı: Dağı aşan havanın su içeriğindeki azalma.\nhard/Erime çizgisi: Kar örtüsünün sıcak hava ile gerilemesi.\nhard/Hızlı kuruma: Bitki ve zeminde görülebilen sonuç.\nhard/Bulutsuz gökyüzü: Nemini bırakan hava dağın diğer yanında daha açık hava oluşturabilir."
+      "rationale": "hard: Dağ aşan havanın alçalırken ısınıp kurumasını anlatan özel yerel rüzgâr mekanizmasıdır; basit rüzgâr bilgisinden daha zordur.\nhintability HIGH: dağ, yamaç, ısı, kuruluk, kar erimesi ve bitki etkileri geniştir.\neasy/Dağ: Havanın aştığı yer şekli.\neasy/Kayak merkezi: Sıcak kuru hava kar örtüsünü etkileyebilir.\neasy/Sıcaklık: Alçalırken değişen hava özelliği.\neasy/Kuru hava: İnen kütlenin niteliği.\neasy/Yamaç: Dağın iki tarafındaki eğimli alan.\neasy/Kar erimesi: Sıcak havanın karlı zemine etkisi.\neasy/Bulut: Yükselen taraftaki yağış öncesi oluşum.\neasy/Vadi: İnen havanın ulaştığı alçak alan.\neasy/Esinti: Hissedilen hava hareketi.\nmedium/Dağ geçidi: Havanın aşabildiği alçak bölüm.\nmedium/Rüzgâr altı: Isınmış havanın indiği taraf.\nmedium/Yağış bırakma: Nemli havanın yükselirken kaybı.\nmedium/Alçalma: Isınmayı başlatan dikey hareket.\nmedium/Isınma: Havanın inerken sıcaklık kazanması.\nmedium/Kuruyan çamaşır: Sıcak ve kuru esintinin gündelik görünür etkisi.\nmedium/Çığ tehlikesi: Hızlı ısınmanın kar örtüsüne etkisi.\nmedium/Orman yangını: Sıcak ve kuru havanın artırabildiği risk.\nmedium/Yerel iklim: Dağ çevresinde yarattığı hava farkı.\nhard/Adyabatik: Hava inerken basınçla ısınma sürecinin niteliği.\nhard/Basınç artışı: Alçalan havanın karşılaştığı koşul.\nhard/Yağışlı yamaç: Dağı aşmadan önceki nem kaybı alanı.\nhard/Yağış gölgesi: Rüzgâr altındaki yamacın kuru kalması.\nhard/Dağ eteği: Isınmış havanın alçalarak ulaştığı yer.\nhard/Nem kaybı: Dağı aşan havanın su içeriğindeki azalma.\nhard/Erime çizgisi: Kar örtüsünün sıcak hava ile gerilemesi.\nhard/Mikroiklim: Dağ eteğinde yerel sıcak ve kuru koşulların oluşması.\nhard/Bulutsuz gökyüzü: Nemini bırakan hava dağın diğer yanında daha açık hava oluşturabilir."
     },
     "quality": {
       "decision": "PENDING",
@@ -523,7 +523,7 @@
           "Damietta kolu",
           "Üçgen kıyı",
           "Kıyı seti",
-          "Kıyı ilerlemesi",
+          "Kıyı erozyonu",
           "Asvan Barajı",
           "Bataklık alan",
           "Antik Mısır",
@@ -539,7 +539,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:25.785587+00:00",
-      "rationale": "hard: Afrika’nın büyük nehrinin Akdeniz kıyısındaki birikim ovasını tarih, tarım ve haritayla ilişkilendirmek özel bölge bilgisi ister.\nhintability HIGH: nehir, deniz, üçgen şekil, tarım, kent, tarih ve taşkın ilişkileri çeşitlidir.\neasy/Mısır: Nehir ağzının bulunduğu ülke.\neasy/Nehir: Denize ulaşan su yolu.\neasy/Akdeniz: Biriktirme alanının açıldığı deniz.\neasy/Toprak: Suyun taşıyıp yaydığı malzeme.\neasy/Tarım: Verimli düzlükte yapılan etkinlik.\neasy/Kahire: Bölgenin güneyindeki büyük kent.\neasy/Nehir ağzı: Büyük akarsuyun denize ulaştığı konum.\neasy/Düzlük: Biriken malzemenin oluşturduğu yüzey.\neasy/Kıyı: Bölgenin denize açılan kenarı.\nmedium/İskenderiye: Batı kıyıdaki büyük liman kenti.\nmedium/Tortu: Nehir suyunun taşıdığı malzeme.\nmedium/Kanal: Tarım suyunu dağıtan yapay su yolu.\nmedium/Pamuk: Verimli toprakta yetiştirilen ürün.\nmedium/Taşkın: Nehir düzeyindeki dönemsel yükselme.\nmedium/Nüfus yoğunluğu: Verimli alana yerleşimin yoğunlaşması.\nmedium/Akarsu kolları: Nehir ağzında ayrılan su yolları.\nmedium/Sulama: Tarlalara su ulaştırma işi.\nmedium/Verimli ova: Birikimli toprağın tarımsal sonucu.\nhard/Rosetta kolu: Denize ulaşan ana kollardan biri.\nhard/Damietta kolu: Diğer ana nehir kolu.\nhard/Üçgen kıyı: Nehir kollarının çevrelediği harita biçimi.\nhard/Kıyı seti: Nehir birikintisinin kıyıda oluşturabildiği yer şekli.\nhard/Kıyı ilerlemesi: Tortu birikimiyle denize doğru büyüme süreci.\nhard/Asvan Barajı: Nehir üzerinde tortu akışını etkileyen yapı.\nhard/Bataklık alan: Suyun durgunlaştığı kıyı çevresi.\nhard/Antik Mısır: Nehir tarımıyla büyüyen tarihsel uygarlık.\nhard/Deniz seviyesine yakınlık: Alçak kıyı ovasının yükselti niteliği."
+      "rationale": "hard: Afrika’nın büyük nehrinin Akdeniz kıyısındaki birikim ovasını tarih, tarım ve haritayla ilişkilendirmek özel bölge bilgisi ister.\nhintability HIGH: nehir, deniz, üçgen şekil, tarım, kent, tarih ve taşkın ilişkileri çeşitlidir.\neasy/Mısır: Nehir ağzının bulunduğu ülke.\neasy/Nehir: Denize ulaşan su yolu.\neasy/Akdeniz: Biriktirme alanının açıldığı deniz.\neasy/Toprak: Suyun taşıyıp yaydığı malzeme.\neasy/Tarım: Verimli düzlükte yapılan etkinlik.\neasy/Kahire: Bölgenin güneyindeki büyük kent.\neasy/Nehir ağzı: Büyük akarsuyun denize ulaştığı konum.\neasy/Düzlük: Biriken malzemenin oluşturduğu yüzey.\neasy/Kıyı: Bölgenin denize açılan kenarı.\nmedium/İskenderiye: Batı kıyıdaki büyük liman kenti.\nmedium/Tortu: Nehir suyunun taşıdığı malzeme.\nmedium/Kanal: Tarım suyunu dağıtan yapay su yolu.\nmedium/Pamuk: Verimli toprakta yetiştirilen ürün.\nmedium/Taşkın: Nehir düzeyindeki dönemsel yükselme.\nmedium/Nüfus yoğunluğu: Verimli alana yerleşimin yoğunlaşması.\nmedium/Akarsu kolları: Nehir ağzında ayrılan su yolları.\nmedium/Sulama: Tarlalara su ulaştırma işi.\nmedium/Verimli ova: Birikimli toprağın tarımsal sonucu.\nhard/Rosetta kolu: Denize ulaşan ana kollardan biri.\nhard/Damietta kolu: Diğer ana nehir kolu.\nhard/Üçgen kıyı: Nehir kollarının çevrelediği harita biçimi.\nhard/Kıyı seti: Nehir birikintisinin kıyıda oluşturabildiği yer şekli.\nhard/Kıyı erozyonu: Tortu azalmasıyla bazı kıyı kesimlerinde gerileme.\nhard/Asvan Barajı: Nehir üzerinde tortu akışını etkileyen yapı.\nhard/Bataklık alan: Suyun durgunlaştığı kıyı çevresi.\nhard/Antik Mısır: Nehir tarımıyla büyüyen tarihsel uygarlık.\nhard/Deniz seviyesine yakınlık: Alçak kıyı ovasının yükselti niteliği."
     },
     "quality": {
       "decision": "PENDING",
@@ -588,7 +588,7 @@
           "Termal görüntü",
           "Isı gradyanı",
           "Buhar türbini",
-          "Yer ısısı haritası"
+          "Sismik arama"
         ]
       }
     },
@@ -600,7 +600,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:25.785587+00:00",
-      "rationale": "hard: Yer altı ısısının su, buhar, kaplıca ve enerjiyle yüzeyde buluştuğu özel coğrafi bölge kavramıdır.\nhintability HIGH: sıcak su, yer kabuğu, buhar, enerji, turizm ve volkanizma bağları farklıdır.\neasy/Sıcak su: Yerin altından çıkan ısınmış kaynak.\neasy/Buhar: Sıcak suyun gaz biçiminde görülmesi.\neasy/Kaplıca: Sıcak kaynakların kullanıldığı tesis.\neasy/Yer altı: Isının geldiği konum.\neasy/Isı: Bölgenin ayırt edici fiziksel niteliği.\neasy/Turizm: Sıcak kaynaklara yönelik ziyaret.\neasy/Kaya: Isının içinden geçtiği yer malzemesi.\neasy/Su kaynağı: Yüzeye çıkan sıcak suyun biçimi.\neasy/Enerji: Yer ısısının kullanılabildiği alan.\nmedium/Gayzer: Basınçla aralıklı fışkıran sıcak kaynak.\nmedium/Fay: Sıcak suyun yüzeye ulaşabildiği kırık.\nmedium/Volkan: Yüksek yer altı ısısının olası komşusu.\nmedium/Mineral: Kaynak suyunda taşınan madde.\nmedium/Boru hattı: Sıcak suyun taşınmasında kullanılan yapı.\nmedium/Seracılık: Sıcak su ile ısıtılabilen üretim.\nmedium/Elektrik santrali: Yer ısısından güç üreten tesis.\nmedium/Çamur havuzu: Sıcak su ve mineralle oluşabilen yüzey biçimi.\nmedium/Yer kabuğu: Isının geçtiği dış katman.\nhard/Magma: Bazı bölgelerdeki ısının derin kaynağı.\nhard/Rezervuar: Yer altında sıcak akışkanın toplandığı alan.\nhard/Reenjeksiyon: Kullanılmış suyun tekrar yer altına verilmesi.\nhard/Sondaj: Sıcak akışkana erişmek için kuyu açma.\nhard/Silikat çökelmesi: Sıcak kaynak çevresinde mineral birikimi.\nhard/Termal görüntü: Yüzeydeki sıcak bölgelerin görüntülenme yolu.\nhard/Isı gradyanı: Derinlikle sıcaklığın değişme hızı.\nhard/Buhar türbini: Sıcak akışkanla döndürülen enerji parçası.\nhard/Yer ısısı haritası: Sıcak bölgelerin mekânsal gösterimi."
+      "rationale": "hard: Yer altı ısısının su, buhar, kaplıca ve enerjiyle yüzeyde buluştuğu özel coğrafi bölge kavramıdır.\nhintability HIGH: sıcak su, yer kabuğu, buhar, enerji, turizm ve volkanizma bağları farklıdır.\neasy/Sıcak su: Yerin altından çıkan ısınmış kaynak.\neasy/Buhar: Sıcak suyun gaz biçiminde görülmesi.\neasy/Kaplıca: Sıcak kaynakların kullanıldığı tesis.\neasy/Yer altı: Isının geldiği konum.\neasy/Isı: Bölgenin ayırt edici fiziksel niteliği.\neasy/Turizm: Sıcak kaynaklara yönelik ziyaret.\neasy/Kaya: Isının içinden geçtiği yer malzemesi.\neasy/Su kaynağı: Yüzeye çıkan sıcak suyun biçimi.\neasy/Enerji: Yer ısısının kullanılabildiği alan.\nmedium/Gayzer: Basınçla aralıklı fışkıran sıcak kaynak.\nmedium/Fay: Sıcak suyun yüzeye ulaşabildiği kırık.\nmedium/Volkan: Yüksek yer altı ısısının olası komşusu.\nmedium/Mineral: Kaynak suyunda taşınan madde.\nmedium/Boru hattı: Sıcak suyun taşınmasında kullanılan yapı.\nmedium/Seracılık: Sıcak su ile ısıtılabilen üretim.\nmedium/Elektrik santrali: Yer ısısından güç üreten tesis.\nmedium/Çamur havuzu: Sıcak su ve mineralle oluşabilen yüzey biçimi.\nmedium/Yer kabuğu: Isının geçtiği dış katman.\nhard/Magma: Bazı bölgelerdeki ısının derin kaynağı.\nhard/Rezervuar: Yer altında sıcak akışkanın toplandığı alan.\nhard/Reenjeksiyon: Kullanılmış suyun tekrar yer altına verilmesi.\nhard/Sondaj: Sıcak akışkana erişmek için kuyu açma.\nhard/Silikat çökelmesi: Sıcak kaynak çevresinde mineral birikimi.\nhard/Termal görüntü: Yüzeydeki sıcak bölgelerin görüntülenme yolu.\nhard/Isı gradyanı: Derinlikle sıcaklığın değişme hızı.\nhard/Buhar türbini: Sıcak akışkanla döndürülen enerji parçası.\nhard/Sismik arama: Yer altı yapısını araştırma yöntemi."
     },
     "quality": {
       "decision": "PENDING",

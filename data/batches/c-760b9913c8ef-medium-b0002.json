@@ -62,45 +62,45 @@
   },
   {
     "schema_version": "1",
-    "record_id": "e5abdca38965cfa20ab1745d8c5fad6689db21c2ef788d2d55f5e1921acbc50c",
+    "record_id": "c5c37e91dddb97960835306e3f2776f885f23de483a1a9157a3511b8b529aa60",
     "batch_id": "c-760b9913c8ef-medium-b0002",
     "runtime": {
-      "word": "Savan",
+      "word": "Saat dilimi",
       "category": "Coğrafya",
       "difficulty": "medium",
       "hints": {
         "easy": [
-          "Afrika",
-          "Ot",
-          "Aslan",
-          "Fil",
-          "Zürafa",
-          "Sıcak",
-          "Ağaç",
-          "Geniş alan",
-          "Zebra"
+          "Zaman farkı",
+          "Dünya",
+          "Greenwich",
+          "Doğu",
+          "Batı",
+          "Meridyen",
+          "Yolculuk",
+          "Güneş",
+          "Yerel zaman"
         ],
         "medium": [
-          "Akasya",
-          "Kuru mevsim",
-          "Yağışlı mevsim",
-          "Göç",
-          "Antilop",
-          "Su çukuru",
-          "Safari",
-          "Yangın",
-          "Avcı"
+          "Boylam",
+          "UTC",
+          "Uçuş çizelgesi",
+          "Canlı yayın",
+          "Öğle vakti",
+          "Ülke sınırı",
+          "Uluslararası toplantı",
+          "Yeni yıl",
+          "Gece yarısı"
         ],
         "hard": [
-          "Serengeti",
-          "Termit tepesi",
-          "Toz bulutu",
-          "Ufuk çizgisi",
-          "Seyrek gölge",
-          "Toprak çatlağı",
-          "Ot yangını",
-          "Mevsimsel nehir",
-          "Yırtıcı izi"
+          "On beş derece",
+          "Tarih değiştirme çizgisi",
+          "Jet lag",
+          "Kıtalararası telefon",
+          "Eş zamanlılık",
+          "Borsa açılışı",
+          "Meridyenlerin birleşmesi",
+          "Gemi seyir defteri",
+          "Gün doğumu sırası"
         ]
       }
     },
@@ -112,7 +112,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:59.090321+00:00",
-      "rationale": "Savan: Sıcak kuşakta seyrek ağaçlı ot örtüsü; medium: sıradan çayıra göre özgül iklim ve canlı topluluğu. Hintability HIGH: mevsimler, bitkiler, hayvanlar ve insan deneyimi.\neasy/Afrika: Bu bitki örtüsünün yaygın kıtası.\neasy/Ot: Geniş alanın baskın bitkisi.\neasy/Aslan: Bu yaşam alanındaki yırtıcı.\neasy/Fil: Bu yaşam alanındaki büyük memeli.\neasy/Zürafa: Seyrek ağaçlar arasında görülen hayvan.\neasy/Sıcak: Bölgenin genel hava özelliği.\neasy/Ağaç: Otlar arasında seyrek bulunur.\neasy/Geniş alan: Açık manzaranın niteliği.\neasy/Zebra: Sürü hâlinde yaşayan hayvan.\nmedium/Akasya: Seyrek ağaç türlerinden biri.\nmedium/Kuru mevsim: Yağışın azaldığı dönem.\nmedium/Yağışlı mevsim: Otların yeşerdiği dönem.\nmedium/Göç: Hayvanların su ve ot arayışı.\nmedium/Antilop: Bu alanda yaşayan otçul.\nmedium/Su çukuru: Canlıların kurakta toplandığı yer.\nmedium/Safari: İnsanların yaban yaşamını gözleme gezisi.\nmedium/Yangın: Ot örtüsünü yenileyebilen olay.\nmedium/Avcı: Otçul sürülerini izleyen hayvan.\nhard/Serengeti: Bu ekosistemin tanınan örneği.\nhard/Termit tepesi: Böceklerin bu alanda kurduğu yükselti.\nhard/Toz bulutu: Kuru zeminde sürü hareketinin izi.\nhard/Ufuk çizgisi: Açık düzlüğün uzak görünümü.\nhard/Seyrek gölge: Az sayıdaki ağacın sağladığı serinlik.\nhard/Toprak çatlağı: Kurak dönemde zeminde oluşabilir.\nhard/Ot yangını: Kuru bitkide hızla yayılabilir.\nhard/Mevsimsel nehir: Yağışla dolup kuraklıkta küçülebilir.\nhard/Yırtıcı izi: Açık arazide hayvan takibinin belirtisi."
+      "rationale": "Saat dilimi: Coğrafya medium b0002 için yakın tekrar Savan yerine seçildi; 27 yeni ipucu bağımsız inceleme bekliyor.\nhard/Meridyenlerin birleşmesi: Kutuplarda meridyenlerin birleşmesi ortak zaman seçimini gerektirir."
     },
     "quality": {
       "decision": "PENDING",
@@ -211,7 +211,7 @@
           "Kırmızı su",
           "Kurutulmuş yüzey",
           "Yağmur",
-          "Çevre bataklığı"
+          "Şereflikoçhisar"
         ],
         "hard": [
           "Salamura",
@@ -234,7 +234,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:59.090420+00:00",
-      "rationale": "Tuz gölü: Tuz yoğunluğu yüksek genel göl türü; Türkiye özel adı Tuz Gölü ile sınırlı değil. Medium: oluşum ve mineral süreçlerini anlamayı gerektirir. Hintability HIGH: su, mineral, üretim, canlı ve mevsim.\neasy/Beyaz: Kıyıda birikmiş kristallerin rengi.\neasy/Su: Çukurda biriken sıvı.\neasy/Kristal: Buharlaşmadan sonra oluşan katı yapı.\neasy/Kuş sürüsü: Sığ ve tuzlu sulak alanı kullanabilen canlı topluluğu.\neasy/Kıyı: Su ile kara arasındaki sınır.\neasy/Anadolu: Türkiye'deki tanınan örneğin bölgesi.\neasy/Flamingo: Tuzlu sulak alanda görülebilen kuş.\neasy/Güneş: Yüzeyden su kaybını artırır.\neasy/Düzlük: Geniş su ve çökelti alanının görünümü.\nmedium/Buharlaşma: Suda çözünmüş maddeleri geride bırakır.\nmedium/Sığ su: Birçok örnekte derinliğin az olması.\nmedium/Buharlaştırma havuzu: Mineralli suyun bekletildiği üretim yeri.\nmedium/Hasat: Çökelmiş minerallerin toplanması.\nmedium/Mineral: Suda çözünüp sonra biriken madde.\nmedium/Kırmızı su: Bazı canlıların yarattığı renk görünümü.\nmedium/Kurutulmuş yüzey: Yağışsız dönemde yürünebilir sert taban.\nmedium/Yağmur: Su düzeyini mevsimsel yükseltir.\nmedium/Çevre bataklığı: Sulak alanın komşu zemini.\nhard/Salamura: Çok yoğun çözelti.\nhard/Halit: Yaygın tuz mineralinin adı.\nhard/Kapalı havza: Suyun dışarı akmadan biriktiği sistem.\nhard/Çatlak desen: Kuruyan tabanda görülen çokgen iz.\nhard/Halofit: Yüksek tuzluluğa dayanabilen bitki türü.\nhard/Yeraltı suyu: Çukura mineral taşıyabilen kaynak.\nhard/Sazlık sınırı: Sulak alanın çevresindeki bitkili kuşak.\nhard/Sanayi hammaddesi: Çıkarılan mineralin kullanım alanı.\nhard/Göçmen kuş: Sulak çevreyi konaklama alanı olarak kullanır."
+      "rationale": "Tuz gölü: Tuz yoğunluğu yüksek genel göl türü; Türkiye özel adı Tuz Gölü ile sınırlı değil. Medium: oluşum ve mineral süreçlerini anlamayı gerektirir. Hintability HIGH: su, mineral, üretim, canlı ve mevsim.\neasy/Beyaz: Kıyıda birikmiş kristallerin rengi.\neasy/Su: Çukurda biriken sıvı.\neasy/Kristal: Buharlaşmadan sonra oluşan katı yapı.\neasy/Kuş sürüsü: Sığ ve tuzlu sulak alanı kullanabilen canlı topluluğu.\neasy/Kıyı: Su ile kara arasındaki sınır.\neasy/Anadolu: Türkiye'deki tanınan örneğin bölgesi.\neasy/Flamingo: Tuzlu sulak alanda görülebilen kuş.\neasy/Güneş: Yüzeyden su kaybını artırır.\neasy/Düzlük: Geniş su ve çökelti alanının görünümü.\nmedium/Buharlaşma: Suda çözünmüş maddeleri geride bırakır.\nmedium/Sığ su: Birçok örnekte derinliğin az olması.\nmedium/Buharlaştırma havuzu: Mineralli suyun bekletildiği üretim yeri.\nmedium/Hasat: Çökelmiş minerallerin toplanması.\nmedium/Mineral: Suda çözünüp sonra biriken madde.\nmedium/Kırmızı su: Bazı canlıların yarattığı renk görünümü.\nmedium/Kurutulmuş yüzey: Yağışsız dönemde yürünebilir sert taban.\nmedium/Yağmur: Su düzeyini mevsimsel yükseltir.\nhard/Salamura: Çok yoğun çözelti.\nhard/Halit: Yaygın tuz mineralinin adı.\nhard/Kapalı havza: Suyun dışarı akmadan biriktiği sistem.\nhard/Çatlak desen: Kuruyan tabanda görülen çokgen iz.\nhard/Halofit: Yüksek tuzluluğa dayanabilen bitki türü.\nhard/Yeraltı suyu: Çukura mineral taşıyabilen kaynak.\nhard/Sazlık sınırı: Sulak alanın çevresindeki bitkili kuşak.\nhard/Sanayi hammaddesi: Çıkarılan mineralin kullanım alanı.\nhard/Göçmen kuş: Sulak çevreyi konaklama alanı olarak kullanır.\nmedium/Şereflikoçhisar: Tuz Gölü kıyısındaki yerleşim."
     },
     "quality": {
       "decision": "PENDING",
@@ -261,7 +261,7 @@
           "Harita",
           "Plaj",
           "Yarımada",
-          "Kara dili"
+          "Denize uzanma"
         ],
         "medium": [
           "Kum taşınımı",
@@ -271,7 +271,7 @@
           "Sığlık",
           "Koy ağzı",
           "Rüzgâr",
-          "Fener",
+          "Çapraz gelen dalga",
           "Uzama yönü"
         ],
         "hard": [
@@ -295,7 +295,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:59.090466+00:00",
-      "rationale": "Kıyı oku: Dalga ve akıntının biriktirdiği dar kara uzantısı; medium: temel kıyıdan daha özel yer şekli. Hintability HIGH: birikim, hareket, geometri, lagün ve ulaşım.\neasy/Kum: Birikmiş yapı malzemesi.\neasy/Deniz: Uzantının içinde oluştuğu su.\neasy/Kara bağlantısı: Uzantının sabit kalan bir ucu.\neasy/Dalga: Malzemeyi taşıyan kuvvet.\neasy/İnce şerit: Uzantının görünür biçimi.\neasy/Harita: Kara-su şeklinin görüldüğü gösterim.\neasy/Plaj: Yakın çevrede görülebilen kumlu alan.\neasy/Yarımada: Benzer görünse de farklı oluşumlu kara uzantısı.\neasy/Kara dili: Suyun içine uzanan ince kara görünümü.\nmedium/Kum taşınımı: Malzemenin kıyı boyunca yer değiştirmesi.\nmedium/Akıntı: Taneleri sürükleyen su hareketi.\nmedium/Biriktirme: Malzemenin uygun yerde çökmesi.\nmedium/Burun: Uzantının yön değiştirdiği kara çıkıntısı.\nmedium/Sığlık: Biriken malzemenin suyu alçaltması.\nmedium/Koy ağzı: Uzantının daraltabildiği su girişi.\nmedium/Rüzgâr: Dalga yönünü belirleyebilir.\nmedium/Fener: Tehlikeli sığ su için yakın kıyıda bulunabilir.\nmedium/Uzama yönü: Birikimin denize doğru ilerleme doğrultusu.\nhard/Lagün: Uzantının gerisinde ayrılabilen su.\nhard/Kapanan koy: Uzantı ilerleyince bağlantısı daralan alan.\nhard/Dalga kırılması: Tanelerin bırakılma yerini etkiler.\nhard/Fırtına sonrası: Şeklin güçlü dalgalarla değişebildiği zaman.\nhard/Uç noktası: Birikimin suya doğru ilerleyen sonu.\nhard/Sediman: Taşınan küçük parçaların genel adı.\nhard/Dalga yönü: Tanelerin birikeceği tarafı belirler.\nhard/Mevsimsel yön: Rüzgâr değişince birikimin yönü değişebilir.\nhard/Sığ geçit: Tekneler için zorluk yaratan dar su yolu."
+      "rationale": "Kıyı oku: Dalga ve akıntının biriktirdiği dar kara uzantısı; medium: temel kıyıdan daha özel yer şekli. Hintability HIGH: birikim, hareket, geometri, lagün ve ulaşım.\neasy/Kum: Birikmiş yapı malzemesi.\neasy/Deniz: Uzantının içinde oluştuğu su.\neasy/Kara bağlantısı: Uzantının sabit kalan bir ucu.\neasy/Dalga: Malzemeyi taşıyan kuvvet.\neasy/İnce şerit: Uzantının görünür biçimi.\neasy/Harita: Kara-su şeklinin görüldüğü gösterim.\neasy/Plaj: Yakın çevrede görülebilen kumlu alan.\neasy/Yarımada: Benzer görünse de farklı oluşumlu kara uzantısı.\nmedium/Kum taşınımı: Malzemenin kıyı boyunca yer değiştirmesi.\nmedium/Akıntı: Taneleri sürükleyen su hareketi.\nmedium/Biriktirme: Malzemenin uygun yerde çökmesi.\nmedium/Burun: Uzantının yön değiştirdiği kara çıkıntısı.\nmedium/Sığlık: Biriken malzemenin suyu alçaltması.\nmedium/Koy ağzı: Uzantının daraltabildiği su girişi.\nmedium/Rüzgâr: Dalga yönünü belirleyebilir.\nmedium/Uzama yönü: Birikimin denize doğru ilerleme doğrultusu.\nhard/Lagün: Uzantının gerisinde ayrılabilen su.\nhard/Kapanan koy: Uzantı ilerleyince bağlantısı daralan alan.\nhard/Dalga kırılması: Tanelerin bırakılma yerini etkiler.\nhard/Fırtına sonrası: Şeklin güçlü dalgalarla değişebildiği zaman.\nhard/Uç noktası: Birikimin suya doğru ilerleyen sonu.\nhard/Sediman: Taşınan küçük parçaların genel adı.\nhard/Dalga yönü: Tanelerin birikeceği tarafı belirler.\nhard/Mevsimsel yön: Rüzgâr değişince birikimin yönü değişebilir.\nhard/Sığ geçit: Tekneler için zorluk yaratan dar su yolu.\neasy/Denize uzanma: Biriken malzemenin denize doğru çıkıntı yapması.\nmedium/Çapraz gelen dalga: Malzemeyi kıyı boyunca taşıyan dalga açısı."
     },
     "quality": {
       "decision": "PENDING",
@@ -428,45 +428,45 @@
   },
   {
     "schema_version": "1",
-    "record_id": "a62d2c60de78525144d29b56cbb1a2dbb6d4f667c36267bd33dc51deb07e89d3",
+    "record_id": "3b08e8856cc6265fd0528e1649960fab158a30a87ad9f4449e03e664c3780713",
     "batch_id": "c-760b9913c8ef-medium-b0002",
     "runtime": {
-      "word": "Karstik arazi",
+      "word": "Harita ölçeği",
       "category": "Coğrafya",
       "difficulty": "medium",
       "hints": {
         "easy": [
-          "Mağara",
-          "Kireç taşı",
-          "Su",
-          "Çukur",
-          "Yer altı",
-          "Damlataş",
-          "Dağ",
-          "Harita",
-          "Kuyu"
+          "Uzaklık",
+          "Cetvel",
+          "Küçültme",
+          "Kilometre",
+          "Oran",
+          "Kağıt",
+          "Çizim",
+          "Gerçek mesafe",
+          "Atlas"
         ],
         "medium": [
-          "Sarkıt",
-          "Dikit",
-          "Obruk",
-          "Yeraltı nehri",
-          "Çözünme",
-          "Kalsiyum",
-          "Gözenek",
-          "Düden",
-          "Beyaz traverten"
+          "Kesir",
+          "Şerit gösterim",
+          "Ayrıntı düzeyi",
+          "Arazi ölçümü",
+          "İki nokta",
+          "Plan",
+          "Büyütme",
+          "Lejant",
+          "Alan hesabı"
         ],
         "hard": [
-          "Dolin",
-          "Uvala",
-          "Polye",
-          "Su sızması",
-          "Asitli yağmur",
-          "Kapalı akış",
-          "Akifer",
-          "Birikim konisi",
-          "Kaya çatlağı"
+          "Payda",
+          "Kartografya",
+          "Genelleştirme",
+          "Kadastro",
+          "Topografya",
+          "Baskı boyutu",
+          "Kroki",
+          "Koordinat ağı",
+          "Kuş uçuşu mesafe hesabı"
         ]
       }
     },
@@ -478,7 +478,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:59.090594+00:00",
-      "rationale": "Karstik arazi: Kolay çözünen kayaçlarda oluşan yer şekilleri bütünü; medium: okul coğrafyasında bilinir, ilişkili biçimleri ayırt etmeyi gerektirir. Hintability HIGH: kaya, su, mağara, çukur, birikim.\neasy/Mağara: Çözünme sonucunda oluşan boşluk.\neasy/Kireç taşı: Kolay çözünen yaygın kaya.\neasy/Su: Kayacı yavaşça çözen etken.\neasy/Çukur: Yüzeyde görülebilen biçim.\neasy/Yer altı: Suyun ve boşlukların konumu.\neasy/Damlataş: Mağara içinde mineral birikimi.\neasy/Dağ: Bu oluşumların görülebileceği alan.\neasy/Harita: Yer şekillerinin gösterimi.\neasy/Kuyu: Yüzeyden aşağı inen açıklık.\nmedium/Sarkıt: Tavandan aşağı büyüyen birikim.\nmedium/Dikit: Tabandan yukarı büyüyen birikim.\nmedium/Obruk: Çökmeyle oluşan derin yuvarlak çukur.\nmedium/Yeraltı nehri: Boşluklarda akabilen su.\nmedium/Çözünme: Kayanın suyla yavaş aşınması.\nmedium/Kalsiyum: Çözünen mineralin başlıca öğesi.\nmedium/Gözenek: Suyun kayaya girdiği küçük açıklık.\nmedium/Düden: Suyun yer altına indiği açıklık.\nmedium/Beyaz traverten: Mineralli suyun yüzeyde bıraktığı katman.\nhard/Dolin: Çözünmeyle oluşan küçük kapalı çukur.\nhard/Uvala: Birleşen çukurların büyüğe dönüşmesi.\nhard/Polye: Geniş kapalı çöküntü ovası.\nhard/Su sızması: Yüzey suyunun çatlaklardan inmesi.\nhard/Asitli yağmur: Kireç taşını çözmede etkili sıvı.\nhard/Kapalı akış: Suyun yüzey yerine yer altında yol alması.\nhard/Akifer: Boşluklarda su depolayan kaya yapısı.\nhard/Birikim konisi: Mineralin damla altında yığılması.\nhard/Kaya çatlağı: Su yolunu belirleyen açıklık."
+      "rationale": "Harita ölçeği: Coğrafya medium b0002 için yakın tekrar Karstik arazi yerine seçildi; 27 yeni ipucu bağımsız inceleme bekliyor.\nhard/Kuş uçuşu mesafe hesabı: İki nokta arasındaki gerçek uzaklık çizim oranıyla hesaplanır."
     },
     "quality": {
       "decision": "PENDING",
@@ -550,45 +550,45 @@
   },
   {
     "schema_version": "1",
-    "record_id": "eff047a8c6fb61824eb253e478e7d9787af223b4aa3fa78dd06d393a3ec3a61d",
+    "record_id": "29706c7638ba4c4d2589356dcde94d1e612092eb5c3a23718a8b6e32c62b9f1d",
     "batch_id": "c-760b9913c8ef-medium-b0002",
     "runtime": {
-      "word": "Kum tepesi",
+      "word": "Kıta kayması",
       "category": "Coğrafya",
       "difficulty": "medium",
       "hints": {
         "easy": [
-          "Çöl",
-          "Rüzgâr",
-          "Taneler",
-          "Yükselti",
-          "Sıcak",
-          "Ayak izi",
-          "Ufuk",
-          "Kayma",
-          "Fotoğraf"
+          "Levha",
+          "Deprem",
+          "Dünya",
+          "Okyanus",
+          "Hareket",
+          "Jeoloji",
+          "Milyon yıl",
+          "Yer kabuğu",
+          "Ayrılma"
         ],
         "medium": [
-          "Birikim",
-          "Yamaç",
-          "Çöl safarisi",
-          "Tane boyu",
-          "Savrulma",
-          "Gölge",
-          "Kervan",
-          "Yön değişimi",
-          "Bitki kökü"
+          "Pangea",
+          "Wegener",
+          "Fosil",
+          "Tektonik",
+          "Kara parçaları",
+          "Dağ oluşumu",
+          "Atlas Okyanusu",
+          "Çarpışma",
+          "Deniz tabanı"
         ],
         "hard": [
-          "Rüzgâr altı",
-          "Rüzgâr üstü",
-          "Sırt çizgisi",
-          "Yamaçtan dökülme",
-          "Hilal şekli",
-          "Yol örtülmesi",
-          "Kurak göl yatağı",
-          "Yavaş göç",
-          "Jeep izi"
+          "Afrika ve Güney Amerika kıyıları",
+          "Manyetik şeritler",
+          "Mantodaki akım",
+          "Jeolojik zaman",
+          "Himalaya",
+          "Okyanus ortası sırt",
+          "Paleocoğrafya",
+          "Volkan kuşağı",
+          "Kabuk çatlağı"
         ]
       }
     },
@@ -600,7 +600,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:52:59.090677+00:00",
-      "rationale": "Kum tepesi: Rüzgârla biriken tanelerin oluşturduğu yükselti; medium: sıradan kumdan daha özel süreç ve biçim. Hintability HIGH: hareket, biçim, çöl, yolculuk, iz ve rüzgâr.\neasy/Çöl: Bu birikimin sık görüldüğü alan.\neasy/Rüzgâr: Taneleri taşıyan kuvvet.\neasy/Taneler: Yığının küçük parçalı malzemesi.\neasy/Yükselti: Düz yüzeyden kabaran biçim.\neasy/Sıcak: Güneşli kuru alanın özelliği.\neasy/Ayak izi: Yumuşak yüzeyde belirir.\neasy/Ufuk: Dalgalı zeminin uzak görünümü.\neasy/Kayma: Gevşek yüzeyde ayağın hareketi.\neasy/Fotoğraf: Dalgalı manzaranın kaydı.\nmedium/Birikim: Rüzgârın bıraktığı tanelerin yığılması.\nmedium/Yamaç: İki tarafı farklı eğimde olabilir.\nmedium/Çöl safarisi: Dalgalı arazide yapılan gezi.\nmedium/Tane boyu: Rüzgârla taşınabilen parçanın ölçüsü.\nmedium/Savrulma: Tanelerin yeniden havaya kalkması.\nmedium/Gölge: Yükseltinin arka tarafında oluşur.\nmedium/Kervan: Çöl yolu üzerinde karşılaşabilir.\nmedium/Yön değişimi: Rüzgârla biçimin zamanla kayması.\nmedium/Bitki kökü: Bazı birikimleri yerinde tutar.\nhard/Rüzgâr altı: Tanelerin bırakıldığı korunaklı taraf.\nhard/Rüzgâr üstü: Tanelerin tırmandığı taraf.\nhard/Sırt çizgisi: Yığının iki yamacını ayıran üst kenar.\nhard/Yamaçtan dökülme: Gevşek tanelerin eğimli yüzeyden inmesi.\nhard/Hilal şekli: Bazı birikimlerin yukarıdan görünümü.\nhard/Yol örtülmesi: İlerleyen tanelerin ulaşımı engellemesi.\nhard/Kurak göl yatağı: Malzemeyi sağlayabilen kaynak.\nhard/Yavaş göç: Birikimin yıllar içinde yer değiştirmesi.\nhard/Jeep izi: Yumuşak zemindeki araç geçişi."
+      "rationale": "Kıta kayması: Coğrafya medium b0002 için yakın tekrar Kum tepesi yerine seçildi; 27 yeni ipucu bağımsız inceleme bekliyor."
     },
     "quality": {
       "decision": "PENDING",

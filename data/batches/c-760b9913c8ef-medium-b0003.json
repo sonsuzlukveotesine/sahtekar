@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "c84d2544a5a5fda9c7ee2da272687cdb6e51497285ef037c5a599b98318b52af",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Enlem",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ekvator",
+          "Kuzey",
+          "Güney",
+          "Paralel",
+          "Koordinat",
+          "Harita",
+          "Derece",
+          "Kutup",
+          "Konum"
+        ],
+        "medium": [
+          "Sıfır çizgisi",
+          "Yengeç dönencesi",
+          "Oğlak dönencesi",
+          "Güneş açısı",
+          "İklim",
+          "Sıcaklık dağılımı",
+          "Küre",
+          "Yatay çizgi",
+          "Yarımküre"
+        ],
+        "hard": [
+          "Öğle gölgesi",
+          "Kutup yıldızı",
+          "Gece uzunluğu",
+          "Doksan derece",
+          "Güneşin dik gelişi",
+          "Tropikler",
+          "Kuzey ışıkları",
+          "Mevsim farkı",
+          "Ekinoks"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490581+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Koordinat kavramı; ekvator, iklim, konum"
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e61328e395ecfed804fd4e40d1b5de46108e579bd63c46883f201bdf938573a5",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Boylam",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Meridyen",
+          "Doğu",
+          "Batı",
+          "Greenwich",
+          "Koordinat",
+          "Harita",
+          "Derece",
+          "Saat farkı",
+          "Konum"
+        ],
+        "medium": [
+          "Başlangıç çizgisi",
+          "Yerel zaman",
+          "Kutup birleşimi",
+          "On beş derece",
+          "Tarih çizgisi",
+          "Dikey çizgi",
+          "Güneşin doğuşu",
+          "Yarımküre",
+          "Zaman dilimi"
+        ],
+        "hard": [
+          "Öğle vakti farkı",
+          "Sıfır meridyeni",
+          "Dünya'nın dönüşü",
+          "Kıtalararası uçuş",
+          "Dakika hesabı",
+          "Denizcilik kronometresi",
+          "Doğuya seyahat",
+          "Göksel konum",
+          "Kutup noktasında yakınsama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490587+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Koordinat kavramı; meridyen, saat, konum"
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "95173d088fb59d19000b949267e28bdc0b7012ae107793381e2d241e3866702f",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Nüfus yoğunluğu",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "İnsan sayısı",
+          "Kalabalık",
+          "Şehir",
+          "Köy",
+          "Alan",
+          "Yerleşim",
+          "Harita",
+          "Kilometrekare",
+          "Dağılım"
+        ],
+        "medium": [
+          "Kişi başına alan",
+          "Göç",
+          "Konut sıkışıklığı",
+          "Metropol",
+          "Seyrek yerleşme",
+          "Sayım",
+          "Ekilebilir arazi",
+          "Ulaşım ağı",
+          "Büyük kent"
+        ],
+        "hard": [
+          "Bölme işlemi",
+          "Çöl ile metropol",
+          "Gece ışıkları haritası",
+          "Kentsel yığılma",
+          "Dağlık bölge",
+          "Yaşanabilir alan",
+          "Hizmet kapasitesi",
+          "Kırsal boşalma",
+          "Koroplet harita"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490591+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: İnsan coğrafyası; kent, alan, dağılım"
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8ed72b17335ce82273d77e8c5984600d319806e49dcc7a15483511e479c3f4dc",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "İklim kuşağı",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sıcaklık",
+          "Yağış",
+          "Dünya",
+          "Ekvator",
+          "Kutup",
+          "Mevsim",
+          "Harita",
+          "Bitki örtüsü",
+          "Bölge"
+        ],
+        "medium": [
+          "Tropikal",
+          "Ilıman",
+          "Soğuk",
+          "Enlem",
+          "Güneş ışınları",
+          "Çöl",
+          "Orman",
+          "Kutup çizgisi",
+          "Yeryüzü şeridi"
+        ],
+        "hard": [
+          "Yıllık sıcaklık ortalaması",
+          "Güneş açısı",
+          "Biyom",
+          "Köppen sınıflaması",
+          "Savandan tundraya",
+          "Dönenceler arası",
+          "Yüksek basınç",
+          "Sürekli kar örtüsü",
+          "Sıcaklık gradyanı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490595+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Geniş iklim alanı; sıcaklık, enlem, bitki"
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "53dea3a2402acc9390fcdeaa70b084e3cd4530d3546f21ea82c5b9b40ca66362",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Yükselti",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Dağ",
+          "Deniz seviyesi",
+          "Metre",
+          "Tepe",
+          "Dağ eteği",
+          "Harita",
+          "Vadi",
+          "Zirve",
+          "Uçurum"
+        ],
+        "medium": [
+          "İzohips",
+          "Basınç",
+          "Hava sıcaklığı",
+          "Yokuş",
+          "Plato",
+          "Dağcılık",
+          "Düzlük",
+          "Tırmanış",
+          "Dikey uzaklık"
+        ],
+        "hard": [
+          "Oksijen azalması",
+          "Kar sınırı",
+          "Topografya",
+          "Hipsonometrik renk",
+          "Barometre",
+          "Sıfır noktası",
+          "Görüş hattı",
+          "Bitki basamağı",
+          "Uçak altimetresi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490598+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Arazi ölçüsü; rakım, sıcaklık, yer şekli"
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "54c565cd5a71026ac158c664a4bd592a4eceba52df90a0c908314562f10f8f46",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Kapadokya",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Peri bacaları",
+          "Balon",
+          "Nevşehir",
+          "Mağara",
+          "Turizm",
+          "İç Anadolu",
+          "Kaya",
+          "Vadi",
+          "Yeraltı şehri"
+        ],
+        "medium": [
+          "Volkanik tüf",
+          "Göreme",
+          "Ürgüp",
+          "Avanos",
+          "Kaya kilisesi",
+          "Gün doğumu uçuşu",
+          "Oyma konut",
+          "Kızıl vadi",
+          "Çömlekçilik"
+        ],
+        "hard": [
+          "Erciyes külleri",
+          "Ihlara",
+          "Bizans freski",
+          "Yumuşak kaya",
+          "Rüzgâr aşındırması",
+          "Kervan yolu",
+          "Sıcak hava sepeti",
+          "Taş şapka",
+          "Derinkuyu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490602+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Tanınan bölge; peri bacası, tüf, turizm"
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2dd4b5a50da7ebd36c632fd8e969f89a88cf7ef932ca95d09bae6e4468ef0641",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Toros Dağları",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Akdeniz",
+          "Sıradağ",
+          "Anadolu",
+          "Zirve",
+          "Orman",
+          "Kar",
+          "Yayla",
+          "Güney",
+          "Geçit"
+        ],
+        "medium": [
+          "Gülek Boğazı",
+          "Antalya",
+          "Alanya",
+          "Çukurova",
+          "Sedir ağacı",
+          "Yörük",
+          "Kıyı ile iç kesim",
+          "Kalker",
+          "Tünel"
+        ],
+        "hard": [
+          "Alpin kıvrım",
+          "Karst mağarası",
+          "Bolkar",
+          "Aladağlar",
+          "Beydağları",
+          "Kar suyu",
+          "Kışlak yaylak",
+          "Yağış gölgesi",
+          "Dağ keçisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490605+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Tanınan sıradağ; Akdeniz, geçit, yükselti"
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "46c3f4856ea1815f66edb6657ec337a8320c71379ea2bc479988ab64e7881b01",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Çanakkale Boğazı",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Şehitlik",
+          "Marmara",
+          "Ege",
+          "Gelibolu",
+          "Gemi",
+          "Türkiye",
+          "1915",
+          "Köprü",
+          "Deniz yolu"
+        ],
+        "medium": [
+          "Dardanel",
+          "Lapseki",
+          "Kilitbahir",
+          "Anzak",
+          "Truva yakınları",
+          "Akıntı",
+          "Kıyı topu",
+          "Feribot",
+          "İki yaka"
+        ],
+        "hard": [
+          "Nara Burnu",
+          "Seddülbahir",
+          "Deniz mayını",
+          "18 Mart",
+          "Amfibi çıkarma",
+          "Akbaş mevkii",
+          "Tuzlu su tabakası",
+          "Avrupa Asya geçişi",
+          "İtilaf donanması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490609+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Bilinen su geçidi; savaş, denizler, ulaşım"
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "56d4d9883dd871052fd84f36251dc9e2b239048f91d94a3372f9c10c00c10991",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Hazar Denizi",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Azerbaycan",
+          "Rusya",
+          "İran",
+          "Tuzlu su",
+          "Petrol",
+          "Büyük göl",
+          "Kıyı",
+          "Balık",
+          "İç havza"
+        ],
+        "medium": [
+          "Bakü",
+          "Havyar",
+          "Kazakistan",
+          "Türkmenistan",
+          "Mersin balığı",
+          "Beş kıyı ülkesi",
+          "Doğal gaz",
+          "Kapalı su kütlesi",
+          "Su seviyesi"
+        ],
+        "hard": [
+          "Volga dökülmesi",
+          "Avrasya içleri",
+          "Hukuki statü tartışması",
+          "Apşeron Yarımadası",
+          "Endemik fok",
+          "Kara Boğaz Göl",
+          "Boru hattı",
+          "Tuzluluk farkı",
+          "Deniz seviyesinin altı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490613+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Bilinen iç su; kıyı ülkeleri, petrol, tuzluluk"
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a2b96a716161816ddf1c08a86cd5676dd4eae1adecc6dcab867c963554868c48",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Amazon Nehri",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Brezilya",
+          "Yağmur ormanı",
+          "Güney Amerika",
+          "Su",
+          "Tropik",
+          "Kano",
+          "Balık",
+          "Anakonda",
+          "Akarsu"
+        ],
+        "medium": [
+          "Peru",
+          "Havza",
+          "Ekvator",
+          "Sel",
+          "Yan kol",
+          "Manaus",
+          "Pirana",
+          "Büyük debi",
+          "Atlantik'e dökülme"
+        ],
+        "hard": [
+          "Andlardan doğuş",
+          "Rio Negro",
+          "Dünyanın en geniş havzası",
+          "Tatlı su çıkışı",
+          "Suların buluşması",
+          "Su altında kalan orman",
+          "Pembe yunus",
+          "Mevsimsel taşkın",
+          "Nehir adası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490616+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Bilinen akarsu; havza, orman, dünya"
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

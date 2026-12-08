@@ -16,7 +16,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:50:03.158751+00:00",
-      "rationale": "Kelime zorluğu easy: Yaygın yerleşim kavramı; bina, ulaşım ve idare üzerinden zengin çağrışım. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Bina: yapılaşma öğesi.\neasy/Sokak: ulaşım alanı.\neasy/İnsan: yaşayan topluluk.\neasy/Otobüs: toplu taşıma aracı.\neasy/Ev: barınma yapısı.\neasy/Park: kamusal yeşil alan.\neasy/Okul: eğitim kurumu.\neasy/Hastane: sağlık kurumu.\neasy/Trafik: yol yoğunluğu.\nmedium/Belediye: yerel yönetim.\nmedium/Mahalle: alt yerleşim birimi.\nmedium/Meydan: kamusal buluşma yeri.\nmedium/Nüfus: büyüklüğünü gösterir.\nmedium/Altyapı: hizmetlerin temeli.\nmedium/Metro: raylı ulaşım.\nmedium/Çarşı: ticaret alanı.\nmedium/İmar: yapılaşma planı.\nmedium/Sanayi: bazılarında yoğunlaşır.\nhard/Kentleşme: büyüme süreci.\nhard/Çeper: dış yerleşim kuşağı.\nhard/Göç: büyüme etmeni.\nhard/Silüet: uzaktan yapı görünümü.\nhard/Planlama: alan kullanımını düzenler.\nhard/Yoğunluk: insan ve yapı birikimi.\nhard/Atık yönetimi: kamusal hizmet.\nhard/Kültür merkezi: sosyal yapı.\nhard/Banliyö: dış mahalle alanı."
+      "rationale": "Kelime zorluğu easy: Yaygın yerleşim kavramı; bina, ulaşım ve idare üzerinden zengin çağrışım. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Bina: yapılaşma öğesi.\neasy/Sokak: ulaşım alanı.\neasy/İnsan: yaşayan topluluk.\neasy/Otobüs: toplu taşıma aracı.\neasy/Ev: barınma yapısı.\neasy/Park: kamusal yeşil alan.\neasy/Okul: eğitim kurumu.\neasy/Hastane: sağlık kurumu.\neasy/Trafik: yol yoğunluğu.\nmedium/Belediye: yerel yönetim.\nmedium/Mahalle: alt yerleşim birimi.\nmedium/Meydan: kamusal buluşma yeri.\nmedium/Nüfus: büyüklüğünü gösterir.\nmedium/Altyapı: hizmetlerin temeli.\nmedium/Metro: raylı ulaşım.\nmedium/Çarşı: ticaret alanı.\nmedium/İmar: yapılaşma planı.\nmedium/Sanayi: bazılarında yoğunlaşır.\nhard/Kentleşme: büyüme süreci.\nhard/Çeper: dış yerleşim kuşağı.\nhard/Göç: büyüme etmeni.\nhard/Silüet: uzaktan yapı görünümü.\nhard/Planlama: alan kullanımını düzenler.\nhard/Yoğunluk: insan ve yapı birikimi.\nhard/Atık yönetimi: kamusal hizmet.\nhard/Kültür merkezi: sosyal yapı.\nhard/Banliyö: dış mahalle alanı.\nRevizyon hard/Planlama → Gece ışıkları: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Şehir ile farklı bir ilişki kurar."
     },
     "runtime": {
       "word": "Şehir",
@@ -50,7 +50,7 @@
           "Çeper",
           "Göç",
           "Silüet",
-          "Planlama",
+          "Gece ışıkları",
           "Yoğunluk",
           "Atık yönetimi",
           "Kültür merkezi",
@@ -76,7 +76,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:50:03.158751+00:00",
-      "rationale": "Kelime zorluğu easy: Genel kültürde bilinen küçük kırsal yerleşim. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Ev: yerleşim yapısı.\neasy/Tarla: yakın kullanım alanı.\neasy/Traktör: tarım aracı.\neasy/Çiftçi: yaygın meslek.\neasy/İnek: hayvancılık örneği.\neasy/Yol: ulaşım bağlantısı.\neasy/Muhtar: yerel temsilci.\neasy/Bahçe: ev çevresinde bulunur.\neasy/Komşu: yakın topluluk üyesi.\nmedium/Kırsal: yerleşim niteliği.\nmedium/Nüfus: genellikle küçüktür.\nmedium/Hasat: tarım dönemi.\nmedium/Ahır: hayvan barınağı.\nmedium/Pazar: ürün satış yeri.\nmedium/Su kuyusu: su kaynağı olabilir.\nmedium/Okul: bazılarında bulunur.\nmedium/Köprü: yakın akarsu geçidi.\nmedium/Toprak yol: ulaşım biçimi.\nhard/Mera: otlatma alanı.\nhard/Kooperatif: üretici örgütlenmesi.\nhard/Gelenek: toplumsal aktarım.\nhard/Yerel ürün: ekonomik çıktı.\nhard/Göç verme: nüfus eğilimi.\nhard/Dağ eteği: kurulabileceği konum.\nhard/Çeşme: ortak su noktası.\nhard/Üretim: geçim kaynağı.\nhard/Seyrek yapı: yerleşim dokusu."
+      "rationale": "Kelime zorluğu easy: Genel kültürde bilinen küçük kırsal yerleşim. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Ev: yerleşim yapısı.\neasy/Tarla: yakın kullanım alanı.\neasy/Traktör: tarım aracı.\neasy/Çiftçi: yaygın meslek.\neasy/İnek: hayvancılık örneği.\neasy/Yol: ulaşım bağlantısı.\neasy/Muhtar: yerel temsilci.\neasy/Bahçe: ev çevresinde bulunur.\neasy/Komşu: yakın topluluk üyesi.\nmedium/Kırsal: yerleşim niteliği.\nmedium/Nüfus: genellikle küçüktür.\nmedium/Hasat: tarım dönemi.\nmedium/Ahır: hayvan barınağı.\nmedium/Pazar: ürün satış yeri.\nmedium/Su kuyusu: su kaynağı olabilir.\nmedium/Okul: bazılarında bulunur.\nmedium/Köprü: yakın akarsu geçidi.\nmedium/Toprak yol: ulaşım biçimi.\nhard/Mera: otlatma alanı.\nhard/Kooperatif: üretici örgütlenmesi.\nhard/Gelenek: toplumsal aktarım.\nhard/Yerel ürün: ekonomik çıktı.\nhard/Göç verme: nüfus eğilimi.\nhard/Dağ eteği: kurulabileceği konum.\nhard/Çeşme: ortak su noktası.\nhard/Üretim: geçim kaynağı.\nhard/Seyrek yapı: yerleşim dokusu.\nRevizyon medium/Toprak yol → Harman yeri: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Köy ile farklı bir ilişki kurar.\nRevizyon hard/Üretim → Tandır: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Köy ile farklı bir ilişki kurar."
     },
     "runtime": {
       "word": "Köy",
@@ -103,7 +103,7 @@
           "Su kuyusu",
           "Okul",
           "Köprü",
-          "Toprak yol"
+          "Harman yeri"
         ],
         "hard": [
           "Mera",
@@ -113,7 +113,7 @@
           "Göç verme",
           "Dağ eteği",
           "Çeşme",
-          "Üretim",
+          "Tandır",
           "Seyrek yapı"
         ]
       }
@@ -136,7 +136,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:50:03.158751+00:00",
-      "rationale": "Kelime zorluğu easy: Devlet yönetim merkezi olarak okulda öğrenilen açık kavram. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Ülke: yönettiği siyasi birim.\neasy/Ankara: Türkiye örneği.\neasy/Hükümet: orada görev yapar.\neasy/Meclis: yasama yapısı.\neasy/Bakanlık: merkezi kurum.\neasy/Bayrak: devlet simgesi.\neasy/Harita: konumu işaretlenir.\neasy/Nüfus: yerleşik halk.\neasy/Yol: ulaşım bağlantısı.\nmedium/Büyükelçilik: diplomatik kurum.\nmedium/Devlet: idare ettiği yapı.\nmedium/Resmî tören: kamusal etkinlik.\nmedium/Parlamento: yasama kurumu.\nmedium/Diplomasi: yabancı ilişkiler.\nmedium/Valilik: yerel devlet idaresi.\nmedium/Müze: tarih ve kültür alanı.\nmedium/Ulaşım ağı: merkezi bağlar.\nmedium/Ulusal arşiv: kamu belgeleri saklanır.\nhard/İdari merkez: rolünün adı.\nhard/Elçilik bölgesi: diplomatik yerleşim.\nhard/Karar alma: siyasi faaliyet.\nhard/Tarihî seçim: konum belirleme süreci.\nhard/Saray: bazı ülkelerde yönetim yapısı.\nhard/Cumhurbaşkanlığı: bazı ülkelerin yürütme makamı.\nhard/Merkezî kurum: orada yoğunlaşır.\nhard/Temsil: devlet adına yapılır.\nhard/Resmî ziyaret: diplomatik buluşma."
+      "rationale": "Kelime zorluğu easy: Devlet yönetim merkezi olarak okulda öğrenilen açık kavram. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Ülke: yönettiği siyasi birim.\neasy/Ankara: Türkiye örneği.\neasy/Hükümet: orada görev yapar.\neasy/Meclis: yasama yapısı.\neasy/Bakanlık: merkezi kurum.\neasy/Bayrak: devlet simgesi.\neasy/Harita: konumu işaretlenir.\neasy/Nüfus: yerleşik halk.\neasy/Yol: ulaşım bağlantısı.\nmedium/Büyükelçilik: diplomatik kurum.\nmedium/Devlet: idare ettiği yapı.\nmedium/Resmî tören: kamusal etkinlik.\nmedium/Parlamento: yasama kurumu.\nmedium/Diplomasi: yabancı ilişkiler.\nmedium/Valilik: yerel devlet idaresi.\nmedium/Müze: tarih ve kültür alanı.\nmedium/Ulaşım ağı: merkezi bağlar.\nmedium/Ulusal arşiv: kamu belgeleri saklanır.\nhard/İdari merkez: rolünün adı.\nhard/Elçilik bölgesi: diplomatik yerleşim.\nhard/Karar alma: siyasi faaliyet.\nhard/Tarihî seçim: konum belirleme süreci.\nhard/Saray: bazı ülkelerde yönetim yapısı.\nhard/Cumhurbaşkanlığı: bazı ülkelerin yürütme makamı.\nhard/Merkezî kurum: orada yoğunlaşır.\nhard/Temsil: devlet adına yapılır.\nhard/Resmî ziyaret: diplomatik buluşma.\nRevizyon medium/Parlamento → Ulusal kütüphane: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Başkent ile farklı bir ilişki kurar.\nRevizyon hard/İdari merkez → İktidar değişimi: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Başkent ile farklı bir ilişki kurar.\nRevizyon hard/Elçilik bölgesi → Yabancı heyet: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Başkent ile farklı bir ilişki kurar.\nRevizyon hard/Tarihî seçim → Taşınma kararı: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Başkent ile farklı bir ilişki kurar."
     },
     "runtime": {
       "word": "Başkent",
@@ -158,7 +158,7 @@
           "Büyükelçilik",
           "Devlet",
           "Resmî tören",
-          "Parlamento",
+          "Ulusal kütüphane",
           "Diplomasi",
           "Valilik",
           "Müze",
@@ -166,10 +166,10 @@
           "Ulusal arşiv"
         ],
         "hard": [
-          "İdari merkez",
-          "Elçilik bölgesi",
+          "İktidar değişimi",
+          "Yabancı heyet",
           "Karar alma",
-          "Tarihî seçim",
+          "Taşınma kararı",
           "Saray",
           "Cumhurbaşkanlığı",
           "Merkezî kurum",
@@ -316,7 +316,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:50:03.158751+00:00",
-      "rationale": "Kelime zorluğu easy: Yağmur ve kar gibi havadan yere düşen suyu anlatan yaygın coğrafya kavramı. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Yağmur: bir türü.\neasy/Kar: bir türü.\neasy/Bulut: kaynağı.\neasy/Su: temel maddesi.\neasy/Hava: gerçekleştiği ortam.\neasy/Şemsiye: korunma aracı.\neasy/Toprak: su alır.\neasy/Göl: beslenebilir.\neasy/Bitki: yararlanır.\nmedium/Dolu: bir türü.\nmedium/Ölçüm kabı: miktarı toplanabilir.\nmedium/Kuraklık: azlığıyla ilişkili.\nmedium/Sel: aşırısı sonucu.\nmedium/Mevsim: miktarı değişir.\nmedium/Nem: atmosferdeki su.\nmedium/Rüzgâr: bulutları taşır.\nmedium/Çiftçi: ürün için bekler.\nmedium/Baraj: suyla dolabilir.\nhard/Milimetre: miktar birimi.\nhard/Yoğuşma: damla oluşumu.\nhard/Cephe: bulut gelişimi alanı.\nhard/Muson: dönemsel yoğun örneği.\nhard/Orografi: dağ kaynaklı artış.\nhard/Buharlaşma: su döngüsünün önceki aşaması.\nhard/Damlacık: küçük su parçası.\nhard/İklim grafiği: aylık miktarı gösterir.\nhard/Su döngüsü: geniş süreç."
+      "rationale": "Kelime zorluğu easy: Yağmur ve kar gibi havadan yere düşen suyu anlatan yaygın coğrafya kavramı. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Yağmur: bir türü.\neasy/Kar: bir türü.\neasy/Bulut: kaynağı.\neasy/Su: temel maddesi.\neasy/Hava: gerçekleştiği ortam.\neasy/Şemsiye: korunma aracı.\neasy/Toprak: su alır.\neasy/Göl: beslenebilir.\neasy/Bitki: yararlanır.\nmedium/Dolu: bir türü.\nmedium/Ölçüm kabı: miktarı toplanabilir.\nmedium/Kuraklık: azlığıyla ilişkili.\nmedium/Sel: aşırısı sonucu.\nmedium/Mevsim: miktarı değişir.\nmedium/Nem: atmosferdeki su.\nmedium/Rüzgâr: bulutları taşır.\nmedium/Çiftçi: ürün için bekler.\nmedium/Baraj: suyla dolabilir.\nhard/Milimetre: miktar birimi.\nhard/Yoğuşma: damla oluşumu.\nhard/Cephe: bulut gelişimi alanı.\nhard/Muson: dönemsel yoğun örneği.\nhard/Orografi: dağ kaynaklı artış.\nhard/Buharlaşma: su döngüsünün önceki aşaması.\nhard/Damlacık: küçük su parçası.\nhard/İklim grafiği: aylık miktarı gösterir.\nhard/Su döngüsü: geniş süreç.\nRevizyon medium/Ölçüm kabı → Yağmurölçer: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Yağış ile farklı bir ilişki kurar.\nRevizyon medium/Rüzgâr → Çatı oluğu: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Yağış ile farklı bir ilişki kurar."
     },
     "runtime": {
       "word": "Yağış",
@@ -336,12 +336,12 @@
         ],
         "medium": [
           "Dolu",
-          "Ölçüm kabı",
+          "Yağmurölçer",
           "Kuraklık",
           "Sel",
           "Mevsim",
           "Nem",
-          "Rüzgâr",
+          "Çatı oluğu",
           "Çiftçi",
           "Baraj"
         ],
@@ -436,7 +436,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:50:03.158751+00:00",
-      "rationale": "Kelime zorluğu easy: Açık otluk alan olarak bilinen bitki örtüsü. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Ot: yüzeyde baskın bitki.\neasy/Yeşil: görünüm.\neasy/İnek: otlayabilir.\neasy/Koyun: otlayabilir.\neasy/Çiçek: arasında yetişir.\neasy/Böcek: barınabilir.\neasy/Toprak: bitki kökü tutar.\neasy/Yağmur: büyümeyi destekler.\neasy/Güneş: fotosentez kaynağı.\nmedium/Otlama: hayvanların kullanımı.\nmedium/Biçme: ot hasadı.\nmedium/Kırsal: sık bulunduğu çevre.\nmedium/Açık alan: ağaçsız görünüm.\nmedium/İlkbahar: büyümenin arttığı dönem.\nmedium/Saman: kesilmiş ot ürünü.\nmedium/Arı: çiçekleri ziyaret eder.\nmedium/Nem: büyümeyi etkiler.\nmedium/Patika: içinden geçebilir.\nhard/Bitki örtüsü: coğrafi sınıflaması.\nhard/Mera: otlatmaya ayrılmış alan.\nhard/Polen: çiçeklerin üreme öğesi.\nhard/Erozyon: kök örtüsü azaltabilir.\nhard/Mevsimsel büyüme: sıcaklıkla değişir.\nhard/Biyoçeşitlilik: çok türü barındırabilir.\nhard/Yayla: yüksek rakım örneği.\nhard/Biçim zamanı: ot verimini etkiler.\nhard/Çimenlik: yerleşimde küçük akraba alan."
+      "rationale": "Kelime zorluğu easy: Açık otluk alan olarak bilinen bitki örtüsü. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Ot: yüzeyde baskın bitki.\neasy/Yeşil: görünüm.\neasy/İnek: otlayabilir.\neasy/Koyun: otlayabilir.\neasy/Çiçek: arasında yetişir.\neasy/Böcek: barınabilir.\neasy/Toprak: bitki kökü tutar.\neasy/Yağmur: büyümeyi destekler.\neasy/Güneş: fotosentez kaynağı.\nmedium/Otlama: hayvanların kullanımı.\nmedium/Biçme: ot hasadı.\nmedium/Kırsal: sık bulunduğu çevre.\nmedium/Açık alan: ağaçsız görünüm.\nmedium/İlkbahar: büyümenin arttığı dönem.\nmedium/Saman: kesilmiş ot ürünü.\nmedium/Arı: çiçekleri ziyaret eder.\nmedium/Nem: büyümeyi etkiler.\nmedium/Patika: içinden geçebilir.\nhard/Bitki örtüsü: coğrafi sınıflaması.\nhard/Mera: otlatmaya ayrılmış alan.\nhard/Polen: çiçeklerin üreme öğesi.\nhard/Erozyon: kök örtüsü azaltabilir.\nhard/Mevsimsel büyüme: sıcaklıkla değişir.\nhard/Biyoçeşitlilik: çok türü barındırabilir.\nhard/Yayla: yüksek rakım örneği.\nhard/Biçim zamanı: ot verimini etkiler.\nhard/Çimenlik: yerleşimde küçük akraba alan.\nRevizyon hard/Bitki örtüsü → Çiy: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Çayır ile farklı bir ilişki kurar.\nRevizyon hard/Çimenlik → Piknik örtüsü: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Çayır ile farklı bir ilişki kurar."
     },
     "runtime": {
       "word": "Çayır",
@@ -466,7 +466,7 @@
           "Patika"
         ],
         "hard": [
-          "Bitki örtüsü",
+          "Çiy",
           "Mera",
           "Polen",
           "Erozyon",
@@ -474,7 +474,7 @@
           "Biyoçeşitlilik",
           "Yayla",
           "Biçim zamanı",
-          "Çimenlik"
+          "Piknik örtüsü"
         ]
       }
     }
@@ -496,7 +496,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:50:03.158751+00:00",
-      "rationale": "Kelime zorluğu easy: Gezegenin üstte görülen kara ve su yüzeyi; medium Yer kabuğu jeolojik katmandır, farklı kavramdır. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Dünya: yüzeyi ait olduğu gezegen.\neasy/Kara: görünen bölümü.\neasy/Deniz: su bölümü.\neasy/Dağ: üstündeki şekil.\neasy/Ova: üstündeki şekil.\neasy/İnsan: üzerinde yaşar.\neasy/Harita: gösterimi.\neasy/Toprak: kara kaplaması.\neasy/Göz: görülebilir dış görünüm.\nmedium/Okyanus: büyük su bölümü.\nmedium/Kıta: büyük kara bölümü.\nmedium/Ufuk: görüş sınırı.\nmedium/Uydu: uzaktan gözler.\nmedium/Manzara: görünüm parçası.\nmedium/Arazi: kara görünümü.\nmedium/Göl: su yüzeyi.\nmedium/Hava: üstünde bulunur.\nmedium/Yaşam: üstünde sürer.\nhard/Topografya: yükseklik biçimi.\nhard/Yükselti: alanlara göre değişir.\nhard/Küre: gezegenin yaklaşık biçimi.\nhard/Fotoğraf: görünümü kaydeder.\nhard/Kabartma: üç boyutlu model.\nhard/Jeodezi: biçimini ölçer.\nhard/Yüzey alanı: ölçülebilen büyüklük.\nhard/Kıyı çizgisi: kara ve suyu ayırır.\nhard/Uzaydan görünüm: dış perspektif."
+      "rationale": "Kelime zorluğu easy: Gezegenin üstte görülen kara ve su yüzeyi; medium Yer kabuğu jeolojik katmandır, farklı kavramdır. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Dünya: yüzeyi ait olduğu gezegen.\neasy/Kara: görünen bölümü.\neasy/Deniz: su bölümü.\neasy/Dağ: üstündeki şekil.\neasy/Ova: üstündeki şekil.\neasy/İnsan: üzerinde yaşar.\neasy/Harita: gösterimi.\neasy/Toprak: kara kaplaması.\neasy/Göz: görülebilir dış görünüm.\nmedium/Okyanus: büyük su bölümü.\nmedium/Kıta: büyük kara bölümü.\nmedium/Ufuk: görüş sınırı.\nmedium/Uydu: uzaktan gözler.\nmedium/Manzara: görünüm parçası.\nmedium/Arazi: kara görünümü.\nmedium/Göl: su yüzeyi.\nmedium/Hava: üstünde bulunur.\nmedium/Yaşam: üstünde sürer.\nhard/Topografya: yükseklik biçimi.\nhard/Yükselti: alanlara göre değişir.\nhard/Küre: gezegenin yaklaşık biçimi.\nhard/Fotoğraf: görünümü kaydeder.\nhard/Kabartma: üç boyutlu model.\nhard/Jeodezi: biçimini ölçer.\nhard/Yüzey alanı: ölçülebilen büyüklük.\nhard/Kıyı çizgisi: kara ve suyu ayırır.\nhard/Uzaydan görünüm: dış perspektif.\nRevizyon medium/Hava → Deprem: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Yeryüzü ile farklı bir ilişki kurar.\nRevizyon easy/Göz → Orman: bağımsız incelemedeki zayıf ilişki giderildi.\nRevizyon hard/Fotoğraf → Krater: bağımsız incelemedeki zayıf ilişki giderildi."
     },
     "runtime": {
       "word": "Yeryüzü",
@@ -512,7 +512,7 @@
           "İnsan",
           "Harita",
           "Toprak",
-          "Göz"
+          "Orman"
         ],
         "medium": [
           "Okyanus",
@@ -522,14 +522,14 @@
           "Manzara",
           "Arazi",
           "Göl",
-          "Hava",
+          "Deprem",
           "Yaşam"
         ],
         "hard": [
           "Topografya",
           "Yükselti",
           "Küre",
-          "Fotoğraf",
+          "Krater",
           "Kabartma",
           "Jeodezi",
           "Yüzey alanı",
@@ -556,7 +556,7 @@
     "generation": {
       "method": "native-agent",
       "created_at": "2026-12-07T13:50:03.158751+00:00",
-      "rationale": "Kelime zorluğu easy: Gökyüzü ile yerin birleşir göründüğü tanınır görüş sınırı. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Gökyüzü: üst tarafta görünür.\neasy/Deniz: üzerinde geniş görünür.\neasy/Güneş: orada doğar veya batar.\neasy/Uzaklık: görüş sınırına uzanır.\neasy/Manzara: görüntüde yer alır.\neasy/Gemi: uzakta kaybolur.\neasy/Göz: algılayan organ.\neasy/Düzlük: geniş görünüm sağlar.\neasy/Bulut: üstünde olabilir.\nmedium/Gün batımı: sınırda izlenir.\nmedium/Gün doğumu: sınırda izlenir.\nmedium/Çizgi: görsel biçim.\nmedium/Yükseklik: görüş mesafesini artırır.\nmedium/Dünya eğriliği: görüş sınırını belirler.\nmedium/Seyir: denizde yön gözlemi.\nmedium/Fotoğraf: kadraj öğesi.\nmedium/Bulanıklık: görüşü azaltır.\nmedium/Kıyı: açık görüş noktası.\nhard/Görüş mesafesi: konumla değişir.\nhard/Perspektif: uzaklık algısı.\nhard/Atmosfer: görünürlüğü etkiler.\nhard/Teleskop: uzak nesne gözlemi.\nhard/Silüet: sınırda belirir.\nhard/Deniz seviyesi: gözlem yüksekliği temeli.\nhard/Optik kırılma: görünümü saptırabilir.\nhard/Panorama: geniş manzara.\nhard/Yelkenli: uzakta belirebilir."
+      "rationale": "Kelime zorluğu easy: Gökyüzü ile yerin birleşir göründüğü tanınır görüş sınırı. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Gökyüzü: üst tarafta görünür.\neasy/Deniz: üzerinde geniş görünür.\neasy/Güneş: orada doğar veya batar.\neasy/Uzaklık: görüş sınırına uzanır.\neasy/Manzara: görüntüde yer alır.\neasy/Gemi: uzakta kaybolur.\neasy/Göz: algılayan organ.\neasy/Düzlük: geniş görünüm sağlar.\neasy/Bulut: üstünde olabilir.\nmedium/Gün batımı: sınırda izlenir.\nmedium/Gün doğumu: sınırda izlenir.\nmedium/Çizgi: görsel biçim.\nmedium/Yükseklik: görüş mesafesini artırır.\nmedium/Dünya eğriliği: görüş sınırını belirler.\nmedium/Seyir: denizde yön gözlemi.\nmedium/Fotoğraf: kadraj öğesi.\nmedium/Bulanıklık: görüşü azaltır.\nmedium/Kıyı: açık görüş noktası.\nhard/Görüş mesafesi: konumla değişir.\nhard/Perspektif: uzaklık algısı.\nhard/Atmosfer: görünürlüğü etkiler.\nhard/Teleskop: uzak nesne gözlemi.\nhard/Silüet: sınırda belirir.\nhard/Deniz seviyesi: gözlem yüksekliği temeli.\nhard/Optik kırılma: görünümü saptırabilir.\nhard/Panorama: geniş manzara.\nhard/Yelkenli: uzakta belirebilir.\nRevizyon hard/Görüş mesafesi → Sonsuzluk hissi: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Ufuk ile farklı bir ilişki kurar.\nRevizyon hard/Teleskop → Deniz feneri: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Ufuk ile farklı bir ilişki kurar.\nRevizyon hard/Panorama → Serap: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Ufuk ile farklı bir ilişki kurar.\nRevizyon medium/Bulanıklık → Dağ silsilesi: bağımsız incelemedeki zayıf ilişki giderildi."
     },
     "runtime": {
       "word": "Ufuk",
@@ -582,18 +582,18 @@
           "Dünya eğriliği",
           "Seyir",
           "Fotoğraf",
-          "Bulanıklık",
+          "Dağ silsilesi",
           "Kıyı"
         ],
         "hard": [
-          "Görüş mesafesi",
+          "Sonsuzluk hissi",
           "Perspektif",
           "Atmosfer",
-          "Teleskop",
+          "Deniz feneri",
           "Silüet",
           "Deniz seviyesi",
           "Optik kırılma",
-          "Panorama",
+          "Serap",
           "Yelkenli"
         ]
       }

@@ -1828,5 +1828,3665 @@
       "record_sha256": "8e76c0244f05fe766b9470ba5736853b6eb875c39a52d09b617a2a450cfa0c17",
       "notes": []
     }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e967e59c3de14ccfcb24cf0c86e1e9c52fef89c16ceb8e553e0968d2fe374240",
+    "batch_id": "c-760b9913c8ef-easy-b0002",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0002 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "171d155ccd9923d62151a4e2cff3416c7f527e3f7ac541f0ff12758816d5ebc0",
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:50:03.158751+00:00",
+      "rationale": "Kelime zorluğu easy: Yaygın yerleşim kavramı; bina, ulaşım ve idare üzerinden zengin çağrışım. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Bina: yapılaşma öğesi.\neasy/Sokak: ulaşım alanı.\neasy/İnsan: yaşayan topluluk.\neasy/Otobüs: toplu taşıma aracı.\neasy/Ev: barınma yapısı.\neasy/Park: kamusal yeşil alan.\neasy/Okul: eğitim kurumu.\neasy/Hastane: sağlık kurumu.\neasy/Trafik: yol yoğunluğu.\nmedium/Belediye: yerel yönetim.\nmedium/Mahalle: alt yerleşim birimi.\nmedium/Meydan: kamusal buluşma yeri.\nmedium/Nüfus: büyüklüğünü gösterir.\nmedium/Altyapı: hizmetlerin temeli.\nmedium/Metro: raylı ulaşım.\nmedium/Çarşı: ticaret alanı.\nmedium/İmar: yapılaşma planı.\nmedium/Sanayi: bazılarında yoğunlaşır.\nhard/Kentleşme: büyüme süreci.\nhard/Çeper: dış yerleşim kuşağı.\nhard/Göç: büyüme etmeni.\nhard/Silüet: uzaktan yapı görünümü.\nhard/Planlama: alan kullanımını düzenler.\nhard/Yoğunluk: insan ve yapı birikimi.\nhard/Atık yönetimi: kamusal hizmet.\nhard/Kültür merkezi: sosyal yapı.\nhard/Banliyö: dış mahalle alanı.\nRevizyon hard/Planlama → Gece ışıkları: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Şehir ile farklı bir ilişki kurar."
+    },
+    "runtime": {
+      "word": "Şehir",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Bina",
+          "Sokak",
+          "İnsan",
+          "Otobüs",
+          "Ev",
+          "Park",
+          "Okul",
+          "Hastane",
+          "Trafik"
+        ],
+        "medium": [
+          "Belediye",
+          "Mahalle",
+          "Meydan",
+          "Nüfus",
+          "Altyapı",
+          "Metro",
+          "Çarşı",
+          "İmar",
+          "Sanayi"
+        ],
+        "hard": [
+          "Kentleşme",
+          "Çeper",
+          "Göç",
+          "Silüet",
+          "Gece ışıkları",
+          "Yoğunluk",
+          "Atık yönetimi",
+          "Kültür merkezi",
+          "Banliyö"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4c5ad28711bdd53414611341b50678d1038dae5e1644b2642d5a102eb0b9f6f8",
+    "batch_id": "c-760b9913c8ef-easy-b0002",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0002 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "3d20336e6539bfaa7151c7226465f9932a2e42e4c05d1d0a3aaeda32d2195d5d",
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:50:03.158751+00:00",
+      "rationale": "Kelime zorluğu easy: Genel kültürde bilinen küçük kırsal yerleşim. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Ev: yerleşim yapısı.\neasy/Tarla: yakın kullanım alanı.\neasy/Traktör: tarım aracı.\neasy/Çiftçi: yaygın meslek.\neasy/İnek: hayvancılık örneği.\neasy/Yol: ulaşım bağlantısı.\neasy/Muhtar: yerel temsilci.\neasy/Bahçe: ev çevresinde bulunur.\neasy/Komşu: yakın topluluk üyesi.\nmedium/Kırsal: yerleşim niteliği.\nmedium/Nüfus: genellikle küçüktür.\nmedium/Hasat: tarım dönemi.\nmedium/Ahır: hayvan barınağı.\nmedium/Pazar: ürün satış yeri.\nmedium/Su kuyusu: su kaynağı olabilir.\nmedium/Okul: bazılarında bulunur.\nmedium/Köprü: yakın akarsu geçidi.\nmedium/Toprak yol: ulaşım biçimi.\nhard/Mera: otlatma alanı.\nhard/Kooperatif: üretici örgütlenmesi.\nhard/Gelenek: toplumsal aktarım.\nhard/Yerel ürün: ekonomik çıktı.\nhard/Göç verme: nüfus eğilimi.\nhard/Dağ eteği: kurulabileceği konum.\nhard/Çeşme: ortak su noktası.\nhard/Üretim: geçim kaynağı.\nhard/Seyrek yapı: yerleşim dokusu.\nRevizyon medium/Toprak yol → Harman yeri: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Köy ile farklı bir ilişki kurar.\nRevizyon hard/Üretim → Tandır: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Köy ile farklı bir ilişki kurar."
+    },
+    "runtime": {
+      "word": "Köy",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ev",
+          "Tarla",
+          "Traktör",
+          "Çiftçi",
+          "İnek",
+          "Yol",
+          "Muhtar",
+          "Bahçe",
+          "Komşu"
+        ],
+        "medium": [
+          "Kırsal",
+          "Nüfus",
+          "Hasat",
+          "Ahır",
+          "Pazar",
+          "Su kuyusu",
+          "Okul",
+          "Köprü",
+          "Harman yeri"
+        ],
+        "hard": [
+          "Mera",
+          "Kooperatif",
+          "Gelenek",
+          "Yerel ürün",
+          "Göç verme",
+          "Dağ eteği",
+          "Çeşme",
+          "Tandır",
+          "Seyrek yapı"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a360d9f4023e5084221ff561f7dff5096e446db47fb60e3dce2d162e2bb6fc05",
+    "batch_id": "c-760b9913c8ef-easy-b0002",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0002 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "7902b807f56d43bb74cd294eecee58737b89c231258aab2109811c040a381ec0",
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:50:03.158751+00:00",
+      "rationale": "Kelime zorluğu easy: Devlet yönetim merkezi olarak okulda öğrenilen açık kavram. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Ülke: yönettiği siyasi birim.\neasy/Ankara: Türkiye örneği.\neasy/Hükümet: orada görev yapar.\neasy/Meclis: yasama yapısı.\neasy/Bakanlık: merkezi kurum.\neasy/Bayrak: devlet simgesi.\neasy/Harita: konumu işaretlenir.\neasy/Nüfus: yerleşik halk.\neasy/Yol: ulaşım bağlantısı.\nmedium/Büyükelçilik: diplomatik kurum.\nmedium/Devlet: idare ettiği yapı.\nmedium/Resmî tören: kamusal etkinlik.\nmedium/Parlamento: yasama kurumu.\nmedium/Diplomasi: yabancı ilişkiler.\nmedium/Valilik: yerel devlet idaresi.\nmedium/Müze: tarih ve kültür alanı.\nmedium/Ulaşım ağı: merkezi bağlar.\nmedium/Ulusal arşiv: kamu belgeleri saklanır.\nhard/İdari merkez: rolünün adı.\nhard/Elçilik bölgesi: diplomatik yerleşim.\nhard/Karar alma: siyasi faaliyet.\nhard/Tarihî seçim: konum belirleme süreci.\nhard/Saray: bazı ülkelerde yönetim yapısı.\nhard/Cumhurbaşkanlığı: bazı ülkelerin yürütme makamı.\nhard/Merkezî kurum: orada yoğunlaşır.\nhard/Temsil: devlet adına yapılır.\nhard/Resmî ziyaret: diplomatik buluşma.\nRevizyon medium/Parlamento → Ulusal kütüphane: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Başkent ile farklı bir ilişki kurar.\nRevizyon hard/İdari merkez → İktidar değişimi: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Başkent ile farklı bir ilişki kurar.\nRevizyon hard/Elçilik bölgesi → Yabancı heyet: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Başkent ile farklı bir ilişki kurar.\nRevizyon hard/Tarihî seçim → Taşınma kararı: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Başkent ile farklı bir ilişki kurar."
+    },
+    "runtime": {
+      "word": "Başkent",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ülke",
+          "Ankara",
+          "Hükümet",
+          "Meclis",
+          "Bakanlık",
+          "Bayrak",
+          "Harita",
+          "Nüfus",
+          "Yol"
+        ],
+        "medium": [
+          "Büyükelçilik",
+          "Devlet",
+          "Resmî tören",
+          "Ulusal kütüphane",
+          "Diplomasi",
+          "Valilik",
+          "Müze",
+          "Ulaşım ağı",
+          "Ulusal arşiv"
+        ],
+        "hard": [
+          "İktidar değişimi",
+          "Yabancı heyet",
+          "Karar alma",
+          "Taşınma kararı",
+          "Saray",
+          "Cumhurbaşkanlığı",
+          "Merkezî kurum",
+          "Temsil",
+          "Resmî ziyaret"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5681228360505e8874eca99e435c35db445041c9690071aa0279eb0acb3433d9",
+    "batch_id": "c-760b9913c8ef-easy-b0002",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0002 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "2b6beef49c28218adc48852e0dcb681f3e885d6a38ab4949ec87a9bd664b8170",
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:50:03.158751+00:00",
+      "rationale": "Kelime zorluğu easy: Coğrafya derslerinde bilinen insan sayısı kavramı. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/İnsan: sayımı yapılan varlık.\neasy/Sayı: temel ölçü.\neasy/Şehir: yaşama alanı.\neasy/Köy: yaşama alanı.\neasy/Ülke: sayım bölgesi.\neasy/Doğum: artış etmeni.\neasy/Ölüm: azalış etmeni.\neasy/Aile: toplumsal birim.\neasy/Kalabalık: çokluk görüntüsü.\nmedium/Sayım: ölçme yöntemi.\nmedium/Göç: yer değiştirme etkisi.\nmedium/Yoğunluk: alana düşen insan sayısı.\nmedium/Artış: zamanla yükselme.\nmedium/Azalış: zamanla düşme.\nmedium/Yaş dağılımı: demografik yapı.\nmedium/Yerleşim: insanların konumu.\nmedium/İstatistik: sayısal kayıt.\nmedium/İş gücü: çalışan bölüm.\nhard/Demografi: bilim alanı.\nhard/Doğurganlık: artışa etki eden oran.\nhard/Yaşam süresi: yaş yapısını etkiler.\nhard/Kentleşme: yerleşim payını değiştirir.\nhard/Hane: sayım birimi.\nhard/Piramit grafik: yaş dağılımını gösterir.\nhard/Kayıt sistemi: veri kaynağı.\nhard/Kişi başı: oranların paydası.\nhard/Kuşak: yaş grubu."
+    },
+    "runtime": {
+      "word": "Nüfus",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "İnsan",
+          "Sayı",
+          "Şehir",
+          "Köy",
+          "Ülke",
+          "Doğum",
+          "Ölüm",
+          "Aile",
+          "Kalabalık"
+        ],
+        "medium": [
+          "Sayım",
+          "Göç",
+          "Yoğunluk",
+          "Artış",
+          "Azalış",
+          "Yaş dağılımı",
+          "Yerleşim",
+          "İstatistik",
+          "İş gücü"
+        ],
+        "hard": [
+          "Demografi",
+          "Doğurganlık",
+          "Yaşam süresi",
+          "Kentleşme",
+          "Hane",
+          "Piramit grafik",
+          "Kayıt sistemi",
+          "Kişi başı",
+          "Kuşak"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2a0afc0dd2e0dfa11c3e820b9c207145443547ae5c1cc7f6c78ae6f0e1f5912e",
+    "batch_id": "c-760b9913c8ef-easy-b0002",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0002 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "c93de5c972b9f4d7a515ceec2b6a1e4a559817f721642e3de88b30fb93f542d1",
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:50:03.158751+00:00",
+      "rationale": "Kelime zorluğu easy: Yıl içindeki dönemler olarak herkesin bildiği kavram. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Yaz: bir örneği.\neasy/Kış: bir örneği.\neasy/İlkbahar: bir örneği.\neasy/Sonbahar: bir örneği.\neasy/Yıl: döngü süresi.\neasy/Hava: döneme göre değişir.\neasy/Güneş: gün uzunluğunu etkiler.\neasy/Tatil: bazı dönemlerde yapılır.\neasy/Giysi: koşullara göre seçilir.\nmedium/Sıcaklık: dönemlere göre değişir.\nmedium/Yağış: dönemsel dağılım.\nmedium/Hasat: belirli zamanda yapılır.\nmedium/Çiçeklenme: bahar olayı.\nmedium/Kar erimesi: ısınma dönemi.\nmedium/Gün uzunluğu: yıl içinde değişir.\nmedium/Takvim: dönemleri gösterir.\nmedium/Tarım: zamanlaması bağlıdır.\nmedium/Göçmen kuş: dönemsel hareket.\nhard/Eksen eğikliği: oluşum nedeni.\nhard/Gündönümü: geçiş işareti.\nhard/Ekinoks: gece gündüz eşitliği.\nhard/Yarımküre: karşıt dönemler yaşar.\nhard/Güneş açısı: ısı farkını etkiler.\nhard/Döngü: tekrarlama niteliği.\nhard/Fenoloji: canlılarda dönemsel değişim.\nhard/Kutup gecesi: uç bölgede kış olayı.\nhard/Muson: bazı bölgelerde dönemsel rüzgâr."
+    },
+    "runtime": {
+      "word": "Mevsim",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yaz",
+          "Kış",
+          "İlkbahar",
+          "Sonbahar",
+          "Yıl",
+          "Hava",
+          "Güneş",
+          "Tatil",
+          "Giysi"
+        ],
+        "medium": [
+          "Sıcaklık",
+          "Yağış",
+          "Hasat",
+          "Çiçeklenme",
+          "Kar erimesi",
+          "Gün uzunluğu",
+          "Takvim",
+          "Tarım",
+          "Göçmen kuş"
+        ],
+        "hard": [
+          "Eksen eğikliği",
+          "Gündönümü",
+          "Ekinoks",
+          "Yarımküre",
+          "Güneş açısı",
+          "Döngü",
+          "Fenoloji",
+          "Kutup gecesi",
+          "Muson"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e4055d47d5b23acf672884291369048cc1dd0993be6aabfcf366ffc4eeb75591",
+    "batch_id": "c-760b9913c8ef-easy-b0002",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0002 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "02d698bb3c98f7a3c1087bf282d701d0cafc33141b8126271b47fc2ee9f1a891",
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:50:03.158751+00:00",
+      "rationale": "Kelime zorluğu easy: Yağmur ve kar gibi havadan yere düşen suyu anlatan yaygın coğrafya kavramı. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Yağmur: bir türü.\neasy/Kar: bir türü.\neasy/Bulut: kaynağı.\neasy/Su: temel maddesi.\neasy/Hava: gerçekleştiği ortam.\neasy/Şemsiye: korunma aracı.\neasy/Toprak: su alır.\neasy/Göl: beslenebilir.\neasy/Bitki: yararlanır.\nmedium/Dolu: bir türü.\nmedium/Ölçüm kabı: miktarı toplanabilir.\nmedium/Kuraklık: azlığıyla ilişkili.\nmedium/Sel: aşırısı sonucu.\nmedium/Mevsim: miktarı değişir.\nmedium/Nem: atmosferdeki su.\nmedium/Rüzgâr: bulutları taşır.\nmedium/Çiftçi: ürün için bekler.\nmedium/Baraj: suyla dolabilir.\nhard/Milimetre: miktar birimi.\nhard/Yoğuşma: damla oluşumu.\nhard/Cephe: bulut gelişimi alanı.\nhard/Muson: dönemsel yoğun örneği.\nhard/Orografi: dağ kaynaklı artış.\nhard/Buharlaşma: su döngüsünün önceki aşaması.\nhard/Damlacık: küçük su parçası.\nhard/İklim grafiği: aylık miktarı gösterir.\nhard/Su döngüsü: geniş süreç.\nRevizyon medium/Ölçüm kabı → Yağmurölçer: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Yağış ile farklı bir ilişki kurar.\nRevizyon medium/Rüzgâr → Çatı oluğu: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Yağış ile farklı bir ilişki kurar."
+    },
+    "runtime": {
+      "word": "Yağış",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yağmur",
+          "Kar",
+          "Bulut",
+          "Su",
+          "Hava",
+          "Şemsiye",
+          "Toprak",
+          "Göl",
+          "Bitki"
+        ],
+        "medium": [
+          "Dolu",
+          "Yağmurölçer",
+          "Kuraklık",
+          "Sel",
+          "Mevsim",
+          "Nem",
+          "Çatı oluğu",
+          "Çiftçi",
+          "Baraj"
+        ],
+        "hard": [
+          "Milimetre",
+          "Yoğuşma",
+          "Cephe",
+          "Muson",
+          "Orografi",
+          "Buharlaşma",
+          "Damlacık",
+          "İklim grafiği",
+          "Su döngüsü"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "11107768c1377e760420fd1ff837243a427477ee61532ccb5d92863307141b9b",
+    "batch_id": "c-760b9913c8ef-easy-b0002",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0002 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "df22b7d75445b92155d1f0a109e7abf757b55549b0d7558e65832b884ceb8d59",
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:50:03.158751+00:00",
+      "rationale": "Kelime zorluğu easy: Akarsuyu tutan tanınır mühendislik yapısı ve coğrafi su kullanımı. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Su: depolanan kaynak.\neasy/Nehir: üzerinde kurulabilir.\neasy/Göl: arkasında oluşur.\neasy/Elektrik: üretilebilir.\neasy/Beton: yaygın yapı malzemesi.\neasy/Kapak: akışı kontrol eder.\neasy/Balık: su alanında yaşayabilir.\neasy/Dağ: vadiye komşu olabilir.\neasy/Köprü: yakınında bulunabilir.\nmedium/Hidroelektrik: enerji üretim türü.\nmedium/Rezervuar: biriken su alanı.\nmedium/Sulama: tarımda kullanım.\nmedium/Taşkın: akışı düzenler.\nmedium/Türbin: üretim ekipmanı.\nmedium/Vadi: yapım yeri.\nmedium/İçme suyu: kentlere sağlanabilir.\nmedium/Savak: fazla suyu bırakır.\nmedium/İnşaat: yapım süreci.\nhard/Akış kontrolü: kapakların işlevi.\nhard/Sediman: gerisinde birikebilir.\nhard/Su seviyesi: depolamayı gösterir.\nhard/Enerji şebekesi: üretilen güç aktarılır.\nhard/Tahliye kanalı: fazla suyu uzaklaştırır.\nhard/Çevresel etki: ekosistemi değiştirebilir.\nhard/Yer değiştirme: su altında kalan yerleşimlerde olur.\nhard/Kurak dönem: depolanan su önem kazanır.\nhard/Set gövdesi: suyu tutan yapı."
+    },
+    "runtime": {
+      "word": "Baraj",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Su",
+          "Nehir",
+          "Göl",
+          "Elektrik",
+          "Beton",
+          "Kapak",
+          "Balık",
+          "Dağ",
+          "Köprü"
+        ],
+        "medium": [
+          "Hidroelektrik",
+          "Rezervuar",
+          "Sulama",
+          "Taşkın",
+          "Türbin",
+          "Vadi",
+          "İçme suyu",
+          "Savak",
+          "İnşaat"
+        ],
+        "hard": [
+          "Akış kontrolü",
+          "Sediman",
+          "Su seviyesi",
+          "Enerji şebekesi",
+          "Tahliye kanalı",
+          "Çevresel etki",
+          "Yer değiştirme",
+          "Kurak dönem",
+          "Set gövdesi"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0a0515824a034da1bb4130a32934ce473c90c8975f35ad898350ba9dd58004c1",
+    "batch_id": "c-760b9913c8ef-easy-b0002",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0002 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "1e432b529ec292ce478a051c1a97099b8714e2278d1ff69932df24f02e09ca80",
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:50:03.158751+00:00",
+      "rationale": "Kelime zorluğu easy: Açık otluk alan olarak bilinen bitki örtüsü. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Ot: yüzeyde baskın bitki.\neasy/Yeşil: görünüm.\neasy/İnek: otlayabilir.\neasy/Koyun: otlayabilir.\neasy/Çiçek: arasında yetişir.\neasy/Böcek: barınabilir.\neasy/Toprak: bitki kökü tutar.\neasy/Yağmur: büyümeyi destekler.\neasy/Güneş: fotosentez kaynağı.\nmedium/Otlama: hayvanların kullanımı.\nmedium/Biçme: ot hasadı.\nmedium/Kırsal: sık bulunduğu çevre.\nmedium/Açık alan: ağaçsız görünüm.\nmedium/İlkbahar: büyümenin arttığı dönem.\nmedium/Saman: kesilmiş ot ürünü.\nmedium/Arı: çiçekleri ziyaret eder.\nmedium/Nem: büyümeyi etkiler.\nmedium/Patika: içinden geçebilir.\nhard/Bitki örtüsü: coğrafi sınıflaması.\nhard/Mera: otlatmaya ayrılmış alan.\nhard/Polen: çiçeklerin üreme öğesi.\nhard/Erozyon: kök örtüsü azaltabilir.\nhard/Mevsimsel büyüme: sıcaklıkla değişir.\nhard/Biyoçeşitlilik: çok türü barındırabilir.\nhard/Yayla: yüksek rakım örneği.\nhard/Biçim zamanı: ot verimini etkiler.\nhard/Çimenlik: yerleşimde küçük akraba alan.\nRevizyon hard/Bitki örtüsü → Çiy: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Çayır ile farklı bir ilişki kurar.\nRevizyon hard/Çimenlik → Piknik örtüsü: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Çayır ile farklı bir ilişki kurar."
+    },
+    "runtime": {
+      "word": "Çayır",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ot",
+          "Yeşil",
+          "İnek",
+          "Koyun",
+          "Çiçek",
+          "Böcek",
+          "Toprak",
+          "Yağmur",
+          "Güneş"
+        ],
+        "medium": [
+          "Otlama",
+          "Biçme",
+          "Kırsal",
+          "Açık alan",
+          "İlkbahar",
+          "Saman",
+          "Arı",
+          "Nem",
+          "Patika"
+        ],
+        "hard": [
+          "Çiy",
+          "Mera",
+          "Polen",
+          "Erozyon",
+          "Mevsimsel büyüme",
+          "Biyoçeşitlilik",
+          "Yayla",
+          "Biçim zamanı",
+          "Piknik örtüsü"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0c82a813d16cbcff218076fe6b617c904820caf3e30a12b1b09ec327fd341448",
+    "batch_id": "c-760b9913c8ef-easy-b0002",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0002 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "6ef132881a04903c5087470e2a5761a3c37cb75550064458abd3fd67270db20a",
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:50:03.158751+00:00",
+      "rationale": "Kelime zorluğu easy: Gezegenin üstte görülen kara ve su yüzeyi; medium Yer kabuğu jeolojik katmandır, farklı kavramdır. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Dünya: yüzeyi ait olduğu gezegen.\neasy/Kara: görünen bölümü.\neasy/Deniz: su bölümü.\neasy/Dağ: üstündeki şekil.\neasy/Ova: üstündeki şekil.\neasy/İnsan: üzerinde yaşar.\neasy/Harita: gösterimi.\neasy/Toprak: kara kaplaması.\neasy/Göz: görülebilir dış görünüm.\nmedium/Okyanus: büyük su bölümü.\nmedium/Kıta: büyük kara bölümü.\nmedium/Ufuk: görüş sınırı.\nmedium/Uydu: uzaktan gözler.\nmedium/Manzara: görünüm parçası.\nmedium/Arazi: kara görünümü.\nmedium/Göl: su yüzeyi.\nmedium/Hava: üstünde bulunur.\nmedium/Yaşam: üstünde sürer.\nhard/Topografya: yükseklik biçimi.\nhard/Yükselti: alanlara göre değişir.\nhard/Küre: gezegenin yaklaşık biçimi.\nhard/Fotoğraf: görünümü kaydeder.\nhard/Kabartma: üç boyutlu model.\nhard/Jeodezi: biçimini ölçer.\nhard/Yüzey alanı: ölçülebilen büyüklük.\nhard/Kıyı çizgisi: kara ve suyu ayırır.\nhard/Uzaydan görünüm: dış perspektif.\nRevizyon medium/Hava → Deprem: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Yeryüzü ile farklı bir ilişki kurar.\nRevizyon easy/Göz → Orman: bağımsız incelemedeki zayıf ilişki giderildi.\nRevizyon hard/Fotoğraf → Krater: bağımsız incelemedeki zayıf ilişki giderildi."
+    },
+    "runtime": {
+      "word": "Yeryüzü",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Dünya",
+          "Kara",
+          "Deniz",
+          "Dağ",
+          "Ova",
+          "İnsan",
+          "Harita",
+          "Toprak",
+          "Orman"
+        ],
+        "medium": [
+          "Okyanus",
+          "Kıta",
+          "Ufuk",
+          "Uydu",
+          "Manzara",
+          "Arazi",
+          "Göl",
+          "Deprem",
+          "Yaşam"
+        ],
+        "hard": [
+          "Topografya",
+          "Yükselti",
+          "Küre",
+          "Krater",
+          "Kabartma",
+          "Jeodezi",
+          "Yüzey alanı",
+          "Kıyı çizgisi",
+          "Uzaydan görünüm"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "27ac8bc8ffa1d42ae72de62234e9c10c6b3d399c6a88cb740669df2cefd7002e",
+    "batch_id": "c-760b9913c8ef-easy-b0002",
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya easy b0002 native agent generation",
+      "license": null
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "6f2e294b02dde574c06e4f9d5007480c05ce045176cbc3ade593854d2617cc09",
+      "notes": []
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:50:03.158751+00:00",
+      "rationale": "Kelime zorluğu easy: Gökyüzü ile yerin birleşir göründüğü tanınır görüş sınırı. Hintability HIGH: fiziksel, çevresel, işlevsel ve kültürel ilişkilerle 27 farklı çağrışım.\neasy/Gökyüzü: üst tarafta görünür.\neasy/Deniz: üzerinde geniş görünür.\neasy/Güneş: orada doğar veya batar.\neasy/Uzaklık: görüş sınırına uzanır.\neasy/Manzara: görüntüde yer alır.\neasy/Gemi: uzakta kaybolur.\neasy/Göz: algılayan organ.\neasy/Düzlük: geniş görünüm sağlar.\neasy/Bulut: üstünde olabilir.\nmedium/Gün batımı: sınırda izlenir.\nmedium/Gün doğumu: sınırda izlenir.\nmedium/Çizgi: görsel biçim.\nmedium/Yükseklik: görüş mesafesini artırır.\nmedium/Dünya eğriliği: görüş sınırını belirler.\nmedium/Seyir: denizde yön gözlemi.\nmedium/Fotoğraf: kadraj öğesi.\nmedium/Bulanıklık: görüşü azaltır.\nmedium/Kıyı: açık görüş noktası.\nhard/Görüş mesafesi: konumla değişir.\nhard/Perspektif: uzaklık algısı.\nhard/Atmosfer: görünürlüğü etkiler.\nhard/Teleskop: uzak nesne gözlemi.\nhard/Silüet: sınırda belirir.\nhard/Deniz seviyesi: gözlem yüksekliği temeli.\nhard/Optik kırılma: görünümü saptırabilir.\nhard/Panorama: geniş manzara.\nhard/Yelkenli: uzakta belirebilir.\nRevizyon hard/Görüş mesafesi → Sonsuzluk hissi: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Ufuk ile farklı bir ilişki kurar.\nRevizyon hard/Teleskop → Deniz feneri: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Ufuk ile farklı bir ilişki kurar.\nRevizyon hard/Panorama → Serap: V1 incelemesindeki tekrar veya zayıf bağ giderildi; yeni ipucu Ufuk ile farklı bir ilişki kurar.\nRevizyon medium/Bulanıklık → Dağ silsilesi: bağımsız incelemedeki zayıf ilişki giderildi."
+    },
+    "runtime": {
+      "word": "Ufuk",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Gökyüzü",
+          "Deniz",
+          "Güneş",
+          "Uzaklık",
+          "Manzara",
+          "Gemi",
+          "Göz",
+          "Düzlük",
+          "Bulut"
+        ],
+        "medium": [
+          "Gün batımı",
+          "Gün doğumu",
+          "Çizgi",
+          "Yükseklik",
+          "Dünya eğriliği",
+          "Seyir",
+          "Fotoğraf",
+          "Dağ silsilesi",
+          "Kıyı"
+        ],
+        "hard": [
+          "Sonsuzluk hissi",
+          "Perspektif",
+          "Atmosfer",
+          "Deniz feneri",
+          "Silüet",
+          "Deniz seviyesi",
+          "Optik kırılma",
+          "Serap",
+          "Yelkenli"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2d1a9a2f5b1356e19898e472867947bd6d1ab3e3fa1dc1bdd8e39adcfbad1190",
+    "batch_id": "c-760b9913c8ef-hard-b0002",
+    "runtime": {
+      "word": "El Niño",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Pasifik",
+          "Sıcak su",
+          "Yağmur",
+          "Kuraklık",
+          "İklim",
+          "Balıkçı",
+          "Buharlaşma",
+          "Hava tahmini",
+          "Güney Amerika"
+        ],
+        "medium": [
+          "Peru",
+          "Ekvator",
+          "Deniz termometresi",
+          "Rüzgâr zayıflaması",
+          "Balık azalması",
+          "Taşkın",
+          "Düzensiz döngü",
+          "Uydu görüntüsü",
+          "Kıyı ekonomisi"
+        ],
+        "hard": [
+          "ENSO",
+          "Doğuya kayan su",
+          "Yükselim azalması",
+          "Doğu Pasifik",
+          "Noel dönemi",
+          "Telebağlantı",
+          "Termoklin",
+          "Basınç salınımı",
+          "Mercan stresi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0002 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:25.785587+00:00",
+      "rationale": "hard: Pasifik okyanus-atmosfer salınımının sıcak evresini tanımak, genel hava bilgisinden daha özel küresel iklim bilgisini gerektirir.\nhintability HIGH: Pasifik, su sıcaklığı, yağış, balıkçılık ve tahmin ilişkileri çeşitlidir.\neasy/Pasifik: Olayın geliştiği okyanus.\neasy/Sıcak su: Yüzeydeki olağanüstü ısınma.\neasy/Yağmur: Bazı bölgelerde artabilen hava olayı.\neasy/Kuraklık: Bazı uzak bölgelerde görülebilen karşı sonuç.\neasy/İklim: Olayın etkilediği uzun dönemli hava düzeni.\neasy/Balıkçı: Denizdeki değişimden etkilenebilen kişi.\neasy/Buharlaşma: Isınan deniz yüzeyinden havaya su geçişi artabilir.\neasy/Hava tahmini: Değişim gözlenip öngörülmeye çalışılır.\neasy/Güney Amerika: Doğu Pasifik kıyı bağlamı.\nmedium/Peru: Doğu Pasifik kıyısındaki ülke.\nmedium/Ekvator: Olayın yoğun izlendiği enlem çevresi.\nmedium/Deniz termometresi: Sıcaklık anomalisini izlemeye yarayan ölçüm aracı.\nmedium/Rüzgâr zayıflaması: Normal tropikal hava akışındaki değişim.\nmedium/Balık azalması: Besin taşınımı bozulunca olası sonuç.\nmedium/Taşkın: Bazı kıyılarda artan yağışın etkisi.\nmedium/Düzensiz döngü: Olayın birkaç yılda bir, düzensiz aralıklarla yinelenmesi.\nmedium/Uydu görüntüsü: Deniz sıcaklığını izleme yolu.\nmedium/Kıyı ekonomisi: Balıkçılık değişiminin insan etkisi.\nhard/ENSO: Okyanus-atmosfer salınımının kısaltması.\nhard/Doğuya kayan su: Tropik Pasifik’te sıcak yüzey suyunun olağan konumundan doğuya yer değiştirmesi.\nhard/Yükselim azalması: Soğuk besinli derin suyun yüzeye çıkışındaki azalma.\nhard/Doğu Pasifik: Isınmanın belirginleşebildiği okyanus kesimi.\nhard/Noel dönemi: Olayın adlandırılmasında etkili olan yıl sonu mevsimi.\nhard/Telebağlantı: Uzak bölgelerin havasına etkilerin aktarılması.\nhard/Termoklin: Sıcak ve soğuk su ayrım tabakasının değişimi.\nhard/Basınç salınımı: Atmosferin eşlik eden büyük ölçekli değişimi.\nhard/Mercan stresi: Anormal sıcak suyun deniz canlılarına etkisi."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "8c89300963ac375eeef5a7f0f9d68e0776020246ea9fccea7f475042cd3c4327",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5a80c6d21d6dc858284e71855ee11cade65f3a5a11b9987301e748739683ace4",
+    "batch_id": "c-760b9913c8ef-hard-b0002",
+    "runtime": {
+      "word": "Süveyş Kanalı",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Gemi",
+          "Mısır",
+          "Akdeniz",
+          "Kızıldeniz",
+          "Ticaret",
+          "Çöl",
+          "Geçiş",
+          "Asya",
+          "Afrika"
+        ],
+        "medium": [
+          "Konteyner",
+          "Deniz rotası",
+          "Sina Yarımadası",
+          "Port Said",
+          "İsmailiye",
+          "Nakliye",
+          "Dar geçit",
+          "Kuzey-güney",
+          "Bekleyen gemiler"
+        ],
+        "hard": [
+          "Ümit Burnu",
+          "Dar kara şeridi",
+          "Deniz seviyesinde geçiş",
+          "Transit ücret",
+          "Konvoy",
+          "İki liman",
+          "Deniz mili tasarrufu",
+          "Dünya ticareti",
+          "Kum kazısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0002 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:25.785587+00:00",
+      "rationale": "hard: İki denizi birbirine bağlayan yapay su yolunun konumu ve dünya ticaretindeki işlevi özel harita bilgisi ister.\nhintability HIGH: iki deniz, kıtalar, gemiler, çöl, rota ve ticaret farklı bağlar sağlar.\neasy/Gemi: Su yolunu kullanan taşıt.\neasy/Mısır: Su yolunun bulunduğu ülke.\neasy/Akdeniz: Kuzey ucundaki deniz.\neasy/Kızıldeniz: Güney ucundaki deniz.\neasy/Ticaret: Kısalan deniz yolunun ekonomik işlevi.\neasy/Çöl: Çevresindeki kurak peyzaj.\neasy/Geçiş: İki deniz arasında yapılan hareket.\neasy/Asya: Rotaların yöneldiği kıtalardan biri.\neasy/Afrika: Su yolunun geçtiği kıtanın parçası.\nmedium/Konteyner: Gemilerle taşınan yük birimi.\nmedium/Deniz rotası: Kıtalararası taşımacılığın izlediği yol.\nmedium/Sina Yarımadası: Su yolunun doğusunda kalan kara parçası.\nmedium/Port Said: Kuzey girişindeki liman.\nmedium/İsmailiye: Güzergâh üzerindeki Mısır kenti.\nmedium/Nakliye: Yükün deniz üzerinden taşınması.\nmedium/Dar geçit: Gemilerin sırayla kullandığı insan yapımı su yolu.\nmedium/Kuzey-güney: Bağlantının haritadaki genel yönü.\nmedium/Bekleyen gemiler: Yoğun trafikte görülebilen durum.\nhard/Ümit Burnu: Bu yol açılmadan önceki uzun Afrika çevresi rotasının dönüm noktası.\nhard/Dar kara şeridi: Açılan su yolunun kestiği iki deniz arasındaki kara.\nhard/Deniz seviyesinde geçiş: Kilitsiz su yolunun yükseklik özelliği.\nhard/Transit ücret: Geçişten alınan ekonomik karşılık.\nhard/Konvoy: Sırayla ilerleyen gemi grubu.\nhard/İki liman: Kuzey ve güney uçlarındaki deniz girişleri.\nhard/Deniz mili tasarrufu: Kısalan rota sayesinde azalan yol.\nhard/Dünya ticareti: Küresel taşımacılıktaki rolü.\nhard/Kum kazısı: Su yolunun açılması ve bakımındaki iş."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "d2282f2a749f59cc55efb3647af47fa9b9d8c9cc68386771cee1ff130e938407",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5b458598244a5dd88437d42f257b84bf03241c219fab93884114d077f188db93",
+    "batch_id": "c-760b9913c8ef-hard-b0002",
+    "runtime": {
+      "word": "Panama Kanalı",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Gemi",
+          "Atlantik",
+          "Pasifik",
+          "Orta Amerika",
+          "Ticaret",
+          "Su yolu",
+          "Harita",
+          "Konteyner",
+          "Tropik orman"
+        ],
+        "medium": [
+          "Kıstak",
+          "Havuz",
+          "Kapak",
+          "Gatun Gölü",
+          "Deniz trafiği",
+          "Kısa rota",
+          "Yağmur suyu",
+          "Yükselme",
+          "İnme"
+        ],
+        "hard": [
+          "Kilit sistemi",
+          "Gatun seti",
+          "Küresel lojistik",
+          "Darboğaz",
+          "Römorkör",
+          "Geçiş ücreti",
+          "Culebra Yarması",
+          "Su tasarruf havuzu",
+          "Yüksek göl"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0002 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:25.785587+00:00",
+      "rationale": "hard: Atlantik ve Pasifik arasındaki yapay geçişin kilitli yapısını ve Orta Amerika konumunu bilmek özel coğrafya bilgisidir.\nhintability HIGH: okyanuslar, tropik orman, gemi, havuz, ticaret ve kıstak alanları çeşitlidir.\neasy/Gemi: Yapay su yolundan geçen taşıt.\neasy/Atlantik: Geçidin bir tarafındaki okyanus.\neasy/Pasifik: Diğer taraftaki okyanus.\neasy/Orta Amerika: Geçidin bulunduğu coğrafi bölge.\neasy/Ticaret: Kısalan nakliye yolunun işlevi.\neasy/Su yolu: Karalar arasından açılan geçiş.\neasy/Harita: İki okyanusun bağlandığını gösterir.\neasy/Konteyner: Gemilerde taşınan yük türü.\neasy/Tropik orman: Geçidin çevresindeki bitki örtüsü.\nmedium/Kıstak: Okyanusları ayıran dar kara parçası.\nmedium/Havuz: Geminin su seviyesini değiştirdiği yapı.\nmedium/Kapak: Havuzdaki suyu tutan kapı.\nmedium/Gatun Gölü: Geçiş güzergâhındaki yapay göl.\nmedium/Deniz trafiği: Geçidi kullanan gemi hareketi.\nmedium/Kısa rota: Güney Amerika çevresindeki uzun yola göre avantaj.\nmedium/Yağmur suyu: Kilit havuzlarının çalışmasına kaynak sağlayan su.\nmedium/Yükselme: Gemi havuzda suyla yukarı taşınır.\nmedium/İnme: Gemi havuzda suyla aşağı taşınır.\nhard/Kilit sistemi: Farklı su düzeyleri arasında gemi taşıyan düzen.\nhard/Gatun seti: Gölü oluşturan su yapısı.\nhard/Küresel lojistik: Deniz yüklerinin dünya ölçeğindeki akışı.\nhard/Darboğaz: Yoğun gemi geçişinde oluşabilen kapasite sorunu.\nhard/Römorkör: Büyük gemiye dar geçitte yardımcı araç.\nhard/Geçiş ücreti: Gemilerin kanaldan geçişi için ödenen bedel.\nhard/Culebra Yarması: Gemi geçişi için kıstaktaki tepelerin kesildiği bölüm.\nhard/Su tasarruf havuzu: Bazı kilitlerde su kullanımını azaltan düzen.\nhard/Yüksek göl: Geçişte gemilerin yükseldiği göl düzeyini çağrıştırır."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "62a9e3eaeebe559d1714407385509cf5443f89c7063c28da7bdc7ccfb45632c6",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2dec607bbb7335aa5bd1ca5f7e61bc41c26acfe6d3fcf9a85b045234c9bb3a2d",
+    "batch_id": "c-760b9913c8ef-hard-b0002",
+    "runtime": {
+      "word": "Büyük Rift Vadisi",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Afrika",
+          "Uzun çukur",
+          "Göl",
+          "Dağ",
+          "Yanardağ",
+          "Harita",
+          "Kenya",
+          "Doğu",
+          "Yaban hayatı"
+        ],
+        "medium": [
+          "Etiyopya",
+          "Tanzanya",
+          "Yer kabuğu",
+          "Kırılma",
+          "Çöküntü",
+          "Volkanik dağ",
+          "Doğu Afrika gölleri",
+          "Uzun hat",
+          "Deprem kuşağı"
+        ],
+        "hard": [
+          "Ayrılma sınırı",
+          "Sıcak su kaynakları",
+          "Dik yamaç",
+          "Kilimanjaro",
+          "Turkana Gölü",
+          "İnsan fosili",
+          "Magma yükselişi",
+          "İki kabuk parçası",
+          "Kıta içi yarılma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0002 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:25.785587+00:00",
+      "rationale": "hard: Doğu Afrika boyunca uzanan büyük ayrılma kuşağını göller, kırıklar ve yükseltilerle birlikte konumlandırmak özel jeomorfoloji bilgisidir.\nhintability HIGH: kıta, göl, yarılma, volkan, yaban hayatı ve insan geçmişi ilişkileri geniştir.\neasy/Afrika: Büyük yer şeklinin bulunduğu kıta.\neasy/Uzun çukur: Ayrılma boyunca oluşan belirgin arazi biçimi.\neasy/Göl: Çukur bölümlerde biriken su.\neasy/Dağ: Çevresindeki yüksek arazi.\neasy/Yanardağ: Bazı kesimlerinde görülen etkin yer şekli.\neasy/Harita: Kıta boyunca izlenen uzanışı gösterir.\neasy/Kenya: Doğu Afrika ülke örneği.\neasy/Doğu: Kıtanın ilgili yönü.\neasy/Yaban hayatı: Çevre ekosisteminin tanınan unsuru.\nmedium/Etiyopya: Kuzeydeki geniş ayrılma alanı.\nmedium/Tanzanya: Güney uzantısı çevresindeki ülke.\nmedium/Yer kabuğu: Ayrılmanın yaşandığı sert dış katman.\nmedium/Kırılma: Kabuğun uzamayla parçalanması.\nmedium/Çöküntü: Aradaki alanın aşağı inmesi.\nmedium/Volkanik dağ: Açılma çevresinde gelişebilen yükselti.\nmedium/Doğu Afrika gölleri: Yarık boyunca sıralanan büyük su alanları.\nmedium/Uzun hat: Arazideki doğrusal uzanış.\nmedium/Deprem kuşağı: Kıtasal yarılma hattındaki sismik etkinlik.\nhard/Ayrılma sınırı: Kabuk parçalarının birbirinden uzaklaştığı bölge.\nhard/Sıcak su kaynakları: Kabuk incelmesi ve volkanik ısıyla ilişkili yüzey suları.\nhard/Dik yamaç: Kırık boyunca oluşan sarp kenar.\nhard/Kilimanjaro: Bölge çevresindeki tanınmış yüksek dağ.\nhard/Turkana Gölü: Kuzeydeki büyük su alanı örneği.\nhard/İnsan fosili: Doğu Afrika’daki eski insan bulgularıyla bağlantı.\nhard/Magma yükselişi: Kabuk incelmesiyle ilişkili derin süreç.\nhard/İki kabuk parçası: Açılma hareketindeki karşılıklı kütleler.\nhard/Kıta içi yarılma: Okyanus oluşmadan önce karadaki ayrılma biçimi."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "9457ede0c9fafc5f5c78b93c182e89c7060f8287459023fc8dcdab31fdb68d00",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a32c3e11103f23ba4db3ed8703dced14b96b556808d753a589851531a79c16e2",
+    "batch_id": "c-760b9913c8ef-hard-b0002",
+    "runtime": {
+      "word": "Himalaya Dağları",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Everest",
+          "Asya",
+          "Kar",
+          "Tırmanış",
+          "Nepal",
+          "Yükseklik",
+          "Dağcı",
+          "Buzul",
+          "Zirve"
+        ],
+        "medium": [
+          "Tibet",
+          "Hindistan",
+          "Kıtaların çarpışması",
+          "Oksijen azlığı",
+          "Muson",
+          "Ana kamp",
+          "Kar çizgisi",
+          "Geçit",
+          "Şerpa"
+        ],
+        "hard": [
+          "Sekiz binlik",
+          "Annapurna",
+          "Hint levhası",
+          "Avrasya levhası",
+          "Yağış gölgesi",
+          "Ganj Nehri",
+          "Brahmaputra",
+          "Yüksek irtifa",
+          "Dağ sırası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0002 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:25.785587+00:00",
+      "rationale": "hard: Kıta çarpışmasıyla oluşan yüksek sıradağın ülkeler, zirveler ve iklim üzerindeki konumunu birleştirmek özel harita bilgisi gerektirir.\nhintability HIGH: zirve, tırmanış, kar, ülkeler, plato ve muson ilişkileri çeşitlidir.\neasy/Everest: Sıradağın en çok bilinen zirvesi.\neasy/Asya: Bulunduğu kıta.\neasy/Kar: Yükseklerde görülen örtü.\neasy/Tırmanış: Zirvelere ulaşma etkinliği.\neasy/Nepal: Güney yamaçtaki ülke.\neasy/Yükseklik: Sıradağın ayırt edici niteliği.\neasy/Dağcı: Zirvelere çıkan kişi.\neasy/Buzul: Yüksek kesimlerdeki donmuş kütle.\neasy/Zirve: Dağ kütlesinin en üst noktası.\nmedium/Tibet: Kuzeyindeki yüksek plato bölgesi.\nmedium/Hindistan: Güneyindeki büyük ülke.\nmedium/Kıtaların çarpışması: Yükselmenin jeolojik kökeni.\nmedium/Oksijen azlığı: Yüksek irtifada insan bedeninin yaşadığı koşul.\nmedium/Muson: Güney yamaç yağışını etkileyen hava düzeni.\nmedium/Ana kamp: Tırmanış öncesi kurulan yerleşim.\nmedium/Kar çizgisi: Yüksekte kalıcı karın sınırı.\nmedium/Geçit: Sıradağın aşılabilen alçak noktası.\nmedium/Şerpa: Yüksek dağ yolculuğuyla anılan topluluk.\nhard/Sekiz binlik: Zirve yüksekliği grubunun adı.\nhard/Annapurna: Sıradağın ayrı ve tanınan yüksek zirvesi.\nhard/Hint levhası: Dağ oluşumunda kuzeye hareket eden kabuk parçası.\nhard/Avrasya levhası: Karşısındaki büyük kabuk parçası.\nhard/Yağış gölgesi: Sıradağın kuzeyindeki daha kurak alanla ilişki.\nhard/Ganj Nehri: Dağlardaki kar ve buzul sularıyla beslenen büyük akarsu.\nhard/Brahmaputra: Himalaya çevresindeki büyük akarsu.\nhard/Yüksek irtifa: Tırmanışın bedensel güçlüğünü oluşturan ortam.\nhard/Dağ sırası: Tek zirve değil uzun yükselti dizisi olması."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "5e6b006146563be38574010cb8379debc10fe5042033afc39599236e39261bea",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "731ecd38b373fbcafd50fd44c93f6e7e24dd05b2e3030061c777a501112fb71a",
+    "batch_id": "c-760b9913c8ef-hard-b0002",
+    "runtime": {
+      "word": "Ölü Deniz",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Tuz",
+          "Yüzmek",
+          "Ortadoğu",
+          "Göl",
+          "Kıyı",
+          "Çöl",
+          "Su",
+          "Harita",
+          "Beyaz kıyı"
+        ],
+        "medium": [
+          "Ürdün",
+          "İsrail",
+          "Yüksek yoğunluk",
+          "Deniz seviyesinin altı",
+          "Kapalı havza",
+          "Mineral",
+          "Çamur banyosu",
+          "Balıksız su",
+          "Sıcak hava"
+        ],
+        "hard": [
+          "Ürdün Nehri",
+          "Buharlaşma",
+          "Rift çöküntüsü",
+          "Tuz kristali",
+          "Su çekilmesi",
+          "Çökme çukuru",
+          "Potasyum",
+          "Tuz üretimi",
+          "Sınır kıyısı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0002 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:25.785587+00:00",
+      "rationale": "hard: Ortadoğu’daki çok tuzlu kapalı su kütlesinin konumu ve deniz seviyesinin altındaki yeri özel coğrafya bilgisidir.\nhintability HIGH: tuz, yüzme, kıyı ülkeleri, çöküntü, kuraklık ve maden çeşitlidir.\neasy/Tuz: Suyun belirgin mineral içeriği.\neasy/Yüzmek: Yoğun suda kolaylaşan etkinlik.\neasy/Ortadoğu: Bulunduğu geniş bölge.\neasy/Göl: Adına rağmen kapalı su kütlesinin türü.\neasy/Kıyı: Çevresindeki kara-su sınırı.\neasy/Çöl: Çevredeki kurak manzara.\neasy/Su: Kapalı havzadaki temel madde.\neasy/Harita: Ülkeler arasındaki konumu gösterir.\neasy/Beyaz kıyı: Tuz birikimlerinin görünümü.\nmedium/Ürdün: Doğu kıyısındaki ülke.\nmedium/İsrail: Batı kıyısıyla ilişkili ülke.\nmedium/Yüksek yoğunluk: Yüzmeyi kolaylaştıran su özelliği.\nmedium/Deniz seviyesinin altı: Bulunduğu çöküntünün yükselti niteliği.\nmedium/Kapalı havza: Dışa akışsız su sistemi.\nmedium/Mineral: Suda yoğun bulunan madde türü.\nmedium/Çamur banyosu: Kıyıdaki turistik deneyim.\nmedium/Balıksız su: Yüksek tuzluluk balık yaşamını engeller.\nmedium/Sıcak hava: Kurak bölgenin iklim deneyimi.\nhard/Ürdün Nehri: Kapalı su kütlesini besleyen akarsu.\nhard/Buharlaşma: Suyun dışa akmadan azalabildiği yol.\nhard/Rift çöküntüsü: Su kütlesinin bulunduğu jeolojik oluk.\nhard/Tuz kristali: Kıyıda oluşan katı mineral biçimi.\nhard/Su çekilmesi: Kapalı su kütlesinin seviyesindeki düşüş.\nhard/Çökme çukuru: Çekilen suyla açığa çıkan bölgede gelişebilen yer şekli.\nhard/Potasyum: Tuzlu sudan çıkarılabilen mineral.\nhard/Tuz üretimi: Yoğun mineralli sudan yapılan ekonomik etkinlik.\nhard/Sınır kıyısı: Karşılıklı ülkelerin paylaştığı su kenarı."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "00352196ea425d71aed634a6840d33e2e197b66be399a7930d38e8f3f7619543",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "591f661bbfdf0cf90eda54410216a273d1f3ce478aae34415aeb08701379fd63",
+    "batch_id": "c-760b9913c8ef-hard-b0002",
+    "runtime": {
+      "word": "Mercan atolü",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ada",
+          "Deniz canlısı",
+          "Mavi su",
+          "Kum",
+          "Palmiye",
+          "Balık",
+          "Dalış",
+          "Okyanus",
+          "Halka"
+        ],
+        "medium": [
+          "Lagün",
+          "Resif",
+          "Pasifik adaları",
+          "Sığ su",
+          "Fırtına dalgası",
+          "Turkuaz",
+          "Kumsal",
+          "Tekne",
+          "Deniz kuşu"
+        ],
+        "hard": [
+          "Volkanik çekirdek",
+          "Çökme",
+          "Dış resif",
+          "Gelgit akıntısı",
+          "Deniz seviyesi",
+          "Kireçtaşı",
+          "Ada zinciri",
+          "Okyanus dalgası",
+          "Sığ geçit"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0002 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:25.785587+00:00",
+      "rationale": "hard: Halka biçimli tropik adanın resif gelişimi ve ortadaki lagünle ilişkisini bilmek, sıradan ada bilgisinden özel coğrafyaya geçer.\nhintability HIGH: mercan canlıları, ada, lagün, halka, okyanus, dalga ve turizm alanları farklıdır.\neasy/Ada: Denizdeki kara parçası.\neasy/Deniz canlısı: Kireçli iskelet kurarak yapıyı oluşturan organizma.\neasy/Mavi su: Tropik okyanus görünümü.\neasy/Kum: Adanın birikmiş yüzey malzemesi.\neasy/Palmiye: Tropik kara örtüsü örneği.\neasy/Balık: Çevre sularındaki canlı.\neasy/Dalış: Resif çevresinde yapılan etkinlik.\neasy/Okyanus: Oluştuğu geniş su alanı.\neasy/Halka: Haritadaki genel biçim.\nmedium/Lagün: Halkanın içinde kalan sakin su.\nmedium/Resif: Mercanların kurduğu sualtı yapı.\nmedium/Pasifik adaları: Yaygın örneklerin bulunduğu bölge.\nmedium/Sığ su: Mercan gelişimine elverişli deniz kesimi.\nmedium/Fırtına dalgası: Dış resif dalga enerjisini azaltır.\nmedium/Turkuaz: Sığ lagün suyunun rengi.\nmedium/Kumsal: Halka üzerindeki kıyı yüzeyi.\nmedium/Tekne: Adalara ulaşmada kullanılan taşıt.\nmedium/Deniz kuşu: Küçük adalarda görülebilen canlı.\nhard/Volkanik çekirdek: İlk resiflerin çevresinde geliştiği eski ada.\nhard/Çökme: Eski volkanik adanın zamanla alçalması.\nhard/Dış resif: Halkanın dalgaya bakan kenarı.\nhard/Gelgit akıntısı: Lagün ile açık deniz arasındaki geçitlerde su hareketi.\nhard/Deniz seviyesi: Yapının büyümesinde değişimi izlenen sınır.\nhard/Kireçtaşı: Mercan iskeletinden oluşan kaya.\nhard/Ada zinciri: Halka üzerinde dizilebilen küçük kara parçaları.\nhard/Okyanus dalgası: Dış kenarı sürekli etkileyen hareket.\nhard/Sığ geçit: Halkadaki adacıklar arasındaki su bağlantısı."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "f74e2712ab887c73a811cf8f30fa3d30fd6a02e6403ca60c738e843affbf8413",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "74407df2ebc332490390f0a729fbee0a9f39026e4a32d9c72904dd3079d1decd",
+    "batch_id": "c-760b9913c8ef-hard-b0002",
+    "runtime": {
+      "word": "Fön rüzgârı",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Dağ",
+          "Kayak merkezi",
+          "Sıcaklık",
+          "Kuru hava",
+          "Yamaç",
+          "Kar erimesi",
+          "Bulut",
+          "Vadi",
+          "Esinti"
+        ],
+        "medium": [
+          "Dağ geçidi",
+          "Rüzgâr altı",
+          "Yağış bırakma",
+          "Alçalma",
+          "Isınma",
+          "Kuruyan çamaşır",
+          "Çığ tehlikesi",
+          "Orman yangını",
+          "Yerel iklim"
+        ],
+        "hard": [
+          "Adyabatik",
+          "Basınç artışı",
+          "Yağışlı yamaç",
+          "Yağış gölgesi",
+          "Dağ eteği",
+          "Nem kaybı",
+          "Erime çizgisi",
+          "Mikroiklim",
+          "Bulutsuz gökyüzü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0002 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:25.785587+00:00",
+      "rationale": "hard: Dağ aşan havanın alçalırken ısınıp kurumasını anlatan özel yerel rüzgâr mekanizmasıdır; basit rüzgâr bilgisinden daha zordur.\nhintability HIGH: dağ, yamaç, ısı, kuruluk, kar erimesi ve bitki etkileri geniştir.\neasy/Dağ: Havanın aştığı yer şekli.\neasy/Kayak merkezi: Sıcak kuru hava kar örtüsünü etkileyebilir.\neasy/Sıcaklık: Alçalırken değişen hava özelliği.\neasy/Kuru hava: İnen kütlenin niteliği.\neasy/Yamaç: Dağın iki tarafındaki eğimli alan.\neasy/Kar erimesi: Sıcak havanın karlı zemine etkisi.\neasy/Bulut: Yükselen taraftaki yağış öncesi oluşum.\neasy/Vadi: İnen havanın ulaştığı alçak alan.\neasy/Esinti: Hissedilen hava hareketi.\nmedium/Dağ geçidi: Havanın aşabildiği alçak bölüm.\nmedium/Rüzgâr altı: Isınmış havanın indiği taraf.\nmedium/Yağış bırakma: Nemli havanın yükselirken kaybı.\nmedium/Alçalma: Isınmayı başlatan dikey hareket.\nmedium/Isınma: Havanın inerken sıcaklık kazanması.\nmedium/Kuruyan çamaşır: Sıcak ve kuru esintinin gündelik görünür etkisi.\nmedium/Çığ tehlikesi: Hızlı ısınmanın kar örtüsüne etkisi.\nmedium/Orman yangını: Sıcak ve kuru havanın artırabildiği risk.\nmedium/Yerel iklim: Dağ çevresinde yarattığı hava farkı.\nhard/Adyabatik: Hava inerken basınçla ısınma sürecinin niteliği.\nhard/Basınç artışı: Alçalan havanın karşılaştığı koşul.\nhard/Yağışlı yamaç: Dağı aşmadan önceki nem kaybı alanı.\nhard/Yağış gölgesi: Rüzgâr altındaki yamacın kuru kalması.\nhard/Dağ eteği: Isınmış havanın alçalarak ulaştığı yer.\nhard/Nem kaybı: Dağı aşan havanın su içeriğindeki azalma.\nhard/Erime çizgisi: Kar örtüsünün sıcak hava ile gerilemesi.\nhard/Mikroiklim: Dağ eteğinde yerel sıcak ve kuru koşulların oluşması.\nhard/Bulutsuz gökyüzü: Nemini bırakan hava dağın diğer yanında daha açık hava oluşturabilir."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "5189563d0ca9cf1f0955bcaae7bbc33b8ab67dcd8ac74873f09449c6f16db372",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "30f31ac56849a4bc19a248137950b8369e616e80af9eb68b5ddca79ed016cd81",
+    "batch_id": "c-760b9913c8ef-hard-b0002",
+    "runtime": {
+      "word": "Nil Deltası",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Mısır",
+          "Nehir",
+          "Akdeniz",
+          "Toprak",
+          "Tarım",
+          "Kahire",
+          "Nehir ağzı",
+          "Düzlük",
+          "Kıyı"
+        ],
+        "medium": [
+          "İskenderiye",
+          "Tortu",
+          "Kanal",
+          "Pamuk",
+          "Taşkın",
+          "Nüfus yoğunluğu",
+          "Akarsu kolları",
+          "Sulama",
+          "Verimli ova"
+        ],
+        "hard": [
+          "Rosetta kolu",
+          "Damietta kolu",
+          "Üçgen kıyı",
+          "Kıyı seti",
+          "Kıyı erozyonu",
+          "Asvan Barajı",
+          "Bataklık alan",
+          "Antik Mısır",
+          "Deniz seviyesine yakınlık"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0002 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:25.785587+00:00",
+      "rationale": "hard: Afrika’nın büyük nehrinin Akdeniz kıyısındaki birikim ovasını tarih, tarım ve haritayla ilişkilendirmek özel bölge bilgisi ister.\nhintability HIGH: nehir, deniz, üçgen şekil, tarım, kent, tarih ve taşkın ilişkileri çeşitlidir.\neasy/Mısır: Nehir ağzının bulunduğu ülke.\neasy/Nehir: Denize ulaşan su yolu.\neasy/Akdeniz: Biriktirme alanının açıldığı deniz.\neasy/Toprak: Suyun taşıyıp yaydığı malzeme.\neasy/Tarım: Verimli düzlükte yapılan etkinlik.\neasy/Kahire: Bölgenin güneyindeki büyük kent.\neasy/Nehir ağzı: Büyük akarsuyun denize ulaştığı konum.\neasy/Düzlük: Biriken malzemenin oluşturduğu yüzey.\neasy/Kıyı: Bölgenin denize açılan kenarı.\nmedium/İskenderiye: Batı kıyıdaki büyük liman kenti.\nmedium/Tortu: Nehir suyunun taşıdığı malzeme.\nmedium/Kanal: Tarım suyunu dağıtan yapay su yolu.\nmedium/Pamuk: Verimli toprakta yetiştirilen ürün.\nmedium/Taşkın: Nehir düzeyindeki dönemsel yükselme.\nmedium/Nüfus yoğunluğu: Verimli alana yerleşimin yoğunlaşması.\nmedium/Akarsu kolları: Nehir ağzında ayrılan su yolları.\nmedium/Sulama: Tarlalara su ulaştırma işi.\nmedium/Verimli ova: Birikimli toprağın tarımsal sonucu.\nhard/Rosetta kolu: Denize ulaşan ana kollardan biri.\nhard/Damietta kolu: Diğer ana nehir kolu.\nhard/Üçgen kıyı: Nehir kollarının çevrelediği harita biçimi.\nhard/Kıyı seti: Nehir birikintisinin kıyıda oluşturabildiği yer şekli.\nhard/Kıyı erozyonu: Tortu azalmasıyla bazı kıyı kesimlerinde gerileme.\nhard/Asvan Barajı: Nehir üzerinde tortu akışını etkileyen yapı.\nhard/Bataklık alan: Suyun durgunlaştığı kıyı çevresi.\nhard/Antik Mısır: Nehir tarımıyla büyüyen tarihsel uygarlık.\nhard/Deniz seviyesine yakınlık: Alçak kıyı ovasının yükselti niteliği."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "3be9e00e1b5bfbce9256d06196147de06002975fa2d9cfd50736f739ecf8ed8a",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "575020b4bf194bcbe36ba17c16c9997dcf6d960c84bd66b643f3d7b2ab80ad6c",
+    "batch_id": "c-760b9913c8ef-hard-b0002",
+    "runtime": {
+      "word": "Jeotermal alan",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Sıcak su",
+          "Buhar",
+          "Kaplıca",
+          "Yer altı",
+          "Isı",
+          "Turizm",
+          "Kaya",
+          "Su kaynağı",
+          "Enerji"
+        ],
+        "medium": [
+          "Gayzer",
+          "Fay",
+          "Volkan",
+          "Mineral",
+          "Boru hattı",
+          "Seracılık",
+          "Elektrik santrali",
+          "Çamur havuzu",
+          "Yer kabuğu"
+        ],
+        "hard": [
+          "Magma",
+          "Rezervuar",
+          "Reenjeksiyon",
+          "Sondaj",
+          "Silikat çökelmesi",
+          "Termal görüntü",
+          "Isı gradyanı",
+          "Buhar türbini",
+          "Sismik arama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya hard b0002 native original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:25.785587+00:00",
+      "rationale": "hard: Yer altı ısısının su, buhar, kaplıca ve enerjiyle yüzeyde buluştuğu özel coğrafi bölge kavramıdır.\nhintability HIGH: sıcak su, yer kabuğu, buhar, enerji, turizm ve volkanizma bağları farklıdır.\neasy/Sıcak su: Yerin altından çıkan ısınmış kaynak.\neasy/Buhar: Sıcak suyun gaz biçiminde görülmesi.\neasy/Kaplıca: Sıcak kaynakların kullanıldığı tesis.\neasy/Yer altı: Isının geldiği konum.\neasy/Isı: Bölgenin ayırt edici fiziksel niteliği.\neasy/Turizm: Sıcak kaynaklara yönelik ziyaret.\neasy/Kaya: Isının içinden geçtiği yer malzemesi.\neasy/Su kaynağı: Yüzeye çıkan sıcak suyun biçimi.\neasy/Enerji: Yer ısısının kullanılabildiği alan.\nmedium/Gayzer: Basınçla aralıklı fışkıran sıcak kaynak.\nmedium/Fay: Sıcak suyun yüzeye ulaşabildiği kırık.\nmedium/Volkan: Yüksek yer altı ısısının olası komşusu.\nmedium/Mineral: Kaynak suyunda taşınan madde.\nmedium/Boru hattı: Sıcak suyun taşınmasında kullanılan yapı.\nmedium/Seracılık: Sıcak su ile ısıtılabilen üretim.\nmedium/Elektrik santrali: Yer ısısından güç üreten tesis.\nmedium/Çamur havuzu: Sıcak su ve mineralle oluşabilen yüzey biçimi.\nmedium/Yer kabuğu: Isının geçtiği dış katman.\nhard/Magma: Bazı bölgelerdeki ısının derin kaynağı.\nhard/Rezervuar: Yer altında sıcak akışkanın toplandığı alan.\nhard/Reenjeksiyon: Kullanılmış suyun tekrar yer altına verilmesi.\nhard/Sondaj: Sıcak akışkana erişmek için kuyu açma.\nhard/Silikat çökelmesi: Sıcak kaynak çevresinde mineral birikimi.\nhard/Termal görüntü: Yüzeydeki sıcak bölgelerin görüntülenme yolu.\nhard/Isı gradyanı: Derinlikle sıcaklığın değişme hızı.\nhard/Buhar türbini: Sıcak akışkanla döndürülen enerji parçası.\nhard/Sismik arama: Yer altı yapısını araştırma yöntemi."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "37b74362d6de49c987528c49547c598f7a2ad35d88a659ac2113beb9c3eaedfc",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8ebdfc52570aa8d0c87c9100a51a73dbfce47ad44b07b469e5c29610b4abd6df",
+    "batch_id": "c-760b9913c8ef-medium-b0002",
+    "runtime": {
+      "word": "Menderes",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Nehir",
+          "Kıvrım",
+          "Su",
+          "Ova",
+          "Harita",
+          "Kıyı",
+          "Balıkçı",
+          "Taşkın",
+          "Çamur"
+        ],
+        "medium": [
+          "Dış kıyı",
+          "İç kıyı",
+          "Akış hızı",
+          "Aşınma",
+          "Tortu",
+          "Yatak değiştirme",
+          "Taşkın düzlüğü",
+          "Kuşbakışı",
+          "Kopma"
+        ],
+        "hard": [
+          "At nalı gölü",
+          "Boyun",
+          "Kanal açma",
+          "Nehir adası",
+          "Köprü ayağı",
+          "Kavis yarıçapı",
+          "Eski yatak",
+          "Eğim azalması",
+          "Ağaç kökü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0002 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:59.090166+00:00",
+      "rationale": "Menderes: Akarsuyun alçak zemindeki belirgin kıvrımı; Menderes özel ırmak adından ayrı genel coğrafi anlam. Medium: biçim ve oluşumu açıklamayı gerektirir. Hintability HIGH: akış, kıyı, taşkın ve insan kullanımı.\neasy/Nehir: Kıvrılarak akan su yolu.\neasy/Kıvrım: Yatağın belirgin biçimi.\neasy/Su: Akışın temel maddesi.\neasy/Ova: Kıvrımların sık geliştiği düz arazi.\neasy/Harita: Kıvrım düzeninin görülebildiği gösterim.\neasy/Kıyı: Akışın iki yanındaki kara sınırı.\neasy/Balıkçı: Kıvrımlı su yolunda avlanabilen kişi.\neasy/Taşkın: Alçak kıvrım çevresinde su baskını.\neasy/Çamur: Yavaş bölgede birikebilen malzeme.\nmedium/Dış kıyı: Hızlı suyun aşındırdığı taraf.\nmedium/İç kıyı: Yavaş suyun malzeme bıraktığı taraf.\nmedium/Akış hızı: Kıvrımın iki yanında değişir.\nmedium/Aşınma: Dış taraftaki kıyının gerilemesi.\nmedium/Tortu: İç tarafta biriken taşınmış malzeme.\nmedium/Yatak değiştirme: Kıvrımlar zamanla farklı konum alır.\nmedium/Taşkın düzlüğü: Kıvrımlı suyun çevresindeki alçak alan.\nmedium/Kuşbakışı: Kıvrım biçiminin açık seçik görüldüğü bakış.\nmedium/Kopma: Aşırı kıvrımın ana yataktan ayrılması.\nhard/At nalı gölü: Kopmuş eski kıvrımda kalan su.\nhard/Boyun: Birbirine yaklaşan iki kıvrım kolu arası.\nhard/Kanal açma: Kıvrımı kısaltmak için yapılan müdahale.\nhard/Nehir adası: Yavaş bölümde malzeme birikince oluşabilir.\nhard/Köprü ayağı: Yatak yer değiştirince etkilenebilen yapı parçası.\nhard/Kavis yarıçapı: Su yolundaki dönüşün geometrik ölçüsü.\nhard/Eski yatak: Akış yönü değişince geride kalan iz.\nhard/Eğim azalması: Düzleşen arazide kıvrılmayı kolaylaştırır.\nhard/Ağaç kökü: Dış kıyı aşınırken açığa çıkabilir."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "a85fee5d6390b9953cadc49bd51c4241cd4940acd34adf945a519f9f420a6bf5",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c5c37e91dddb97960835306e3f2776f885f23de483a1a9157a3511b8b529aa60",
+    "batch_id": "c-760b9913c8ef-medium-b0002",
+    "runtime": {
+      "word": "Saat dilimi",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Zaman farkı",
+          "Dünya",
+          "Greenwich",
+          "Doğu",
+          "Batı",
+          "Meridyen",
+          "Yolculuk",
+          "Güneş",
+          "Yerel zaman"
+        ],
+        "medium": [
+          "Boylam",
+          "UTC",
+          "Uçuş çizelgesi",
+          "Canlı yayın",
+          "Öğle vakti",
+          "Ülke sınırı",
+          "Uluslararası toplantı",
+          "Yeni yıl",
+          "Gece yarısı"
+        ],
+        "hard": [
+          "On beş derece",
+          "Tarih değiştirme çizgisi",
+          "Jet lag",
+          "Kıtalararası telefon",
+          "Eş zamanlılık",
+          "Borsa açılışı",
+          "Meridyenlerin birleşmesi",
+          "Gemi seyir defteri",
+          "Gün doğumu sırası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0002 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:59.090321+00:00",
+      "rationale": "Saat dilimi: Coğrafya medium b0002 için yakın tekrar Savan yerine seçildi; 27 yeni ipucu bağımsız inceleme bekliyor.\nhard/Meridyenlerin birleşmesi: Kutuplarda meridyenlerin birleşmesi ortak zaman seçimini gerektirir."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "8b271b8380ecc4308225febb40d930f557dbea1e2cf5da20dc170175353cc1ee",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f619f10f13987d5dfe156798464711882a8305db5666c5de95cdfb51ac816dc0",
+    "batch_id": "c-760b9913c8ef-medium-b0002",
+    "runtime": {
+      "word": "Dönence",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Güneş",
+          "Dünya",
+          "Harita",
+          "Ekvator",
+          "Yengeç",
+          "Oğlak",
+          "Çizgi",
+          "Enlem",
+          "Yaz"
+        ],
+        "medium": [
+          "Yarımküre",
+          "Eksen eğikliği",
+          "Güneş ışını",
+          "Dik açı",
+          "Mevsim",
+          "Tropik kuşak",
+          "Öğle vakti",
+          "23,5 derece",
+          "Yörünge"
+        ],
+        "hard": [
+          "Gündönümü",
+          "Gölge boyu",
+          "Zenit",
+          "Mevsimsel kayma",
+          "Işın açısı",
+          "Yıllık döngü",
+          "Kuzey sınırı",
+          "Güney sınırı",
+          "En uzun gün"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0002 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:59.090372+00:00",
+      "rationale": "Dönence: Güneş ışınının dik gelebildiği kuzey/güney sınır enlemleri; medium: astronomik ve coğrafi ilişki kurmayı gerektirir. Hintability HIGH: mevsim, ışık, enlem, gölge ve harita.\neasy/Güneş: Bu enlemlerle ilişkili ışık kaynağı.\neasy/Dünya: Çizgilerin bulunduğu gezegen.\neasy/Harita: Enlemin gösterildiği araç.\neasy/Ekvator: İki çizginin arasında kalan ana enlem.\neasy/Yengeç: Kuzeydeki çizginin adı.\neasy/Oğlak: Güneydeki çizginin adı.\neasy/Çizgi: Haritada görülen geometrik gösterim.\neasy/Enlem: Konumu tanımlayan coğrafi ölçü.\neasy/Yaz: Güneşin dik konumuyla ilgili mevsim.\nmedium/Yarımküre: İki çizginin ayrı ayrı bulunduğu Dünya yarısı.\nmedium/Eksen eğikliği: Bu enlemlerin oluşma nedeni.\nmedium/Güneş ışını: Yılda bir kez dik gelebilir.\nmedium/Dik açı: Işının yere ulaşabildiği özel durum.\nmedium/Mevsim: Güneş açısıyla değişen yıllık dönem.\nmedium/Tropik kuşak: İki çizgi arasındaki sıcak bölge.\nmedium/Öğle vakti: Dik ışın durumunun görüldüğü an.\nmedium/23,5 derece: Ekvator'a yaklaşık açısal uzaklık.\nmedium/Yörünge: Dünya'nın Güneş çevresindeki hareket yolu.\nhard/Gündönümü: Dik ışının sınıra ulaştığı tarih.\nhard/Gölge boyu: Dik ışında çok kısalır.\nhard/Zenit: Güneşin baş üstündeki konumu.\nhard/Mevsimsel kayma: Dik ışın kuşağının yıl içindeki hareketi.\nhard/Işın açısı: Yüzeye düşen ışığın geliş doğrultusu.\nhard/Yıllık döngü: Dik konumun yeniden görülme aralığı.\nhard/Kuzey sınırı: Dik ışının ulaşabildiği üst enlem.\nhard/Güney sınırı: Dik ışının ulaşabildiği alt enlem.\nhard/En uzun gün: Güneşin sınır enleme ulaştığı tarihlerden biri."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "fb620b5453530d19318f4d626e66699a1b9d060461154f973daa3db393be1b6b",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e9eeea437a4c08c89f08af6d031128ca3c20f0a9c3189f4d12d99b85d4fd2ab8",
+    "batch_id": "c-760b9913c8ef-medium-b0002",
+    "runtime": {
+      "word": "Tuz gölü",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Beyaz",
+          "Su",
+          "Kristal",
+          "Kuş sürüsü",
+          "Kıyı",
+          "Anadolu",
+          "Flamingo",
+          "Güneş",
+          "Düzlük"
+        ],
+        "medium": [
+          "Buharlaşma",
+          "Sığ su",
+          "Buharlaştırma havuzu",
+          "Hasat",
+          "Mineral",
+          "Kırmızı su",
+          "Kurutulmuş yüzey",
+          "Yağmur",
+          "Şereflikoçhisar"
+        ],
+        "hard": [
+          "Salamura",
+          "Halit",
+          "Kapalı havza",
+          "Çatlak desen",
+          "Halofit",
+          "Yeraltı suyu",
+          "Sazlık sınırı",
+          "Sanayi hammaddesi",
+          "Göçmen kuş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0002 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:59.090420+00:00",
+      "rationale": "Tuz gölü: Tuz yoğunluğu yüksek genel göl türü; Türkiye özel adı Tuz Gölü ile sınırlı değil. Medium: oluşum ve mineral süreçlerini anlamayı gerektirir. Hintability HIGH: su, mineral, üretim, canlı ve mevsim.\neasy/Beyaz: Kıyıda birikmiş kristallerin rengi.\neasy/Su: Çukurda biriken sıvı.\neasy/Kristal: Buharlaşmadan sonra oluşan katı yapı.\neasy/Kuş sürüsü: Sığ ve tuzlu sulak alanı kullanabilen canlı topluluğu.\neasy/Kıyı: Su ile kara arasındaki sınır.\neasy/Anadolu: Türkiye'deki tanınan örneğin bölgesi.\neasy/Flamingo: Tuzlu sulak alanda görülebilen kuş.\neasy/Güneş: Yüzeyden su kaybını artırır.\neasy/Düzlük: Geniş su ve çökelti alanının görünümü.\nmedium/Buharlaşma: Suda çözünmüş maddeleri geride bırakır.\nmedium/Sığ su: Birçok örnekte derinliğin az olması.\nmedium/Buharlaştırma havuzu: Mineralli suyun bekletildiği üretim yeri.\nmedium/Hasat: Çökelmiş minerallerin toplanması.\nmedium/Mineral: Suda çözünüp sonra biriken madde.\nmedium/Kırmızı su: Bazı canlıların yarattığı renk görünümü.\nmedium/Kurutulmuş yüzey: Yağışsız dönemde yürünebilir sert taban.\nmedium/Yağmur: Su düzeyini mevsimsel yükseltir.\nhard/Salamura: Çok yoğun çözelti.\nhard/Halit: Yaygın tuz mineralinin adı.\nhard/Kapalı havza: Suyun dışarı akmadan biriktiği sistem.\nhard/Çatlak desen: Kuruyan tabanda görülen çokgen iz.\nhard/Halofit: Yüksek tuzluluğa dayanabilen bitki türü.\nhard/Yeraltı suyu: Çukura mineral taşıyabilen kaynak.\nhard/Sazlık sınırı: Sulak alanın çevresindeki bitkili kuşak.\nhard/Sanayi hammaddesi: Çıkarılan mineralin kullanım alanı.\nhard/Göçmen kuş: Sulak çevreyi konaklama alanı olarak kullanır.\nmedium/Şereflikoçhisar: Tuz Gölü kıyısındaki yerleşim."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "4a410c47b01be922dc9302a6c89a0848c3225c3128be0a6574dfbcf46c780d70",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6ac77a6a54d8c1f55d6155424ca580f0552de7623f90cdfe7c448995e238a3b4",
+    "batch_id": "c-760b9913c8ef-medium-b0002",
+    "runtime": {
+      "word": "Kıyı oku",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kum",
+          "Deniz",
+          "Kara bağlantısı",
+          "Dalga",
+          "İnce şerit",
+          "Harita",
+          "Plaj",
+          "Yarımada",
+          "Denize uzanma"
+        ],
+        "medium": [
+          "Kum taşınımı",
+          "Akıntı",
+          "Biriktirme",
+          "Burun",
+          "Sığlık",
+          "Koy ağzı",
+          "Rüzgâr",
+          "Çapraz gelen dalga",
+          "Uzama yönü"
+        ],
+        "hard": [
+          "Lagün",
+          "Kapanan koy",
+          "Dalga kırılması",
+          "Fırtına sonrası",
+          "Uç noktası",
+          "Sediman",
+          "Dalga yönü",
+          "Mevsimsel yön",
+          "Sığ geçit"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0002 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:59.090466+00:00",
+      "rationale": "Kıyı oku: Dalga ve akıntının biriktirdiği dar kara uzantısı; medium: temel kıyıdan daha özel yer şekli. Hintability HIGH: birikim, hareket, geometri, lagün ve ulaşım.\neasy/Kum: Birikmiş yapı malzemesi.\neasy/Deniz: Uzantının içinde oluştuğu su.\neasy/Kara bağlantısı: Uzantının sabit kalan bir ucu.\neasy/Dalga: Malzemeyi taşıyan kuvvet.\neasy/İnce şerit: Uzantının görünür biçimi.\neasy/Harita: Kara-su şeklinin görüldüğü gösterim.\neasy/Plaj: Yakın çevrede görülebilen kumlu alan.\neasy/Yarımada: Benzer görünse de farklı oluşumlu kara uzantısı.\nmedium/Kum taşınımı: Malzemenin kıyı boyunca yer değiştirmesi.\nmedium/Akıntı: Taneleri sürükleyen su hareketi.\nmedium/Biriktirme: Malzemenin uygun yerde çökmesi.\nmedium/Burun: Uzantının yön değiştirdiği kara çıkıntısı.\nmedium/Sığlık: Biriken malzemenin suyu alçaltması.\nmedium/Koy ağzı: Uzantının daraltabildiği su girişi.\nmedium/Rüzgâr: Dalga yönünü belirleyebilir.\nmedium/Uzama yönü: Birikimin denize doğru ilerleme doğrultusu.\nhard/Lagün: Uzantının gerisinde ayrılabilen su.\nhard/Kapanan koy: Uzantı ilerleyince bağlantısı daralan alan.\nhard/Dalga kırılması: Tanelerin bırakılma yerini etkiler.\nhard/Fırtına sonrası: Şeklin güçlü dalgalarla değişebildiği zaman.\nhard/Uç noktası: Birikimin suya doğru ilerleyen sonu.\nhard/Sediman: Taşınan küçük parçaların genel adı.\nhard/Dalga yönü: Tanelerin birikeceği tarafı belirler.\nhard/Mevsimsel yön: Rüzgâr değişince birikimin yönü değişebilir.\nhard/Sığ geçit: Tekneler için zorluk yaratan dar su yolu.\neasy/Denize uzanma: Biriken malzemenin denize doğru çıkıntı yapması.\nmedium/Çapraz gelen dalga: Malzemeyi kıyı boyunca taşıyan dalga açısı."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "8a530d63aecfce9f4f4da203b512c6375881f5b52a8b78376c7197bb8b99a027",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7182919ffa6f95771cf3debc2dcba32a6eb041849e27aeaf075d38e6664a98df",
+    "batch_id": "c-760b9913c8ef-medium-b0002",
+    "runtime": {
+      "word": "Yer kabuğu",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Dünya",
+          "Kaya",
+          "Toprak",
+          "Dağ",
+          "Deprem",
+          "Yer altı",
+          "Kıta",
+          "Deniz tabanı",
+          "Harita"
+        ],
+        "medium": [
+          "Levha",
+          "Manto",
+          "Kırık",
+          "Magma",
+          "Mineral",
+          "Kıvrım",
+          "Volkan",
+          "Kalınlık",
+          "Sondaj"
+        ],
+        "hard": [
+          "Granit",
+          "Bazalt",
+          "Jeolojik zaman",
+          "Isı akısı",
+          "Yükselme",
+          "Çökme",
+          "Sismik dalga",
+          "Katman sınırı",
+          "Erozyon"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0002 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:59.090509+00:00",
+      "rationale": "Yer kabuğu: Gezegenin en dış katı bölümü; medium: yüzey ile iç yapı arasında ilişki gerektirir. Hintability HIGH: dağ, deprem, kayaç, hareket ve araştırma.\neasy/Dünya: Bu katmanın bulunduğu gezegen.\neasy/Kaya: Yapısındaki katı malzeme.\neasy/Toprak: Üst yüzeyinde yer alır.\neasy/Dağ: Bu katmanın yükselen bölümü.\neasy/Deprem: Bu katmandaki kırılmanın sonucu.\neasy/Yer altı: Yüzeyin aşağısındaki konum.\neasy/Kıta: Bu katmanın kalın kara bölümü.\neasy/Deniz tabanı: Sualtındaki yüzey bölümü.\neasy/Harita: Yüzey biçimlerinin gösterimi.\nmedium/Levha: Yavaş hareket eden büyük parça.\nmedium/Manto: Bu katmanın altındaki sıcak bölüm.\nmedium/Kırık: Gerilme sonucunda oluşan süreksizlik.\nmedium/Magma: Alt bölümlerden yükselen erimiş kaya.\nmedium/Mineral: Kayaçların yapı taşı.\nmedium/Kıvrım: Baskıyla katmanlarda oluşan biçim.\nmedium/Volkan: Erimiş malzemenin yüzeye çıktığı yer.\nmedium/Kalınlık: Kıta ve deniz altında farklılaşır.\nmedium/Sondaj: Yüzeyin altını örnekleme yöntemi.\nhard/Granit: Kıtasal bölümde görülebilen kaya türü.\nhard/Bazalt: Deniz altında yaygın kaya türü.\nhard/Jeolojik zaman: Oluşum ve değişimin uzun ölçeği.\nhard/Isı akısı: Derinden yüzeye enerji aktarımı.\nhard/Yükselme: Dağ oluşumundaki yüzey hareketi.\nhard/Çökme: Bazı alanlarda yüzeyin alçalması.\nhard/Sismik dalga: İç yapıyı anlamada kullanılan titreşim.\nhard/Katman sınırı: Farklı yer malzemelerinin birleştiği yüzey.\nhard/Erozyon: Dış kuvvetlerin üst bölümü aşındırması."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "01b252e622409ae20e18a89dd341500cf8f665334489ddec4ccb6da2abc01052",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e9ebf32cc2533f797b6cac069e1451ac09292949da377587d0f43d8df7bbca5c",
+    "batch_id": "c-760b9913c8ef-medium-b0002",
+    "runtime": {
+      "word": "Akdeniz iklimi",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sıcak yaz",
+          "Ilık kış",
+          "Zeytin",
+          "Deniz",
+          "Güneş",
+          "Tatil",
+          "Portakal",
+          "İncir",
+          "Kuraklık"
+        ],
+        "medium": [
+          "Kış yağmuru",
+          "Maki",
+          "Nar",
+          "Yaz yangını",
+          "Ege",
+          "Kıyı yerleşimi",
+          "Kireçli toprak",
+          "Bağcılık",
+          "Deniz meltemi"
+        ],
+        "hard": [
+          "Kızılçam",
+          "Defne",
+          "Yağış rejimi",
+          "Yaz buharlaşması",
+          "Ilıman kuşak",
+          "Terra rossa",
+          "Kuru dere",
+          "Su tasarrufu",
+          "Kış güneşi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0002 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:59.090553+00:00",
+      "rationale": "Akdeniz iklimi: Yazı sıcak-kurak, kışı ılık-yağışlı bölgesel iklim; medium: mevsim örüntüsünü ve bitki/tarımı birleştirir. Hintability HIGH: tarım, bitki, mevsim, kıyı yaşamı.\neasy/Sıcak yaz: Mevsimsel sıcaklık düzeni.\neasy/Ilık kış: Soğuk mevsimin görece yumuşak geçmesi.\neasy/Zeytin: Bu koşullarda yaygın yetişen ağaç.\neasy/Deniz: Yakınlığının sıcaklığı ılımanlaştırması.\neasy/Güneş: Yazın yoğun hissedilen ışık ve ısı.\neasy/Tatil: Yaz mevsimindeki kıyı etkinliği.\neasy/Portakal: Bu bölgede yetişebilen meyve.\neasy/İncir: Ilık ve sıcak koşullarda yetişebilen meyve.\neasy/Kuraklık: Yaz yağışının azlığı.\nmedium/Kış yağmuru: Yağışın yoğunlaştığı mevsim.\nmedium/Maki: Bu koşullara uyumlu çalı örtüsü.\nmedium/Nar: Ilık kışta yetişebilen ayrı meyve.\nmedium/Yaz yangını: Sıcak ve kuru dönemin riski.\nmedium/Ege: Türkiye'deki yaygın görüldüğü bölge.\nmedium/Kıyı yerleşimi: Ilıman koşullarda gelişen yaşam alanı.\nmedium/Kireçli toprak: Bazı bölgelerdeki zemin özelliği.\nmedium/Bağcılık: Uzun sıcak dönemden yararlanan üretim.\nmedium/Deniz meltemi: Gün içinde kıyıyı serinletebilen rüzgâr.\nhard/Kızılçam: Sıcak ve kuru yaza uyumlu ağaç.\nhard/Defne: Bu bölgenin tipik aromatik bitkisi.\nhard/Yağış rejimi: Yağmurun kışa toplanma örüntüsü.\nhard/Yaz buharlaşması: Kurak dönemde su kaybını artırır.\nhard/Ilıman kuşak: Yer aldığı enlem aralığı.\nhard/Terra rossa: Bazı yerlerde görülen kırmızı toprak.\nhard/Kuru dere: Yazın akışı azalabilen küçük su yolu.\nhard/Su tasarrufu: Kurak yazda tarım ve yaşam için gerekli önlem.\nhard/Kış güneşi: Soğuk dönemde bile ılıman hava deneyimi."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "db59e34b3b384ab35104be95b5d87b5e9295460ca4fa122b4fdae80e91196e96",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3b08e8856cc6265fd0528e1649960fab158a30a87ad9f4449e03e664c3780713",
+    "batch_id": "c-760b9913c8ef-medium-b0002",
+    "runtime": {
+      "word": "Harita ölçeği",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Uzaklık",
+          "Cetvel",
+          "Küçültme",
+          "Kilometre",
+          "Oran",
+          "Kağıt",
+          "Çizim",
+          "Gerçek mesafe",
+          "Atlas"
+        ],
+        "medium": [
+          "Kesir",
+          "Şerit gösterim",
+          "Ayrıntı düzeyi",
+          "Arazi ölçümü",
+          "İki nokta",
+          "Plan",
+          "Büyütme",
+          "Lejant",
+          "Alan hesabı"
+        ],
+        "hard": [
+          "Payda",
+          "Kartografya",
+          "Genelleştirme",
+          "Kadastro",
+          "Topografya",
+          "Baskı boyutu",
+          "Kroki",
+          "Koordinat ağı",
+          "Kuş uçuşu mesafe hesabı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0002 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:59.090594+00:00",
+      "rationale": "Harita ölçeği: Coğrafya medium b0002 için yakın tekrar Karstik arazi yerine seçildi; 27 yeni ipucu bağımsız inceleme bekliyor.\nhard/Kuş uçuşu mesafe hesabı: İki nokta arasındaki gerçek uzaklık çizim oranıyla hesaplanır."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "908a160f41f881af7e23896e9135208b81330bd684d69ba5af24c0937ba42035",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d8135ad37f126e9c4f5e6472fbf3961f385189cb21d7dbbbfeaada4711ae8bbd",
+    "batch_id": "c-760b9913c8ef-medium-b0002",
+    "runtime": {
+      "word": "Maden yatağı",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Yer altı",
+          "Kazı",
+          "Kaya",
+          "İşçi",
+          "Tünel",
+          "Kömür",
+          "Demir",
+          "Harita",
+          "Kamyon"
+        ],
+        "medium": [
+          "Damar",
+          "Cevher",
+          "Sondaj",
+          "Ruhsat",
+          "Ocak",
+          "Patlatma",
+          "Zenginleştirme",
+          "Güvenlik lambası",
+          "Jeolog"
+        ],
+        "hard": [
+          "Tenör",
+          "Rezerv",
+          "Yan kayaç",
+          "Açık işletme",
+          "Galeri",
+          "Atık yığını",
+          "Kırma tesisi",
+          "Yeraltı suyu",
+          "Metal fiyatı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0002 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:59.090635+00:00",
+      "rationale": "Maden yatağı: Yararlı mineralin ekonomik çıkarılabilir biçimde biriktiği doğal alan; medium: malzeme, yer ve işleyiş ilişkisi gerektirir. Hintability HIGH: arama, kazı, işleme, ekonomi, güvenlik.\neasy/Yer altı: Kaynağın bulunduğu konum.\neasy/Kazı: Kayaca ulaşma işi.\neasy/Kaya: İçinde yararlı madde barınabilir.\neasy/İşçi: Çıkarma işinde çalışan kişi.\neasy/Tünel: Yeraltına erişim yolu.\neasy/Kömür: Çıkarılabilen yakıt türü.\neasy/Demir: Çıkarılabilen metal.\neasy/Harita: Kaynağın yerini gösterir.\neasy/Kamyon: Çıkarılan malzemeyi taşır.\nmedium/Damar: Değerli mineralin kaya içinde uzanan biçimi.\nmedium/Cevher: İşlenebilir mineralli malzeme.\nmedium/Sondaj: Derindeki kaynağı arama yöntemi.\nmedium/Ruhsat: Çıkarma hakkını veren belge.\nmedium/Ocak: Çıkarma işinin yürütüldüğü alan.\nmedium/Patlatma: Sert kayayı parçalama yöntemi.\nmedium/Zenginleştirme: Değerli maddeyi atıktan ayırma.\nmedium/Güvenlik lambası: Yeraltı çalışma ekipmanı.\nmedium/Jeolog: Kaynağı araştıran uzman.\nhard/Tenör: Kaya içindeki değerli madde oranı.\nhard/Rezerv: Ekonomik olarak çıkarılabilir miktar.\nhard/Yan kayaç: Kaynağı çevreleyen malzeme.\nhard/Açık işletme: Yüzeyden basamaklı çıkarma yöntemi.\nhard/Galeri: Yeraltında açılan çalışma koridoru.\nhard/Atık yığını: İşleme sonrası kalan malzeme.\nhard/Kırma tesisi: Büyük parçaları küçülten düzenek.\nhard/Yeraltı suyu: Kazıyı etkileyebilen doğal sıvı.\nhard/Metal fiyatı: Çıkarma kararını etkileyen ekonomik etken."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "6a19322b83a7b16446623ee1db0df675f3a13f6b0696acbc44495e9ff285e9e8",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "29706c7638ba4c4d2589356dcde94d1e612092eb5c3a23718a8b6e32c62b9f1d",
+    "batch_id": "c-760b9913c8ef-medium-b0002",
+    "runtime": {
+      "word": "Kıta kayması",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Levha",
+          "Deprem",
+          "Dünya",
+          "Okyanus",
+          "Hareket",
+          "Jeoloji",
+          "Milyon yıl",
+          "Yer kabuğu",
+          "Ayrılma"
+        ],
+        "medium": [
+          "Pangea",
+          "Wegener",
+          "Fosil",
+          "Tektonik",
+          "Kara parçaları",
+          "Dağ oluşumu",
+          "Atlas Okyanusu",
+          "Çarpışma",
+          "Deniz tabanı"
+        ],
+        "hard": [
+          "Afrika ve Güney Amerika kıyıları",
+          "Manyetik şeritler",
+          "Mantodaki akım",
+          "Jeolojik zaman",
+          "Himalaya",
+          "Okyanus ortası sırt",
+          "Paleocoğrafya",
+          "Volkan kuşağı",
+          "Kabuk çatlağı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya medium b0002 native Word+Hint generation",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T13:52:59.090677+00:00",
+      "rationale": "Kıta kayması: Coğrafya medium b0002 için yakın tekrar Kum tepesi yerine seçildi; 27 yeni ipucu bağımsız inceleme bekliyor."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "8fa679a36db76dcb1d6a4434888389f43594d8123e17123f5b3ff71899b5bc67",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c84d2544a5a5fda9c7ee2da272687cdb6e51497285ef037c5a599b98318b52af",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Enlem",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ekvator",
+          "Kuzey",
+          "Güney",
+          "Paralel",
+          "Koordinat",
+          "Harita",
+          "Derece",
+          "Kutup",
+          "Konum"
+        ],
+        "medium": [
+          "Sıfır çizgisi",
+          "Yengeç dönencesi",
+          "Oğlak dönencesi",
+          "Güneş açısı",
+          "İklim",
+          "Sıcaklık dağılımı",
+          "Küre",
+          "Yatay çizgi",
+          "Yarımküre"
+        ],
+        "hard": [
+          "Öğle gölgesi",
+          "Kutup yıldızı",
+          "Gece uzunluğu",
+          "Doksan derece",
+          "Güneşin dik gelişi",
+          "Tropikler",
+          "Kuzey ışıkları",
+          "Mevsim farkı",
+          "Ekinoks"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490581+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Koordinat kavramı; ekvator, iklim, konum"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "d688d3665a0bb0207428556c52a1478a5fec8078e67e0e68848a9643f2b0b727",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e61328e395ecfed804fd4e40d1b5de46108e579bd63c46883f201bdf938573a5",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Boylam",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Meridyen",
+          "Doğu",
+          "Batı",
+          "Greenwich",
+          "Koordinat",
+          "Harita",
+          "Derece",
+          "Saat farkı",
+          "Konum"
+        ],
+        "medium": [
+          "Başlangıç çizgisi",
+          "Yerel zaman",
+          "Kutup birleşimi",
+          "On beş derece",
+          "Tarih çizgisi",
+          "Dikey çizgi",
+          "Güneşin doğuşu",
+          "Yarımküre",
+          "Zaman dilimi"
+        ],
+        "hard": [
+          "Öğle vakti farkı",
+          "Sıfır meridyeni",
+          "Dünya'nın dönüşü",
+          "Kıtalararası uçuş",
+          "Dakika hesabı",
+          "Denizcilik kronometresi",
+          "Doğuya seyahat",
+          "Göksel konum",
+          "Kutup noktasında yakınsama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490587+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Koordinat kavramı; meridyen, saat, konum"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "feed3e31579cbf6c17dd46cacbe38cb4abb655006eecf17c1c6a60a55be13a71",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "95173d088fb59d19000b949267e28bdc0b7012ae107793381e2d241e3866702f",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Nüfus yoğunluğu",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "İnsan sayısı",
+          "Kalabalık",
+          "Şehir",
+          "Köy",
+          "Alan",
+          "Yerleşim",
+          "Harita",
+          "Kilometrekare",
+          "Dağılım"
+        ],
+        "medium": [
+          "Kişi başına alan",
+          "Göç",
+          "Konut sıkışıklığı",
+          "Metropol",
+          "Seyrek yerleşme",
+          "Sayım",
+          "Ekilebilir arazi",
+          "Ulaşım ağı",
+          "Büyük kent"
+        ],
+        "hard": [
+          "Bölme işlemi",
+          "Çöl ile metropol",
+          "Gece ışıkları haritası",
+          "Kentsel yığılma",
+          "Dağlık bölge",
+          "Yaşanabilir alan",
+          "Hizmet kapasitesi",
+          "Kırsal boşalma",
+          "Koroplet harita"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490591+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: İnsan coğrafyası; kent, alan, dağılım"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "d148f7f94eb60f16e0e4d39299de0c43d2b75c2cd69979cb9b123515ed5878fe",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8ed72b17335ce82273d77e8c5984600d319806e49dcc7a15483511e479c3f4dc",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "İklim kuşağı",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sıcaklık",
+          "Yağış",
+          "Dünya",
+          "Ekvator",
+          "Kutup",
+          "Mevsim",
+          "Harita",
+          "Bitki örtüsü",
+          "Bölge"
+        ],
+        "medium": [
+          "Tropikal",
+          "Ilıman",
+          "Soğuk",
+          "Enlem",
+          "Güneş ışınları",
+          "Çöl",
+          "Orman",
+          "Kutup çizgisi",
+          "Yeryüzü şeridi"
+        ],
+        "hard": [
+          "Yıllık sıcaklık ortalaması",
+          "Güneş açısı",
+          "Biyom",
+          "Köppen sınıflaması",
+          "Savandan tundraya",
+          "Dönenceler arası",
+          "Yüksek basınç",
+          "Sürekli kar örtüsü",
+          "Sıcaklık gradyanı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490595+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Geniş iklim alanı; sıcaklık, enlem, bitki"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "44429b08345ca918993a0598df5058ea645241d881cedebd7cae1597666b80f6",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "53dea3a2402acc9390fcdeaa70b084e3cd4530d3546f21ea82c5b9b40ca66362",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Yükselti",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Dağ",
+          "Deniz seviyesi",
+          "Metre",
+          "Tepe",
+          "Dağ eteği",
+          "Harita",
+          "Vadi",
+          "Zirve",
+          "Uçurum"
+        ],
+        "medium": [
+          "İzohips",
+          "Basınç",
+          "Hava sıcaklığı",
+          "Yokuş",
+          "Plato",
+          "Dağcılık",
+          "Düzlük",
+          "Tırmanış",
+          "Dikey uzaklık"
+        ],
+        "hard": [
+          "Oksijen azalması",
+          "Kar sınırı",
+          "Topografya",
+          "Hipsonometrik renk",
+          "Barometre",
+          "Sıfır noktası",
+          "Görüş hattı",
+          "Bitki basamağı",
+          "Uçak altimetresi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490598+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Arazi ölçüsü; rakım, sıcaklık, yer şekli"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "aa71d3f94191bea39dd7659dd5a82ae40786713519bc55d4564e7a80c5d75c2a",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "54c565cd5a71026ac158c664a4bd592a4eceba52df90a0c908314562f10f8f46",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Kapadokya",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Peri bacaları",
+          "Balon",
+          "Nevşehir",
+          "Mağara",
+          "Turizm",
+          "İç Anadolu",
+          "Kaya",
+          "Vadi",
+          "Yeraltı şehri"
+        ],
+        "medium": [
+          "Volkanik tüf",
+          "Göreme",
+          "Ürgüp",
+          "Avanos",
+          "Kaya kilisesi",
+          "Gün doğumu uçuşu",
+          "Oyma konut",
+          "Kızıl vadi",
+          "Çömlekçilik"
+        ],
+        "hard": [
+          "Erciyes külleri",
+          "Ihlara",
+          "Bizans freski",
+          "Yumuşak kaya",
+          "Rüzgâr aşındırması",
+          "Kervan yolu",
+          "Sıcak hava sepeti",
+          "Taş şapka",
+          "Derinkuyu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490602+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Tanınan bölge; peri bacası, tüf, turizm"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "37336d88c3c5dbba060620d3ee7843c7f83fc13a0df191f01fa01e242e0271a8",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2dd4b5a50da7ebd36c632fd8e969f89a88cf7ef932ca95d09bae6e4468ef0641",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Toros Dağları",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Akdeniz",
+          "Sıradağ",
+          "Anadolu",
+          "Zirve",
+          "Orman",
+          "Kar",
+          "Yayla",
+          "Güney",
+          "Geçit"
+        ],
+        "medium": [
+          "Gülek Boğazı",
+          "Antalya",
+          "Alanya",
+          "Çukurova",
+          "Sedir ağacı",
+          "Yörük",
+          "Kıyı ile iç kesim",
+          "Kalker",
+          "Tünel"
+        ],
+        "hard": [
+          "Alpin kıvrım",
+          "Karst mağarası",
+          "Bolkar",
+          "Aladağlar",
+          "Beydağları",
+          "Kar suyu",
+          "Kışlak yaylak",
+          "Yağış gölgesi",
+          "Dağ keçisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490605+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Tanınan sıradağ; Akdeniz, geçit, yükselti"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "67219095fd9c950b5bfd7b48004a9614a81c754874c7dfd6c9e4f0b1d9dc7816",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "46c3f4856ea1815f66edb6657ec337a8320c71379ea2bc479988ab64e7881b01",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Çanakkale Boğazı",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Şehitlik",
+          "Marmara",
+          "Ege",
+          "Gelibolu",
+          "Gemi",
+          "Türkiye",
+          "1915",
+          "Köprü",
+          "Deniz yolu"
+        ],
+        "medium": [
+          "Dardanel",
+          "Lapseki",
+          "Kilitbahir",
+          "Anzak",
+          "Truva yakınları",
+          "Akıntı",
+          "Kıyı topu",
+          "Feribot",
+          "İki yaka"
+        ],
+        "hard": [
+          "Nara Burnu",
+          "Seddülbahir",
+          "Deniz mayını",
+          "18 Mart",
+          "Amfibi çıkarma",
+          "Akbaş mevkii",
+          "Tuzlu su tabakası",
+          "Avrupa Asya geçişi",
+          "İtilaf donanması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490609+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Bilinen su geçidi; savaş, denizler, ulaşım"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "9e5d66bf724135b11782157ddd58762c7a5a857ce23550c42365a0c5035de33d",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "56d4d9883dd871052fd84f36251dc9e2b239048f91d94a3372f9c10c00c10991",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Hazar Denizi",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Azerbaycan",
+          "Rusya",
+          "İran",
+          "Tuzlu su",
+          "Petrol",
+          "Büyük göl",
+          "Kıyı",
+          "Balık",
+          "İç havza"
+        ],
+        "medium": [
+          "Bakü",
+          "Havyar",
+          "Kazakistan",
+          "Türkmenistan",
+          "Mersin balığı",
+          "Beş kıyı ülkesi",
+          "Doğal gaz",
+          "Kapalı su kütlesi",
+          "Su seviyesi"
+        ],
+        "hard": [
+          "Volga dökülmesi",
+          "Avrasya içleri",
+          "Hukuki statü tartışması",
+          "Apşeron Yarımadası",
+          "Endemik fok",
+          "Kara Boğaz Göl",
+          "Boru hattı",
+          "Tuzluluk farkı",
+          "Deniz seviyesinin altı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490613+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Bilinen iç su; kıyı ülkeleri, petrol, tuzluluk"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "aad6515883cc09c1638d3ee6df9f525bc57a073f3af6863eb7ee19d867cd6e46",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a2b96a716161816ddf1c08a86cd5676dd4eae1adecc6dcab867c963554868c48",
+    "batch_id": "c-760b9913c8ef-medium-b0003",
+    "runtime": {
+      "word": "Amazon Nehri",
+      "category": "Coğrafya",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Brezilya",
+          "Yağmur ormanı",
+          "Güney Amerika",
+          "Su",
+          "Tropik",
+          "Kano",
+          "Balık",
+          "Anakonda",
+          "Akarsu"
+        ],
+        "medium": [
+          "Peru",
+          "Havza",
+          "Ekvator",
+          "Sel",
+          "Yan kol",
+          "Manaus",
+          "Pirana",
+          "Büyük debi",
+          "Atlantik'e dökülme"
+        ],
+        "hard": [
+          "Andlardan doğuş",
+          "Rio Negro",
+          "Dünyanın en geniş havzası",
+          "Tatlı su çıkışı",
+          "Suların buluşması",
+          "Su altında kalan orman",
+          "Pembe yunus",
+          "Mevsimsel taşkın",
+          "Nehir adası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490616+00:00",
+      "rationale": "Bilinen ama konuşması düşünme ister; hintability HIGH: Bilinen akarsu; havza, orman, dünya"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_medium",
+      "record_sha256": "cb20b5c6e2ac848d521028a7e0401d54c431f8925a6554edc5abe8442eeac3b5",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f6fdf2ceef0552a73dec2d7686c0bb9e27c3c3dc34894abe6d959c4533c728bb",
+    "batch_id": "c-760b9913c8ef-hard-b0003",
+    "runtime": {
+      "word": "Okyanus hendeği",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Derin deniz",
+          "Su sütunu",
+          "Dalma",
+          "Karanlık",
+          "Denizaltı",
+          "Çukur",
+          "Tektonik hareket",
+          "Büyük basınç",
+          "Deniz dibi"
+        ],
+        "medium": [
+          "Mariana",
+          "Levha sınırı",
+          "Deprem odağı",
+          "Soğuk su",
+          "Deniz keşfi",
+          "Sonar ölçümü",
+          "Batma bölgesi",
+          "Deniz canlıları",
+          "Dar taban"
+        ],
+        "hard": [
+          "Tsunami kaynağı",
+          "Subdüksiyon",
+          "Basınç dayanımı",
+          "Pasifik ateş çemberi",
+          "Derinlik rekoru",
+          "Sediman birikimi",
+          "Dalıcı levha",
+          "Bentik yaşam",
+          "Sualtı robotu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.491816+00:00",
+      "rationale": "Genel kültürde bilinen daha özel kavram; hintability HIGH: Deniz tabanı çukuru; levha, basınç, derinlik"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_hard",
+      "record_sha256": "27ca3e60a43b5ff41b87620b51b037070e687a8636873821f7f47d62fd4cfb7e",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "49158656e370e86777f2f417fc9865bd1bca1362539a48d87012d2bfa5c7e030",
+    "batch_id": "c-760b9913c8ef-hard-b0003",
+    "runtime": {
+      "word": "Kıyı aşınması",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Dalga",
+          "Sahil",
+          "Kaya",
+          "Kum kaybı",
+          "Fırtına",
+          "Deniz",
+          "Uçurum",
+          "Yıkılma",
+          "Geri çekilme"
+        ],
+        "medium": [
+          "Falez",
+          "Ev tehdidi",
+          "Dalgaların çarpması",
+          "Tortu taşınması",
+          "Kumsal daralması",
+          "Liman etkisi",
+          "Deniz duvarı",
+          "Sahil yolu",
+          "Gelgit"
+        ],
+        "hard": [
+          "Kum takviyesi",
+          "Dalgakıran",
+          "Dalga enerjisi",
+          "Burun oluşumu",
+          "Doğal kemer",
+          "Kaya düşmesi",
+          "Mahmuz",
+          "Sediman bütçesi",
+          "Boyuna akıntı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.491824+00:00",
+      "rationale": "Genel kültürde bilinen daha özel kavram; hintability HIGH: Dalga ve kaya ilişkisi; falez, zaman, değişim"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_hard",
+      "record_sha256": "c664f0b230f48464e836c56d56907748b3e075a6edd879d038c3aef44f594e53",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "61ad269bfeaf933a17e1f46e7ddecdf056f05b74009bd7f18831dcab8ac6bb1a",
+    "batch_id": "c-760b9913c8ef-hard-b0003",
+    "runtime": {
+      "word": "Basınç kuşağı",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Hava",
+          "Rüzgâr",
+          "Dünya",
+          "Enlem",
+          "İklim",
+          "Yağış",
+          "Atmosfer",
+          "Harita",
+          "Sıcaklık"
+        ],
+        "medium": [
+          "Ekvator",
+          "Kutup",
+          "Alçalıcı hava",
+          "Yükselici hava",
+          "Mevsimsel kayma",
+          "Hava dolaşımı",
+          "Bulut örtüsü",
+          "Alize",
+          "Çöl iklimi"
+        ],
+        "hard": [
+          "Hadley hücresi",
+          "İzobar",
+          "Subtropik enlem",
+          "Dinamik alçak",
+          "Termik yüksek",
+          "Muson kayması",
+          "Jet akımı",
+          "Konverjans",
+          "Gradyan kuvveti"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.491828+00:00",
+      "rationale": "Genel kültürde bilinen daha özel kavram; hintability MEDIUM: Atmosfer dolaşımı; rüzgâr, enlem, yağış"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_hard",
+      "record_sha256": "ae05dc85b61632ad9612451dd3f49a54c7ceb7f712a290a08131ce8e7178eb2c",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d06efdf23eb99cfab9ba99866786cb3574a964f234308ace48dfb2899f328877",
+    "batch_id": "c-760b9913c8ef-hard-b0003",
+    "runtime": {
+      "word": "Kıta buzulu",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Donmuş su",
+          "Kar",
+          "Soğuk",
+          "Kutup",
+          "Kalın tabaka",
+          "Beyaz örtü",
+          "Erime",
+          "Kara parçası",
+          "Çok geniş alan"
+        ],
+        "medium": [
+          "Antarktika",
+          "Grönland",
+          "Yavaş akış",
+          "Deniz seviyesi",
+          "Birikmiş kar",
+          "Altındaki kaya",
+          "Uydu ölçümü",
+          "Yüzey yarığı",
+          "Tatlı su deposu"
+        ],
+        "hard": [
+          "Birikim alanı",
+          "İklim arşivi",
+          "İzostatik yükselme",
+          "Kalving",
+          "Albedo",
+          "Yüzen platform",
+          "Taban sürtünmesi",
+          "Eski iklim izi",
+          "Kütle dengesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.491832+00:00",
+      "rationale": "Genel kültürde bilinen daha özel kavram; hintability HIGH: Geniş buz örtüsü; kutup, iklim, hareket"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_hard",
+      "record_sha256": "8511d838944b0eed81b53b3cae76f2bb7a180e5b9e59d418715b80a29e73e263",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "64b3a7bd529ab1825b99b00642f0cd0647d1adf100149a410e7f88d3d669cb57",
+    "batch_id": "c-760b9913c8ef-hard-b0003",
+    "runtime": {
+      "word": "İzohips",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Harita",
+          "Yükseklik",
+          "Dağ",
+          "Çizgi",
+          "Tepe",
+          "Yamaç",
+          "Vadi",
+          "Arazi",
+          "Eğim"
+        ],
+        "medium": [
+          "Tırmanış rotası",
+          "Kapalı eğri",
+          "Sık çizgiler",
+          "Topografya",
+          "Rakım okuma",
+          "V biçimi",
+          "Deniz seviyesi",
+          "Harita ölçeği",
+          "Kroki"
+        ],
+        "hard": [
+          "İrtifa aralığı",
+          "Boyun noktası",
+          "Sırt hattı",
+          "Eğim hesabı",
+          "Profil çıkarma",
+          "İç içe halkalar",
+          "Nirengi noktası",
+          "Hipsometrik katman",
+          "Çöküntü taraması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.491836+00:00",
+      "rationale": "Genel kültürde bilinen daha özel kavram; hintability MEDIUM: Eşyükselti çizgisi; harita, eğim, topoğrafya"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_hard",
+      "record_sha256": "4b69e27dd25ccde52c588e58c1ec3c15a8dda9374fdcd74e39fe2059c6bbf640",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7d1fb61f421e6d4671a153591e444e93730a36b3be46d29943d9e2194a8c56a5",
+    "batch_id": "c-760b9913c8ef-hard-b0003",
+    "runtime": {
+      "word": "Bering Boğazı",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Asya",
+          "Amerika",
+          "Deniz",
+          "Dar geçit",
+          "Alaska",
+          "Rusya",
+          "Soğuk su",
+          "Harita",
+          "Kuzey"
+        ],
+        "medium": [
+          "Sibirya",
+          "Pasifik",
+          "Arktik",
+          "Diomede adaları",
+          "Gemi rotası",
+          "Buzlu deniz",
+          "Göç yolu",
+          "Kıtalar arası",
+          "Çukçi Denizi"
+        ],
+        "hard": [
+          "Çukçi halkı",
+          "Kara köprüsü",
+          "Tarih öncesi göç",
+          "Tarih çizgisi",
+          "Deniz seviyesi düşüşü",
+          "Balina göçü",
+          "İki saat dilimi",
+          "Sınır devriyesi",
+          "Açık su mevsimi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.491840+00:00",
+      "rationale": "Genel kültürde bilinen daha özel kavram; hintability HIGH: Asya-Amerika geçidi; buz, göç, okyanus"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_hard",
+      "record_sha256": "e652a2ede08cfee6066e2740fbb0143d7280a66885218228c31f62740ba07245",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "782d6e4154a487f2b497ee54c91021dcb21fc94eb5649a3448c435797c38905b",
+    "batch_id": "c-760b9913c8ef-hard-b0003",
+    "runtime": {
+      "word": "And Dağları",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Güney Amerika",
+          "Yüksek zirve",
+          "Şili",
+          "Peru",
+          "Kar",
+          "Yürüyüş",
+          "Uzun sıra",
+          "Batı kıyısı",
+          "Lama"
+        ],
+        "medium": [
+          "Aconcagua",
+          "İnka",
+          "Altiplano",
+          "Volkan",
+          "Pasifik kıyısı",
+          "Yüksek plato",
+          "Bakır madeni",
+          "Kondor",
+          "Bolivya"
+        ],
+        "hard": [
+          "Nazka levhası",
+          "Atacama yağış gölgesi",
+          "Patagonya buzulları",
+          "Kinoa tarlası",
+          "Tektonik yükselme",
+          "Kordilyera",
+          "Titicaca",
+          "Puna iklimi",
+          "Deprem kuşağı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.491843+00:00",
+      "rationale": "Genel kültürde bilinen daha özel kavram; hintability HIGH: Güney Amerika sıradağı; deprem, zirve, ülkeler"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_hard",
+      "record_sha256": "04a3a27c07c257a30decf28e5f1b291d5f521bbe07fb4428632ca796fc52d480",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c39884c2c9ad4d95687ec051171a65b15741bd54d217d54bc1729030ef4f1c80",
+    "batch_id": "c-760b9913c8ef-hard-b0003",
+    "runtime": {
+      "word": "Sahra Çölü",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Afrika",
+          "Kum",
+          "Sıcak",
+          "Deve",
+          "Vaha",
+          "Kuraklık",
+          "Güneş",
+          "Uzun yolculuk",
+          "Kum fırtınası"
+        ],
+        "medium": [
+          "Kuzey Afrika",
+          "Berberi",
+          "Hurma ağacı",
+          "Gece soğuğu",
+          "Fenek",
+          "Tuz düzlükleri",
+          "Kervan",
+          "Nil",
+          "Çakıl düzlüğü"
+        ],
+        "hard": [
+          "Harmattan",
+          "Erg",
+          "Hamada",
+          "Sahel sınırı",
+          "Tassili kaya resmi",
+          "Çad Gölü",
+          "Fosil akarsu",
+          "Sirokko",
+          "Yeraltı akiferi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.491847+00:00",
+      "rationale": "Genel kültürde bilinen daha özel kavram; hintability HIGH: Büyük çöl; Afrika, iklim, kum"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_hard",
+      "record_sha256": "e968e7ca67e78706b9c9c820bf4de306b001a6f5157f9b3def2cdaee27724eaa",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "32920fa9eedd4c9eb8660ccf03a9dca3098143ff047376f7cef6268bcd4fb2a1",
+    "batch_id": "c-760b9913c8ef-hard-b0003",
+    "runtime": {
+      "word": "Grönland",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Buz",
+          "Ada",
+          "Kutup",
+          "Soğuk",
+          "Kar",
+          "Kuzey",
+          "Deniz",
+          "Kutup ayısı",
+          "Arktik"
+        ],
+        "medium": [
+          "Danimarka",
+          "İnuit",
+          "Nuuk",
+          "Buz örtüsü",
+          "Fiyort",
+          "Köpek kızağı",
+          "Kuzey ışıkları",
+          "Atlantik",
+          "Avcılık"
+        ],
+        "hard": [
+          "İklim arşivi",
+          "Kalaallit Nunaat",
+          "Misk öküzü",
+          "Kuzey Kutup Dairesi",
+          "Deniz seviyesi",
+          "Erik Kızıl",
+          "Disko Körfezi",
+          "Buzsuz kıyı",
+          "Kutup gecesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.491851+00:00",
+      "rationale": "Genel kültürde bilinen daha özel kavram; hintability HIGH: Büyük ada; buz, kuzey, özerklik"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_hard",
+      "record_sha256": "a1f03bed58d838293071e70d3eb93dec200c3ede7f0188d7711be07cf386185c",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8f365016912d4cbd2330535f68aa979da858409c8b15e297330c9bb6b8984a06",
+    "batch_id": "c-760b9913c8ef-hard-b0003",
+    "runtime": {
+      "word": "Aral Gölü",
+      "category": "Coğrafya",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Orta Asya",
+          "Çekilen su",
+          "Tuz",
+          "Eski kıyı",
+          "Balıkçı teknesi",
+          "Kuraklık",
+          "Harita",
+          "Kurutulmuş yatak",
+          "Çölleşme"
+        ],
+        "medium": [
+          "Kazakistan",
+          "Özbekistan",
+          "Pamuk tarlası",
+          "Sulama kanalı",
+          "Amuderya",
+          "Siriderya",
+          "Tuz fırtınası",
+          "Balıkçılığın çöküşü",
+          "Bölünmüş havza"
+        ],
+        "hard": [
+          "Moynak",
+          "Kokaral Barajı",
+          "Kuzey havzası",
+          "Gemi mezarlığı",
+          "Sovyet sulaması",
+          "Su saptırma",
+          "Yerel iklim değişimi",
+          "Solunum hastalığı",
+          "Ekolojik felaket"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.491854+00:00",
+      "rationale": "Genel kültürde bilinen daha özel kavram; hintability MEDIUM: Çekilen iç göl; Orta Asya, pamuk, çevre"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_hard",
+      "record_sha256": "413fd19858ed1efbf59d6638da014b502c44e94093cbe7da80548fcf75ae6df3",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d2a519c9268ceec809a6fdf1814dbc8349d06505652c2df76d28a2fcec99650a",
+    "batch_id": "c-760b9913c8ef-easy-b0003",
+    "runtime": {
+      "word": "Afrika",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Sahra",
+          "Aslan",
+          "Fil",
+          "Safari",
+          "Nil",
+          "Çöl",
+          "Savana",
+          "Mısır",
+          "Ekvator"
+        ],
+        "medium": [
+          "Kıta",
+          "Sıcaklık",
+          "Yağmur ormanı",
+          "Kahve",
+          "Fas",
+          "Kenya",
+          "Akdeniz kıyısı",
+          "Büyük Rift Vadisi",
+          "Madagaskar"
+        ],
+        "hard": [
+          "Baobab",
+          "Serengeti",
+          "Sömürgecilik",
+          "Sahel",
+          "Viktorya Gölü",
+          "Kilimanjaro",
+          "Nijer deltası",
+          "Etiyopya Yaylası",
+          "İnsanlığın beşiği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.489999+00:00",
+      "rationale": "Günlük ve geniş tanınır; hintability HIGH: Yaygın kıta adı; iklim, fauna, tarih\nRevizyon easy/Savanna → Savana: bağımsız inceleme sorunu giderildi.\nRevizyon hard/Piramidin güneyi → Etiyopya Yaylası: bağımsız inceleme sorunu giderildi."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "a5fc876e7879ecf571eb567a1f8a98e42689f4893d24eb22cdcbf1a957ec905e",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "87111bb9f7785c686d50c427e40b0894488d3fb0311c2136122e360fdb0112db",
+    "batch_id": "c-760b9913c8ef-easy-b0003",
+    "runtime": {
+      "word": "Asya",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Çin",
+          "Hindistan",
+          "Japonya",
+          "Himalaya",
+          "Pirinç",
+          "Bambu",
+          "Kaplan",
+          "Pasifik",
+          "Sibirya"
+        ],
+        "medium": [
+          "Kıta",
+          "Muson",
+          "İpek Yolu",
+          "Gobi",
+          "Endonezya",
+          "Baharat",
+          "Nüfus yoğunluğu",
+          "Tayga",
+          "Moğolistan"
+        ],
+        "hard": [
+          "Everest",
+          "Urallar",
+          "Bengal Körfezi",
+          "Mekong",
+          "Anadolu",
+          "Sarı Irmak",
+          "Bozkır kuşağı",
+          "Tektonik levha",
+          "Tibet Platosu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490076+00:00",
+      "rationale": "Günlük ve geniş tanınır; hintability HIGH: Yaygın kıta adı; büyüklük, kültür, iklim"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "920f3e45fc5bc6af29c1787765805af33f4b3bd03aef6e96e3ef33c43b5b7249",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ff4928fafd3421d7617e33e2cea8c78dc3541984f27bfa3ee53c8b7fa8702d1c",
+    "batch_id": "c-760b9913c8ef-easy-b0003",
+    "runtime": {
+      "word": "Avrupa",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Fransa",
+          "Almanya",
+          "İtalya",
+          "İspanya",
+          "İngiltere",
+          "Alpler",
+          "Paris",
+          "Roma",
+          "Akdeniz"
+        ],
+        "medium": [
+          "Kıta",
+          "Ren Nehri",
+          "Birlik",
+          "Schengen",
+          "Balkanlar",
+          "İskandinavya",
+          "Orta Çağ",
+          "Sanayi Devrimi",
+          "Tren ağı"
+        ],
+        "hard": [
+          "Urallar",
+          "Manş Denizi",
+          "Tuna Havzası",
+          "Rönesans",
+          "Gotik katedral",
+          "Benelüks",
+          "Baltık kıyısı",
+          "Euro",
+          "Demir Perde"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490081+00:00",
+      "rationale": "Günlük ve geniş tanınır; hintability HIGH: Yaygın kıta adı; kültür, harita, siyaset"
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "efd68e71c3ec65d1fba77870602990d03d9b7b72e21797788abbd22242f77a6c",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "afca0519c4e7fbbbfb2234f5aed9f20ed23c10bd4c1ea8ad6160aac038660997",
+    "batch_id": "c-760b9913c8ef-easy-b0003",
+    "runtime": {
+      "word": "Karadeniz",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Köpük",
+          "Samsun",
+          "Trabzon",
+          "Hamsi",
+          "Kıyı",
+          "Dalga",
+          "Liman",
+          "Gemi",
+          "Yağmur"
+        ],
+        "medium": [
+          "Rusya",
+          "Gürcistan",
+          "Ukrayna",
+          "Boğaz",
+          "Fındık",
+          "Çay tarlası",
+          "Sinop",
+          "Balıkçı teknesi",
+          "Fırtına"
+        ],
+        "hard": [
+          "Tuna deltası",
+          "Tuzluluk",
+          "Kıyı akıntısı",
+          "Derin havza",
+          "Oksijensiz dip",
+          "Kırım",
+          "Batum",
+          "Yayla göçü",
+          "Nemli iklim"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490085+00:00",
+      "rationale": "Günlük ve geniş tanınır; hintability HIGH: Tanınan deniz; kıyı, iklim, kültür\nRevizyon medium/Kuzey kıyısı → Fırtına: yakın tekrar giderildi."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "be4a8ad67e0c8d745cc87b59e2f745acb675668fee4466777859789593b5034b",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6b6fd8f45bf8bb32abfe85a55664d0ae3a66cb3410c56e9f8ed28fa4902e0d62",
+    "batch_id": "c-760b9913c8ef-easy-b0003",
+    "runtime": {
+      "word": "Akdeniz",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yat",
+          "Antalya",
+          "Yaz",
+          "Plaj",
+          "Zeytin",
+          "Limon",
+          "Sıcak",
+          "Balık",
+          "Kıyı"
+        ],
+        "medium": [
+          "İtalya",
+          "Yunanistan",
+          "Kıbrıs",
+          "Portakal",
+          "Turizm",
+          "Çam ormanı",
+          "Liman",
+          "Mavi yolculuk",
+          "Tuzluluk"
+        ],
+        "hard": [
+          "Cebelitarık",
+          "Toroslar",
+          "Maki",
+          "Fenikeliler",
+          "Levanten",
+          "Kızıldeniz bağlantısı",
+          "Kıyı uygarlıkları",
+          "Yaz kuraklığı",
+          "Deniz kaplumbağası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490089+00:00",
+      "rationale": "Günlük ve geniş tanınır; hintability HIGH: Tanınan deniz; iklim, kıyı, tarih\nRevizyon easy/Tekne → Limon: yakın tekrar giderildi."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "2d2800ac54fee3fc455b6e5e8cfd4f80b16477d4961675e8407cea33130aad28",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b476a0fb2a3884c48e9ea18bf3f2606a742ea2736496436ebd4569c2a3a682eb",
+    "batch_id": "c-760b9913c8ef-easy-b0003",
+    "runtime": {
+      "word": "İstanbul Boğazı",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kız Kulesi",
+          "Vapur",
+          "Köprü",
+          "Simit",
+          "Deniz",
+          "Asya",
+          "Avrupa",
+          "Sahil",
+          "Martı"
+        ],
+        "medium": [
+          "Karadeniz",
+          "Marmara",
+          "Akıntı",
+          "Yunus sürüsü",
+          "Hisar",
+          "Arnavutköy",
+          "Yalı",
+          "Balıkçı ağı",
+          "Deniz trafiği"
+        ],
+        "hard": [
+          "Rumeli Feneri",
+          "Denizaltı tüneli",
+          "Lodos",
+          "Kuzey güney geçişi",
+          "Sis düdüğü",
+          "Tarihî geçit",
+          "Kılavuz kaptan",
+          "Ortaköy Camisi",
+          "Kandilli"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490094+00:00",
+      "rationale": "Günlük ve geniş tanınır; hintability HIGH: Tanınan su geçidi; kıtalar, kent, ulaşım\nRevizyon hard/Yüzey akıntısı → Ortaköy Camisi: bağımsız inceleme sorunu giderildi.\nRevizyon hard/Dümen rotası → Kandilli: bağımsız inceleme sorunu giderildi.\nRevizyon medium/Kule → Arnavutköy: bağımsız incelemede belirlenen yakın tekrar giderildi.\nRevizyon hard/İki kıta → Rumeli Feneri: bağımsız incelemede belirlenen yakın tekrar giderildi.\nRevizyon hard/Yük gemisi → Sis düdüğü: bağımsız incelemede belirlenen yakın tekrar giderildi.\nRevizyon medium/Feribot → Yunus sürüsü: deniz canlısı çağrışımı.\nRevizyon medium/Kıyı şeridi → Balıkçı ağı: kıyı deneyiminden ayrı avcılık nesnesi.\nRevizyon easy/Gemi → Simit: yakın tekrar giderildi."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "eb9e14f48853adc78f516e2b40bc0ae25c6718698ec27941151b6f5123747371",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ad986a4bf807caf5bfc13a1ddd6847357e8b57eddf7bf8565d2b463844581b5c",
+    "batch_id": "c-760b9913c8ef-easy-b0003",
+    "runtime": {
+      "word": "Ağrı Dağı",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "İshak Paşa Sarayı",
+          "Zirve",
+          "Kar",
+          "Doğu Anadolu",
+          "Tırmanış",
+          "Yükseklik",
+          "Volkan",
+          "İran sınırı",
+          "Buzul"
+        ],
+        "medium": [
+          "Iğdır",
+          "Doğubayazıt",
+          "Nuh tufanı",
+          "Krater",
+          "Kamp",
+          "Yamaç",
+          "Kış",
+          "Lav",
+          "Manzara"
+        ],
+        "hard": [
+          "Yaban keçisi",
+          "Gün doğumu silüeti",
+          "Bazalt",
+          "Tırmanış izni",
+          "Büyük zirve",
+          "Küçük zirve",
+          "Meteoroloji",
+          "İrtifa hastalığı",
+          "Serdarbulak Yaylası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490098+00:00",
+      "rationale": "Günlük ve geniş tanınır; hintability HIGH: Tanınan zirve; volkan, sınır, kültür\nRevizyon hard/Kalıcı kar → Gün doğumu silüeti: yakın tekrar giderildi.\nRevizyon hard/Stratovolkan → Yaban keçisi: yakın tekrar giderildi.\nRevizyon hard/Volkan konisi → Serdarbulak Yaylası: yakın tekrar giderildi."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "2e4a66ccdebbbe4e937b52b3644b06187c5b96d787fcc14236dd5dab92421fa8",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4f80e88aca95fe4c6661159a74897365502ea5d7e428665b505aed7a9ef2e937",
+    "batch_id": "c-760b9913c8ef-easy-b0003",
+    "runtime": {
+      "word": "Van Gölü",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Gevaş",
+          "Ahlat",
+          "Su",
+          "Ada",
+          "Tekne",
+          "Balık",
+          "Kıyı",
+          "Doğu Anadolu",
+          "Tuzlu"
+        ],
+        "medium": [
+          "Akdamar",
+          "İnci kefali",
+          "Soda",
+          "Tatvan",
+          "Feribot",
+          "Nemrut Dağı",
+          "Buharlaşma",
+          "Gün batımı",
+          "Havza"
+        ],
+        "hard": [
+          "Alkali su",
+          "Su seviyesi",
+          "Mikrobiyalit",
+          "Süphan Dağı",
+          "Urartu",
+          "İlkbahar göçü",
+          "Kıyı yerleşimi",
+          "Volkanik set",
+          "Sazlık kuşları"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490102+00:00",
+      "rationale": "Günlük ve geniş tanınır; hintability HIGH: Tanınan göl; bölge, tuzluluk, kültür\nRevizyon hard/Aras yönü → Süphan Dağı: bağımsız inceleme sorunu giderildi.\nRevizyon hard/Kapalı havza → Su seviyesi: yakın tekrar giderildi.\nRevizyon hard/Tuz oranı → Sazlık kuşları: yakın tekrar giderildi."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "38d6e261d20333897497d14671d8d4054b806423822e6921d270fa0fcc8512db",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a9180d540218e2a9a90c353dc7100eca74c7f3b150dfbc4b224d2e6c0c9af415",
+    "batch_id": "c-760b9913c8ef-easy-b0003",
+    "runtime": {
+      "word": "Fırat Nehri",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kıyı",
+          "Su",
+          "Baraj",
+          "Akarsu",
+          "Doğu Anadolu",
+          "Suriye",
+          "Irak",
+          "Köprü",
+          "Sulama"
+        ],
+        "medium": [
+          "Dicle",
+          "Zeugma mozaikleri",
+          "Mezopotamya",
+          "Havza",
+          "Hidroelektrik",
+          "Erzincan",
+          "Birecik",
+          "Tarım",
+          "Akış"
+        ],
+        "hard": [
+          "Murat kolu",
+          "Karasu kolu",
+          "Bereketli Hilal",
+          "Taşkın ovası",
+          "Keban",
+          "Karkamış",
+          "Alüvyon",
+          "Sınır aşan su",
+          "Güneydoğu rotası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490106+00:00",
+      "rationale": "Günlük ve geniş tanınır; hintability HIGH: Tanınan akarsu; havza, baraj, tarih\nRevizyon medium/Atatürk Barajı → Zeugma mozaikleri: yakın tekrar giderildi."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "ebf6f90e66a760b55e098263100cbf161e4fbb80f285fef9c3ddb23b311777e7",
+      "notes": []
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6ab6038d747ae78a35ab0c9512260b229d005ce62d2ba7a67afcea49a85ff2fd",
+    "batch_id": "c-760b9913c8ef-easy-b0003",
+    "runtime": {
+      "word": "Pamukkale",
+      "category": "Coğrafya",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Beyaz",
+          "Su",
+          "Havuz",
+          "Turist",
+          "Denizli",
+          "Sıcak",
+          "Merdiven",
+          "Fotoğraf",
+          "Tatil"
+        ],
+        "medium": [
+          "Traverten",
+          "Kaplıca",
+          "Mineral",
+          "Roma hamamı",
+          "Hierapolis",
+          "Termal kaynak",
+          "Kalsiyum",
+          "Yamaç",
+          "Roma yolu"
+        ],
+        "hard": [
+          "Buhar bulutu",
+          "Karbonat",
+          "Su akışı",
+          "Doğal teras",
+          "UNESCO",
+          "Nekropol",
+          "Jeotermal",
+          "Çökelme",
+          "Çıplak ayak"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Coğrafya b0003 native Word Agent generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-07T19:05:33.490109+00:00",
+      "rationale": "Günlük ve geniş tanınır; hintability HIGH: Tanınan doğal alan; traverten, turizm, sıcak su\nRevizyon medium/Terasa → Roma hamamı: bağımsız inceleme sorunu giderildi.\nRevizyon medium/Antik kent → Roma yolu: yakın tekrar giderildi.\nRevizyon hard/Kireçtaşı birikimi → Buhar bulutu: yakın tekrar giderildi."
+    },
+    "quality": {
+      "decision": "PASS",
+      "reviewer": "quality_recovery",
+      "record_sha256": "ebcb443a99e8fa77bb82fb2d66c9cbaf23755eebfef529974c264c200252afe2",
+      "notes": []
+    }
   }
 ]
