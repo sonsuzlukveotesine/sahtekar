@@ -1,10 +1,10 @@
 {
   "schema_version": "2",
   "batch_id": "c-c98a35a1a283-hard-b0009",
-  "checkpoint_sha256": "1055d5c61a1a1cd2da0e1ee6565981a1fb54c6d5241ec38f7bb59f2ec2c5b783",
-  "reviewer": "quality_agent_art_later",
+  "checkpoint_sha256": "a5aa96e38fe553b77c171f82c7799cd4b1bd8d0e57cb23b31fcae6f24f1f12a9",
+  "reviewer": "codex_semantic_review_art_finalize",
   "producer": "hint_agent_art_b0009",
-  "decision": "REVISE",
+  "decision": "PASS",
   "semantic_cross_record_check": "PASS",
   "changed_record_cross_check": "PASS",
   "hint_positions": {
@@ -43,285 +43,89 @@
     ]
   },
   "previous_review": {
-    "path": "data/review_history/c-c98a35a1a283-hard-b0009/b72a2105eb0de066613dcd6216e56b967295d1444368e7880ca8d9826b0f0fff.json",
-    "sha256": "b72a2105eb0de066613dcd6216e56b967295d1444368e7880ca8d9826b0f0fff"
+    "path": "data/review_history/c-c98a35a1a283-hard-b0009/16ac3dfdeb96046c10e496b47ab1995567d1be840f7856b3a7d77aa289b335b4.json",
+    "sha256": "16ac3dfdeb96046c10e496b47ab1995567d1be840f7856b3a7d77aa289b335b4"
   },
   "records": [
     {
       "record_id": "ca9c858bc6bf8441446cb42c1ea5f2da417bec74710dd602c87ed4fe6a07e866",
-      "record_sha256": "ba5fcd54e160278d12ec8f65282753f088bafd1e6f297f686e2bc7d5c588067a",
-      "decision": "REVISE",
+      "record_sha256": "8602663ef5a1437eda9f23efa54272d91e98d0ee9f357eed6434d574edfac8df",
+      "decision": "PASS",
       "word_decision": "PASS",
       "coverage": "all_27_hints_reviewed",
-      "hint_issues": [
-        {
-          "difficulty": "medium",
-          "index": 4,
-          "decision": "REVISE",
-          "reason": "Şifreli notlar, easy[6] Ayna yazısı ile aynı gizlenmiş yazı yöntemine dönüyor."
-        },
-        {
-          "difficulty": "medium",
-          "index": 7,
-          "decision": "REVISE",
-          "reason": "Resimde yumuşak geçiş, easy[8] Sfumato tekniğinin doğrudan açıklaması."
-        },
-        {
-          "difficulty": "hard",
-          "index": 7,
-          "decision": "REVISE",
-          "reason": "Oranları ölçülen beden, medium[5] İnsan bedeninin oranı ile eş anlamlı inceleme ilişkisi."
-        }
-      ]
+      "hint_issues": []
     },
     {
       "record_id": "70fe26fd8769cba1d7b3a28f3bda1199ad4950c77c4f58ca4f87b98d2570ee7f",
-      "record_sha256": "8a655c53779f3cdf352246e59178130979a1c2f5e138f720153229eeb887b5ce",
-      "decision": "REVISE",
+      "record_sha256": "c829c53cf03208ecc2f3ed7af0385eb8b9b6530004a4e4777c36f75b9df11b0f",
+      "decision": "PASS",
       "word_decision": "PASS",
       "coverage": "all_27_hints_reviewed",
-      "hint_issues": [
-        {
-          "difficulty": "hard",
-          "index": 1,
-          "decision": "REVISE",
-          "reason": "Kendi yüzünü bir gösteriye çevirmek, medium[5] Kendi imajını sahneleme ile aynı kendini sunma ilişkisini yineliyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 5,
-          "decision": "REVISE",
-          "reason": "Katı nesnenin akışa geçmesi, medium[8] Eriyen biçimler ile aynı erime dönüşümünü yeniden ifade ediyor."
-        },
-        {
-          "difficulty": "medium",
-          "index": 7,
-          "decision": "REVISE",
-          "reason": "Düşsel nesne, easy[5] Rüya görüntüleri ile aynı rüya imgesi ilişkisini tekrar ediyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 6,
-          "decision": "REVISE",
-          "reason": "Uykusuz rüya görüntüsü, easy[5] Rüya görüntüleri ile aynı düşsel görüntü ilişkisini mecazla tekrarlıyor."
-        }
-      ]
+      "hint_issues": []
     },
     {
       "record_id": "22c20ee50bcd45c34132dcef969a99d67d8d466e77f8da0c0cad5293b649c6e1",
-      "record_sha256": "fe39f8acee71cba056c50b3739bf368ccd69b19e1e34f069c5159710bdf8e1c4",
-      "decision": "REVISE",
+      "record_sha256": "a70073fd146d496b55a2cbe596dfe10852c874587f64710f64e117b50d576f1b",
+      "decision": "PASS",
       "word_decision": "PASS",
       "coverage": "all_27_hints_reviewed",
-      "hint_issues": [
-        {
-          "difficulty": "hard",
-          "index": 1,
-          "decision": "REVISE",
-          "reason": "Tavana uzanan fırça, medium[3] Tavanda fresk ile aynı tavan resmi yapma ilişkisini yineliyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 3,
-          "decision": "REVISE",
-          "reason": "Mermerden çıkan genç savaşçı, easy[0] Davut heykeli ile aynı yapıtı betimliyor."
-        }
-      ]
+      "hint_issues": []
     },
     {
       "record_id": "b5088cb9f9558295117a76f110e745069e804b905ae5aa86162c94ef99feb5c5",
-      "record_sha256": "e6170f643b286d149b896d78d070705e04bfe87137ece6db865315edba45bf8a",
-      "decision": "REVISE",
+      "record_sha256": "9a317b7d10d2327f67bad79365378e354a007c8a86e51e4348bf54729b4afda7",
+      "decision": "PASS",
       "word_decision": "PASS",
       "coverage": "all_27_hints_reviewed",
-      "hint_issues": [
-        {
-          "difficulty": "hard",
-          "index": 3,
-          "decision": "REVISE",
-          "reason": "Alışveriş rafından sergiye, medium[1] Gündelik ürünün galeriye girişi ile eş anlamlı sanat bağlamına geçiş."
-        },
-        {
-          "difficulty": "hard",
-          "index": 7,
-          "decision": "REVISE",
-          "reason": "Gümüş peruk altındaki bakış, medium[5] Gümüş saç ile aynı ayırt edici görünüm ilişkisini yineliyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 8,
-          "decision": "REVISE",
-          "reason": "Çoğaltılan tekil yüz, medium[0] Seri üretim görüntüsü ve easy[4] Tekrarlanan yüzler ile aynı seri portre ilişkisini tekrar ediyor."
-        }
-      ]
+      "hint_issues": []
     },
     {
       "record_id": "599e2fb348cb8a2cc505f75b81043b4418f2eed5e062f6c67e27531086c45f0a",
-      "record_sha256": "ea083123eedaeae2f6ad5020252a5facb7ec40472e6292aaafae29ef9ca45093",
-      "decision": "REVISE",
+      "record_sha256": "3466e55547a95093f0bc11007d606f3dc6ced5cf1e00edb148b49f1663ec02ef",
+      "decision": "PASS",
       "word_decision": "PASS",
       "coverage": "all_27_hints_reviewed",
-      "hint_issues": [
-        {
-          "difficulty": "hard",
-          "index": 1,
-          "decision": "REVISE",
-          "reason": "Kubbeyi hafifleten hesap, medium[3] Kubbe mühendisliği ile aynı kubbe tekniği ilişkisini tekrar ediyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 2,
-          "decision": "REVISE",
-          "reason": "İki şehrin ufkundaki imza, easy[0] Süleymaniye ve easy[1] Selimiye eserlerini dolaylı biçimde birleştiriyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 8,
-          "decision": "REVISE",
-          "reason": "Göğe yükselen taş denge, medium[8] Taşta denge ile aynı yapı dengesi ilişkisini mecazla tekrar ediyor."
-        }
-      ]
+      "hint_issues": []
     },
     {
       "record_id": "19ab3a96eca8d49b8eb296edc057ddd9dd0b3093b11a285df17e4e804ef69dc0",
-      "record_sha256": "6f38b8821052b639e95a692c9d07f1c2cb34ba7a9b15f9ceee0cbd86e94b6561",
-      "decision": "REVISE",
+      "record_sha256": "eab9854b42650e560862b786ffe7ccbb76acf71cd153f54c7cedf13b52150959",
+      "decision": "PASS",
       "word_decision": "PASS",
       "coverage": "all_27_hints_reviewed",
-      "hint_issues": [
-        {
-          "difficulty": "hard",
-          "index": 2,
-          "decision": "REVISE",
-          "reason": "Gece ortaya çıkan duvar, medium[1] Gece yapılan duvar işi ile eş anlamlı sahne."
-        },
-        {
-          "difficulty": "hard",
-          "index": 4,
-          "decision": "REVISE",
-          "reason": "Beton üstünde gecelik sürpriz, medium[6] Sokakta sürpriz eser ile aynı beklenmedik sokak eseri ilişkisini yineliyor."
-        }
-      ]
+      "hint_issues": []
     },
     {
       "record_id": "5882b96c55560dd68b064eac98c883670782fe23edb8a8d519dadb88ea72824f",
-      "record_sha256": "9a5d57641dcdbcd3881ff4ca16453d2e3e3633019e95d17babd73d1091201b2e",
-      "decision": "REVISE",
+      "record_sha256": "2d94c09cd698cba3f771dec98b2448980f7cea50143fedcc00d13a215154a977",
+      "decision": "PASS",
       "word_decision": "PASS",
       "coverage": "all_27_hints_reviewed",
-      "hint_issues": [
-        {
-          "difficulty": "hard",
-          "index": 1,
-          "decision": "REVISE",
-          "reason": "1937 sergisindeki sessiz tanık, medium[0] 1937 Paris sergisi ile aynı ilk sergileme ilişkisini yineliyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 4,
-          "decision": "REVISE",
-          "reason": "Paris’te gösterilen İspanyol yara, medium[0] 1937 Paris sergisi ile aynı Paris sergilemesini betimliyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 5,
-          "decision": "REVISE",
-          "reason": "Bombaların ardından resim, easy[3] Bombalanan kasaba ile aynı bombardıman kaynak ilişkisini tekrarlıyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 7,
-          "decision": "REVISE",
-          "reason": "Işık altında parçalanan dünya, medium[5] Işık taşıyan kadın ve medium[6] Parçalanmış bedenler ipuçlarını birleştiriyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 8,
-          "decision": "REVISE",
-          "reason": "Renk yerine gazete tonu, easy[4] Siyah beyaz resim ile aynı renksiz görüntü ilişkisini yeniden anlatıyor."
-        }
-      ]
+      "hint_issues": []
     },
     {
       "record_id": "9e8016f65a640a032bb8573961cfc5c3d6c89984db68e1c4459a22770c957683",
-      "record_sha256": "86b8e2f70376c96397ed89e89f241c8047e6b248d8256c5a280e6224eba9a911",
-      "decision": "REVISE",
+      "record_sha256": "8d52982bc72a40570c560d29bbeb4a505fc0929f518ed056bc79b39384faaa70",
+      "decision": "PASS",
       "word_decision": "PASS",
       "coverage": "all_27_hints_reviewed",
-      "hint_issues": [
-        {
-          "difficulty": "hard",
-          "index": 0,
-          "decision": "REVISE",
-          "reason": "Bükülen manzaranın iç sesi, medium[6] Çarpıtılmış perspektif ile aynı biçim bozulmasını mecazla yineliyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 3,
-          "decision": "REVISE",
-          "reason": "Köprüde yalnız kalan korku, easy[1] Köprüde bağıran figür ile aynı köprüdeki figür ilişkisini tekrar ediyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 4,
-          "decision": "REVISE",
-          "reason": "Akşamın içindeki bunaltı, easy[3] Akşam yürüyüşü ve easy[8] Kaygı ipuçlarını birleştiriyor."
-        }
-      ]
+      "hint_issues": []
     },
     {
       "record_id": "5beaa45d7855daffcd9305a1a7fdc99d80776179d3b8971c306673ccca042ae4",
-      "record_sha256": "dbf30279b6b46947c3731c940767ed2f61c155f27e5e6cce3ba02c6600b6cbb1",
-      "decision": "REVISE",
+      "record_sha256": "598653577a6b058101ffb7021dd59a3fdf96927f747d7a46789c838f126dc6dc",
+      "decision": "PASS",
       "word_decision": "PASS",
       "coverage": "all_27_hints_reviewed",
-      "hint_issues": [
-        {
-          "difficulty": "hard",
-          "index": 4,
-          "decision": "REVISE",
-          "reason": "Bronza dökülmüş soru, medium[4] İçsel sorgu ile aynı düşünsel sorgulama ilişkisini mecazla yineliyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 6,
-          "decision": "REVISE",
-          "reason": "Başını öne eğmiş insan, medium[2] Öne eğilen gövde ile aynı eğik beden pozunu tekrar ediyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 8,
-          "decision": "REVISE",
-          "reason": "Düşüncenin taşlaşmış hali, medium[8] Düşüncenin bedeni ile aynı soyut düşüncenin somut figüre dönüşmesini yineliyor."
-        }
-      ]
+      "hint_issues": []
     },
     {
       "record_id": "377acb32377ce6b13ba1b21a56de6b71755c7f65b91a6db4d63e0cccf11d8b3f",
-      "record_sha256": "1c357b718286f9eaf759fff820a200d97aa5a023a6bcbe1d4e77785eacf5b206",
-      "decision": "REVISE",
+      "record_sha256": "697c4efcb211366626ccbc962493dd5cad05f742dbeeebae08f4a4352fe0bde9",
+      "decision": "PASS",
       "word_decision": "PASS",
       "coverage": "all_27_hints_reviewed",
-      "hint_issues": [
-        {
-          "difficulty": "hard",
-          "index": 0,
-          "decision": "REVISE",
-          "reason": "Kabuktan kıyıya yolculuk, easy[1] Kabuktaki tanrıça ve medium[0] Karaya geliş ipuçlarını yalnız birleştiriyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 4,
-          "decision": "REVISE",
-          "reason": "Floransa’da saklanan mit, easy[3] Floransa Uffizi ve easy[4] Mitolojik doğum ipuçlarını birleştiriyor."
-        },
-        {
-          "difficulty": "hard",
-          "index": 7,
-          "decision": "REVISE",
-          "reason": "Antik öykünün yeniden resmedilişi, easy[2] Rönesans tablosu ve easy[4] Mitolojik doğum ile aynı kaynak/yapıt ilişkisini yineliyor."
-        }
-      ]
+      "hint_issues": []
     }
   ]
 }

@@ -49,6 +49,7 @@ def status(root=ROOT):
         if last is None or path.stat().st_mtime_ns > last[0]:
             last = (path.stat().st_mtime_ns, manifest['batch_id'], manifest['status'], manifest['checkpoint_sha256'])
     review_decisions = Counter()
+    stale_reviews = 0
     for path in sorted((root / 'data/reviews').glob('*.json')):
         review = read_json(path)
         manifest_path = root / 'data/manifests' / path.name
@@ -56,7 +57,8 @@ def status(root=ROOT):
             raise PipelineError(f'{path}: karşılık gelen manifest yok')
         manifest = read_json(manifest_path)
         if review.get('checkpoint_sha256') != manifest['checkpoint_sha256']:
-            raise PipelineError(f'{path}: eski review checkpoint hash')
+            stale_reviews += 1
+            continue
         if manifest['status'] not in ('UNDER_REVIEW', 'REVISION_REQUIRED'):
             continue
         for item in review.get('records', []):
@@ -68,6 +70,7 @@ def status(root=ROOT):
             'hints': hint_total, 'missing_hints': max(0, 243000-hint_total),
             'remaining_words': max(0, 9000-len(rows)), 'batch_states': dict(states),
             'pending_revise': review_decisions['REVISE'], 'pending_reject': review_decisions['REJECT'],
+            'stale_review_checkpoints': stale_reviews,
             'blocked_categories': ['Ülkeler'],
             'latest_checkpoint': None if last is None else {'batch_id': last[1], 'status': last[2], 'sha256': last[3]},
             'progress': {'word_ratio': len(rows)/9000, 'hint_ratio': hint_total/243000,

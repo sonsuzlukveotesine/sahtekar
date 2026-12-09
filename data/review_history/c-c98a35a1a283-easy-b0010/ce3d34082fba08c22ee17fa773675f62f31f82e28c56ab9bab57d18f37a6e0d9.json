@@ -1,0 +1,106 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-easy-b0010",
+  "checkpoint_sha256": "d133d74b684aa88e0edd49e57488202d0924f07b1fa77d370782c6cc1168b2e4",
+  "reviewer": "quality_agent_art_later",
+  "producer": "hint_agent_art_b0010",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-c98a35a1a283-easy-b0010/462e838bc2751dbac5f71b01d380c5f4e1e4a5c6f50333cff184c08ca7e42f11.json",
+    "sha256": "462e838bc2751dbac5f71b01d380c5f4e1e4a5c6f50333cff184c08ca7e42f11"
+  },
+  "records": [
+    {
+      "record_id": "5a2b707363c75b41bc0292dbd90f6cfc5ac748298cb3af01376fd3358a6c3dfa",
+      "record_sha256": "a745f38dd5ac7f0ddc043c3a888f96bc256a21d10a81de454254534d1118bd84",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "5a2b707363c75b41bc0292dbd90f6cfc5ac748298cb3af01376fd3358a6c3dfa",
+        "record_sha256": "a745f38dd5ac7f0ddc043c3a888f96bc256a21d10a81de454254534d1118bd84"
+      }
+    },
+    {
+      "record_id": "db37166fca3a945d4f5dae6ce0818e0570257621094355ba7f4fccbdc6c0eb77",
+      "record_sha256": "349802b0e70466f28c293e2282420c9582ecd8c3ab0976578ab548190336e9ef",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "690c5344a58b8da397de0ae3074a8f27b89c069dc5b54a10127737e521b1b291",
+      "record_sha256": "2f20556ea92167f21c5e897d20e6d43e3a21ebe19a6f681b3bedc4da540524f0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Perdeye değmeden yürüyen figür, hard[5] Düz yüzeyde yürüyen kişi ile aynı perde üzerindeki yürüyüş yanılsamasını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a558e74cfb59a0a875a167402adab63b9dbaaa1123781548ef2682a4cd43c607",
+      "record_sha256": "672ccde209ad1cd767bcbe16b172db93754bdd6a145ae1ee99684ec68b000438",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "6f4a3e0c4af96a7b92436249f53b25c8dd24c88acd87e1c37f12700d0a46cf41",
+      "record_sha256": "464297e552256644bc5e5ea77ab95485b4417de4a7ea1ec4118b837ecbbd4561",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "6f4a3e0c4af96a7b92436249f53b25c8dd24c88acd87e1c37f12700d0a46cf41",
+        "record_sha256": "464297e552256644bc5e5ea77ab95485b4417de4a7ea1ec4118b837ecbbd4561"
+      }
+    }
+  ]
+}
