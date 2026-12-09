@@ -1,0 +1,188 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-hard-b0003",
+  "checkpoint_sha256": "7e16bb5dcf12ce3d35a530ac0ce82cf4a260e4159678ef66ac788fadf28306ce",
+  "reviewer": "quality_agent_art_hard_b0003",
+  "producer": "hint_agent_art_hard_b0003",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "52b7bf4ba06808290497a601b671654e7faa4bdf9051b765e1ffecb154fec31f",
+      "record_sha256": "78532fed213e63ebe73419f396d79a27c1dd6fdefe064378dce6b11762a42c11",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Olduğu gibi bakış, medium[5] Hayatın olduğu gibi ile aynı idealize etmeme yaklaşımını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "c1755cf6390699f4805f512eb1202fbbd2546ff53615a4f1d1ef1b26a336f399",
+      "record_sha256": "13dec036a0bba90358c22c728bad81a598d23b925db55b133c5718731fb7f6ad",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "72f2ce0d940a85693f0fb6d1c2b0a677ecd1a6cf0f3604d57665b70fd4ce600e",
+      "record_sha256": "5aaeaffb787b3c8c55f74ca933c0e62e17a03011cf8d946624c95b599496066f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Azla kurulan etki, easy[0] Az öğe ile aynı azlık ilkesini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Yalınlık kararı, easy[1] Sadelik ile aynı yalınlık özelliğini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "cf1ac7f6c68c2788d2cf8ded0af18dedad55b49419d122a92192335d204bf0b0",
+      "record_sha256": "c2db659aef86ea3eb77553f181f5286ae2eb8127c011b81510814717a4018997",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Modern sonrası, hedef terimin doğrudan sözcük çözümlemesi; cevabı fazlaca açığa çıkarıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e839013da5266d23a83f3edb3874a8744c9122bdf1a58781a1e86aaa7555ec91",
+      "record_sha256": "4a9ab8dfa8d6b39daadb62f30bfaf2bd489626f20d106539abb5b19ff74687ba",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Sömürge gölgesi, medium[1] Sömürgeci bakış ile aynı eleştirel bağlamı yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "0d02c975a917f450efe37d07d2a9869047861a659072296565887363f2466434",
+      "record_sha256": "8337aa8286daf448e8997c7488dbea061a380cbc472003679d2426706bbd4249",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "a246c25487bab15a7d6fa6a9967d61852330fdf33b8f22e70a1756828d9977ea",
+      "record_sha256": "2ac23428d28edc7d3a42ef7ad37b1f9b923984d7ebdd82c6c66504633d012ad0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Görsel yanılsama, easy[0] Göz yanılsaması ile aynı optik yanılsamanın eş anlamlı ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Gözün yanılması, easy[0] Göz yanılsaması ile aynı olgunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "4ff3c6f53fc3e195f5eef6072afef4e22b7986275a9f4cf03dc9104c1cccb9df",
+      "record_sha256": "b153211692449797de482d7945c783259e0ee653d4bfc8cb3ae2fd16db3ddb72",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Yerin kendi malzemesi, medium[3] Doğal malzeme ile aynı malzeme ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "43c4531566ce4fc0d30128e3c87e1977fd74661cea84e26f668be22b84c18e08",
+      "record_sha256": "99b8ea21e60db3c811d56b83682be1efa667494e85e225799fba3145c79db12c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Öncü sanat, avangartın doğrudan eş anlamlısı; hedef sözcüğü açığa çıkarıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a7a18f0b4ddd32434c621b571a56f1779a3f8db1216e8fcaa07814ac49b92d64",
+      "record_sha256": "8795d04678b81e5157cbf747a56e17aabd3917febd8fbbe3c4b285ec172de053",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

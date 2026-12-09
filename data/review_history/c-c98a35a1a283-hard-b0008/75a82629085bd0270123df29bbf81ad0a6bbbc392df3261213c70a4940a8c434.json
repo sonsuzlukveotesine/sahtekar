@@ -1,0 +1,196 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-hard-b0008",
+  "checkpoint_sha256": "dc1580b862ebcffd69e37b5fac90f1e1e82a2a1770ff087ce79af219535f3bdb",
+  "reviewer": "quality_agent_art_later",
+  "producer": "hint_agent_art_b0008",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-c98a35a1a283-hard-b0008/d6fa6d1b234b312011975f84c47a3dcfeda3dcc3f023d74f8dfadb71b9f8eaba.json",
+    "sha256": "d6fa6d1b234b312011975f84c47a3dcfeda3dcc3f023d74f8dfadb71b9f8eaba"
+  },
+  "records": [
+    {
+      "record_id": "8de73aca2a2ade400e39c0bab26111abf7605b305e3d8815b6eb1fde3e7b8186",
+      "record_sha256": "89db0e65cae37212749251b1795d653c5064e655c9d301a6dd635baedefb21a8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kaynak topluluğun itirazı, medium[2] Kaynak topluluğun sesi ile aynı itiraz/temsil ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "513d7ee40e71d7cb621076d70796bd91de58b8c056035d5bfb5177a17b97d1db",
+      "record_sha256": "42d91ddafb9310f32242059e16eda895f19e53c658b758dd8cec37316c6bbb9f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Modelin rızası, easy[4] Rıza ve medium[0] Modelin onayı ile aynı izin ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5dcd559be6ce79a488f79e080d34853a5a50c13d58dae69a9da760006d4b4a57",
+      "record_sha256": "a44baf006137bdda0035b0c18cc215bdb57f9b1f2d58edaba616a5b92e1aeb9f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Eski kazı belgeleri, medium[7] Eski kazı kayıtları ile eş anlamlı kaynak ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7f488eecb841bab5b0a6a4ab2b880a188c0e8b01ab59f0ab7cd0bd168f51db0b",
+      "record_sha256": "070e5026c359ae5362be50c9fc42c4d3b33595f98a08db8852e4a017a2588d90",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "7f488eecb841bab5b0a6a4ab2b880a188c0e8b01ab59f0ab7cd0bd168f51db0b",
+        "record_sha256": "070e5026c359ae5362be50c9fc42c4d3b33595f98a08db8852e4a017a2588d90"
+      }
+    },
+    {
+      "record_id": "bad248b5891bd717283af7031662bfb960033c1e764d7af9db6aadfd675047d7",
+      "record_sha256": "7d0b96b79206106516901d29136bf1bacdb869e7167bef3c12600684ac02b37d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "5f8a6307ad125aa9b1d24b3f086c97df1464ba78bf7a356376e7eab8183e2dde",
+      "record_sha256": "2527d6fcf18fa1514412a06b2e976c2968c3a3dbe8b164248961b24e5daae0b3",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Gece nöbetinin açığı, medium[0] Güvenlik açığı ile aynı güvenlik zayıflığını tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Sergi planındaki kör nokta, medium[0] Güvenlik açığı ile aynı güvenlik boşluğunu başka sözlerle ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fb9c0804d5f775923e1d3279749e81c1d6f0af330054ff55bde4bc605e104bf1",
+      "record_sha256": "fe2fe46218cd1642bd1bd737e63b4d25ce24b7b8ea9321861edd5d397574b235",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Ülkeyi yurt dışında temsil, easy[3] Ulusal temsil ile aynı temsil ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "8c98a6f9af38d4cb99b83d4ef64a0679aad4fddda0222d86568e7ad5eac2d51b",
+      "record_sha256": "1392f2490bdb186ed4c44aa0acaee9f2e30944581696b1b975e91190a5205ba0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Zarfın açıldığı an, hard[0] Zarf açılmadan önceki sessizlik ile aynı sonuç açıklama sahnesini küçük zaman farkıyla tekrarlıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e682363cc01cde085a427ed70efc6ec000198418049545c4f52d8ca9218bd12f",
+      "record_sha256": "3ee4089803577c44c85aa42c43a694394c39ff021c8783fdc15e589dc85e6969",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "ed6906aaad0650691c3ece08373cdf06b37564a701ab53c0e81acc3c328210fc",
+      "record_sha256": "081117e7db26f2f6d418d27d4ed051bfa1b12b6291ca9dcf0e9970942c0b83be",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Ev içi emeğin anlatımı, medium[4] Ev içi emeği görünür kılma ile aynı konu ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Mutfaktan atölyeye taşınan konu, hard[4] Mutfaktan galeriye taşınan deneyim ile aynı ev içinden sanat alanına geçişi tekrar ediyor."
+        }
+      ]
+    }
+  ]
+}

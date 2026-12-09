@@ -1,0 +1,198 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-easy-b0008",
+  "checkpoint_sha256": "4e83180364c36f1ee7c427696f96b02bd91733881357ca13453e5bf4c0f56f0e",
+  "reviewer": "quality_agent_art_easy_b0008",
+  "producer": "hint_agent_art_easy_b0008",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-c98a35a1a283-easy-b0008/8fdcf19d07a310ad113e1eac13114baa5b2367e829dae294b5a89cf3e1d339d6.json",
+    "sha256": "8fdcf19d07a310ad113e1eac13114baa5b2367e829dae294b5a89cf3e1d339d6"
+  },
+  "records": [
+    {
+      "record_id": "f897700b2d067361debc3d2953b716805233c6f3de535db1ac729ce7c12d902b",
+      "record_sha256": "1428d5450bc9bda04101267038f8df327b9ef689e2714ddde0452765f1d31b67",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "İki karşıt ifade, easy[6] Gülümseyen yüz ve easy[7] Ağlayan yüz ilişkilerini yalnız birleştiriyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Neşe ve kederin yan yana duruşu, easy[6] Gülümseyen yüz ve easy[7] Ağlayan yüz ilişkilerini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Tek yüzde başka bir kişi, hard[1] Ödünç alınan yüz ile aynı kimlik değişimi ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "6aec5e1017fa48f7647f163c87a3985bac0ffeee69dff49cad222f026d0ae4a5",
+      "record_sha256": "ebf589624010134cf719e65e21edbcb37b10093f6b8a7bc6ab12f56646e98096",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "bfb4c3756278f55f9b1e485b8d14491026fa8a7ecdfa1a982bfd7be2c16cc43a",
+      "record_sha256": "9a5615a9f3e3425fced423891c5f426e2a384acaab6dc50149705d2d9fb42f28",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Labut, medium[0] Labut çevirme ile aynı nesne ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "712a6e3c50da20091499875824dfbb8c02eeb2282e230da8b67018ad1c6ff540",
+      "record_sha256": "452ae2f4c27820c63b6732f276fd7f2a86ddde002f5b86c83b32974554dcd957",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kenarda bekleyen çekingen davet, medium[3] Dans daveti ve hard[6] İlk adımın çekingenliği ilişkilerini birleştiriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "466388c30dcbc8aab0461cb5b7f3974014345061d64d87f9ee58575ef12fb106",
+      "record_sha256": "549c107635806246b4ac0bfa8d5da9d21ba679544eff5e962453fc1525603414",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "301d336898a6dd2ba71b47614bb22c7a13cb695536868d32a498fc7ecb57ef7d",
+      "record_sha256": "204563ba148f4824a5a174091166fdfb9117c5f4af4c999696830a85ae22146c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Giriş anındaki sürpriz, easy[5] Gizemli giriş ile aynı giriş etkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Seyirciyi bir an görünmez kılma, sahne dumanının seyirciyi değil sahneyi örtmesi nedeniyle ilişki zayıf."
+        }
+      ]
+    },
+    {
+      "record_id": "0602a4bcc1d9668f32e34edb642d05da6726238596b4e7c9d70547aecdcdfe25",
+      "record_sha256": "77d9dedfe8ce042d1f1963995b23801794edb2a590549241559adf8de42811be",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Katlanmış halde bekleyen süs, easy[7] Katlanan gövde ile aynı katlanma özelliğini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e0e5b85d54c7f457286cbda1bf4251c885d99173f65073a3ebef5194d6f5c7b7",
+      "record_sha256": "6cb97aced535ba89e9fae05a32536efee1cd8d5c3727be00f02fc433e1bcb609",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Fırçaya yakın cep, easy[7] Cepli giysi ile aynı cep özelliği."
+        }
+      ]
+    },
+    {
+      "record_id": "b0458feed1576b2e4246c76f17688d3ced01d4f3ce5d5c58505aa7120e70a233",
+      "record_sha256": "433b59e5829697b1ce65f613617bb6b0b0ba6483b79b3ab25b21d4e6fa5b2f2b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "71a73a7730df8cd1914efe56252eaf212498a14f04205b5861368b74764c0129",
+      "record_sha256": "34f1a68dbf43fc26627e00c8c3277dbf4883edba5dcfa48f69d23de3ff794daf",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Geceye uzayan taslak, medium[7] Uzun çalışma saatleri ile aynı süre ilişkisini yineliyor."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-hard-b0010",
+  "checkpoint_sha256": "43b73214c1ef29820ede003dd9dfe0b6fc4e963b9596a9215218639cc2853a81",
+  "reviewer": "quality_agent_art_later",
+  "producer": "hint_agent_art_b0010",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "b815a115ceb77dfaa4a0c4a437f1d2fdfc8dc13d5a225358c2f1366c7c24dd75",
+      "record_sha256": "8b87250b69f0001354c781d062fa29c6927f92aadc8d44b81ebc14c0a8c769b8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Gölge içinden bakış, medium[0] Karanlıktan çıkan yüz ile aynı karanlık yüz ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Yüzü aydınlatan pencere, medium[2] Yüzlerde dramatik ışık ile aynı portre aydınlatması ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b0a14b249ec01561b99ee5a1e93c21af989c280f97ea000413e8d060745ce3e8",
+      "record_sha256": "fbce2d37a29813d10eb70ef933183b38fe3f7456833a6c69507737159aacdd61",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Köprü, medium[7] Japon köprüsü ile aynı Giverny köprüsü ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Aynı yeri başka ışıkta görmek, medium[0] Günün farklı saatleri ile aynı değişen ışık çalışmasını tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b0b9edf571ae3b4a6b24bf04a96eda6c78755fca84ed6acc92f3b8a0a9b660e2",
+      "record_sha256": "bede75f66cacd89bbdaef2132faf2057b87798af0dc236cb797215bf62de38f2",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Durağanlıkta yaşayan hareket, hard[1] Hareketsiz bedendeki gerilim ile aynı hareketsiz figür gerilimini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e4bf0230ce0066a1b6ad4e7eb3305840a774160bd2e323be075c2f4d33e9993f",
+      "record_sha256": "5dbf7c69aeac988a18841becad831dea7bfcfa371fef25fcf121208f4880e6d4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Altının çevrelediği ten, easy[2] Altın varak ve medium[2] Altın zemin ile aynı altın kaplı yüzey ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "0a6f3179a0fd9345dbe7382a35f9e3ffcfe79b8630ec33b72d48f729266922d0",
+      "record_sha256": "8c6857b399da3d141406ecff33e608c83d4d31d1a178a46a451bc0c6791e730e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Hollandalı ressam, easy[0] Rembrandt ile aynı sanatçı kimliğini yeniden tanımlıyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kent muhafızları, easy[4] Silahlı birlik ile aynı muhafız topluluğunu adlandırıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Işığın seçtiği kişi, medium[2] Işıkla seçilen yüzler ile aynı ışık vurgusu ilişkisini tekrar ediyor."
+        }
+      ]
+    }
+  ]
+}

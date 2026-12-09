@@ -1,0 +1,150 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-medium-b0006",
+  "checkpoint_sha256": "750ffd97845c0140a320cc82b86e0cd9544fa4f7a663f92bc57701f1ac2b363c",
+  "reviewer": "quality_agent_art_medium_b0006",
+  "producer": "hint_agent_art_medium_b0006",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-c98a35a1a283-medium-b0006/35dd091066fc4ac367b3864f63147fe9de41debee1d75ce63719ba0e2d8ecf4d.json",
+    "sha256": "35dd091066fc4ac367b3864f63147fe9de41debee1d75ce63719ba0e2d8ecf4d"
+  },
+  "records": [
+    {
+      "record_id": "32fd02d41547413f12d05e00ae9346ac0a05e14f6742ec2ac54dfe231e1914b9",
+      "record_sha256": "ee3876814d26210b75155531f44230a2166220e478b6c5bc2f224a10dd9c81cc",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "162068bd3a26d7e2ca46a81584d1f84a95286bcce6833c947fcfb3afca149582",
+      "record_sha256": "d41d821673145eeee6fbb92207f108196f3c3ceef4f6fa14fd86bf68f03e27d2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "162068bd3a26d7e2ca46a81584d1f84a95286bcce6833c947fcfb3afca149582",
+        "record_sha256": "d41d821673145eeee6fbb92207f108196f3c3ceef4f6fa14fd86bf68f03e27d2"
+      }
+    },
+    {
+      "record_id": "dd631f6d6be20757b5c12aec360111f72f4b57e0b30d10e2c65153c0a5162bf7",
+      "record_sha256": "ac74354148eca682476c32ff9ac1ee0eb749cd022bd8b1ca1ca7646429fa16dd",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "fcde479d5248a8fb87a8fa45bf381f314c5ff7a2809cc33cae41929735bac74f",
+      "record_sha256": "fd86bbd1b9c7f05f039ce47ea5789986a9b2b2bba0eb32ae5a5de4f7fe1b0460",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "fcde479d5248a8fb87a8fa45bf381f314c5ff7a2809cc33cae41929735bac74f",
+        "record_sha256": "fd86bbd1b9c7f05f039ce47ea5789986a9b2b2bba0eb32ae5a5de4f7fe1b0460"
+      }
+    },
+    {
+      "record_id": "bf03b69e97d1dd1ac1f07eada7fd918be1fa0c47c877c302835ad2ded9e9905c",
+      "record_sha256": "fd48d4af9272a29c659c1b2e38a0f31ebf9dae373dbf94e94e95188633695c89",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "e7e1df61bf59ff63241ef28bf8c18ec618414e718cfb7fd9460ccec78d2db217",
+      "record_sha256": "7694f3aaa8228170f75272746a8019ef87497a1c3981c1617e00ef3fa0404a7e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Kırılan aletin tamiri, herhangi bir zanaat veya iş için geçerli genel bakım; geleneksel el sanatına özgül ilişki kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "4db6d078a9f1872aa2a323ee0a3da560ecfbf02006db5ff744797f171b5a93de",
+      "record_sha256": "afdbb99f8279270bf393f7bc45816c21e3bc14fdf9034e2b3c57ced88b069acd",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "de3fab2ae9012d539b41b548baa117ea30aa5a2ccbb3b3013f1dd831462a03f1",
+      "record_sha256": "3d5507b070016abbc941253709ae0f45daa1e93829d5658f6fbeb91d541697f7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "de3fab2ae9012d539b41b548baa117ea30aa5a2ccbb3b3013f1dd831462a03f1",
+        "record_sha256": "3d5507b070016abbc941253709ae0f45daa1e93829d5658f6fbeb91d541697f7"
+      }
+    },
+    {
+      "record_id": "5844568fc74036c6d257d2b85b415ef9248df1df69e1c5ed42df8738fef85008",
+      "record_sha256": "143f5a484c428e7f798a638901332ffcb9c428fbaa279b65035a024a27e8c460",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "2ac1b150d0ed05d9182e57d99f0c8ab07619ca7c638f090a7852c533846045ba",
+      "record_sha256": "64344185c296264a69f7c27f8aa8b9425c3626332955bf45d7051edf8cfda1ac",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

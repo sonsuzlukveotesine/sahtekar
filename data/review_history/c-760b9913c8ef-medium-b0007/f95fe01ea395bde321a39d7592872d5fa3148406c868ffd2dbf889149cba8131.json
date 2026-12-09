@@ -1,0 +1,169 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-medium-b0007",
+  "checkpoint_sha256": "ff45bad34238023323e499aefcc2af34c71b99a66a52d56b8f4e86a2e2070791",
+  "reviewer": "quality_agent_geo_medium_b0007",
+  "producer": "hint_agent_geo_medium_b0007",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-760b9913c8ef-medium-b0007/9a666600ee85282dc48d51546cf1b9cd2d83d07f3769bce4daeff6c68d9fc2c9.json",
+    "sha256": "9a666600ee85282dc48d51546cf1b9cd2d83d07f3769bce4daeff6c68d9fc2c9"
+  },
+  "records": [
+    {
+      "record_id": "4dea2ee1ee81d6a32abe5103e9fe95151daebd93d47c60f397ad5ad1a6f705b8",
+      "record_sha256": "ffec533401549e010fde070dc44677e0a90e9caac589d66b531fbc3f49de48e8",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "4dea2ee1ee81d6a32abe5103e9fe95151daebd93d47c60f397ad5ad1a6f705b8",
+        "record_sha256": "ffec533401549e010fde070dc44677e0a90e9caac589d66b531fbc3f49de48e8"
+      }
+    },
+    {
+      "record_id": "7c160ece7cce2951d7885d135e78bd79adf1890e7128b575558f05b5ae70983a",
+      "record_sha256": "b0f5694b14dcaac97bdd2abb3bbd6dac6f16a5e08ced5350c07eb96aaeaa22ae",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Akarsuya inen basamak, aynı kayıttaki hard[2] Taş basamak ile aynı kavramın yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "6757328c385e231baf98be003df085c5e5919ea23fbc5842f089d28d1857575d",
+      "record_sha256": "3445c415c385043605ce1c285556bdeb497091cc1131887e8bd5652cc4f1cc30",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "6757328c385e231baf98be003df085c5e5919ea23fbc5842f089d28d1857575d",
+        "record_sha256": "3445c415c385043605ce1c285556bdeb497091cc1131887e8bd5652cc4f1cc30"
+      }
+    },
+    {
+      "record_id": "3f26e08b7de160cc80e9b95c03527a85860b29856e8434dd8ac1025a9570a356",
+      "record_sha256": "372ddcb2aa8db0a19a5020e40f262d651176012f081722f171e2c9c54ea3a015",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "3f26e08b7de160cc80e9b95c03527a85860b29856e8434dd8ac1025a9570a356",
+        "record_sha256": "372ddcb2aa8db0a19a5020e40f262d651176012f081722f171e2c9c54ea3a015"
+      }
+    },
+    {
+      "record_id": "b7ebe4ef6995216465e09ac6d9803ceb973d3860a4dd19164ebfb9720c335a2f",
+      "record_sha256": "9e9545a5e80094ee0ed258995d1653fbe05e4dbf55757ab487963e9b39747c5d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "54a87fdb9fcebea18ec37efc481a577a18d50eb5fbc645765c03b36a0f3203fa",
+      "record_sha256": "91554965be2201bcf3e99a14963e289448c7ca895d02c48cbb0ea99165ab1d05",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "54a87fdb9fcebea18ec37efc481a577a18d50eb5fbc645765c03b36a0f3203fa",
+        "record_sha256": "91554965be2201bcf3e99a14963e289448c7ca895d02c48cbb0ea99165ab1d05"
+      }
+    },
+    {
+      "record_id": "802ac62b87595913a3f04cea1338de851414b6fdc79ef3198a1e6a448a31d4bb",
+      "record_sha256": "54a2e0b2c55a56450bd1e55e2cf438c44d690a8fdd1a59422efb61cc3721acb9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Buz çölü, aynı kayıttaki easy[1] Buz ile anlamca tekrar; yeni bir ilişki alanı açmıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b8b3213557637887aba7ee070aa8c65571da18a9ba48bc63ed6db54b3e36fb33",
+      "record_sha256": "62d9a538ebe9705ae2d1252cc916c722b06f7ee1b7bba71443078162efc3824f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "b8b3213557637887aba7ee070aa8c65571da18a9ba48bc63ed6db54b3e36fb33",
+        "record_sha256": "62d9a538ebe9705ae2d1252cc916c722b06f7ee1b7bba71443078162efc3824f"
+      }
+    },
+    {
+      "record_id": "187f78c5537b6492cd94ab969ce755a8790a63e8a5d92e1435276e5fb9819612",
+      "record_sha256": "51419e8c5a33a4030bc69523c1e83949898ebdc2eaafa80738c2a9e38c2aabde",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "187f78c5537b6492cd94ab969ce755a8790a63e8a5d92e1435276e5fb9819612",
+        "record_sha256": "51419e8c5a33a4030bc69523c1e83949898ebdc2eaafa80738c2a9e38c2aabde"
+      }
+    },
+    {
+      "record_id": "1c7e4a0c28e0160cd9f8abd5c1331c93d3364668248af34880764f2d2ce0e33c",
+      "record_sha256": "973fca96e024edff23199574477202ee1c48445dc629665f7d6154cf01bc7676",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

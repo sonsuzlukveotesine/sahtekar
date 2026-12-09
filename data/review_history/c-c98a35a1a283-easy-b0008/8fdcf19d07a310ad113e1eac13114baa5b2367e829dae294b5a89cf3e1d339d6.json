@@ -1,0 +1,250 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-easy-b0008",
+  "checkpoint_sha256": "cb778d76693777ed9df66da37194b645d007b1cae451d1d34e636722c12e941c",
+  "reviewer": "quality_agent_art_easy_b0008",
+  "producer": "hint_agent_art_easy_b0008",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "82ca73139e51d53622094a6db166bd0a6d43663520d466e26c16ee6d6e793978",
+      "record_sha256": "d3237a1a69757b0f3334f349f12d142394a273db95fad49ec572d381e791b066",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "6aec5e1017fa48f7647f163c87a3985bac0ffeee69dff49cad222f026d0ae4a5",
+      "record_sha256": "623891e277a332523887b21e37d08e7de5732d8bdbace60576da858da689c626",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Denge noktası, easy[1] Denge ile aynı beceriyi yeniden adlandırıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "bfb4c3756278f55f9b1e485b8d14491026fa8a7ecdfa1a982bfd7be2c16cc43a",
+      "record_sha256": "f6a6df665a663f4521d8389a478be4b7ad25a5839996bea37c3f9044074bd2c5",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Üç top, easy[0] Havaya atılan toplar ile aynı nesneleri yalnız sayısını belirterek yineliyor."
+        },
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Düşürmeden tutma, easy[4] Nesneleri yakalama ile aynı hareket."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Avuca dönen nesneler, easy[4] Nesneleri yakalama ile aynı yakalama ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "712a6e3c50da20091499875824dfbb8c02eeb2282e230da8b67018ad1c6ff540",
+      "record_sha256": "19b987c8d58ced5b8cc79dd61ff01c0ab00c6a874ace81ec870b5dd4685e9470",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Ayakların buluştuğu zemin, easy[8] Ortadaki boş alan ile aynı dans alanı ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "466388c30dcbc8aab0461cb5b7f3974014345061d64d87f9ee58575ef12fb106",
+      "record_sha256": "565d26cded6f24b708a69f295b3fda352eaeb4628110bd2679ffdc1b1b0629ee",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Dansla birlikte dönen kumaş, medium[8] Dönüşe eşlik eden kumaş ile eş anlamlı."
+        }
+      ]
+    },
+    {
+      "record_id": "301d336898a6dd2ba71b47614bb22c7a13cb695536868d32a498fc7ecb57ef7d",
+      "record_sha256": "cbeb9eac6a45b4e538916934953df1a26e657bf4adbd36156c4fa982561b5545",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Alçakta kalan sis, easy[6] Yerde yayılan beyazlık ile aynı yer düzeyindeki sis görünümü."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Yerden yükselen bulut, easy[6] Yerde yayılan beyazlık ile aynı alçak sis görüntüsü."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Spotun içinde yüzen parçacık, medium[6] Spot ışığında katman ile aynı ışıkta görünürlük ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "0602a4bcc1d9668f32e34edb642d05da6726238596b4e7c9d70547aecdcdfe25",
+      "record_sha256": "0030a2b91f00d3052ac4e7026ecc8ecc61a6580d15bcb1031d4b171f7fc6f61e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Yumuşak parıltı, easy[8] Yumuşak ışık ile eş anlamlı."
+        },
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Hafif aydınlatma, easy[5] Gece aydınlatması ile aynı aydınlatma işlevini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "İçinden süzülen ışık, easy[8] Yumuşak ışık ile aynı ışığın geçişi ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "e0e5b85d54c7f457286cbda1bf4251c885d99173f65073a3ebef5194d6f5c7b7",
+      "record_sha256": "2052153afd6f8ea978369b34ff39e8c568b8855efea401111989e62c72cba8eb",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Boya lekesi, easy[1] Lekeli kumaş ile aynı iz ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Lekelenmiş cep, easy[1] Lekeli kumaş ile aynı leke ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Atölyenin çalışma giysisi, easy[0] Ressam kıyafeti ile aynı giysi tanımı."
+        }
+      ]
+    },
+    {
+      "record_id": "b0458feed1576b2e4246c76f17688d3ced01d4f3ce5d5c58505aa7120e70a233",
+      "record_sha256": "77c4fe699bd4de3d7cb1d128caa2cb69bd4153704e0386a610ea4d1af98f1cd7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Çizimlerin koruyucu kabı, easy[3] Kâğıt koruma ile aynı koruma işlevini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "71a73a7730df8cd1914efe56252eaf212498a14f04205b5861368b74764c0129",
+      "record_sha256": "f04d1366f3d486b97576af2fd6e0fafbc7fcf2358efdf933de02140c2cb1f991",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Açısı ayarlanan yüzey, easy[1] Eğimli tabla ile aynı ayarlanabilir eğim ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kâğıdın eğimli sahnesi, easy[1] Eğimli tabla ile aynı eğim özelliğini mecazla yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Silgiden kalan toz, medium[5] Silgi kırıntıları ile aynı silgi artığı."
+        }
+      ]
+    }
+  ]
+}

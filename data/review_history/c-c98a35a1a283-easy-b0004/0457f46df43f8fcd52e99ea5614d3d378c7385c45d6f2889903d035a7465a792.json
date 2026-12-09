@@ -1,0 +1,162 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-easy-b0004",
+  "checkpoint_sha256": "83e3b3b4a3bf76afbbfea0bc78d42bbeed9fda577c693a186b622988cbd2e231",
+  "reviewer": "quality_agent_art_easy_b0004",
+  "producer": "hint_agent_art_easy_b0004",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "e56533bf15870c74d782e43a2c9073cd7222d22b193f7a9ba5934d27fa434447",
+      "record_sha256": "06279a7f83e0e554f4a1852d0d4cbcce96ef188dfd4dbcd0255e039dc1d72639",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "728dc0ee12357f9895455b1b4a451a7d587c4cacc9e3fe7a33b3475f9cb73a84",
+      "record_sha256": "067708c0cf5018068fc34d4690acb9e5da1065342517e33e540cab9eb610e1e5",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c2cd3c9320934ba705573f3d264f05998c37a17cfe5ebd8ff333580120e02eb5",
+      "record_sha256": "811d9d0c73916bfa5ecd711f6ea175742e4b634f1395ea3aad781f8a4af88e3f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "da0f72a5bc0b504cc2d44d252f97044c98c8f9835694e6af9dea78a5de63ad79",
+      "record_sha256": "05d76c3d02106dcbbd818b7d9bbac0a8de6d01a056600bf1307baacb603ab6e2",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "El emeği, El işi hedefinin doğrudan eş anlamlı ifadesi; cevabı açığa çıkarıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "c94706cf7400fa1066d1d0e24336b5667cd0a911dcba5ee8cf5b65adfd3c824d",
+      "record_sha256": "13a3154a49abe800d1c61781d1dd6fa6c4fe3750380cfc6e5e4c7021cec4ca12",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Sahnedeki eşzaman, hard[0] Aynı anda hareket ile aynı toplu eşzamanlılığı yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a8cfb7cce6d9cd61ae71ac2157555e7c51c99b4f280c7a4eca4c8256679a6bc9",
+      "record_sha256": "3f70e1c569965bd204cf8af3f0f8bc5165989049265ee326c0f56f69f007d45c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Saklı oynatıcı, medium[3] Görünmeyen oynatıcı ile aynı perde gerisindeki kişiyi yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "571add053b4be9e3aa65c04087b6f650dbc96cf73e25bbb8b43945e4cded824b",
+      "record_sha256": "a1901374b41c5ba8282ed4fda1a7991e9edf97e20081405ef5ae5a132c56a101",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Renklerin evi, kutunun mecazlı tanımı; başka özgül ilişki kurmuyor ve easy[0] Renkler ile kutu kavramını tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a15e161df7c216ca85a324657acd3363c1c255458ab0482499d589fe25b39580",
+      "record_sha256": "3a32e15d96ce2f2df40310b81d1b86dba5ef9cdf9b79974ac607b2a4940e3022",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Dağınık masa, easy[0] Çalışma masası ile aynı iş yüzeyi ilişkisini yalnız niteliğini değiştirerek yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "1729e48f152d2c509d49a364b398959315a59a1eeea4ded72a9bef908222c8b8",
+      "record_sha256": "d1e3032436a4fff02304152b52a0916fe3aa057d44b51f4d013d6350823b1f9c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "97009304ebc5cfc3fff72d6f0105c4110627592566f37760a9bc9f7d94778b59",
+      "record_sha256": "b5bbce46cc1a3f7e117782982c98f1a7f628d58063bcd1134df6960aa55cc8ef",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

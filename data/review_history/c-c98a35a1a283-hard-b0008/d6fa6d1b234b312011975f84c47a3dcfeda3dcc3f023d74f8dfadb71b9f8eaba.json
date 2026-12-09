@@ -1,0 +1,202 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-hard-b0008",
+  "checkpoint_sha256": "5158a4dc193e2006641a6cf7e4295a9267ba65ddec3568b64ae6e56cf007feb8",
+  "reviewer": "quality_agent_art_later",
+  "producer": "hint_agent_art_b0008",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "8de73aca2a2ade400e39c0bab26111abf7605b305e3d8815b6eb1fde3e7b8186",
+      "record_sha256": "89872e1eb6475fef3622db68389e9198666dbdf5b5b83f8d54d8e3e02905cdeb",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Başka kültürün öğesi, easy[0] Başka toplumun simgesi ile aynı kültürler arası simge ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "513d7ee40e71d7cb621076d70796bd91de58b8c056035d5bfb5177a17b97d1db",
+      "record_sha256": "70143c7dbedeef485823a82a4476f71eb8ba126017bb47a66e11077d6f55fd40",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "İzinsiz kopya, easy[1] İntihal ile aynı kopyalama ihlalini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5dcd559be6ce79a488f79e080d34853a5a50c13d58dae69a9da760006d4b4a57",
+      "record_sha256": "b6257cb70264a1cc6f80e7998baa535805a1cc275bcb4fdef4e3c4e6eca2d6d2",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Geri gönderme, easy[0] Müzeden geri alma ile aynı iade eylemini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7f488eecb841bab5b0a6a4ab2b880a188c0e8b01ab59f0ab7cd0bd168f51db0b",
+      "record_sha256": "070e5026c359ae5362be50c9fc42c4d3b33595f98a08db8852e4a017a2588d90",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "bad248b5891bd717283af7031662bfb960033c1e764d7af9db6aadfd675047d7",
+      "record_sha256": "99af13d31f1c44110e3f1afb2fed00403418274dd811925bf3d69ade6cc30486",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Ülke dışına çıkarma, easy[2] Sınırdan eser geçirme ile aynı sınır aşırma ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5f8a6307ad125aa9b1d24b3f086c97df1464ba78bf7a356376e7eab8183e2dde",
+      "record_sha256": "e43206f13e8facc29cac00721b09baa744fb2c91008c0d3487e648d14f8ddd5a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Çerçevenin içindeki yokluk, easy[3] Boş çerçeve ile aynı kayıp eser görüntüsünü mecazla tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Etiketin yanındaki boşluk, hard[0] Sabah boş kalan duvar ile aynı boş sergi yeri ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fb9c0804d5f775923e1d3279749e81c1d6f0af330054ff55bde4bc605e104bf1",
+      "record_sha256": "f49fd3574790d11a46c4a7e5bff6b941ee9b34490b4f1aaea203ac31bbb1fb83",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Kamu ödülü, easy[2] Sanatçıya takdir ve easy[4] Onursal paye ile aynı resmî takdir ilişkisini tekrarlıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "8c98a6f9af38d4cb99b83d4ef64a0679aad4fddda0222d86568e7ad5eac2d51b",
+      "record_sha256": "e63fe5c6fc1699e63090f3af91672ab773e112e7555978143b03a0c543219d8b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Jürinin ortak kararı, easy[1] Jüri kararı ile aynı seçim ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e682363cc01cde085a427ed70efc6ec000198418049545c4f52d8ca9218bd12f",
+      "record_sha256": "35c1c54732ada98f4a0d435eff0da6b64544f165665bb4791cf959984e9af8ef",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Ekranda doğan görüntü, easy[1] Ekran üzerinde çizim ile aynı ekran üretimi ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "ed6906aaad0650691c3ece08373cdf06b37564a701ab53c0e81acc3c328210fc",
+      "record_sha256": "33481541ec7c9a97ac4ce23888bddee5cea15bb15d6ca8a91caf57f65c85e1d5",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Sanat tarihinde kadınlar, easy[0] Kadın sanatçılar ile aynı kadın üretici ilişkisini yeniden adlandırıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Sergi duvarındaki eksik imza, medium[2] Müze koleksiyonunda eksik isimler ile aynı temsil eksikliğini mecazla yineliyor."
+        }
+      ]
+    }
+  ]
+}

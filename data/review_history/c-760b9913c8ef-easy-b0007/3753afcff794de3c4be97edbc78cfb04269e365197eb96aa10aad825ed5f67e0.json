@@ -1,0 +1,158 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-easy-b0007",
+  "checkpoint_sha256": "88611ecdb1c41a061c96bcfe018e74b2559790f4535e2d72ba2e38b34ac550bb",
+  "reviewer": "geo_medium_quality_easy_b0007_rereview",
+  "producer": "geo_easy_hints_rev1",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-760b9913c8ef-easy-b0007/107935901492e9108fbaaa0b6f6a1af93613eb189733ea4b18103b61b1e58678.json",
+    "sha256": "107935901492e9108fbaaa0b6f6a1af93613eb189733ea4b18103b61b1e58678"
+  },
+  "records": [
+    {
+      "record_id": "2357cfc4d9ec1b4da8db7f317be5fba2feeb325e353ca238e62b91ae2e902494",
+      "record_sha256": "a2980e2591847710b4e8ee39858f17b808abd30c37ab19a50e71516264535172",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "2357cfc4d9ec1b4da8db7f317be5fba2feeb325e353ca238e62b91ae2e902494",
+        "record_sha256": "a2980e2591847710b4e8ee39858f17b808abd30c37ab19a50e71516264535172"
+      }
+    },
+    {
+      "record_id": "78c4481c46996422fa8ff6dc54d6a318a4214b89b2241c0821830f61bfb56494",
+      "record_sha256": "58e8d74a176eac4742d5ee880d71504dafaa76162d2991999465ba64c5550795",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "68af40cc4e6b376284d00f8c1848da99f83768595686d08df3a37a20841eb3ea",
+      "record_sha256": "ab0fcd0ebf57755c9d4f4b90512503b24d903772c8bf66e2ba959c62db8250c7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c19bc3cd529fbc2299b1d9a713df300a9607ccacc75a8ac488c04099bb63039e",
+      "record_sha256": "8fec724370bbb3006019423bb775e3651780cb337e4a4296af180b427b32bca0",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b799e2a3d2bd89c19db5a946e548d2208aae9ad84d96d8912960c91bc0c0b0f1",
+      "record_sha256": "4ffb955d660a277a0c98042cb4cbacc9f1f0ea7d5765196352e7b2083b94c371",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "b799e2a3d2bd89c19db5a946e548d2208aae9ad84d96d8912960c91bc0c0b0f1",
+        "record_sha256": "4ffb955d660a277a0c98042cb4cbacc9f1f0ea7d5765196352e7b2083b94c371"
+      }
+    },
+    {
+      "record_id": "5d0b0c6964e1214d461df8693c8d5ed49349211786dcbaa8aab6d2999f65f481",
+      "record_sha256": "74660e97896433e2b74bc95213161b0f17124f0bf8afb137d606192604b098aa",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "5d0b0c6964e1214d461df8693c8d5ed49349211786dcbaa8aab6d2999f65f481",
+        "record_sha256": "74660e97896433e2b74bc95213161b0f17124f0bf8afb137d606192604b098aa"
+      }
+    },
+    {
+      "record_id": "d937133db62723522fbfb1c13e275f4231b845478c92a499d3f38ba3af1ca4b5",
+      "record_sha256": "373be7eedc68a19f9f030fa3662f723402bf6d697b9e5bf0f2340ee0dde207f3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "d937133db62723522fbfb1c13e275f4231b845478c92a499d3f38ba3af1ca4b5",
+        "record_sha256": "373be7eedc68a19f9f030fa3662f723402bf6d697b9e5bf0f2340ee0dde207f3"
+      }
+    },
+    {
+      "record_id": "2c20be2a57f8b052d7568bb687417a2d71646cc7126c52bb14d1e715cb2d1d79",
+      "record_sha256": "0b37bd7dc58c92863c20e2fb81f68fc9bad9620e47fec47eec7335273bafdfcd",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "2c20be2a57f8b052d7568bb687417a2d71646cc7126c52bb14d1e715cb2d1d79",
+        "record_sha256": "0b37bd7dc58c92863c20e2fb81f68fc9bad9620e47fec47eec7335273bafdfcd"
+      }
+    },
+    {
+      "record_id": "ad569ba25aace23d58cd730e61d84289dcdab6ec1d6183c07bfdfa95bc35f763",
+      "record_sha256": "fded2d958a316d08b660f5f767e9f59402286bd0406622dfe85bddfdc63a5a07",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Eski Datça, cevabın ayırt edici özel adını doğrudan veriyor; cevap sızıntısı."
+        }
+      ]
+    },
+    {
+      "record_id": "e6411294d7c2a43ba5dae2902b2c1586db46875cb9927b51b92bd9c2b0feaa4f",
+      "record_sha256": "71d71b71186c965d788609eb82f1a16e74fd8fee2ad28a94346c490a73ea403e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

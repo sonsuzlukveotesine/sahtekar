@@ -1,0 +1,169 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-easy-b0009",
+  "checkpoint_sha256": "878b56213a2709623e340d39777306ebd83c5077357736cc9b1067a7a8b35a61",
+  "reviewer": "quality_agent_geo_easy_b0009",
+  "producer": "hint_agent_geo_easy_b0009",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-760b9913c8ef-easy-b0009/b3f89825f85f4ddd7fefb4e8806e67d31ebe5e3e2785ac97bb33d2b65450b1c1.json",
+    "sha256": "b3f89825f85f4ddd7fefb4e8806e67d31ebe5e3e2785ac97bb33d2b65450b1c1"
+  },
+  "records": [
+    {
+      "record_id": "d3de87415a011c053844bd0346bd2eb2360e2b83257fe5e138dbe0c2406cd61c",
+      "record_sha256": "1006256ebef15a1d44c3e3babaf6ef5ca92957925cb9db12d6ec0f7478ae0296",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "d3de87415a011c053844bd0346bd2eb2360e2b83257fe5e138dbe0c2406cd61c",
+        "record_sha256": "1006256ebef15a1d44c3e3babaf6ef5ca92957925cb9db12d6ec0f7478ae0296"
+      }
+    },
+    {
+      "record_id": "9ed0d06356aa14b2a80a8c8940e166e6476cf4d4022295f40301db4b89ceeab6",
+      "record_sha256": "74c3e8dd466b23d3abe908d33b0c5c5c75adf2407192a06a13d246967ab4ae7b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "9ed0d06356aa14b2a80a8c8940e166e6476cf4d4022295f40301db4b89ceeab6",
+        "record_sha256": "74c3e8dd466b23d3abe908d33b0c5c5c75adf2407192a06a13d246967ab4ae7b"
+      }
+    },
+    {
+      "record_id": "2e37e076391c5ffccd107220de3f8120b6c5a13ce154ab278015d8ba51b0616d",
+      "record_sha256": "b4a075b1606920e096992b6c7ab50a05be8ee849ca3d7e2c39d42504aeed2f90",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "2e37e076391c5ffccd107220de3f8120b6c5a13ce154ab278015d8ba51b0616d",
+        "record_sha256": "b4a075b1606920e096992b6c7ab50a05be8ee849ca3d7e2c39d42504aeed2f90"
+      }
+    },
+    {
+      "record_id": "9ed2426f86602228e1ba7ea16f278bdfecfe5f74d4afe4fbf5ee2384e3b39182",
+      "record_sha256": "00e61461d0389b9a20b6fa8312ee8458c42aedefb71caaf7f6a2484f11e3335a",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "9ed2426f86602228e1ba7ea16f278bdfecfe5f74d4afe4fbf5ee2384e3b39182",
+        "record_sha256": "00e61461d0389b9a20b6fa8312ee8458c42aedefb71caaf7f6a2484f11e3335a"
+      }
+    },
+    {
+      "record_id": "13e701027054a238a652380b3cef143a9f3320929f10c199e14bf0d26fc38fd4",
+      "record_sha256": "15e78048e6f093b9495e8b0be42fe9068c8ab27d6e15938841bab0c7b9b39f6b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Akdeniz kıyısı, easy[1] Akdeniz ile aynı deniz/kıyı ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "53384a8ebeda070f75ddf27fd272f16755e312e2410aac77df3feeb3c206c305",
+      "record_sha256": "efb7cc0aa96451fa3f0459727698bb87c8ab225618f5ea8cea6dc72bcd5a89e8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Okyanus kıyısı, easy[3] Atlas Okyanusu ile aynı batı kıyısı ilişkisini genelleyerek yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "abfdef701802d33cca04da47a71e26e2aa9fbbe55c13933c4a760167862fe052",
+      "record_sha256": "161bd48056dc73eb0d1c4119bc0711767d7273ae2fec907e4f84a72cbe294bdd",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f44a135136cec95323842218e5c91c73f848629837bd7adccc31dbe9474fd3fa",
+      "record_sha256": "17c3dc75189c424003dac86f506f22ad10309411a8c2b1d676198abd9f054555",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "f44a135136cec95323842218e5c91c73f848629837bd7adccc31dbe9474fd3fa",
+        "record_sha256": "17c3dc75189c424003dac86f506f22ad10309411a8c2b1d676198abd9f054555"
+      }
+    },
+    {
+      "record_id": "cf7311ee271bdcfe47f5d96151ab7d2cc85b5546367eefbf562da28765f9263e",
+      "record_sha256": "d31da8350abc384c2f62df601a865f6d87798513dfd243020f47314331012a56",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "7e97c4852198140cec6c661e144cdfe9588b98ae926b4f2f625f622fb9c80429",
+      "record_sha256": "5c77175d3ab38b9571c05c19549e3120609bcebbf9d91fb67b1fc75eba22a7be",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "7e97c4852198140cec6c661e144cdfe9588b98ae926b4f2f625f622fb9c80429",
+        "record_sha256": "5c77175d3ab38b9571c05c19549e3120609bcebbf9d91fb67b1fc75eba22a7be"
+      }
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-hard-b0004",
+  "checkpoint_sha256": "11f89d39aa20695145bb0e66c2f54ea7655c23d2b90d633c98a0b94eda167863",
+  "reviewer": "quality_agent_art_hard_b0004",
+  "producer": "hint_agent_art_hard_b0004",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "7e8cee10c19a90d87b0b8c4a05025459e3bfe9fe0ecc3e666bf06488691925b3",
+      "record_sha256": "f42224e6d4be187fb196c20897f364a575f35065d2efc7e2e54482146f5081a3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "06b1f444140193617adebd94c3f1ae5537c40b77553da218e291a17e03bc397b",
+      "record_sha256": "c1330b3e5bd7929bae7feaa68765f9d729a0ec1adef7af1355ceff407c6a767d",
+      "decision": "REVISE",
+      "word_decision": "REVISE",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kelime düzeyinde REVISE: Hattatlık, mevcut Hat sanatı oyun kelimesiyle aynı sanat pratiğini anlatıyor; ipucu alanı da büyük ölçüde çakışıyor. Farklı kelime seçilmeli."
+        }
+      ]
+    },
+    {
+      "record_id": "479fff40b0ed1152d0563e40a6a300ea7fa222e4c6c8d03cb0c9a110bd434b7c",
+      "record_sha256": "44e33aa14ff19304565a9edc33ad8f86c8c134255b1e38602ef79672e9138e8e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "4727ebe9ffc4071fc6e4a2f9913e0cef9a982c48c3f64cb8fe5ae45ed68a86cb",
+      "record_sha256": "1464e32fae8052726d949bc87eb53b5ef2f8748918e3c8ef13d7f5bbffbf2f43",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "İşlev için biçim, medium[1] İşlevsel biçim ile aynı işlev ilkesi."
+        }
+      ]
+    },
+    {
+      "record_id": "fa30f858bec722060ecc56706a33f3f393434a58f889b645cabe4189bdcc6684",
+      "record_sha256": "6584529c9ceadf19f23c4c6782ba7685249ceaaced360a80fe05f1d1358c1251",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b851046057ffd415f0c0e66df463654a2e4dfe6c6e4d2977848140e6421a2db9",
+      "record_sha256": "1596d127ceee4b50a9ff6af7e55d5d9471b62dc1a9c0ff40715747632f5a67b9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Birleştirme, asamblaj teriminin doğrudan Türkçe karşılığı; cevabı açığa çıkarıyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Montaj, easy[1] Birleştirme ile aynı bir araya getirme eyleminin diğer adı."
+        }
+      ]
+    },
+    {
+      "record_id": "b9bd4b81d2bf998a5e5f337dc0240c89498c6b4ca13ccc3364b045ee5b9bb700",
+      "record_sha256": "f49a8949bbb212d886339ee28b7674c0bd1ef83f2131910328d2799fadc704bf",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Örtüsüz figür, easy[0] Çıplak beden ile aynı çıplaklık ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "214cdbb3bbb46c8ae5e87c8328fc11f91953ffda4cb7206a443271c9e7b81b48",
+      "record_sha256": "e8c4073c568e84b0cf4f87585f0f368003219249c2fd14e2ad9d9d857eb37c79",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Yapıt ısmarlama, easy[2] Sipariş ile aynı üretim siparişi ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Siparişle başlayan tablo, easy[2] Sipariş ile aynı ilişkiyi tablo ekleyerek yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a0d0be497dfba9d86b80b43db91b1e0e073fc11625a795664cd45b5fd6957f98",
+      "record_sha256": "8825bbaef12081ca993297e6cf79371bcc6008a692e6e582af936f6cdafd5c35",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Görmenin kararı, hard[1] Bakışın hükmü ile aynı değerlendirme kararını mecazla yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "c3930db39e5c131ca7721b5647e77fc8e40fef304db33de5dca0c4e8bb51721a",
+      "record_sha256": "9da6f5bba19de523dfdc2f4c8031d92e6e2ab6854f65ca374469a58f38f4c139",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Aşırı süs, easy[0] Gösterişli süs ile aynı gösterişli bezeme ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Süsün taşması, easy[0] Gösterişli süs ile aynı aşırı bezeme çağrışımını yeniden ifade ediyor."
+        }
+      ]
+    }
+  ]
+}

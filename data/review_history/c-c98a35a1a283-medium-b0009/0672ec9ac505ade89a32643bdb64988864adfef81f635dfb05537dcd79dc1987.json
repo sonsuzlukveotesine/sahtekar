@@ -1,0 +1,292 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-medium-b0009",
+  "checkpoint_sha256": "33244ea1e8d321db732e4a555ea8fbe68a270199dc26d3fc219ac409d07be8a9",
+  "reviewer": "quality_agent_art_medium_b0009",
+  "producer": "hint_agent_art_medium_b0009",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "b97370ad30eb47dddf6402764c7e85f8826a57c5292ce5793ac896187ca738d1",
+      "record_sha256": "f7aa4d3d492c3240ba1402129a065e0cfb9437d04bafc0dd2ff0a20a09dbf685",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Mumun sakladığı renk, medium[0] Mumla kapatılan alan ile aynı mumla koruma ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Boyanın ulaşamadığı yer, medium[4] Boyanın işlemediği çizgi ile aynı direnç tekniği."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Ada kökenli desen, medium[7] Java adası ile aynı köken ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "00910c72f8c518fb23f950b7075bd89eb38850dd2358dd09dbe8dcdd558fe889",
+      "record_sha256": "980372cfe2654910de3165225e0eea368ead51308f53ea9452f08a9afacf3a83",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Sürtünmeyle tutunan lif, easy[8] Liflerin birleşmesi ile aynı lif birleşmesi ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Lifin lifle kilitlenmesi, easy[8] Liflerin birleşmesi ile eş anlamlı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Yünün bir bütün oluşu, easy[8] Liflerin birleşmesi ile aynı sonuç ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "2f5713595d56cce5d7419a50ade9a32d9c0ba2eeb5b02b8040d5544156650df8",
+      "record_sha256": "52ba807be91a38d31e682a05dc5d5a314d29c4c22c8a2d5671f048c734453e2d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Ters görüntünün doğru çıkışı, medium[0] Ters oyulan görüntü ile aynı ters görüntü ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Boyanın yalnız yükseğe tutunması, medium[5] Yüksek yüzeyin izi ile aynı yüksek yüzey baskısı ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Tek kalıptan çok sayfa, medium[7] Kalıbın tekrar kullanımı ile aynı çoğaltma ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "e658ac1c389adfebfad649d36509638f5c1890fd9f7dd1c566dbb40259cab3df",
+      "record_sha256": "8e7d1b9a3f5c61ea7de820d4a7591050d2c4d6b4b30f5e43ef9e5342fa171916",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Milim milim yer değiştirme, easy[6] Her karede az hareket ile aynı küçük adımlı hareket ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Her çekim arasında dokunuş, medium[5] Çekim arasında dokunma ile eş anlamlı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Duran dünyanın hareketi, easy[8] Hareket yanılsaması ile aynı görünür hareket ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "db3ae4455c231fc91e7dbc9b8fd503c428dcf56c1f2cc88c3fe98358b14d0eb5",
+      "record_sha256": "e7b4fb2b527d085a2b111cba1c926b20ecd95bb02fb18962ec222415fd8e77de",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Koleksiyona bakıp deneme, easy[2] Eserlerden esinlenme ile aynı eserden üretime geçiş ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Seyretmekten yapmaya, hard[1] Bakılan eserin elde denenmesi ile aynı seyirden üretime geçiş ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "fdd071668f51ec68306295cc379f62b793ed0bcd4af1551eba868531c53b38cd",
+      "record_sha256": "036e5a3864b30c6cc691380c2f9cc11cf895bad2cca1f03d886eb7d184eccd46",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Yavaş hayvanlar, easy[1] Kaplumbağalar ile aynı hayvanı dolaylı yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Yeşil Cami’nin içi, medium[2] Bursa Yeşil Cami ile aynı mekân ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Bir türlü hızlanmayan hareket, medium[6] Yavaş değişim simgesi ile aynı yavaşlık mecazı."
+        }
+      ]
+    },
+    {
+      "record_id": "38505358a6a2ce51086071b02512fb7a9a2344b170830bfe57d55e98cb19b924",
+      "record_sha256": "540a8dcd8a3cb01c8d75dae6e847f48ee4fd6714b6f47a6823aabd116857bd09",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Göğün kıvrılan akışı, easy[1] Gökyüzünde dönen yıldızlar ve medium[0] Dönen fırça izleri ile aynı dönme ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Servinin karanlık yükselişi, easy[4] Servi ağacı ile aynı tekil nesne ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Geceye çizilmiş dalgalar, hard[0] Göğün kıvrılan akışı ile aynı kıvrımlı gök görünümü."
+        }
+      ]
+    },
+    {
+      "record_id": "7d64a54a43c18a1b3fae9dceed25f019e883fc5d6914bf2220a36b8a89da8e43",
+      "record_sha256": "6506f055fe4d4a7b899da0072765a82ca0f6aab75ec469062b3a1a37e025c2ac",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "İhanetin ilanı, easy[5] İhanet haberi ile eş anlamlı."
+        },
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Yemekhanedeki duvar, easy[8] Manastır yemekhanesi ile aynı mekân ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Perspektifin ortasındaki kişi, medium[3] Merkezde İsa ile aynı merkez figür ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Yüzyıllardır onarılan duvar, medium[5] Duvardaki hasar ile aynı hasarlı duvar ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "60c8c05787a7e70bc22d807d7f6f5fec1c9021c2177870cbd53109c8e00e1622",
+      "record_sha256": "25b4521b27dba5b31ba8e24ae25602adc8a4ccc3f57a5b70bef2962b1769943a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Yaratıcı kişinin hayatı, easy[0] Sanatçının yaşam öyküsü ile eş anlamlı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Yaşamın yapıta düşen gölgesi, medium[4] Yaşamla eser ilişkisi ile aynı ilişkiyi mecazla yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7f47855acd95e8ff39a1604fcc47ba76787e826faeece8e75562a6c8fbbb3b20",
+      "record_sha256": "c5a5341b0e1a837ae8abc9f9eaf6baf0b7c2d4e38285b832b2bd674965034a89",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

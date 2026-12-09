@@ -1,0 +1,133 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-medium-b0010",
+  "checkpoint_sha256": "dcc2c0155dd3ca747278ee2ca6cef2fd7461b45ea5015b64a1b76384f9755d71",
+  "reviewer": "quality_agent_geo_medium_b0010",
+  "producer": "hint_agent_geo_medium_b0010",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "f3d639c49709d3b1042c77f8f7790a9d3ec2b8f115a514b4ff02fd26ddab17dc",
+      "record_sha256": "cd032d06abd0e4f42f6751f9e3b2f5ea8b094552e6f6072634a8b22a07f9e9eb",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kanal ağzı medium[2] Kanalla deniz ile aynı denize bağlanan kanal ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e6dc63dea61828b2b3e7301e5701d75349acb325b91c429b1627ab9e0e523879",
+      "record_sha256": "e91c500ad29059f0ac6f67b860374f0f1a7289a407ae270e7993fdaa2a92828d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Kayak merkezi easy[3] Kayak ile aynı kayak ilişkisini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Yamaçta otel medium[5] Dağ oteli ile aynı konaklama ilişkisini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "63fdf7a96698a75d2e6c45f9994e5201ffcbdd12fdcdb5a940b323812fd4eea9",
+      "record_sha256": "73af0e86cf0d904b8af63ed3852be4af05fe7e62da5818025fac6f077a12efec",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kırmızı benekli alabalık medium[1] Alabalık ile aynı balık türü ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Su pınarı easy[6] Kaynak suyu ile aynı su kaynağını yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "3bedb6343940133537f0e3c71d1f9fa64b0eef7b98b23a16adc15079bbc67ad8",
+      "record_sha256": "327b7d21fa4f7042b6585cc8b5c90eea3c8e5a63709d04cbb5035a96e30ba2f8",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b9de6867d1e38286f8078854d9d45b35933147621a3eb6b1850bd6830f629f45",
+      "record_sha256": "a495827b1547ea7fbf0ac1c0cfbe81010118291d90c510529f44d60f49f2d658",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Bolu cevabın ayırt edici özel adını doğrudan veriyor; cevap sızıntısı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Tünel çıkışı easy[3] Tünel ile aynı altyapıyı yeniden ifade ediyor."
+        }
+      ]
+    }
+  ]
+}

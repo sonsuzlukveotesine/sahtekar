@@ -1,0 +1,175 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-hard-b0007",
+  "checkpoint_sha256": "002b564f38ab8e7441ddb1c3c6f441f784620b6f24fca74553a6123fe6c7040a",
+  "reviewer": "quality_agent_geo_hard_b0007",
+  "producer": "hint_agent_geo_hard_b0007",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "373d01804f10283061e5651bafc88b305afd2a153268dde3bf8ac4d6ff47b625",
+      "record_sha256": "217a9fb51cd22abd9e2e82aa1ce61dd2b8b30a28758abdb6c58f7188c7ab0e62",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Sagarmatha aynı dağın Nepalce özel adı; cevabı doğrudan açık ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Çomolungma aynı dağın Tibetçe özel adı; cevap eş adı."
+        }
+      ]
+    },
+    {
+      "record_id": "c32af4fdcc2aff0120f2ffed0a73da00ba3f2643e9c5ebbf4284ac0fe4ae4809",
+      "record_sha256": "9fe0badf7eab46a50c532f5d616bc0501019c5c606bb931fcb1e8b507fff0e24",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Sengoku dönemi dağla özgül bir ilişki kurmuyor; genel Japon tarihi çağrışımı."
+        }
+      ]
+    },
+    {
+      "record_id": "4a356d80b5e4bac9393d8c5393e4d074b0cf7c011194093f47f354dbbcbd1426",
+      "record_sha256": "520fae5e89b5bd045296dfdf951a256b0d97bca20c1fb3b662e54c81e021409c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Tiren Denizi adanın batısında; Etna doğu Sicilya’da, ilişki coğrafi olarak zayıf."
+        }
+      ]
+    },
+    {
+      "record_id": "bffc6bc8a13a869903e8ec67823010eefadc617bdc021400468b1b819271f2e5",
+      "record_sha256": "7ebb687e8977a7686b6e1521dcb54c027354c8567357ac18688004d5ea30acf7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Bay of Naples İngilizce yazılmış; mevcut Türkçe Napoli Körfezi ipucunun aynı kavramı tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "df309d502a7fb8533fdd3ad0f36ef1562131457488aae489c9e6c256048311cd",
+      "record_sha256": "801783c6ef1f5f1a6e5e6e1398ac092c5c40198f769577a3003d09cbd51604c0",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f3a6364baa8bd1c92828ca6a3d0b297e040aab1f3f1e155fb0fbd93e7411041d",
+      "record_sha256": "24d36e5f38ba37b6fa7313acfbe3557fa3f4a26545c0be8ea18d461a5d315c90",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f8486be7e4363b609398214dd89c8d106a2e79b28ed373bb9b003b190a5ec227",
+      "record_sha256": "0bca798e59ece6d3de2499c58ebbaf741fc41c65ceca5e47b7c3a34d41c1547b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Etnalı manzara yapay ifade; Etna zaten kolay ipucunda yer aldığı için anlamsal tekrar."
+        }
+      ]
+    },
+    {
+      "record_id": "c29500275afface5362da5fa568503001ef49e2e030a8ef64f96b41fb04c8b1e",
+      "record_sha256": "e3555a660862784d05abe4044bcfa9ea4f7003703bc7b4bebb4a5fb5dd5c565c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "81628a5167e6795c8e29c6fed1c4eb31abf438573e37c7733b5d9a7f366d5875",
+      "record_sha256": "22f22d42b25efe7e51b5a373498454e68e86fdb11e45b545d9d92858cb010bdc",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Delta ucu belirsiz ve iç deltaya özgü açıklanabilir ilişki kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b592924a5d2bfc11c7aa998a419a2986beb8900e9628d20232e572d081ee50b9",
+      "record_sha256": "db6428f5e2a47d1ef95e4319b9abdb096a0ed673561805aafb12c6f074d01731",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

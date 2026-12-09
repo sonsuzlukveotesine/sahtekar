@@ -1,0 +1,181 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-medium-b0001",
+  "checkpoint_sha256": "04436fb2d4d2c8958dbdedbc6648c2de2db25807d37f0d1d3c38963281a68144",
+  "reviewer": "quality_agent_art_medium_b0001",
+  "producer": "hint_agent_art_medium_b0001",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "42a9219271da6ac2a6d0b3ad2fd6eae5e18fc57311909cc210e2ad7f0a4953b1",
+      "record_sha256": "bb25dac0657054ed856575bbfc9344eb3ce037e150db2016c40a8b001e404a22",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "5a03531cda8c456348e1600919a1a052e7e49f7a79a55b54df05682c75af20d8",
+      "record_sha256": "60c36e2d158de16a9fedd579ea56e09e8f992fc777dfbba6ead2464e99340c3f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "db275039d63de4bd28c6e96e3793ff9229abfcd4d107db27a697252175af14c0",
+      "record_sha256": "8cd104f4e02d7dbe264571db9d5b23ba52e75e0d0879cf0c492a8b6ed659fbd8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Baskı kâğıdı easy[4] Kâğıt ile aynı taşıyıcı malzemeyi yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "0e8a62d91900bb493d18092b2de24e8da5ea38c396058a579dfe6610f65ff4d6",
+      "record_sha256": "ae1e07bc24c9b80315556720268ff7f850268402970c552fb6b8b359c746d376",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Alçı yüzeyi, easy[1] Sıva ile yüzey malzemesini yineliyor; ayrıca gerçek freskin kireçli sıvası ile alçı aynı teknik değil."
+        }
+      ]
+    },
+    {
+      "record_id": "e474d4fe4aa01ee6615ab20e3e0d1704c97471497858a5a56f68fe78be0f05bf",
+      "record_sha256": "ab128bb2bae48f7f0141cfd023001d91d617630b83e2b18ffeeb55cedae75f08",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "802a98b8e2b694fcbd6bd9e9c9266b7b78298d62c1c197c8b4810137e6ffbb8e",
+      "record_sha256": "e406c39b2a5c71849ca49dc7a39c761beb1263a90cd47c85a058f97099e916be",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "9286aa4b1937d3b962cd4bbcb170e9ca32bd392b17c323e3e578c89275160163",
+      "record_sha256": "75fedc62ee0e1e871c9497d9c6c12e95c126be2166f41bd52d6cf7b2bd3dc87f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "İzleyici yorumu easy[7] Yorum ile aynı alımlama ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Temsilden kopuş easy[8] Figürsüzlük ile aynı figüratif olmayan niteliği yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fa2a45faf8874d8c261c9b952ddc5eee397d3da1e981bf525889f1f105df97f8",
+      "record_sha256": "03c6677d5b580f66d1d94b370ff9abe2d3a9300f24485cca50978cb4755afa2f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Açık artırma müzayedenin doğrudan eş adı; cevabı açığa çıkarıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Lot numarası medium[4] Satış numarası ile aynı eser sıra numarasını yeniden adlandırıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "f80a1b8c1e1f64dddd1fa15bc9bd58cafd649cc8bf003a67811346ab69f48d1d",
+      "record_sha256": "885d26f7d1efb75b42d16ce74300c0497e847321145070f13ec7e83d376e753f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Sergileme düzeni medium[7] Yerleşim planı ile aynı mekânsal düzenleme ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "bde9111ca9a1a11905bdc5a7a8ef331f482225867d8680c088eb23cf66372f9e",
+      "record_sha256": "29cd905d062894d52d5208cf0c9b235523d2de25f8c245b213de5e6a72987e3d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Onarım, restorasyonun doğrudan eş adı olarak cevabı açığa çıkarıyor."
+        }
+      ]
+    }
+  ]
+}

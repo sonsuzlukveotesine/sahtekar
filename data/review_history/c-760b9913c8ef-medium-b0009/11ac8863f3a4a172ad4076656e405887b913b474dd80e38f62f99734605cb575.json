@@ -1,0 +1,189 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-medium-b0009",
+  "checkpoint_sha256": "d199c5183933fd6735e663b848647841199389f7297d577f335f7e66ef29fd45",
+  "reviewer": "quality_agent_geo_medium_b0009",
+  "producer": "hint_agent_geo_medium_b0009",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "ec405178029101a141e5e941bc06aff634bb13e3703af2592a3720e268d4b85c",
+      "record_sha256": "e9f680bc805df8becb6d3ea1dcc097102141c91668cef91b5454c956511a815e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Tarımsal üretim easy[5] Tarım ile aynı ilişkiyi yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Yağış açığı medium[2] Az yağış ile eş anlamlı."
+        }
+      ]
+    },
+    {
+      "record_id": "15554996ddc1b53d9f2ffcf55e8cc369d9e8242ad6daa2f2c2a202231fe1cb5e",
+      "record_sha256": "3bf71d507490e39054674165c27c1325bba638b2d2793649ba20bef8a325fe5f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kıyı kum tepesi medium[3] Kumullar ile aynı yer şeklini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "dc373c06898f64e128ba611963fc9a74fd42d66ea58602509110fef81c0b5b4e",
+      "record_sha256": "3b82a40121ff77244254ef7d27a38ab99be4d743850547fbd609968d297fc196",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Eski yol güzergâhı medium[2] Tarihî yol ile aynı tarihî ulaşım ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "251631f610516807fe5b5ec54d84adbf23504ec0e7c4db3de8bf5724d6bda08d",
+      "record_sha256": "8f9cd27f737b8ca14956da3c4b81215321edb686b7e9aa5a65ca5d02a471408f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Deniz tabanı tüneli medium[2] Tünel ile aynı altyapıyı tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "938ce6242f3b2756bebb86bb5da50046e6c97ce7ef9ae567cd874a1628fcd404",
+      "record_sha256": "19e707b90817cd5235b856e3f38473f220195c8a857f089712160970f81f66f9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Dik granit yüz medium[8] Kaya duvarı ile aynı sarp kaya yüzeyini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d102355a0bbb0226408bfaa877b1d1ac64ed027de3a18c56e3f30f73dc5cc42c",
+      "record_sha256": "3b2111ff5289be478bc1c8791f7b67beed53ed5a927742fbd25caecf3ac6e468",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Su damlası bulutu hard[2] Sise dönüşen su ile aynı su sisi olayını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "1485559d6e78c0a3cdeaa1eed1a78976b6784b08c276cdb4b15ba183d1a7779e",
+      "record_sha256": "6e716fcb2111a227acbfba75ea54806b50eb15dbaad322acfdb2434fff4696a0",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "3d636bdf7fe595ff2d7bd189113fd2f331387924c017dd7e9e8c54e1cd693bb7",
+      "record_sha256": "3b7daddbb5e24743c7febd08893c6a223549ad5b7459060982e12cc8db9a6802",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "69b186b3deae180ea433e506520c8a4a4d48de56cbe3a773066e8f445d5c1ffb",
+      "record_sha256": "ecb173cd5c2c96058db568ff2d07df9fd20d2ff64ac95246e50d7d096e8adcce",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Sürüklenen parçacık medium[1] Taşınan malzeme ile aynı taşınan tortuyu yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d2f903eaeef2b0db6dd2e6eaad3fdf7af01dfa1b579a7d118652e68f28e26845",
+      "record_sha256": "98068c43aae4f96803b8f4751ffcb0f31d1239d7f4684d700fd47a751b934b46",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Kaya odası doğal ve yerleşik bir ifade değil; magma haznesi ilişkisi oyuncuya açıklanamaz."
+        }
+      ]
+    }
+  ]
+}

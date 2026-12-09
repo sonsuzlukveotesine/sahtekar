@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "aaaf3b43f75f6796281021874dbcd90d931007078c14acae257b14407a10044c",
+    "batch_id": "c-c98a35a1a283-easy-b0002",
+    "runtime": {
+      "word": "Tuval",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ressam",
+          "Boya",
+          "Fırça",
+          "Resim",
+          "Çerçeve",
+          "Beyaz yüzey",
+          "Atölye",
+          "Duvar",
+          "Sergi"
+        ],
+        "medium": [
+          "Keten kumaş",
+          "Şövale",
+          "Gergi",
+          "Astar",
+          "Fırça izi",
+          "Boyut seçimi",
+          "Ahşap çıta",
+          "Renk katmanı",
+          "Yağlı boya"
+        ],
+        "hard": [
+          "Bez dokusu",
+          "Arka zımba",
+          "Çıtaya germe",
+          "Köşe takozu",
+          "Kenar kıvırma",
+          "İnce iplik",
+          "Yüzey çatlağı",
+          "Ressamın imzası",
+          "Kanvas rulosu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T14:04:47.994455+00:00",
+      "rationale": "easy: resim yapılırken kullanılan yaygın yüzey; HIGH: çerçeve, kumaş, fırça, sergi, ressam ve doku."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3d3c4311283a8660c5df0c0f970386e88c57298c4a2ef5d471069e2eeb590aa4",
+    "batch_id": "c-c98a35a1a283-easy-b0002",
+    "runtime": {
+      "word": "Palet",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Renk",
+          "Boya",
+          "Ressam",
+          "Karıştırma",
+          "Fırça",
+          "Atölye",
+          "El",
+          "Resim",
+          "Lekeler"
+        ],
+        "medium": [
+          "Renk çemberi",
+          "Ahşap yüzey",
+          "Başparmak deliği",
+          "Beyaz boya",
+          "Ton arayışı",
+          "Sarı ve mavi",
+          "Pigment",
+          "Boya sıkma",
+          "Boya birikintisi"
+        ],
+        "hard": [
+          "Kurutulmuş renk",
+          "Karışım noktası",
+          "Sıcak ton",
+          "Soğuk ton",
+          "Boya spatulası",
+          "İlk deneme",
+          "Yüzey kazıma",
+          "Renk geçişi",
+          "Sol elde taşıma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T14:04:47.994555+00:00",
+      "rationale": "easy: ressamın boyaları karıştırdığı tanınan araç; HIGH: renk, el, boya, karışım, atölye ve gözlem."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4d264fec5bc28a14b3313fb7d5c05927ee3530b576370acb14d6dc9e62013cc4",
+    "batch_id": "c-c98a35a1a283-easy-b0002",
+    "runtime": {
+      "word": "Çizim",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kalem",
+          "Kâğıt",
+          "Çizgi",
+          "Resim",
+          "Eskiz",
+          "Şekil",
+          "El",
+          "Defter",
+          "Sanat"
+        ],
+        "medium": [
+          "Silgi izi",
+          "Kontur",
+          "Gölgelendirme",
+          "Ölçü alma",
+          "Perspektif",
+          "Model",
+          "Cetvel",
+          "Elips alıştırması",
+          "Karalama"
+        ],
+        "hard": [
+          "Çapraz tarama",
+          "Grafit tozu",
+          "Tek çizgide portre",
+          "El bileği",
+          "Boşluk oranı",
+          "Gözlem yetisi",
+          "İnce uç",
+          "Leke değeri",
+          "Mimari plan"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T14:04:47.994562+00:00",
+      "rationale": "easy: herkesin okulda ve günlük yaşamda yaptığı görsel üretim; HIGH: kalem, kâğıt, eskiz, çizgi, tasarım ve sanat."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3f84034f5833825146cca29e8518ba9a5c2d4720d3e6bf62a5cc21c28d7be654",
+    "batch_id": "c-c98a35a1a283-easy-b0002",
+    "runtime": {
+      "word": "Çömlek",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kil",
+          "Çark",
+          "Usta",
+          "Kap",
+          "Fırın",
+          "Toprak",
+          "Vazo",
+          "El işi",
+          "Seramik"
+        ],
+        "medium": [
+          "Islak hamur",
+          "Çarkın pedalı",
+          "Sır",
+          "Kulp",
+          "Şekillendirme",
+          "Kurutma",
+          "Atölye",
+          "Su kabı",
+          "Pişirme"
+        ],
+        "hard": [
+          "Parmak izi",
+          "Çamur merkezleme",
+          "Çeper kalınlığı",
+          "İlk pişirim",
+          "Sır çatlağı",
+          "Fırın rafı",
+          "Ağız kenarı",
+          "Taban düzeltme",
+          "Tornaya oturtma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T14:04:47.994566+00:00",
+      "rationale": "easy: gündelik hayatta ve el sanatında tanınan seramik nesne; HIGH: kil, çark, fırın, kap, usta ve pazar."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f004bc66dc840c280641f9a067f43111ca36871ed1d74be447c1182f60ce7073",
+    "batch_id": "c-c98a35a1a283-easy-b0002",
+    "runtime": {
+      "word": "Sahne",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Perde",
+          "Oyuncu",
+          "Seyirci",
+          "Işık",
+          "Tiyatro",
+          "Gösteri",
+          "Dekor",
+          "Alkış",
+          "Mikrofon"
+        ],
+        "medium": [
+          "Kulise geçiş",
+          "Prova",
+          "Spot ışığı",
+          "Ses düzeni",
+          "Perde açılması",
+          "Yükselti",
+          "Oyun metni",
+          "Dansçı",
+          "Orkestra"
+        ],
+        "hard": [
+          "Reji masası",
+          "Dekor değişimi",
+          "Işık köprüsü",
+          "Yer işareti",
+          "Arka fon",
+          "Açılış anonsu",
+          "Seyirci karanlığı",
+          "Yaylı döşeme",
+          "Son selam"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T14:04:47.994569+00:00",
+      "rationale": "easy: tiyatro, dans ve müzik performanslarının yapıldığı tanınan alan; HIGH: perde, ışık, oyuncu, seyirci ve dekor."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9b0b0324ee749eca94281f2d0bd18b2133d3d5f85631b9e19d3730392235cf07",
+    "batch_id": "c-c98a35a1a283-easy-b0002",
+    "runtime": {
+      "word": "Kostüm",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Sahne",
+          "Oyuncu",
+          "Giysi",
+          "Karakter",
+          "Tiyatro",
+          "Giyinmek",
+          "Renk",
+          "Dikiş",
+          "Maske"
+        ],
+        "medium": [
+          "Prova odası",
+          "Dönem kıyafeti",
+          "Rol tasarımı",
+          "Terzi",
+          "Aksesuar",
+          "Ölçü",
+          "Kumaş",
+          "Kulis",
+          "Makyaj"
+        ],
+        "hard": [
+          "Hızlı değişim",
+          "Gizli fermuar",
+          "Yedek parça",
+          "Eskitme boya",
+          "Karakter silueti",
+          "Dikiş izi",
+          "Sahne ışığında renk",
+          "Ağır başlık",
+          "Askı etiketi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T14:04:47.994572+00:00",
+      "rationale": "easy: tiyatro ve gösterilerde rolü görünür kılan giysi; HIGH: sahne, karakter, prova, makyaj, dikiş ve dönem."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9a7bc3d1a194a6ee5da770596fb156abf79266a2258f7a8167d495eb365e6c28",
+    "batch_id": "c-c98a35a1a283-easy-b0002",
+    "runtime": {
+      "word": "Dekor",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Sahne",
+          "Arka plan",
+          "Tiyatro",
+          "Mobilya",
+          "Renk",
+          "Kurulum",
+          "Görünüm",
+          "Işık",
+          "Mekân"
+        ],
+        "medium": [
+          "Sahte kapı",
+          "Duvar paneli",
+          "Boyanmış fon",
+          "Sahne tasarımı",
+          "Oyuncu girişi",
+          "Çabuk değişim",
+          "Ahşap iskelet",
+          "Oda hissi",
+          "Prova"
+        ],
+        "hard": [
+          "Perspektif hilesi",
+          "Hafif malzeme",
+          "Gizli tekerlek",
+          "Boyanmış ufuk",
+          "Reji planı",
+          "Yapay pencere",
+          "Sahne arkası depo",
+          "Gece geçişi",
+          "Işıkla dönüşüm"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T14:04:47.994575+00:00",
+      "rationale": "easy: tiyatro/sinema sahnesinin görünümünü kuran tanınan unsur; HIGH: fon, mobilya, ışık, kurulum, sahne ve anlatı."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "95a13dc5b4da18b118fbf16585322991b550685f7310142075f9ebd1817d40d4",
+    "batch_id": "c-c98a35a1a283-easy-b0002",
+    "runtime": {
+      "word": "Koreografi",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Dans",
+          "Hareket",
+          "Müzik",
+          "Sahne",
+          "Adım",
+          "Ritim",
+          "Gösteri",
+          "Dansçı",
+          "Prova"
+        ],
+        "medium": [
+          "Sıra düzeni",
+          "Eşzamanlı dönüş",
+          "Sayarak çalışma",
+          "Grup uyumu",
+          "Hareket tasarımcısı",
+          "Geçiş",
+          "Tekrar",
+          "Figür",
+          "Sahne çizgisi"
+        ],
+        "hard": [
+          "Sekiz sayım",
+          "Ayna karşısı",
+          "Giriş zamanı",
+          "Çapraz yerleşim",
+          "Final pozu",
+          "Eşli hareket",
+          "Yerde çizilen iz",
+          "Beden hafızası",
+          "Boş sahneyi doldurma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T14:04:47.994578+00:00",
+      "rationale": "easy: dans gösterilerinin düzenlenmiş hareket dizisi; HIGH: dansçı, prova, müzik, ritim, sahne ve adımlar."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "aaea55d90fb2e784eae86d4422e203cdbd8d2787a4c29a4f1e8b8c10f3b54442",
+    "batch_id": "c-c98a35a1a283-easy-b0002",
+    "runtime": {
+      "word": "Karagöz",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Hacivat",
+          "Gölge oyunu",
+          "Perde",
+          "Işık",
+          "Tasvir",
+          "Ramazan",
+          "Gelenek",
+          "Konuşma",
+          "Türk tiyatrosu"
+        ],
+        "medium": [
+          "Deri figür",
+          "Hayalî",
+          "Şive",
+          "Yanlış anlama",
+          "Mum ışığı",
+          "Çubuk",
+          "Mahalle",
+          "Giriş şarkısı",
+          "Çocuk seyircisi"
+        ],
+        "hard": [
+          "Mukaddime",
+          "Muhavere",
+          "Fasıl",
+          "Çelebi",
+          "Tiryaki",
+          "Zenne",
+          "Deri boyama",
+          "Nevrekan",
+          "Perde gazeli"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T14:04:47.994581+00:00",
+      "rationale": "easy: Türk gölge oyununun tanınan geleneksel figürü/oyunu; HIGH: perde, ışık, tasvir, Hacivat, konuşma ve ramazan."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7c076533f3b1d305245f1b7b45f46cddc6d48c3c4084c1b32877489e52cf5d36",
+    "batch_id": "c-c98a35a1a283-easy-b0002",
+    "runtime": {
+      "word": "Hat sanatı",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Arap harfleri",
+          "Kalem",
+          "Mürekkep",
+          "Harf",
+          "Levha",
+          "Süsleme",
+          "Kâğıt",
+          "Usta",
+          "Osmanlı"
+        ],
+        "medium": [
+          "Kamış kalem",
+          "İstif",
+          "Meşk",
+          "Kalem açısı",
+          "Besmele",
+          "Yazı çeşidi",
+          "Mühür",
+          "Kâğıt aharı",
+          "Kalemtraş"
+        ],
+        "hard": [
+          "Sülüs",
+          "Nesih",
+          "Talik",
+          "Hokka",
+          "Hilye",
+          "Ketebe",
+          "Müzehhip",
+          "Yazı eğimi",
+          "Celi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-08T14:04:47.994586+00:00",
+      "rationale": "easy: Türk ve İslam kültüründe tanınan güzel yazı sanatı; HIGH: kalem, mürekkep, harf, levha, usta ve süsleme."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

@@ -1,0 +1,158 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-easy-b0004",
+  "checkpoint_sha256": "8b1d47006910f3d5b406ef2c4e58885b59fac0b8700fc384c27f85ed17dd7b8a",
+  "reviewer": "quality_agent_art_easy_b0004",
+  "producer": "hint_agent_art_easy_b0004",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-c98a35a1a283-easy-b0004/0457f46df43f8fcd52e99ea5614d3d378c7385c45d6f2889903d035a7465a792.json",
+    "sha256": "0457f46df43f8fcd52e99ea5614d3d378c7385c45d6f2889903d035a7465a792"
+  },
+  "records": [
+    {
+      "record_id": "e56533bf15870c74d782e43a2c9073cd7222d22b193f7a9ba5934d27fa434447",
+      "record_sha256": "06279a7f83e0e554f4a1852d0d4cbcce96ef188dfd4dbcd0255e039dc1d72639",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "e56533bf15870c74d782e43a2c9073cd7222d22b193f7a9ba5934d27fa434447",
+        "record_sha256": "06279a7f83e0e554f4a1852d0d4cbcce96ef188dfd4dbcd0255e039dc1d72639"
+      }
+    },
+    {
+      "record_id": "728dc0ee12357f9895455b1b4a451a7d587c4cacc9e3fe7a33b3475f9cb73a84",
+      "record_sha256": "067708c0cf5018068fc34d4690acb9e5da1065342517e33e540cab9eb610e1e5",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "728dc0ee12357f9895455b1b4a451a7d587c4cacc9e3fe7a33b3475f9cb73a84",
+        "record_sha256": "067708c0cf5018068fc34d4690acb9e5da1065342517e33e540cab9eb610e1e5"
+      }
+    },
+    {
+      "record_id": "c2cd3c9320934ba705573f3d264f05998c37a17cfe5ebd8ff333580120e02eb5",
+      "record_sha256": "811d9d0c73916bfa5ecd711f6ea175742e4b634f1395ea3aad781f8a4af88e3f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "c2cd3c9320934ba705573f3d264f05998c37a17cfe5ebd8ff333580120e02eb5",
+        "record_sha256": "811d9d0c73916bfa5ecd711f6ea175742e4b634f1395ea3aad781f8a4af88e3f"
+      }
+    },
+    {
+      "record_id": "da0f72a5bc0b504cc2d44d252f97044c98c8f9835694e6af9dea78a5de63ad79",
+      "record_sha256": "537f487116efc3c31aa54a289914ba6324096ace4bcb2e431ac52be47cd95f71",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c94706cf7400fa1066d1d0e24336b5667cd0a911dcba5ee8cf5b65adfd3c824d",
+      "record_sha256": "78092493fa083e51f039e24cc1a74b43d7aa3f7a88cd71c77eb8d89c4811e850",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "a8cfb7cce6d9cd61ae71ac2157555e7c51c99b4f280c7a4eca4c8256679a6bc9",
+      "record_sha256": "413e6f5fd46d138bd928a9510955151061889440cd93a1d5c2158d03ca780fc5",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "571add053b4be9e3aa65c04087b6f650dbc96cf73e25bbb8b43945e4cded824b",
+      "record_sha256": "cead4dda8473ace32b94823c857ab042bb56d5a6cd690b18a811d9553699f91a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kapaktaki çatlak, herhangi bir kutuya uyabilecek genel hasar; Boya kutusu ile özgül ve anlamlı bir ilişki kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a15e161df7c216ca85a324657acd3363c1c255458ab0482499d589fe25b39580",
+      "record_sha256": "2fcf64f9267f7ad0172cdfef378fe9781b6d73d06776cef99cab5a1cb7068f7e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1729e48f152d2c509d49a364b398959315a59a1eeea4ded72a9bef908222c8b8",
+      "record_sha256": "d1e3032436a4fff02304152b52a0916fe3aa057d44b51f4d013d6350823b1f9c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "1729e48f152d2c509d49a364b398959315a59a1eeea4ded72a9bef908222c8b8",
+        "record_sha256": "d1e3032436a4fff02304152b52a0916fe3aa057d44b51f4d013d6350823b1f9c"
+      }
+    },
+    {
+      "record_id": "97009304ebc5cfc3fff72d6f0105c4110627592566f37760a9bc9f7d94778b59",
+      "record_sha256": "b5bbce46cc1a3f7e117782982c98f1a7f628d58063bcd1134df6960aa55cc8ef",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "97009304ebc5cfc3fff72d6f0105c4110627592566f37760a9bc9f7d94778b59",
+        "record_sha256": "b5bbce46cc1a3f7e117782982c98f1a7f628d58063bcd1134df6960aa55cc8ef"
+      }
+    }
+  ]
+}

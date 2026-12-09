@@ -1,0 +1,195 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-easy-b0006",
+  "checkpoint_sha256": "995ced2b1a5bc8872dfdd7684b319c9057f199be8c032f606310f2714a62bacb",
+  "reviewer": "quality_agent_art_easy_b0006",
+  "producer": "hint_agent_art_easy_b0006",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "6c688fda955cf2939290078c94b4603b2c0012fc813171a5e313f4c9ed6c8edb",
+      "record_sha256": "af5f6d0916069e02eb027f987f4d2bc2de99729d48ab070d5ffa244c61a3cc0a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Alkışlanacak kişilerin listesi, easy[1] Oyuncular ile aynı oyuncu listesini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "9cfb9719b81dafa006b85b7ae9691870ff872db14fd898846255e25426c08b09",
+      "record_sha256": "1b25d78b24253c0775e922a5d6549ef4075e410ab265a95d047aec382ce25ef9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Seçici kurul, easy[3] Jüri sözcüğünün eş anlamlısı; aynı karar verici grup iki kez kullanılmış."
+        }
+      ]
+    },
+    {
+      "record_id": "a32a3d5e6bfef418a5e629d71fed56794169710dea35fa051875db12bb11a766",
+      "record_sha256": "89533a6fd98f3d9e1fae6c611f3bd4b47c1d768298d3ff5a26444280342d48d5",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "26eece879b4b021a56b23a91c57dc2ee35ac9453c398b094b842e53bc99c750f",
+      "record_sha256": "6a7f4387778705803adc9f045818318aebbd18ddd39a07d836a0a36209e21eaa",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Kumaş izi, easy[1] Kumaş ile aynı bulaşma yüzeyini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "f8090f331fd86be8ecb7ac3cb9eb84d9fff3335c8f948404ddb002e5ecebc7a7",
+      "record_sha256": "a857aa17a9446f44a73d70cada040b2ce34de2e254354e21de240a9307e27fa0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Köşede birleşen çıta, medium[1] Köşe birleşimi ile aynı bağlantı ayrıntısını yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b3d17d966f3e1530339d860e893bbbfff8e05e12fe9d37442118498a80796695",
+      "record_sha256": "af86b730416e77524857f073c4a9b4fb1402ddfd9a6dde4046d10d9b08133c80",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Ezbersiz sahne, medium[0] Doğaçlama ile aynı hazırlıksız canlandırma ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "188a17343217fece579c37354375017b9f2aa8b19b0a01e28fae0f420b38ee27",
+      "record_sha256": "2f602627adecdfa8c4f68fcdf9490c5134fcf657bb127f6f8f3179280ee8bf98",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Birçok sesin tek nefesi, easy[1] Toplu ses ile aynı birlikte söyleme ilişkisini mecazla yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "dd91d9926f6b38f7308cbc6c65571ff87ee941b24e86565a35ba56cc8d143aae",
+      "record_sha256": "5196ffbad1156c9fc851ecfe53e637e6f010450553deb801e31475319ba7ad51",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Numaraya göre yer bulma, easy[5] Numara ile aynı koltuk numarası ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7513109f09d6740890c105621e424c6979bc41b099144c1b18e38ef2ecf6c0cc",
+      "record_sha256": "e851a3092313829f6c0c6de38bccdd5a9a75a51cf384508ebd56f6684a3ab8bd",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "628f37a5bc92ae6bce82f994cae9363a7d7e0bd24587aab96b2eecd5ba2073cf",
+      "record_sha256": "e5e59eb20424d59dc62833689275c1de4b65099986f7bd05180dffbee75e9d97",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Zamanla küçülen biçim, easy[4] Erime ile aynı çözülme etkisini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Sıcakta kaybolan sanat, easy[4] Erime ile aynı ısıya bağlı çözülmeyi yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Eriyen ayrıntı, easy[4] Erime ile aynı çözülme etkisini yineliyor."
+        }
+      ]
+    }
+  ]
+}

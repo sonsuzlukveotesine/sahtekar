@@ -1,0 +1,161 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-easy-b0007",
+  "checkpoint_sha256": "4f3d072e778af6dac6ff182dec9138f8bd35e725aa85c706c08cb060a707be90",
+  "reviewer": "quality_agent_art_easy_b0007",
+  "producer": "hint_agent_art_easy_b0007",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-c98a35a1a283-easy-b0007/88b2c80d8405cb7d53040efa583a1f4b4f0c1ca88e6a88f98e67f54e2f1e2f03.json",
+    "sha256": "88b2c80d8405cb7d53040efa583a1f4b4f0c1ca88e6a88f98e67f54e2f1e2f03"
+  },
+  "records": [
+    {
+      "record_id": "fd3cf0efea955e061edf20a773eca003785a56f5140c57bf1e3cce19a9709c08",
+      "record_sha256": "ccfe447bebcbe74ba0a64652897734d231edc4396d1797a877cfdc0710698ad8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Seyirciden saklanan gözyaşı, hard[0] Ağlarken güldüren yüz ile aynı gizli üzüntü ilişkisidir."
+        }
+      ]
+    },
+    {
+      "record_id": "ac2cefd87ac78b1daa823456662ff8e88777f6aad7c2942054779359fe6d8445",
+      "record_sha256": "d8fd7af806a83d202af09d8fb7b3499ccf7ac97b131e244dd3df5b32239121ea",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "ac2cefd87ac78b1daa823456662ff8e88777f6aad7c2942054779359fe6d8445",
+        "record_sha256": "d8fd7af806a83d202af09d8fb7b3499ccf7ac97b131e244dd3df5b32239121ea"
+      }
+    },
+    {
+      "record_id": "c11e730ba267aa689ea1e01243b3a90e9b4ab5fab2429974b19382bc6d30a1ad",
+      "record_sha256": "e93b76eb41c92956084ef1d68f07424b03791b6f6b8aa8f5ca1cb7ad52329afe",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "c11e730ba267aa689ea1e01243b3a90e9b4ab5fab2429974b19382bc6d30a1ad",
+        "record_sha256": "e93b76eb41c92956084ef1d68f07424b03791b6f6b8aa8f5ca1cb7ad52329afe"
+      }
+    },
+    {
+      "record_id": "42d8b6001da9b8ff9235e829ecce393d7035494f0b911a9cdbddd82c57b1533f",
+      "record_sha256": "a7430e3d634530b53fe4f1b57398b027492241ba049827ff3f94084c620337db",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "71c2c81f9ba6e618607d8035e40aedbbaf03fb75114c73d692ae421fb5ab25b8",
+      "record_sha256": "ead9c614cd64d7cd7ba7bc435e3d6d3d20a66e474b93ca876a23178e2f24ce54",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "71c2c81f9ba6e618607d8035e40aedbbaf03fb75114c73d692ae421fb5ab25b8",
+        "record_sha256": "ead9c614cd64d7cd7ba7bc435e3d6d3d20a66e474b93ca876a23178e2f24ce54"
+      }
+    },
+    {
+      "record_id": "db06889a115d3b39c1468a9d19b5290f3f408ccb6f61874555de6c510080bfac",
+      "record_sha256": "cadf74b962ce7182b39c52e3c9ef7f0819ea8d55f5eed9860cae6cbd57bc9595",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "bb234fad73ced4d595da59b163552140579da62b7f71886e60ab6a357ac123be",
+      "record_sha256": "6186dbbc24e8839eb977b597a51780004970be880bab9b8ec26788061e0f3044",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "bb234fad73ced4d595da59b163552140579da62b7f71886e60ab6a357ac123be",
+        "record_sha256": "6186dbbc24e8839eb977b597a51780004970be880bab9b8ec26788061e0f3044"
+      }
+    },
+    {
+      "record_id": "3bb8ea55e9fe79a5588e58dc59ffe3f5dc2b56f0f01b4b5b730256e15e19825e",
+      "record_sha256": "d06fa80ac77e640f216aec5014cf598c2c899e7a7dc0f8c92f21199344e1ed5d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "81a01d83aa2396bd13cded8bec420f7fd07472c1366d1c81cb4cbbc61e37e96b",
+      "record_sha256": "0086334bd9c84338286b77b7256c528b48add4d494ec07a8d09c0a68b949d536",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Ayaklar altında kalmayan figür, easy[3] Yükseklik ve medium[2] Yerden ayırma ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "806f7625bca5b8900595186e7df7c82157adc83656fc72358fbea55b277de6bf",
+      "record_sha256": "83fddfab67392f96008f959bc1cfaa38eaed76e2bc2ef489f6538a96b0f0fd71",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

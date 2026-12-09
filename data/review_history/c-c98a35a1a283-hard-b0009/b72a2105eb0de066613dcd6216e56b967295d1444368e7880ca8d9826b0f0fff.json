@@ -1,0 +1,407 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-hard-b0009",
+  "checkpoint_sha256": "c2586a58cb8b13d2eda572f5a374c10f31b27d2b2172dfdb77fa8574a5ab1f63",
+  "reviewer": "quality_agent_art_later",
+  "producer": "hint_agent_art_b0009",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "ca9c858bc6bf8441446cb42c1ea5f2da417bec74710dd602c87ed4fe6a07e866",
+      "record_sha256": "9c2d435f8605317145a0c780400ca71d302ffcc0b14e830c112971a075b7490b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Aynaya tutulan defter, easy[6] Ayna yazısı ile aynı ters yazı ilişkisini tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Gölgeyi eriten fırça, easy[8] Sfumato ile aynı yumuşak geçiş tekniğini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Bir sofranın duvarı, easy[1] Son Akşam Yemeği ile aynı ünlü yapıtı mecazla tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "70fe26fd8769cba1d7b3a28f3bda1199ad4950c77c4f58ca4f87b98d2570ee7f",
+      "record_sha256": "2d8a59154c6d64d7c625533d5e6ddf05af107fc5e3416a3e612872321d418454",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Yumuşak saat, easy[0] Eriyen saatler ile aynı saat görüntüsünü yeniden adlandırıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Zamanın yumuşadığı çöl, easy[0] Eriyen saatler ve easy[6] Çöl manzarasını birleştiriyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Bıyığıyla tanınan ressam, easy[2] Bıyık ile aynı ayırt edici görünümü tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Saatin ağırlığını yitirmesi, easy[0] Eriyen saatler ile aynı saat dönüşümünü mecazla yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "22c20ee50bcd45c34132dcef969a99d67d8d466e77f8da0c0cad5293b649c6e1",
+      "record_sha256": "f5f1ba937ef08f483322b897dbf55fef48f4d45a1dd1049bd39e6fede9b55475",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Vatikan tavanı, easy[1] Sistine Şapeli ile aynı tavan freskini yeniden adlandırıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Şapelin yukarı baktıran yüzü, easy[1] Sistine Şapeli ile aynı tavan yapıtına dönüyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b5088cb9f9558295117a76f110e745069e804b905ae5aa86162c94ef99feb5c5",
+      "record_sha256": "919b874a3249bf02fc9ecdfd56483accf060493340e5dc83d74b419276c0d4ef",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Konserve kutusunun şöhreti, easy[0] Campbell çorba kutusu ile aynı yapıtı betimliyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Renkli ünlü baskıları, easy[1] Marilyn Monroe portreleri ile aynı portre serisi ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Aynı yüzün farklı renkleri, medium[3] Renkli ünlü baskıları ile aynı seri portre ilişkisini tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Fabrika adını taşıyan atölye, easy[6] Factory stüdyosu ile aynı atölye adı ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Reklamın sanat oluşu, easy[7] Reklam estetiği ile aynı reklam ve sanat ilişkisini tekrar ediyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Mekanik çoğaltma, medium[0] Seri üretim görüntüsü ile aynı çoğaltma tekniğini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "599e2fb348cb8a2cc505f75b81043b4418f2eed5e062f6c67e27531086c45f0a",
+      "record_sha256": "ac1bab14c9f42a363a5409b065b2d72e24713a6102d01fce5cc03fc35458fefe",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Edirne kubbesi, easy[1] Selimiye Camii ile aynı Edirne yapısını betimliyor."
+        },
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Koca Sinan, hedef kişinin adını aynen içererek cevabı açığa çıkarıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Edirne’deki ustalık eseri, easy[1] Selimiye Camii ile aynı yapıt ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Ustalık için seçilen şehir, easy[1] Selimiye Camii ve hard[0] Edirne eseri ile aynı şehir/yapıt çağrışımını tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "19ab3a96eca8d49b8eb296edc057ddd9dd0b3093b11a285df17e4e804ef69dc0",
+      "record_sha256": "b5d995fc9bb1417a7701c401a235dff38f31d6c3ca1152807379348b382750b4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Anonim imza, easy[0] Kimliği gizli sokak sanatçısı ile aynı anonimlik ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kimliği bilinmeyen imza, medium[0] Anonim imza ile eş anlamlı tekrar."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Adı olmayan sanatçı, easy[0] Kimliği gizli sokak sanatçısı ile aynı bilinmeyen kimlik ilişkisini tekrarlıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Çerçeve içinde parçalanan görüntü, easy[6] Müzayedede parçalanan tablo ile aynı müzayede olayını tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Bir balonun yükselişi, easy[3] Kız ve Balon yapıtını yalnız betimliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Satılınca değişen eser, easy[6] Müzayedede parçalanan tablo ile aynı açık artırma olayını yeniden anlatıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5882b96c55560dd68b064eac98c883670782fe23edb8a8d519dadb88ea72824f",
+      "record_sha256": "ba6470b54d876fcf0d512c04e08d38e8b723ba227f48dc939a8e79dd0a944ee1",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Madrid Reina Sofía, easy[8] Madrid müzesi ile aynı saklandığı müzeyi yeniden adlandırıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Bir kasabanın tuvale taşınması, easy[3] Bombalanan kasaba ile aynı kaynak yer ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Atın sessiz acısı, easy[5] Acı içindeki at ile eş anlamlı motif tekrarı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Savaşın bölünmüş bedenleri, medium[6] Parçalanmış bedenler ile aynı görsel şiddet motifini tekrarlıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kapkara bir protesto, easy[1] Savaş karşıtı tablo ve easy[4] Siyah beyaz resim özelliklerini birleştiriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "9e8016f65a640a032bb8573961cfc5c3d6c89984db68e1c4459a22770c957683",
+      "record_sha256": "35f104ac6ff90057ad73f0fb3f0b51064adfed2225994046ee586d9421613874",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Norveçli ressam, easy[0] Edvard Munch ile aynı yapıt yaratıcısını yeniden tanımlıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kulaklarına kapanan eller, medium[2] Yüzünü tutan figür ile aynı figür pozunu tekrarlıyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kan kırmızısı akşam, easy[2] Turuncu gökyüzü ile aynı kızıl gökyüzü görüntüsünü yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kırmızı ufkun baskısı, medium[3] Kan kırmızısı akşam ile aynı kırmızı gök ilişkisini tekrarlıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Yüzde donmuş kaygı, easy[5] Dehşet ifadesi ile aynı yüz duygusunu yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Doğanın yankısı, medium[4] Doğanın çığlığı ile aynı doğa ve ses mecazını tekrarlıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5beaa45d7855daffcd9305a1a7fdc99d80776179d3b8971c306673ccca042ae4",
+      "record_sha256": "ab8962f84dd05b43a6424974e5bb6ddf287b715353dfc851e522fa7a165e34fb",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Fransız heykeltıraş, easy[0] Auguste Rodin ile aynı yapıt yaratıcısını yeniden tanımlıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "El ile çene arasındaki ağırlık, easy[1] Çenesine dayanan el ile aynı duruşu mecazla tekrarlıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Diz üstünde bekleyen dirsek, medium[3] Dirseğin dizde durması ile eş anlamlı poz tekrarı."
+        }
+      ]
+    },
+    {
+      "record_id": "377acb32377ce6b13ba1b21a56de6b71755c7f65b91a6db4d63e0cccf11d8b3f",
+      "record_sha256": "0038e5f48d804798c96ed27c1bb626f3401dea4811ada914cc3bfa41e2658715",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "İtalyan ressam, easy[0] Sandro Botticelli ile aynı yapıt yaratıcısını yeniden tanımlıyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Büyük deniz kabuğu, easy[1] Deniz kabuğunda tanrıça ile aynı ayırt edici kabuk ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Örtüyle beklenen tanrıça, medium[2] Örtü tutan kadın ile aynı karşılama figürünü tekrarlıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kıyıdaki ilk adım, medium[0] Afrodit’in karaya gelişi ile aynı varış anını yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Kabuk üzerindeki denge, easy[1] Deniz kabuğunda tanrıça ile aynı kabuk üzerinde duruşu tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Rüzgârla açılan saç, hard[1] Rüzgârın taşıdığı saçlar ile eş anlamlı tekrar."
+        }
+      ]
+    }
+  ]
+}

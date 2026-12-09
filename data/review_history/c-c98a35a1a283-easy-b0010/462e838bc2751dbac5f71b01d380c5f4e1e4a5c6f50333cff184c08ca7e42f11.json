@@ -1,0 +1,118 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-easy-b0010",
+  "checkpoint_sha256": "19b3472a50df74e4fe5a6641a2f87fb73e237c372ecb4cecdb16714cb93b2eda",
+  "reviewer": "quality_agent_art_later",
+  "producer": "hint_agent_art_b0010",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-c98a35a1a283-easy-b0010/78d2817ee778d63f2b550521519cf5ee095d526e3ce0ffd80a23e42670458d7c.json",
+    "sha256": "78d2817ee778d63f2b550521519cf5ee095d526e3ce0ffd80a23e42670458d7c"
+  },
+  "records": [
+    {
+      "record_id": "5a2b707363c75b41bc0292dbd90f6cfc5ac748298cb3af01376fd3358a6c3dfa",
+      "record_sha256": "a745f38dd5ac7f0ddc043c3a888f96bc256a21d10a81de454254534d1118bd84",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "db37166fca3a945d4f5dae6ce0818e0570257621094355ba7f4fccbdc6c0eb77",
+      "record_sha256": "db8251601e370b43ee60321e916a3e9257b53bf67559f1c1c03292b20e21d202",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Perde önüne yeniden çıkış, medium[2] Tekrar çağırma ve hard[6] Sahneye geri döndüren çağrı ile aynı yeniden sahneye çıkma ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Sahne ışığı yeniden yanınca, medium[2] Tekrar çağırma ile aynı encore anını yalnız ışık üzerinden yeniden anlatıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "690c5344a58b8da397de0ae3074a8f27b89c069dc5b54a10127737e521b1b291",
+      "record_sha256": "27d710343b2c134d55f925c64f4f7c02bb5202b38e9ab35f51e5b39e803240b2",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Oynatıcının saklı nefesi, medium[7] Seyirciden saklanan el ile aynı perde gerisindeki görünmeyen oynatıcı ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a558e74cfb59a0a875a167402adab63b9dbaaa1123781548ef2682a4cd43c607",
+      "record_sha256": "c774ea1b55757c03725a0c0be6ee8886b3323a361ad75edafa04d0ba9b2c26d7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Hareketin tam ortasında donmak, hard[1] Bir anlık duruşun dili ile aynı anlık duruş ilişkisini tekrarlıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "6f4a3e0c4af96a7b92436249f53b25c8dd24c88acd87e1c37f12700d0a46cf41",
+      "record_sha256": "464297e552256644bc5e5ea77ab95485b4417de4a7ea1ec4118b837ecbbd4561",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

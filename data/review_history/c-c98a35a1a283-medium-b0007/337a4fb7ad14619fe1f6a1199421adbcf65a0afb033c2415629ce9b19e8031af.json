@@ -1,0 +1,172 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-medium-b0007",
+  "checkpoint_sha256": "590b7f664e1816d5be07a0e3e7d1af448a434a49ad812a044caf313cae97fc90",
+  "reviewer": "quality_agent_art_medium_b0007",
+  "producer": "hint_agent_art_medium_b0007",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-c98a35a1a283-medium-b0007/872c0431bfad842db0b3170704316c0614af99830347728031f99807bb7a589e.json",
+    "sha256": "872c0431bfad842db0b3170704316c0614af99830347728031f99807bb7a589e"
+  },
+  "records": [
+    {
+      "record_id": "91bb0c662f1cc4124f889266cc5810f921ef5847472deddb8f1e40fdf0f29174",
+      "record_sha256": "99dcde43edc4ed23cb77184ea45dae4cf6b0ef84de893c86dbd23767944a30b9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kahvehane gösterisi, easy[7] Kahvehane ve hard[7] Eski kahvehanede akşam ile aynı mekân ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2574671ae2bafb3a89a8b6c8633ac87a41702cbd57b8ab8cf9b2a15121e9b391",
+      "record_sha256": "d4279652fcc6a44d53007de08ebae456e8d6e0a143ff76a3041a485917595a91",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "2574671ae2bafb3a89a8b6c8633ac87a41702cbd57b8ab8cf9b2a15121e9b391",
+        "record_sha256": "d4279652fcc6a44d53007de08ebae456e8d6e0a143ff76a3041a485917595a91"
+      }
+    },
+    {
+      "record_id": "e78b6ff9241d491772613f96a4a45e0b239207a02578480d452fecee4d23f0bb",
+      "record_sha256": "93ff7f6c8d7715308f271b2fcacb900f0f03fa5f203831647c882eff598f3b93",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "e78b6ff9241d491772613f96a4a45e0b239207a02578480d452fecee4d23f0bb",
+        "record_sha256": "93ff7f6c8d7715308f271b2fcacb900f0f03fa5f203831647c882eff598f3b93"
+      }
+    },
+    {
+      "record_id": "8df506988b74394f3ae17a247285b3166ee4f82ab472e6b15e2c87e32ee0a087",
+      "record_sha256": "4a960e12d220fecbc6bc9d323e6e85c1f155d6581724e3dc896d29f599985c33",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Prömiyer daveti, medium[2] Prömiyer ile aynı gösterim zamanı ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fe65ca6066bc3905553c93b5b7069cb8f5cc6ac13c13914cba42fb71f9e2d8a8",
+      "record_sha256": "df9c4665f06b56dd192557927336815897e228c77a4681fd0924e35b32874992",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "fe65ca6066bc3905553c93b5b7069cb8f5cc6ac13c13914cba42fb71f9e2d8a8",
+        "record_sha256": "df9c4665f06b56dd192557927336815897e228c77a4681fd0924e35b32874992"
+      }
+    },
+    {
+      "record_id": "b10bbd7d385e7f13fc76bdc5f32353306bd47c8de46540126f6f01bda305d3e6",
+      "record_sha256": "1ab8d21836516d3b3f068881354258a40b4d9dd834e1272a365e8e519a1e9fd9",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "cd30e49831edb1a74281309e3244b7342ecd9bbd7f06ca0360bca84576f73d7b",
+      "record_sha256": "f08b3253ba0991e4d31b72659889f714d11cd2a1605cd4c6c7a254ca436607ff",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d16b1ff802f9155b3dfb12e531a38e7f96e1eb2d8f3d9feaf20688f77eb51cc2",
+      "record_sha256": "f5d79620770abd294cf1f7b8841a97d4357d292d0c193ac283d2e9353d8316c3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "d16b1ff802f9155b3dfb12e531a38e7f96e1eb2d8f3d9feaf20688f77eb51cc2",
+        "record_sha256": "f5d79620770abd294cf1f7b8841a97d4357d292d0c193ac283d2e9353d8316c3"
+      }
+    },
+    {
+      "record_id": "e1d8b566fa3f0801a2a949596046604ec17bb04b607d72ca2f657e3d6bd8139d",
+      "record_sha256": "cfdd87de7122f22b59987e67acf3ea08598fbacbe7b5f4e62920e87eff8a6520",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Başına dönülen döngü, medium[0] Döngü oynatma ile aynı tekrarlı oynatma ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "f9bbbf49f8c16794b6fd0a72796e52446eca8aff599c2df76566c947cdea6c10",
+      "record_sha256": "8a875c0fdd530aad4ef035622c3f41dd1bee0ec8949893d6e2d9bb30e1485537",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "f9bbbf49f8c16794b6fd0a72796e52446eca8aff599c2df76566c947cdea6c10",
+        "record_sha256": "8a875c0fdd530aad4ef035622c3f41dd1bee0ec8949893d6e2d9bb30e1485537"
+      }
+    }
+  ]
+}

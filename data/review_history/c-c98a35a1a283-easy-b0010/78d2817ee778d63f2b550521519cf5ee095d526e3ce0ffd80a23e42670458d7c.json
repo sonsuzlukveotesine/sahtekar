@@ -1,0 +1,134 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-easy-b0010",
+  "checkpoint_sha256": "c116fbc0c10aeb6d078e712a91d70b269d4bd30a76cc1f8d03ff9fcd2b3879df",
+  "reviewer": "quality_agent_art_later",
+  "producer": "hint_agent_art_b0010",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "5a2b707363c75b41bc0292dbd90f6cfc5ac748298cb3af01376fd3358a6c3dfa",
+      "record_sha256": "e22c14efc1deddfc5972035092cc44c22dcbc9d0a7ca01f1ed5d4397e4ce5559",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Perde açılınca dönüşmek, medium[0] Karaktere bürünme ile aynı rol değiştirme ilişkisini mecazla yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "db37166fca3a945d4f5dae6ce0818e0570257621094355ba7f4fccbdc6c0eb77",
+      "record_sha256": "248d93b1616da909d252ef55c9dc03a48dd2c1b22b10874094d4439abb1f0a76",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Avuçların buluşması, easy[0] El çırpma eylemini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Ellerle verilen teşekkür, easy[0] El çırpma ve medium[3] Ritimli takdir ile aynı el hareketini tekrarlıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "690c5344a58b8da397de0ae3074a8f27b89c069dc5b54a10127737e521b1b291",
+      "record_sha256": "8226e60b156c22cebd677fdac67e48cc51424aec27057adc3fda476dc7cbaf4b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "İnce sopa, easy[4] Çubuk ile aynı oynatma aracını yeniden adlandırıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Bir çubuğun oynattığı ağız, easy[4] Çubuk ile aynı oynatma aracını sahne ekleyerek tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a558e74cfb59a0a875a167402adab63b9dbaaa1123781548ef2682a4cd43c607",
+      "record_sha256": "433bea267578a9a19b79a4b275e3050bf16135379e45d17555dae94d0fc1b0be",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Tekrarla öğrenilen dönüş, easy[5] Dönüş ile aynı hareket ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "6f4a3e0c4af96a7b92436249f53b25c8dd24c88acd87e1c37f12700d0a46cf41",
+      "record_sha256": "23e42de904f7fa35b35016ec66dc2cfa8ee954bef0dde58a3f24fd03bc736262",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Sahnede hem rol hem melodi, opera sanatçısının doğrudan açıklayıcı tanımı."
+        }
+      ]
+    }
+  ]
+}

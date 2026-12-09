@@ -1,0 +1,267 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-hard-b0007",
+  "checkpoint_sha256": "93ba01b93dda5451ebb8c9626c1094d72d4015deacd92814aa6d026638808293",
+  "reviewer": "quality_agent_art_hard_b0007",
+  "producer": "hint_agent_art_hard_b0007",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "71316f28070a065bd7860b078965b37f9313b3b23e78ade2c9afef294f5c49e2",
+      "record_sha256": "a0b4aabfdbcf129ec72a740fad501971fba971b797e0008e932d33427412ff33",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Seyirciye dönük cümle, easy[2] Seyirciye konuşma ile aynı sahne tekniğini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Duygudan çok düşünce, medium[0] Duygusal mesafe ile aynı yaklaşımı yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5a83c266f09cd4d0f97b76945404468a0dcf2c3a53a02c7d2e7dddbf340fb9b8",
+      "record_sha256": "37953fa5f2f9ac8daa6ae11fdae62c41c4f96b174c1d647318aa2734420eb59c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Çıkışsız bekleyiş, medium[1] Beklemenin sahnelenmesi ile aynı bekleyiş ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Boşa dönen konuşma, medium[0] Döngüsel konuşma ile aynı diyalog ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "613041c8543bce6fbb3ca85b5f09b436385fcd6a095716c4d8cd83ef246a951f",
+      "record_sha256": "e9696b506dd27911132cd8aa8433f538814f574e661ffcabe7bdad60eed97fc8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "İzleyiciyle konuşma, easy[0] Seyirciye doğrudan seslenme ile eş anlamlı."
+        },
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Salona yönelen replik, easy[0] Seyirciye doğrudan seslenme ile aynı etkileşim."
+        },
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Kameraya göz kırpma, easy[1] Kameraya bakma ile aynı kamera ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Karakterin bizi duyması, easy[3] Oyuncunun izleyiciyi fark etmesi ile aynı farkındalık ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "bee9b1c06ba1fe5b0970c06ee8fdd35e8494f630e3219e36c712f01cf6edf72d",
+      "record_sha256": "579e1b78aa9b98a78932506bb28ae060558d8d1efed4dd1c0de58c8cbfe41a9e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Duyguyu hatırlama, easy[2] Duygu hafızası ile aynı hazırlık tekniğini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Hatıradan sahneye, medium[0] Kişisel anıdan duygu ile aynı anı kullanımı ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "f1a7b5ceab476f961777f7c1a5cbb866d5dd66def0855a34b6337990ca648ed4",
+      "record_sha256": "917d214aa8c2a14e5b6e74be3021f2e5b49fd50710a7dca0e99cee4b6e1e6a25",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Bakıp yorumlama, easy[0] Resim yorumlama ile aynı görseli yorumlama eylemi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Gözün gördüğünü sorgulamak, hard[2] Görünene soru sormak ile aynı eleştirel bakış ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "032f0c3f3e01171c1cf091fbe1b1dd769b72650c8eaed48051c196f7fc177b17",
+      "record_sha256": "59042f0c869bae41c0ea532de93ce66615963a182ee7723185f1ac72b07ccd19",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Örgülü gümüş, easy[0] İnce gümüş tel ve easy[4] Gümüş işçiliği ile aynı malzeme/işçilik ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Gümüş danteli, easy[8] Metalden dantel ile eş anlamlı mecaz."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Telin takıya dönüşmesi, easy[2] El yapımı takı ile aynı ürün ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "6a3633e21d762ae57042ec3ae23edb7f899d1477b17dcdc478376222a041d282",
+      "record_sha256": "ef320e92a0e82ff5d7367552b6e9643acdbca924ebf580da62771507c2493668",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "344e88313c1f180d5949c400c6a83f5a9340cb512b339e25c22dec099205cefa",
+      "record_sha256": "f07d9054c732514b910e2e4957369f76e17b6095a9d31e4ce488979cbaadb511",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "5d2aaa5b602358f5fbe8caaee1920430f52271f2a2721db2a1466a5c70ee7b87",
+      "record_sha256": "bea52d171426bcd163011e4636b8ac366c4b41e00e9abd7a936f8c34569dd85f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Hayalde beliren resim, easy[0] Zihindeki görüntü ile eş anlamlı."
+        },
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Sözcükle kurulan görüntü, easy[5] Anlatımda görüntü ile aynı dil/görüntü ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Göz kapalıyken görülen, easy[0] Zihindeki görüntü ile aynı zihinsel görme ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Düşteki suret, easy[8] Düşsel sahne ile aynı düş ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "bb28e29244079a5c98ce5c3d56a0223d15d5c7d770f731b52856ee6fae10cdd7",
+      "record_sha256": "47ba9b3f11f04703ab48b4b49c8b887bf92af3a4e1f0da40640692b678475e9c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "El emeği ürün, easy[2] El işçiliği ile aynı üretim ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Güzellik ve kullanım, easy[8] Güzel ile kullanışlı ile eş anlamlı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Nesnenin işlevi aşması, medium[0] İşlevden ifadeye ile aynı geçiş ilişkisini yineliyor."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-easy-b0008",
+  "checkpoint_sha256": "0ef6adb8a1f50c43c3e612a2be30d796f97871ebb55832b48aa80027e0505a9a",
+  "reviewer": "quality_agent_geo_easy_b0008",
+  "producer": "hint_agent_geo_easy_b0008",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "59dfb11f036dbc7003a75d0613f8c6d01ae50c4fd7d09493702e38a897b8cbe2",
+      "record_sha256": "58ef0ead5aec859d85af6a213c8e475bf52311e15388b69b3a2124ff03486082",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "e446a399276e396821a6b55e0a5bc9ec28b6a0c78dc2569be31f599f9f4b702d",
+      "record_sha256": "4c6ac7c05b79d08d0e6319c0aa941a881d3af141bf8a2bb4132617b488e31b81",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Balıklıgöl’e uzaklık coğrafi bir özellik değil; mesafe belirsiz ve yapay çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Suruç komşuluğu coğrafi olarak yanıltıcı; ova ile Suruç doğrudan komşu değil."
+        }
+      ]
+    },
+    {
+      "record_id": "0e451e2bece8405d35deec2e694cf79fe328c8cd0f45d29797afe6737712b1e8",
+      "record_sha256": "751b8d0052de4eee0e9b569364c44b03eeb21b71aadd6e7ed428c95f0948c03f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b3aff950e75c7e9cc67e9bfb1881a407d33afec083a72be7266af03c60d82218",
+      "record_sha256": "386215a202a9f88ad6b4aaa0de3f3622d112a5592eb897d128677692badf54e9",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1f7f668716a61c25c71fb3dda71093ce0147ee9e220e2931b7483d61a3dd9df3",
+      "record_sha256": "b05fdad6a3ba11b6cbd5ebbebcef16fff100929176c1dabf074b72359baaeda8",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c6ad8bbc2ccb626bbb668c8def1ce29450851cce2071e6b1949244fa1408e0b5",
+      "record_sha256": "b9c2ea61884669d6b368bb05e738a6c87302d57159080dbafc6dc97cbdcc5b34",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Saat yönü tek başına hangi olgunun yönü olduğunu belirtmiyor; ilişki belirsiz ve yanıltıcı."
+        }
+      ]
+    },
+    {
+      "record_id": "cb6cbcd1d01dd61dfbc2f0e72f1a6676bd7f2f2abf7157a2d65249e2c21a4651",
+      "record_sha256": "f36e9be83aaace16e6b8d4e5c5f59ced2f3601f59d76c06d82fc31237fffe73f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Askania gölün eski özel adıdır; cevabı eş adla açığa çıkarıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a545a97f0fcf0585beb5b73a552ba08f8d3f94b76305f3eebc4b733c7a8961f6",
+      "record_sha256": "ca453d53435c1993e8ddae42755e72575f000a531ca21ef3dd130e1bfb1909c5",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "13e987abcec29aaf9e6a6049adb2ce78d90bf5ccdd007e0cc5c3445c17dfea8a",
+      "record_sha256": "855e9137f6cdbebbe3a7a74783872b0c82611aea046a7041535ac9ac92f24dd6",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "5d7eb1f7f5cd014561e4c2a77cb5ca882fb0edea22a20fa4b8273997bce0fe18",
+      "record_sha256": "72a9c7cdb262c94ca9f6652c8b0336c4fdcac5065f17dcf6e366251bedfdfef2",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Geyik otluğu için parkla ayırt edici, açıklanabilir bir ilişki yok; yapay ipucu."
+        }
+      ]
+    }
+  ]
+}

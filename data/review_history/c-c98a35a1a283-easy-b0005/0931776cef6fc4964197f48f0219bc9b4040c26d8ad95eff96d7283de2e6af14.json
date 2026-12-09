@@ -1,0 +1,155 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-easy-b0005",
+  "checkpoint_sha256": "51d3efe475d40f745a9d845238891f162a32bcb5b0f36502c55aa81b8460aa12",
+  "reviewer": "quality_agent_art_easy_b0005",
+  "producer": "hint_agent_art_easy_b0005",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "REVISE",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "9b439bbb74dcaf1bfab4b45abd9af3bbb03616362c90237d5948fbe5a485985a",
+      "record_sha256": "af72b3b2d216fa4c982dcd7277aeabb6f45417e39195b78f8bc482c7f5988a1e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "4cb4672ea2746ee635cfcfbf01a874735340843127026c0d362c5cb3d6348b5b",
+      "record_sha256": "f526607aa8062104ff8cbcfc24a60aaf6e481c5c8eecd8db5677fd6c9e83657d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "16b3e7d2ed2aa87eeaddff373a7be201cb6f542c9fe32bd8e64dbed42444f4bf",
+      "record_sha256": "11ccc13d3180ad4b84204cf2e1bfe0eba5046f322b7e70509a06898a34ce9568",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "125e25389771e519fdb00adb66ed0eec0e9d85e28c822723d2ef3826f3fad1a4",
+      "record_sha256": "a8302480bd04c1828e4ff66f58958464b15daf0cd2c35732b2c59aa65c24dc31",
+      "decision": "REVISE",
+      "word_decision": "REVISE",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kelime düzeyinde REVISE: Sanat dersi, aynı batchteki Resim kursu ile büyük ölçüde aynı eğitim etkinliğini ve öğretmen/öğrenci/çizim/boya ipucu alanını paylaşıyor; farklı kelime seçilmeli."
+        }
+      ]
+    },
+    {
+      "record_id": "5f24ce6e832e9665a0060855ed93df8ca4d01ce678a989deb545d83e363b2646",
+      "record_sha256": "3da7604bf047ecd4ff073f2438cfd028b36b35e14507b3cecfa12fb0e65e0f0c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "25a93576deff0dd07a2627624c5eb1e7a14a8f61a27d8e255c49bae29dfae948",
+      "record_sha256": "7587f7f853ec9c50a2d697731f6866a86e9384d8415f5d4227d6c13c057237eb",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Müzikle anlatılan olay, hard[0] Hikâyenin şarkıya dönmesi ve hard[1] Sözün melodide devamı ile aynı müzikli anlatım ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7b136058cd53480b1aea66c18dba11080f4eecb821eef79d86bec7e9b11ac936",
+      "record_sha256": "2eabbbbec63a2eae571ea00e2c656a50276007532385963d1723246943c6b2b7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Sahne arkası, kulisin doğrudan eş anlamlısı; cevabı açığa çıkarıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5e3da67a04ffd8a3ff5d48d8bf59a9be6b48692e669885189514fe5441b7eb65",
+      "record_sha256": "8457bf72815d9754bebf54c76971454ae2d3f05e2932cf98d77f9fcf33339712",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c52c85346c3cbff22d264f690671cd454eccc46565b6d7fcbefeb3fd053d59c0",
+      "record_sha256": "27db0449f3487885b6c6cb41ad6a67df196ff01b11b078616e4c79beeb6753a3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d67199fea975fb112dde44da9dd75b1956da59cf6cf0fe310e145b5f6dbaf25b",
+      "record_sha256": "686069d80ad32497e256d4184642d0be74bb92c59cf3fd5a0f7d1eb7e9160a86",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Mikrofon ayağı, hedef sözcüğün mikrofon kökünü doğrudan içeriyor; cevaba gereğinden fazla yaklaştırıyor."
+        }
+      ]
+    }
+  ]
+}

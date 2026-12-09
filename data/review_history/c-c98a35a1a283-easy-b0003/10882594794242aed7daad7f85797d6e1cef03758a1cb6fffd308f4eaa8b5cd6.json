@@ -1,0 +1,162 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-easy-b0003",
+  "checkpoint_sha256": "f0d713ae2227118db0dc9506e6ad3a46b328e6684d0d85b327ac09a8331287e1",
+  "reviewer": "quality_agent_art_easy_b0003",
+  "producer": "hint_agent_art_easy_b0003",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "98d7af97ce3c75fa11746e9e6ace1679d2136a02394f07ca6276ad0da8752d28",
+      "record_sha256": "f79bd68a0a433dba8c0362edd67727bca18ed2c4d185cf2d29eda8619cd1b865",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b8620ffe225fd091e24f7e41932f87e11a2dd6116a47b674b19fd60093b15166",
+      "record_sha256": "99976a1d3a91b2d012eeeca0f564708bf4d377dae49959a0cdd01bbecc245350",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Hayalin emeği, medium[5] Yaratıcı emek ile aynı üretici emek çağrışımını yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "24af2795793f26c04223f3c6377f987dac78041d0e93c1f7ed76cec8ca09fb53",
+      "record_sha256": "fcabf92a8f76b66bd4fc4dcfc5c7eb20301cd25d8d5b4dc6ae8fca02daa12a5a",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "cdfa76b3ba80300d8aff0f1754421bcbdc7241c5169c7fca2b54004f43ab6f1a",
+      "record_sha256": "c09761661f8a29d911c265dfb751136b4707408ab5afcb14d91ba6d7be201847",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d6f5496456324fe9f81247c179a45d013e37a436ae19d9c44e2b1086b57c8c80",
+      "record_sha256": "e37dd3ccbc8ec813dfd733fc830c0e3237b93fd4411ecb02333dece3cb146f82",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Renkli kalem, boya kaleminin doğrudan eş anlamlı kullanımı; cevabı açığa çıkarıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d93c04fb41243ba53dd6be51f45af5dbcf6927f7f152ad156e3bb9ce3cf7218d",
+      "record_sha256": "d7b762f82e885b018160b6331a7119ad942d4cffe6ee13589b2c3064f8f76168",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "5de9d0a46ea299e501349df1338f41c0033d6a981afd5e8d15c5cdcdde5df38d",
+      "record_sha256": "a0a316b4cef5e658a9c6ea33301d8eae4a4a543282dd0d4bb731c0ee4bb4c57c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Dans, hedef kelime Dansçı ile aynı kökten türediği için cevap sızıntısı yaratıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2cad2b661982e6909740bc137612a7c19da90c4c0717e303e6d621725cfcddcc",
+      "record_sha256": "4ce2efa914eaa606cf605e42ee2e4a87d88509569e031fd28867f303fb110d9c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Resim sehpası, şövalenin doğrudan Türkçe eş anlamlısı; cevabı açığa çıkarıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a6c850683333c84aba75098fe8b91f1326133cdb7ac61d3d58f66cb6562d48d8",
+      "record_sha256": "2899ef73d998026bce1131edd3435612039308466b09b5232925919edceda004",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "8e6f21bbea9ef94c18ffc47fc476878315560d2fa7a0527279c44ad07bb53ae7",
+      "record_sha256": "e5a6c22abbc06c071a60e4258a685c48ae0606fab7b8262071dbb28d95ca0509",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Koltuğun numarası, medium[0] Sıra numarası ile aynı koltuk numarası bilgisini yineliyor."
+        }
+      ]
+    }
+  ]
+}

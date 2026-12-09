@@ -1,0 +1,171 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-medium-b0008",
+  "checkpoint_sha256": "d6e25ac7566e4ffb6e209625fddfa37c96fb6d2f9cac440145d95c97e21bf43e",
+  "reviewer": "quality_agent_art_later",
+  "producer": "hint_agent_art_b0008",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-c98a35a1a283-medium-b0008/33999b0c17cfc4d003c2e95c2a5ba373823983f1d6d40ee2102e55c370b9af9d.json",
+    "sha256": "33999b0c17cfc4d003c2e95c2a5ba373823983f1d6d40ee2102e55c370b9af9d"
+  },
+  "records": [
+    {
+      "record_id": "941c0fef8b83420c2e62e68ed46dc87d64d665f2a80d4a7c972e421c1d76e73e",
+      "record_sha256": "246c594886344d3d396e01badc5f990efced7c28c567fefcc2f7a0a166422e0b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "941c0fef8b83420c2e62e68ed46dc87d64d665f2a80d4a7c972e421c1d76e73e",
+        "record_sha256": "246c594886344d3d396e01badc5f990efced7c28c567fefcc2f7a0a166422e0b"
+      }
+    },
+    {
+      "record_id": "6e8e358b22b654d1bbaea8a81404af687e3fafffcbd3df82c127f7b864505a05",
+      "record_sha256": "49fd24e9cbb5fb007a66f3f1fbfa2ed4fd4eef48ed7ee814d038b63d8ba42d3f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "bc6c2573435db94eac78cf039de43a5225794ffbb5a658f606cda9ff906001b2",
+      "record_sha256": "2e2039fcef80cc8076897f63501a9fc0c8f01362aa2a8696df7dbae86926e4cf",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Renk değiştiren tişört, easy[1] Renkli tişört ile aynı boyanmış giysi ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b9f5d77a861ba7b7ec587676f07fdfa777296ba29e3ec5a655717437134ca7e5",
+      "record_sha256": "8eb3a72957b90d141b0648999ea9bf4a3dad2a8b43e62735e97325ee2551969f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Işıklı masa gösterisi, medium[6] Işıklı masa ile aynı gösterim aracını yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "205708e4b98d791d773f8639196b74641af4e982012d7c62232b0ba92b3cd080",
+      "record_sha256": "b512191ae993454d54dbf9c5a97bcc3983308350d044c10c7b2b37ed39b9963a",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "205708e4b98d791d773f8639196b74641af4e982012d7c62232b0ba92b3cd080",
+        "record_sha256": "b512191ae993454d54dbf9c5a97bcc3983308350d044c10c7b2b37ed39b9963a"
+      }
+    },
+    {
+      "record_id": "b7b609a745fd4081f2d44382d8b6e050d4ddd062bff2ea795cb329a701cd49ef",
+      "record_sha256": "b544b7162b2eb04aeb2b06983e8b94d96152b15ed644c7a6b0e58cd0ed450fe9",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "3cd838a194b9d3ab91375e9f9b2692b2a9ab5629566e9613e989b63cf7b32c9a",
+      "record_sha256": "5239668c02a1d54e039cd460333f87a2d69dc8b146eb3e077702d3a6c5cc18fe",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Aynı anda yükselen kollar, hard[5] Birlikte yükselen kollar ile eş anlamlı tekrar."
+        }
+      ]
+    },
+    {
+      "record_id": "6af8f79db233966a99b88407cc188afac6bceaacb97795ab19cd627c6805cce3",
+      "record_sha256": "a435c4f33d331c91ebf1214aba1dcc674c39e3b6abb3b48efbc7c862f5973972",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "4365338e527fa68300a44f0a2ee1ae5978591b4b2019d1d9ba584b2360f96d1d",
+      "record_sha256": "d40593b2225c6bccedcb00bc58aacae15648f37cbb5c2771ab212123c774ae19",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "4365338e527fa68300a44f0a2ee1ae5978591b4b2019d1d9ba584b2360f96d1d",
+        "record_sha256": "d40593b2225c6bccedcb00bc58aacae15648f37cbb5c2771ab212123c774ae19"
+      }
+    },
+    {
+      "record_id": "9118d4a4227b4fd3741344c0082c49bdd2049d25fc14b3b557229d92c7c4c410",
+      "record_sha256": "0f98add800e3b85cdcec0041a1262b6db68657abe7ecd6e690dfd92fb88bfbf0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Kitap kapağındaki başlık, easy[5] Başlık tasarımı ile aynı başlık düzenleme ilişkisini yineliyor."
+        }
+      ]
+    }
+  ]
+}

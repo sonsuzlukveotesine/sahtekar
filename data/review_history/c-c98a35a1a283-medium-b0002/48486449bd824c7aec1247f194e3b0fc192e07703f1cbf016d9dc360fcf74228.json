@@ -1,0 +1,194 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-medium-b0002",
+  "checkpoint_sha256": "bf1141b059d505e20246dce62561c91f315407eb48a64d5dc0a05a9cfc4f8563",
+  "reviewer": "quality_agent_art_medium_b0002",
+  "producer": "hint_agent_art_medium_b0002",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "c23452e0b853ec2209c79f193753cedecc23b93b165a4660dbd323940b6e17b3",
+      "record_sha256": "76fa52e55955e0fe55579d1fafce96206892a4d63ef431e9e7ff9a3675c7cadb",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Yumuşak geçiş, easy[7] Renk geçişi ile aynı renk karışma etkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d58b1df34a2115929099de8fb951525b6aabdc785aba6381ca8800587ba02d37",
+      "record_sha256": "034b615453339b22f784997ca266dcfcd4b7521c4e8f90ec494099158b51a8b1",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f213a264b493bccbb504e3aeec0e4883861978ff4ac13e72264684cca509479a",
+      "record_sha256": "c090c6ae9291b37baec840741151472377d0b4d55eda25d3f931bec2d31594a0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Omuz çizgisi, easy[1] Omuzlar ile aynı anatomik parçayı yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Yarım beden, medium[0] Göğüste biten biçim ile aynı büst sınırını yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "514bd43ff64d1321f13de7491ba3c25596bc624e55cd1e8b632e252aee005092",
+      "record_sha256": "0ef9562ffb16179906784e65412350445ca755073c508ad126937ece23d61865",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Poster, afişin doğrudan eş anlamlısı; hedef sözcüğü açığa çıkarıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "134abd981ee63469fa79c5e02e1e4d80cafd223333f579e0b4e997aa073bd1dc",
+      "record_sha256": "628b1cec7ea42ab4402a44acf79f204556bdea6d5756e579eab49b1dbb2be2f4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "493cc7eecf7d34eff1d97ad122ac9339524458d39c8794a2f19d700d002eacb6",
+      "record_sha256": "e1fe404de70a06c66260c09749e44810c4b88d9eb9a7e4fb6ac79e031d6279ab",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "8b699499779e2470f6f853869c9399d3b04eb1c2e7ae81198012f8da68566168",
+      "record_sha256": "5b4346e0fec80ca8a60f828c317ccae5e01b144a353b71233ef81021b47f26df",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kontur, easy[1] Dış hat ile aynı sınır çizgisinin eş anlamlısı."
+        },
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Kenar çizgisi, easy[1] Dış hat ile aynı sınırı yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Karanlık sınır, easy[1] Dış hat ilişkisini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fed65bbe3a0e16dd749b0b72fe7b72776f026dadbdd853de492b06065f3adf11",
+      "record_sha256": "08903b8b569673a10727d813cfca947004c7b69afd00371848c9b2c6c25403d8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Küçük model, maketin doğrudan tanımı ve eş anlamlı kullanımı; cevabı açığa çıkarıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "82845b9d9dfaac79d096ed4d13ff1568e4e26ac88b8eaff4f3a14d92f6f32f10",
+      "record_sha256": "e029670ce9d6f4ff5f11ed14f3bfc975bb3398301712dca14f316e43928411a0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Resim değerlendirmesi, easy[0] Eser yorumu ile aynı değerlendirme ilişkisini yalnız eser türü daraltarak yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5f3814b69c7c3517e064b70b6f430716fe9ee9023eb223eca9cf3e3a9e97eebe",
+      "record_sha256": "28a0fb26b6e8d5b8df73887edf08e80d4ba34e0ea9c1c9064892cfd3d539e883",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Projektör, easy[1] Spot lamba ile aynı sahne aydınlatma aracını yineliyor."
+        }
+      ]
+    }
+  ]
+}

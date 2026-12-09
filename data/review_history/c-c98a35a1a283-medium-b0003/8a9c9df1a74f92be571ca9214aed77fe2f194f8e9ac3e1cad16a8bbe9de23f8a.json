@@ -1,0 +1,181 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-medium-b0003",
+  "checkpoint_sha256": "699a998287f72dc9a778f9475b5bbb022a98d48f8f8225344b74f229486de29f",
+  "reviewer": "quality_agent_art_medium_b0003",
+  "producer": "hint_agent_art_medium_b0003",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "df767500408d6d53c034a999865503bc6a97eb1992249dd7a345b4a64b63a277",
+      "record_sha256": "16ab35591f8e9aa5c0e545e75bca986022065edc7bf286078d11b1c491f6d24b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Konuşmadan anlatım, easy[0] Sessiz oyunculuk ile aynı sözsüz performans ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "98e6eb887ef0aae1bbbd54c2b886c2f39d466eb203d2767789a453013343f992",
+      "record_sha256": "e4d8b20046daf4a50426f66ec75c0d89d96866fb065dc0f908c6362edfc419a5",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Plastik bağ, medium[0] Polimer bağlayıcı ile aynı malzeme özelliğini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "063f2fc9b96b147d05ab73ca774e641d830433eff8e547e65e9f8e4e159897b1",
+      "record_sha256": "fafc3e72040bc149dfd943147410484813e1b3f5ee39af435625bffc8bf3b4ca",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Görsel tekrar, easy[3] Tekrar ile aynı düzen ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Ön çalışma, medium[5] Taslak ile aynı hazırlık çizimi anlamını taşıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "eab1cd1b7d1f16137fc794bca112234e3e36496e6e9b567a5bed56be7d29a34c",
+      "record_sha256": "fd06f20a357deb15d2a59f4d257ffe19b6fb3f30a6ecac03573ef2902943f2a8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kalıcı hatırlatma, easy[0] Hatıra ile aynı anma ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "14defc2035bbceb4255f737d17ffcb0c9eaaafab52ca9822f75d487d3112144b",
+      "record_sha256": "38adb0ed0864e4786bbd8837f55c3b654660e00dbafa1ed2cffeddc68ccc7355",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "e4e658d82e763c72201b431508776387e5fcd65085a53f1b994de8b123a8a6fc",
+      "record_sha256": "85fc5006b64e75ac633a69b12bf2b2e592aa6f5c166c3721dc43744d94ec9041",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "af9418aa70133559a4a8026747ec52b0eb107cc713133aa1f8e32bf077d52a8e",
+      "record_sha256": "677ae399dd1f65715a64c3be24b3d153492c662fe3491e094c91a295f02b84d6",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "521f0c8370533db1a31c47a2ffd9fe37ac5c5eb70d726c123ee5fa75dac8703e",
+      "record_sha256": "b8ba0e880ab9d2d0d764b480dcea9d8b7809b472fa9bbafe3fda7fea6e3b01b9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Biçim tanıma, easy[1] Tanınır biçim ile aynı görünür biçim ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Soyu değil biçimi ifadesi doğal Türkçe değil; figüratif resimle açıklanabilir bir ilişki kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "8bd6250913d0641d59076a1a84b484aaf76be9cd8c3fee14096907f84a1999cd",
+      "record_sha256": "5b933c42266a228b8887a37687c424daf40364b6adcce0e144be2efa5559c4f0",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1318bbc397d696e8dd99f6ae395e9f8a42abbb126465e7cab5eb4e7338ee8203",
+      "record_sha256": "cd74e7462097f120e2dce44e83fcabbcbd85e043edad8aff80c2df8f7e4ce9f6",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Görünürlük kararı, hard[0] Görmenin düzenlenmesi ile aynı kontrol ilişkisini yineliyor."
+        }
+      ]
+    }
+  ]
+}

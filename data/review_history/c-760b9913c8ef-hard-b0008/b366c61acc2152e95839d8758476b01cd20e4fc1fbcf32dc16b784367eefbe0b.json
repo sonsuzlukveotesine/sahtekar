@@ -1,0 +1,158 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-hard-b0008",
+  "checkpoint_sha256": "952b947ed6be05172e882210009cd5c13ad0f2f3a91b3ff75db1bb4299b808f6",
+  "reviewer": "geo_medium_quality_hard_b0008_rereview",
+  "producer": "geo_hard_hints_b0008_rev1",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-760b9913c8ef-hard-b0008/78866cd01be3594f784618d690229735a6afb0feee9f0312fd3a5c6033a6601a.json",
+    "sha256": "78866cd01be3594f784618d690229735a6afb0feee9f0312fd3a5c6033a6601a"
+  },
+  "records": [
+    {
+      "record_id": "8622d72d4c9f50e81e9fbad6f8a9ebfb8eacf8a8a4fd26dad64630b957e55044",
+      "record_sha256": "6183a46c3d760251e8b73b338575d82eeb7ad391f179751a393d5fb332d841d4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Karakurum Geçidi, K2 zirvesinin yakın çevresinde değil; aynı dağ sırası adı üzerinden kurulan bağ zayıf ve yanıltıcı."
+        }
+      ]
+    },
+    {
+      "record_id": "8ecb118f30322140983ec0460ea7f061181bb9775b627cd5bc0f5cab351b1eb7",
+      "record_sha256": "4cab23d50c15a306076d2fe6a9b69c139a73d86a1c7fb25229cc427e2478214d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "ae63666e3e9eeaf0816c743f10d3294c1e74b1989712e27fcc4a27ea1aba5288",
+      "record_sha256": "43a26a26649350fbea582ab764fc48a308db0dcbd8da4fe9bfc12b8a43124bbd",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "2864a023e490bdc24d4668e410976d910ed7d3ec46455c81e021774dc4fc54d4",
+      "record_sha256": "5341a24b0982cd155d2b936973c27ab9cee4faac6150db0e3b08c0ba24ebd38e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "2864a023e490bdc24d4668e410976d910ed7d3ec46455c81e021774dc4fc54d4",
+        "record_sha256": "5341a24b0982cd155d2b936973c27ab9cee4faac6150db0e3b08c0ba24ebd38e"
+      }
+    },
+    {
+      "record_id": "5b90540ae8a4de162d9f07fcab2c4b63024356e05bf2e865be2d7aeb1c5ebe5f",
+      "record_sha256": "8225fad67c0d9959e68d1df5c7c40f8f1b0c6740378b3556053fce8f12b26324",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "5b90540ae8a4de162d9f07fcab2c4b63024356e05bf2e865be2d7aeb1c5ebe5f",
+        "record_sha256": "8225fad67c0d9959e68d1df5c7c40f8f1b0c6740378b3556053fce8f12b26324"
+      }
+    },
+    {
+      "record_id": "a2982191d1e917c63501c518c1454234bf81c8efd51b47842aea0ea01c543580",
+      "record_sha256": "47d6cf768fa6e3e94042e509b57249c688ce2350584cf4d03b907935ed869f39",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "a2982191d1e917c63501c518c1454234bf81c8efd51b47842aea0ea01c543580",
+        "record_sha256": "47d6cf768fa6e3e94042e509b57249c688ce2350584cf4d03b907935ed869f39"
+      }
+    },
+    {
+      "record_id": "a9de2303715f184a261eb781c784bb94dfde07d08c602720c8393ec8c2b2e4ab",
+      "record_sha256": "efad89a21d31086df8c60566b50697c9d1c136048e626c401aa8ea66d92cb245",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "a9de2303715f184a261eb781c784bb94dfde07d08c602720c8393ec8c2b2e4ab",
+        "record_sha256": "efad89a21d31086df8c60566b50697c9d1c136048e626c401aa8ea66d92cb245"
+      }
+    },
+    {
+      "record_id": "f6ce7622833266c8dbc38291def73767099f6cbc1106b698fc602a0ed352fae0",
+      "record_sha256": "24bb0213103e3ec060311a917b70c687d4e972b07b2ff6a6fb6f898186c91b3d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d159eb68fd1fe1ac309cffe381b8c95b52124280e6a0b3c9bd7efe1dbc0a0db2",
+      "record_sha256": "b7b71d97c18c7cc6fde1d0c173cea1fc959a800e466608b510915e90ce211446",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "d159eb68fd1fe1ac309cffe381b8c95b52124280e6a0b3c9bd7efe1dbc0a0db2",
+        "record_sha256": "b7b71d97c18c7cc6fde1d0c173cea1fc959a800e466608b510915e90ce211446"
+      }
+    },
+    {
+      "record_id": "253c7ab04936cb6565283226f0bcdbca8977aa9c6a4e33c8709c2a0734f33060",
+      "record_sha256": "cfa1c862400697e2860d72364b005725b0f4fc4242a04c0237ddb7f0800c1a8b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

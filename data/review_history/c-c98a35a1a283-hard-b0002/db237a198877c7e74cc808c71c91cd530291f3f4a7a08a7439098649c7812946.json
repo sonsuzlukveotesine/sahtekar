@@ -1,0 +1,182 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-hard-b0002",
+  "checkpoint_sha256": "c658f44247945663f4aad27e7b6e72c72e8131844910ca5f203861246cebd9c9",
+  "reviewer": "quality_agent_art_hard_b0002",
+  "producer": "hint_agent_art_hard_b0002",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "2258fb353660b227a521ce9dfec92603210546fc3dd3ee565ccf109ed0a8cc3e",
+      "record_sha256": "59be82c8c225fdab219caa17f6e78cd86e3264e27f65735e02da3e9465b59f51",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "e063c907eb1a9b086360dc730f5d22bc28d274cd703eb4a1b2eb1458d148af5e",
+      "record_sha256": "98bde58ab84baf469e7d2debe80f8a306b17bbff0c649eb381afa66c978a6b0f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "df0bdd104bdfc18206bef9189b8758626d7134599a109bd7538d8c923ff4ae9d",
+      "record_sha256": "1cf3565880ed65a7eae0934cafe3dccec4cfc02ab06b59fb5262bc84d5e9a4b5",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kabuklu kıvrım, medium[1] Kabuk motifi ile aynı bezemeyi yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "de1cdaedf1710b946e095670f40a173db0db9219ae130660da8e9168877d21f7",
+      "record_sha256": "2ed61a4d6026e5dac56753f86639942c8aaac384c042dc474c340061f80940ad",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Aklın karşısında kalp, medium[2] Akla tepki ile aynı fikir karşıtlığını yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a3e955dc89104cda99c8ac12b2445afcaf91a9e5944d7df482d90bb105e6594d",
+      "record_sha256": "8149f665518310e1b9209f5d1c0d47ac1b988193b0f0f6cbfaab0f3d9ae7c638",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1f9fd7e15b29b29ca2e943a978abe6932853e8081b87b6ba74e3eaf327f98827",
+      "record_sha256": "4d18e26bcc854d3220533a32563b7f12e18ea21cc2d625be6d6b922c8dd6660a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Örtülü hakikat, easy[8] Gizli anlam ile aynı saklı anlam ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "693cd0182d04045837d367cb951c0d22411aa02722247c3bad1af309214caa38",
+      "record_sha256": "be8a816947a112aba9787650fc5cde5f5d1fb340f013b99a092560a446bad737",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Fizikselden önce fikir, easy[2] Nesne yerine düşünce ile aynı temel önerme."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Zihindeki eser, hard[0] Düşüncenin sergisi ile aynı düşünsel yapıt ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "851bf15f508b4dce89124355554632bb5154f48ed10d4c62eb12726adf043db6",
+      "record_sha256": "22994e2718add3598cbfd4611812981594d9deae1daf5639dea7551e71749f98",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kabartma, rölyefin doğrudan Türkçe eş anlamlısı; hedef sözcüğü açığa çıkarıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5ef619fcd27791bd7edf32a5c2f08bb9369b62fceec9695323c7db37d76afa54",
+      "record_sha256": "e8e5207a37301d48983137c31fd8411a38455ec6e46f57c0c900d05a0bf7cd29",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "İpek baskı, serigrafinin doğrudan Türkçe adı; hedef sözcüğü açığa çıkarıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "1f1b3bac9d588cbc99f7fce70b9292a87fa292be43b2e39abab6b77cfabb952f",
+      "record_sha256": "94d93627aed0564f1a3e41ea9cbf9bb5027cbf45a2c719dc52ef5a627c237567",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Taş baskı, litografinin doğrudan Türkçe adı; hedef sözcüğü açığa çıkarıyor."
+        }
+      ]
+    }
+  ]
+}

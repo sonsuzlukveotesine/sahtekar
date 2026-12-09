@@ -1,0 +1,158 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-medium-b0010",
+  "checkpoint_sha256": "7a61a015f64a9b9fc6298a95c993569cb9bb59b56eb463222645e8d7d444e199",
+  "reviewer": "quality_agent_art_later",
+  "producer": "hint_agent_art_b0010",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "24e465576f0915f0159911719d9ef4d4b20c95a9115374c29e450398e7a228ee",
+      "record_sha256": "4d4b4d5216290728b03b237ec60e3ce117697d9366a4b92f4783b751524b9db7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Küçük bir ışıltının odağı, medium[2] Kulakta tek parıltı ile aynı küpe parıltısı ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Başını çeviren yabancı, medium[0] Omzunun üzerinden bakış ile aynı dönmüş yüz ilişkisini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "cfb6cd758230bfdd47d8cde4e875ad8570a7be4289c8cc2831b5d2e87ce48a78",
+      "record_sha256": "eaa90baa5f168d71b0a7f7155f2b557e0166fcdb8cef63f5b4b106cc3defd2db",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Yumuşak saat, easy[1] Eriyen saat ile aynı erimiş kadranı yeniden adlandırıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Dalda asılı süre, easy[8] Ağaç dalı ve medium[7] Eğilmiş zaman ölçüsünü birleştirerek aynı görüntüyü tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "78b8e53dad4cfd5969bd8cc79ff3d2cc9ad813a2974435f5fa8498dd94bec250",
+      "record_sha256": "1af4126c4611311325b37ce26825448f5bd56fe6295cbdc0b42ad1f68dea1a27",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "İki uç arasında bekleyen an, medium[0] İki el arasındaki boşluk ile aynı temas öncesi aralığı yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Yaklaşan ama değmeyen el, medium[0] İki el arasındaki boşluk ile aynı temas öncesi anı yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Bir nefes öncesi uzaklık, hard[0] Bir kıvılcım kadar mesafe ile aynı kısa aralık mecazını tekrarlıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "4849bd1f3ac14601e397769cf0009fca8340a3dcf59ab1a336de5fd3e4d948d3",
+      "record_sha256": "25a064a71dd7d7318c37fde6417dc403230cceb1d7f2c6d3eba2e8307af3b55c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Düzlemde parçalanan bakış, easy[4] Parçalı yüz ile aynı parçalanmış portre ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Tuvalde aynı anda birçok açı, medium[1] Farklı açılar ile aynı kübist bakış ilişkisini açıklayarak tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fad337b8b67a035645fa7efedf3930c4accd8163ed7580693e55b3add6dc73fb",
+      "record_sha256": "d0d01ec00fa75848436151a553a34b50e7795fdf258aeb07675d20771445042f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Yıldızlı gökyüzü, easy[0] Yıldızlı Gece eseriyle aynı yıldızlı gece ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Sarı çiçeğin ağır başı, easy[1] Ayçiçekleri eserini yalnız yeniden betimliyor."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "6c688fda955cf2939290078c94b4603b2c0012fc813171a5e313f4c9ed6c8edb",
+    "batch_id": "c-c98a35a1a283-easy-b0006",
+    "runtime": {
+      "word": "Tiyatro programı",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "oyun adı",
+          "oyuncular",
+          "saat",
+          "sahne",
+          "seyirci",
+          "kâğıt",
+          "gösteri",
+          "bilgi",
+          "kapak"
+        ],
+        "medium": [
+          "rol dağılımı",
+          "yönetmen notu",
+          "sahne sırası",
+          "oyun özeti",
+          "afiş görseli",
+          "sponsor",
+          "perde arası",
+          "basım tarihi",
+          "oyuncu biyografisi"
+        ],
+        "hard": [
+          "salonda elde tutulan rehber",
+          "perde öncesi okuma",
+          "isimleri eşleştirme",
+          "akşamın akışını öğrenme",
+          "küçük basılı hatıra",
+          "Sahnelenme süresi",
+          "ışık sönmeden son bakış",
+          "sahneye dair kısa bilgi",
+          "koltukta bekleyen sayfa"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T06:05:34.797533+00:00",
+      "rationale": "easy: Gösteride dağıtılan bilinen basılı rehber; HIGH: oyuncu listesi, tarih, sahne, broşür ve izleyici ilişkileri."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "9cfb9719b81dafa006b85b7ae9691870ff872db14fd898846255e25426c08b09",
+    "batch_id": "c-c98a35a1a283-easy-b0006",
+    "runtime": {
+      "word": "Resim yarışması",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "çizim",
+          "ödül",
+          "katılım",
+          "jüri",
+          "çocuk",
+          "tema",
+          "eser",
+          "sergi",
+          "derece"
+        ],
+        "medium": [
+          "başvuru",
+          "son teslim",
+          "Tema dışı eleme",
+          "birincilik",
+          "sergilenen işler",
+          "yaş grubu",
+          "kurallar",
+          "oylama",
+          "ödül töreni"
+        ],
+        "hard": [
+          "aynı konuya farklı bakış",
+          "kâğıtların yan yana gelişi",
+          "son günün telaşı",
+          "kazanan resmin alkışı",
+          "fırçayla rekabet",
+          "gizli değerlendirme",
+          "çocukların eser günü",
+          "katılım belgesi",
+          "temanın yorumlanışı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T06:05:34.797630+00:00",
+      "rationale": "easy: Okul ve toplum etkinliği olarak tanınır; HIGH: jüri, ödül, tema, katılım, çizim ve sergi ilişkileri."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a32a3d5e6bfef418a5e629d71fed56794169710dea35fa051875db12bb11a766",
+    "batch_id": "c-c98a35a1a283-easy-b0006",
+    "runtime": {
+      "word": "Sanat müzesi",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "eser",
+          "tablo",
+          "heykel",
+          "galeri",
+          "ziyaretçi",
+          "sergi",
+          "bina",
+          "koleksiyon",
+          "bilet"
+        ],
+        "medium": [
+          "küratör",
+          "koruma",
+          "kalıcı sergi",
+          "geçici sergi",
+          "sesli rehber",
+          "duvar etiketi",
+          "restorasyon",
+          "güvenlik",
+          "eser deposu"
+        ],
+        "hard": [
+          "sessiz salonlarda dolaşma",
+          "duvardaki yüzyıllar",
+          "bir bakış için bekleme",
+          "ışığın kontrollü tutulması",
+          "eserlerin ortak evi",
+          "sergiden depoya yol",
+          "geçmişle yüz yüze",
+          "çerçeveler arasında zaman",
+          "kapalı cam ardındaki iş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T06:05:34.797636+00:00",
+      "rationale": "easy: Eserlerin görüldüğü tanınan mekân; HIGH: galeri, ziyaretçi, koleksiyon, koruma, rehber ve tablo ilişkileri."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "26eece879b4b021a56b23a91c57dc2ee35ac9453c398b094b842e53bc99c750f",
+    "batch_id": "c-c98a35a1a283-easy-b0006",
+    "runtime": {
+      "word": "Boya lekesi",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "renk",
+          "kumaş",
+          "fırça",
+          "damla",
+          "kirlenme",
+          "el",
+          "tuval",
+          "masa",
+          "sıçrama"
+        ],
+        "medium": [
+          "kuruma",
+          "silme",
+          "önlük",
+          "dökülme",
+          "yüzeye yayılma",
+          "renk kalıntısı",
+          "Duvara sürtünme",
+          "palet kenarı",
+          "ıslak bez"
+        ],
+        "hard": [
+          "çıkarılması zor iz",
+          "yanlış yere düşen renk",
+          "kuruyunca sert nokta",
+          "eserin dışına taşma",
+          "tezgâhta kalan anı",
+          "kazara oluşan biçim",
+          "parmakla bulaşma",
+          "temizlik telaşı",
+          "önlüğün renkli geçmişi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T06:05:34.797642+00:00",
+      "rationale": "easy: Boyama sırasında oluşan tanınan iz; HIGH: renk, fırça, giysi, damla, kuruma ve temizlik ilişkileri."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f8090f331fd86be8ecb7ac3cb9eb84d9fff3335c8f948404ddb002e5ecebc7a7",
+    "batch_id": "c-c98a35a1a283-easy-b0006",
+    "runtime": {
+      "word": "Resim çerçevesi",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "tablo",
+          "duvar",
+          "kenar",
+          "ahşap",
+          "cam",
+          "askı",
+          "fotoğraf",
+          "süs",
+          "koruma"
+        ],
+        "medium": [
+          "paspatu",
+          "köşe birleşimi",
+          "altın yaldız",
+          "duvar çivisi",
+          "ölçü seçimi",
+          "iç boşluk",
+          "eser sınırı",
+          "asılma ipi",
+          "kenar profili"
+        ],
+        "hard": [
+          "bakışa çizilen sınır",
+          "resmin dışındaki biçim",
+          "Arka karton",
+          "duvardan ayıran pay",
+          "esere başka hava",
+          "görüntüyü çevreleme",
+          "camın yansıması",
+          "kenarın gölgesi",
+          "asılınca tamamlanan görünüm"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T06:05:34.797646+00:00",
+      "rationale": "easy: Eser çevresindeki tanınan nesne; HIGH: duvar, cam, kenar, ahşap, sergi ve ölçü ilişkileri."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b3d17d966f3e1530339d860e893bbbfff8e05e12fe9d37442118498a80796695",
+    "batch_id": "c-c98a35a1a283-easy-b0006",
+    "runtime": {
+      "word": "Drama oyunu",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "rol",
+          "çocuk",
+          "canlandırma",
+          "sahne",
+          "grup",
+          "öğretmen",
+          "hayal",
+          "hikâye",
+          "eğlence"
+        ],
+        "medium": [
+          "doğaçlama",
+          "karakter seçimi",
+          "sınıf etkinliği",
+          "beden dili",
+          "eşli çalışma",
+          "rol değiştirme",
+          "duygu anlatımı",
+          "oyun kuralı",
+          "güven kazanma"
+        ],
+        "hard": [
+          "bir başkası gibi davranma",
+          "hikâyenin içinde deneme",
+          "Rolün yarattığı empati",
+          "sözle hareketi birleştirme",
+          "grupta kendini açma",
+          "anlık karar",
+          "hayali duruma girme",
+          "rolün verdiği özgürlük",
+          "birlikte kurulan sahne"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T06:05:34.797650+00:00",
+      "rationale": "easy: Okulda ve sahnede bilinen rol canlandırma; HIGH: rol, beden, grup, doğaçlama, çocuk ve sahne ilişkileri."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "188a17343217fece579c37354375017b9f2aa8b19b0a01e28fae0f420b38ee27",
+    "batch_id": "c-c98a35a1a283-easy-b0006",
+    "runtime": {
+      "word": "Koro gösterisi",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "şarkı",
+          "toplu ses",
+          "sahne",
+          "şef",
+          "müzik",
+          "seyirci",
+          "alkış",
+          "konser",
+          "söyleme"
+        ],
+        "medium": [
+          "ses grupları",
+          "çok seslilik",
+          "prova",
+          "nota",
+          "nefes birliği",
+          "eşzamanlı giriş",
+          "konser kıyafeti",
+          "solist",
+          "final parçası"
+        ],
+        "hard": [
+          "Soprano ile basın buluşması",
+          "şefin eline bakış",
+          "sırayla yükselen ses",
+          "seslerin birbirine yaslanması",
+          "salonda çoğalan melodi",
+          "aynı sözde buluşma",
+          "uzun tutulan son nota",
+          "toplu susuş",
+          "sahnede ortak ritim"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T06:05:34.797654+00:00",
+      "rationale": "easy: Toplu ses performansı olarak kolay tanınır; HIGH: şarkı, sahne, şef, prova, izleyici ve uyum ilişkileri."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "dd91d9926f6b38f7308cbc6c65571ff87ee941b24e86565a35ba56cc8d143aae",
+    "batch_id": "c-c98a35a1a283-easy-b0006",
+    "runtime": {
+      "word": "Tiyatro koltuğu",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "seyirci",
+          "salon",
+          "oturma",
+          "sahne",
+          "sıra",
+          "numara",
+          "bilet",
+          "kırmızı kumaş",
+          "gösteri"
+        ],
+        "medium": [
+          "kol dayanağı",
+          "oturma düzeni",
+          "kadife kaplama",
+          "katlanır minder",
+          "görüş açısı",
+          "yer gösterme",
+          "sıra arası",
+          "ön sıra",
+          "boş yer"
+        ],
+        "hard": [
+          "perdeye dönük bekleyiş",
+          "ışık sönünce sabit kalma",
+          "alkışa eşlik eden el",
+          "dar sıradan geçiş",
+          "Yukarı kat balkonu",
+          "oyunu izlediğin nokta",
+          "salonun sessiz düzeni",
+          "sırtına yaslanan hikâye",
+          "son alkışta kalkış"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T06:05:34.797658+00:00",
+      "rationale": "easy: Gösteri salonunda tanınan oturma yeri; HIGH: sıra, numara, bilet, seyirci, perde ve salon ilişkileri."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7513109f09d6740890c105621e424c6979bc41b099144c1b18e38ef2ecf6c0cc",
+    "batch_id": "c-c98a35a1a283-easy-b0006",
+    "runtime": {
+      "word": "Karikatür dergisi",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "çizgi",
+          "mizah",
+          "sayfa",
+          "karikatür",
+          "kapak",
+          "okur",
+          "espri",
+          "yayın",
+          "çizer"
+        ],
+        "medium": [
+          "haftalık sayı",
+          "gündem taşlaması",
+          "köşe çizimi",
+          "editör",
+          "çizgi bant",
+          "kapak esprisi",
+          "bayi rafı",
+          "okur mektubu",
+          "arşiv"
+        ],
+        "hard": [
+          "gülümseten sayfalar",
+          "mürekkepte güncel olay",
+          "çizilerek söylenen söz",
+          "bir sayıda çok çizer",
+          "gazeteden kalın mizah",
+          "kapakta haftanın eleştirisi",
+          "esprilerin dosyalanması",
+          "sayfa çevirirken kahkaha",
+          "çizgiyle düşünme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T06:05:34.797662+00:00",
+      "rationale": "easy: Mizahi çizimlerle bilinen basılı yayın; HIGH: kapak, çizgi, mizah, sayfa, çizer ve okur ilişkileri."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "628f37a5bc92ae6bce82f994cae9363a7d7e0bd24587aab96b2eecd5ba2073cf",
+    "batch_id": "c-c98a35a1a283-easy-b0006",
+    "runtime": {
+      "word": "Buz heykeli",
+      "category": "Sanat",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "buz",
+          "soğuk",
+          "oyma",
+          "figür",
+          "erime",
+          "sergi",
+          "şeffaf",
+          "kış",
+          "ışık"
+        ],
+        "medium": [
+          "buz bloğu",
+          "testere",
+          "soğuk oda",
+          "geçici eser",
+          "damlayan su",
+          "gece aydınlatması",
+          "festival",
+          "kırılgan uç",
+          "donmuş yüzey"
+        ],
+        "hard": [
+          "Testerenin bıraktığı pürüz",
+          "suyun geri dönüşü",
+          "ışık geçiren beden",
+          "nefesin buharı",
+          "bıçağın soğuk izi",
+          "Renkli projektör altında mavi görünüş",
+          "Kaygan yüzeyde alet kontrolü",
+          "beyaz sessizlikte yontu",
+          "bir günlük figür"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T06:05:34.797667+00:00",
+      "rationale": "easy: Geçici malzemeden yapılan kolay hayal edilen eser; HIGH: soğuk, oyma, erime, festival, ışık ve biçim ilişkileri."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

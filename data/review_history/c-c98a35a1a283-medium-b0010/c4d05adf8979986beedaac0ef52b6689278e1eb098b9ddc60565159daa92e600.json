@@ -1,0 +1,144 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-medium-b0010",
+  "checkpoint_sha256": "2459ac9a38cbd5a389586bb325e9d08d51a2b81007ef00fc61fcdc18933d0434",
+  "reviewer": "quality_agent_art_later",
+  "producer": "hint_agent_art_b0010",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-c98a35a1a283-medium-b0010/9e88e5ec0dbd2d8241f62600ae4ea80459f5ec975a6f20153ee7938a7c8a0754.json",
+    "sha256": "9e88e5ec0dbd2d8241f62600ae4ea80459f5ec975a6f20153ee7938a7c8a0754"
+  },
+  "records": [
+    {
+      "record_id": "24e465576f0915f0159911719d9ef4d4b20c95a9115374c29e450398e7a228ee",
+      "record_sha256": "bafa5530cb830f879ceea1c010f862f32c4c2750fb415862f1c24a0161d28458",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Boyanın incelttiği dudak çizgisi, hard[4] Belli belirsiz aralanan dudak ile aynı dudak ayrıntısı ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "cfb6cd758230bfdd47d8cde4e875ad8570a7be4289c8cc2831b5d2e87ce48a78",
+      "record_sha256": "e990c229fa6b079b0529c391bdf07f3bd1239813f799cbf0aa0b8dbff7f7ac81",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Issız kıyıdaki gölge, medium[1] Issız kıyı ile aynı kıyı manzarasına dönüyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Karıncaların sardığı metal, medium[4] Karınca ile aynı ayırt edici karınca motifini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "78b8e53dad4cfd5969bd8cc79ff3d2cc9ad813a2974435f5fa8498dd94bec250",
+      "record_sha256": "a2e0e83af88199f7d32cfaf47392b959d89b08f3b83698dd196eb059b992444b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Tavanın ortasındaki boşluk, medium[0] İki el arasındaki boşluk ile aynı parmaklar arası boşluğu yeniden anlatıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kutsal başlangıcın sahnesi, medium[2] Can verme anı ile aynı yaratılış olayını soyut biçimde tekrarlıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "4849bd1f3ac14601e397769cf0009fca8340a3dcf59ab1a336de5fd3e4d948d3",
+      "record_sha256": "6f84ec81f6f056bd73cd750849e7a8b9e14ff83ca31312e4ccca45b1e9468b42",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Seramikte başka bir el, medium[5] Seramik üretimi ile aynı yan sanat üretimini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Boğayla güvercin arasındaki dünya, easy[7] Boğa ve hard[8] Barış güvercini ipuçlarını yalnız birleştiriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fad337b8b67a035645fa7efedf3930c4accd8163ed7580693e55b3add6dc73fb",
+      "record_sha256": "c7dae8dc5a85481af4928706e5ef82bce5827f265edd6d3bbd7284cad3213671",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Küçük odanın mavi duvarı, medium[7] Sarı odanın yatağı ile aynı Arles yatak odası yapıtına dönüyor."
+        }
+      ]
+    }
+  ]
+}

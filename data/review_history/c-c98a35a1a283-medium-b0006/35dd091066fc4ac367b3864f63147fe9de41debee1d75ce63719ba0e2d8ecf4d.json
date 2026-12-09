@@ -1,0 +1,200 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-medium-b0006",
+  "checkpoint_sha256": "34d755e56841e02f867e2bb35f342a6f606c84993183898cdc2f3d28abf4d6a6",
+  "reviewer": "quality_agent_art_medium_b0006",
+  "producer": "hint_agent_art_medium_b0006",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "32fd02d41547413f12d05e00ae9346ac0a05e14f6742ec2ac54dfe231e1914b9",
+      "record_sha256": "480146c423979795be2cd33a7a3db09acbcbb6c39b8ac7e8b56ccc95abe53b1e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Uzun süre durma, easy[0] Hareketsiz insan ile aynı hareketsiz kalma ilişkisini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Donmuş gibi bekleme, easy[0] Hareketsiz insan ile aynı donup kalma özelliğini mecazla yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "162068bd3a26d7e2ca46a81584d1f84a95286bcce6833c947fcfb3afca149582",
+      "record_sha256": "d41d821673145eeee6fbb92207f108196f3c3ceef4f6fa14fd86bf68f03e27d2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "dd631f6d6be20757b5c12aec360111f72f4b57e0b30d10e2c65153c0a5162bf7",
+      "record_sha256": "47e02857ddb8d8c171143515e86a1517a98cda0e063ca9ffe3ee10d5688dcdb9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Bir eserin kimlik kartı, medium[0] Eser bilgisi ile aynı tanıtıcı kayıt ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fcde479d5248a8fb87a8fa45bf381f314c5ff7a2809cc33cae41929735bac74f",
+      "record_sha256": "fd86bbd1b9c7f05f039ce47ea5789986a9b2b2bba0eb32ae5a5de4f7fe1b0460",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "bf03b69e97d1dd1ac1f07eada7fd918be1fa0c47c877c302835ad2ded9e9905c",
+      "record_sha256": "ce559738f25d272908e46ddb5df00d6ea50e2cf4f09c9823d6d53855020386b3",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Perde arkasındaki nefes, medium[2] Perde arkası ve hard[1] Görünmeden konuşma çağrışımlarını birleştiriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e7e1df61bf59ff63241ef28bf8c18ec618414e718cfb7fd9460ccec78d2db217",
+      "record_sha256": "1d1eb5a17b9d923e80812ff14debf978466cf10c79916c2b8fec6e469a31a685",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Usta yanında yıllar, easy[0] Usta, easy[1] Çırak ve medium[0] Kuşaktan kuşağa ilişkilerini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "4db6d078a9f1872aa2a323ee0a3da560ecfbf02006db5ff744797f171b5a93de",
+      "record_sha256": "3e96142c62fa4239abfa6ea03243a770a7b62e340dd2802d5c6c2bdbabf781c7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Parşömen, Osmanlı tezhibinde tipik taşıyıcı olan kâğıt/el yazmasıyla güçlü ilişki kurmuyor; tarihsel olarak yanıltıcı olabilir."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kitabın kenarında motif, easy[2] El yazması ve easy[6] Sayfa kenarı ilişkilerini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "de3fab2ae9012d539b41b548baa117ea30aa5a2ccbb3b3013f1dd831462a03f1",
+      "record_sha256": "3d5507b070016abbc941253709ae0f45daa1e93829d5658f6fbeb91d541697f7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "5844568fc74036c6d257d2b85b415ef9248df1df69e1c5ed42df8738fef85008",
+      "record_sha256": "e9f77d0f344b3ecf24e64aec9f61dc0c352e9781f2daa1eebb7bb161ca05e622",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Saydamlıkla oynama, easy[4] Şeffaf yüzey ile aynı saydamlık özelliğini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Arkadan gelen ışık, medium[1] Işık geçişi ile aynı ışık geçirgenliği ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2ac1b150d0ed05d9182e57d99f0c8ab07619ca7c638f090a7852c533846045ba",
+      "record_sha256": "dc8cc9c0ff1068564fdf97d2a209598dcd375c09fb336bcc047905f9e961fad3",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Aynı görüntü, easy[2] Tekrar ile aynı çoğaltma ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Bir motifi sıralama, easy[2] Tekrar ve medium[3] Tek motif ilişkilerini yeniden ifade ediyor."
+        }
+      ]
+    }
+  ]
+}

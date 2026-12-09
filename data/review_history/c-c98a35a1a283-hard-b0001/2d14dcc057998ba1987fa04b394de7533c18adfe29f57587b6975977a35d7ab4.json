@@ -1,0 +1,211 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-hard-b0001",
+  "checkpoint_sha256": "f75ef287c70667a55c3d0f97411dcfd6ba8b14690aa6c3388fb1ecc1b6b812a3",
+  "reviewer": "art_medium_quality_hard_b0001",
+  "producer": "art_hard_hints_b0001",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "a25101ee9cd131d3a08684f1d0319b2e33dcef71979ffc6689ecb6d0eb16e533",
+      "record_sha256": "ee72ac2ba30703ee6275cb34552f700aad6ff7ffd971e99f6c98066edb6b83f7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b4ab39ddf8c5131adb91cae6aef37a4067c5308093381a28ccb56590aff9f32f",
+      "record_sha256": "459f3c5b89221376aa16310fb42c364b419052f49cc21c81c1c592fbfe5b3065",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "e811be869d6f7d174e93f42704d2c7b9f41e7abdbe8f91865c5b66c6fb0cae04",
+      "record_sha256": "21bc5cb3374cc60acee9abd76b4cf8c7f8bf0bb86f1cdcc48379c00c81144346",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Renkli cam ışığı, easy[2] Vitray ile aynı cam pencere ilişkisini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Kemerli portik, easy[1] Sivri kemer ile kemer ilişkisini yineliyor; portik ayrıca akıma özgü güçlü çağrışım değil."
+        }
+      ]
+    },
+    {
+      "record_id": "8bb66f1966a19acdd54b9bc2bf2eb070152bdf74e0a8b5687aa0d7daa80e51d5",
+      "record_sha256": "7600ab656687e359ed813cfd02b6898d98ad28e32d521c0b8960e7d03ae02d3c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Çiçek deseni, easy[0] Bitki motifi ile aynı organik süsleme ilişkisini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "23497f469e3cf7473076f55a486ac6fdf30341e6a6761b54c20e80cf4e14600d",
+      "record_sha256": "40c73e41a56dc9c02052f60622a9e1ea8208fd8716f1eeef3d26160ae2b6b67b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Saçmalık, easy[4] Absürt ile eş anlamlı tekrar."
+        }
+      ]
+    },
+    {
+      "record_id": "03e124bf59fd592340883edb5460cb2bdce014b8c04dd64203253f8ad5f8c879",
+      "record_sha256": "2dda9dfccb9818beaf185f03c556bca74d4672455eb86a08c6a71fd9417e2fe1",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "dd107856dd15697809e2f1c617bbee719b7530ee73c529670a074499c6e44760",
+      "record_sha256": "5567d88860a578be1de3c1412cf5283663258185aa66ed32baa9d40d2759b181",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "fb3a9d95445a3b35de07cb06d806fb6dc69a25b25382c441f5863162b0034f86",
+      "record_sha256": "5ac8df06678b22d7020463414b81521ed68a10435b29dcb074f3d45625f253c6",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Detay, easy[1] Aşırı ayrıntı ile aynı kavramın eş anlamlı tekrarı."
+        },
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Pürüzsüz yüzey, easy[4] Parlak yüzey ile benzer yüzey niteliğini yeni bağ kurmadan yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Vitrin yansıması, medium[2] Yansıyan cam ile aynı cam yansıması ilişkisini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Görsel aldatmaca, easy[6] Göz yanılsaması ile eş anlamlı tekrar."
+        }
+      ]
+    },
+    {
+      "record_id": "4bcb42ecfe6362f8109f0ec54ec8e222e3e3478b8694512b272d1b765dd22620",
+      "record_sha256": "91347be1af40c92c5ce02627b1c278de205cf693f97cb3cafeb911a38ba7df32",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Yayılmış eser ifadesi doğal değil ve yerleştirme ilişkisinin nasıl kurulduğu belirsiz."
+        },
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Sergi salonu, easy[0] Galeri ile aynı sergileme mekânını yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Etkin ışık gölgesi doğal bir ifade değil; belirgin bir eser ilişkisi kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "23d63ebff4b0430c87841bf4d2e93ca36245d12ee62f021c856a3e6a12439f43",
+      "record_sha256": "cded1646b12cf4d379264fb4175acfe820e5d153073351016450ec9eee920f96",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Zaman temelli eser, easy[3] Süre ile aynı zamansallık ilişkisini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Uzun süreli oturuş, medium[2] Sessiz oturuş ile aynı eylemi yeniden ifade ediyor."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-hard-b0006",
+  "checkpoint_sha256": "d964afa4389bd3c375371628b07955fd2adbb552c72456fc5c44e1be2b66bc8e",
+  "reviewer": "quality_agent_art_hard_b0006",
+  "producer": "hint_agent_art_hard_b0006",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "d17f3c7de6e288090140a8bed7e09aec1244a253a6851ea4c64f955646f1c3ac",
+      "record_sha256": "8eca8993d0696650c04b74820cbda7d009207c19416cbea9e597ffdec30f90e5",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "acd6b4cb214309ab1e4669b87f65345f40761f33749e53dcd864e1e69fe561e4",
+      "record_sha256": "654924b42ccbb305a30f9fe98a973d7932b73bf674121cc60146b97c6d4181d8",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "121945017e578024f793861ad1f1a51da38d8c266e79f62e6ecb9043f2af2e63",
+      "record_sha256": "31e7751f68dcdc035178268b46f57aa1e02e0cefa2b5a02bb63562addf43819f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Tekrarın sonsuz hissi, medium[3] Sonsuz tekrar ile aynı örüntü ilkesini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "ab58ebf83068867700adfcbe3ffd5ac3e604b17d684a8bf78f2db856b603ca8a",
+      "record_sha256": "1b829da853c56f31a4ac548f36da7f69891cdb76f09fa0503bf90e54bb6a0a59",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "869086ca680b8e9d18d9f82c73eae705b8e07598b40ad6d3d81094f480b8f7b0",
+      "record_sha256": "d48359090d90650ee0e6854a53c619d910e9b7f9a094a03e90e3fec9efbbe0a9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Dokununca düzlük, hard[1] Yüzeyle aynı hizada ile aynı gömülü parçanın düz yüzey özelliğini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "ca72f28b414ccdbfa71564d71073ab31785eb983e62a4842ab10e7f989c13cfb",
+      "record_sha256": "bcf7b0dd2c2e4ff982101db6fdaa50439e857ede8085ba5212f062128accf032",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Her yerde görüntü, easy[0] Görüntü ile genel görünürlük ilişkisini tekrar ediyor; özgül kültürel anlam katmıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7c553c50a88ee725a337d01dd3049f2d15e99e444193bc621a287507949ddb53",
+      "record_sha256": "2a3311e0cffd532df76b599cb868c01318e30f0f7db221f8cb5495390f0aa9ac",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Çok elden çıkan iş, easy[1] Birlikte üretim ile aynı ortak üretim ilişkisini mecazla yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d84b5e27705e64c2e1579ff5603a0f2fc58b7514b228c9e7c9d4fd2f941f51b7",
+      "record_sha256": "375f53a8b83112dbb433de1bf91871d86ee22a53f0087bea97d94f73b984e3aa",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "5247bfd0453e4f69979e8e804d41566183ea0e49f280a63d8eab623701d48206",
+      "record_sha256": "7c45ec2e6c2c9a4b162cec4b45cc8e1724462117f381930bf6d1f69ae01769ac",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Yapısız kurgu, deneysel tiyatroyu zorunlu olarak yapısız sayıyor; yapı bakımından yanıltıcı bir genelleme."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Oynamayı yeniden düşünme, medium[8] Geleneksel formu sorgulama ile aynı kuralları yeniden ele alma ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5eadddddc997a916e0e7d366a8eae3a01d2966926f4a1d512d851f293411dec5",
+      "record_sha256": "baf87cce2b6f9229b78b8fd44cee4f16cd7ff75766dd3d4f2edcc5f181009473",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

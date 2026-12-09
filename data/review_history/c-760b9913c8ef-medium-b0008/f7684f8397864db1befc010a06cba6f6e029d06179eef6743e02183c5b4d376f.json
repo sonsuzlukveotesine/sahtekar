@@ -1,0 +1,170 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-medium-b0008",
+  "checkpoint_sha256": "4a58341e31a6516b2442207c843b6755500c22df1cc1cb22108c6206acc46905",
+  "reviewer": "quality_agent_geo_medium_b0008_followup",
+  "producer": "hint_agent_geo_medium_b0008",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-760b9913c8ef-medium-b0008/9f3ca4a25d324e04d670a4e5a18e6b9a8ffe4a07b953b52e3d3694d8ae53502a.json",
+    "sha256": "9f3ca4a25d324e04d670a4e5a18e6b9a8ffe4a07b953b52e3d3694d8ae53502a"
+  },
+  "records": [
+    {
+      "record_id": "018cf6fff7778a8d937b6a01a101e13443928427c5abaa1220fbb58e6cd6cea9",
+      "record_sha256": "befc5f4986d30e06ad22306c5f8a99d1b4e985ff8013ba52925e8f74e62562f0",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "018cf6fff7778a8d937b6a01a101e13443928427c5abaa1220fbb58e6cd6cea9",
+        "record_sha256": "befc5f4986d30e06ad22306c5f8a99d1b4e985ff8013ba52925e8f74e62562f0"
+      }
+    },
+    {
+      "record_id": "c4cf74cc2d5405c8d61f9e74c358e91e68582f44fbc9f935a4cadec21619515e",
+      "record_sha256": "f4e8eb9d0e2939ab810aaecd9da8898092dbd75fc6ced8a9df7e1fda1349c7b5",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "c4cf74cc2d5405c8d61f9e74c358e91e68582f44fbc9f935a4cadec21619515e",
+        "record_sha256": "f4e8eb9d0e2939ab810aaecd9da8898092dbd75fc6ced8a9df7e1fda1349c7b5"
+      }
+    },
+    {
+      "record_id": "1091d8738185c4b30e8d18383a05db6523039130f25bd76d1df100a86f5ab735",
+      "record_sha256": "4b1c2e9f21f10796a7fcd92e9356961a9ea2603cecd9f03a0af18dc03fc6bea3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "1091d8738185c4b30e8d18383a05db6523039130f25bd76d1df100a86f5ab735",
+        "record_sha256": "4b1c2e9f21f10796a7fcd92e9356961a9ea2603cecd9f03a0af18dc03fc6bea3"
+      }
+    },
+    {
+      "record_id": "48385b7444b54d6eeff2f42ceae8f6e2bcf2a9de7b1d937c97e75e5c5d40cd92",
+      "record_sha256": "00c0120aba2a9585d341405f2e5aab940379d54e146e035f1fc383724694ce31",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Çarşamba kıyısı, medium[0] Çarşamba Ovası ile aynı yere dayanıyor; kıyı ifadesi ayrıca belirsiz."
+        }
+      ]
+    },
+    {
+      "record_id": "3a0ff6f59a7866eebf72e56ad096932e6160e172cdd95342804d9463b4826652",
+      "record_sha256": "1bedbd0f0c237485de4dc273599c8954fb336df29e917a6afec2abda104ec0dd",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "3a0ff6f59a7866eebf72e56ad096932e6160e172cdd95342804d9463b4826652",
+        "record_sha256": "1bedbd0f0c237485de4dc273599c8954fb336df29e917a6afec2abda104ec0dd"
+      }
+    },
+    {
+      "record_id": "15563a40b7bd48bca3e15ed6c1ec6ce2946cc194ee21fbe8c8abbad277df41b6",
+      "record_sha256": "a34f23a7cea8ad39dc95ea87b0c10d57a222417c633dbd2701f3790c48995403",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "15563a40b7bd48bca3e15ed6c1ec6ce2946cc194ee21fbe8c8abbad277df41b6",
+        "record_sha256": "a34f23a7cea8ad39dc95ea87b0c10d57a222417c633dbd2701f3790c48995403"
+      }
+    },
+    {
+      "record_id": "efa0ef5f86d3beee130237e864fb1fd02bdfa2cacac5f63519f5b9d7c8d2796e",
+      "record_sha256": "aa7f86d117e63a6e828c0c06879e57883365b2db08ad40690fac8bca3c79fdd2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "efa0ef5f86d3beee130237e864fb1fd02bdfa2cacac5f63519f5b9d7c8d2796e",
+        "record_sha256": "aa7f86d117e63a6e828c0c06879e57883365b2db08ad40690fac8bca3c79fdd2"
+      }
+    },
+    {
+      "record_id": "64ecefca31e9e16f2acc6aa12003676fbde17122c6e6fd29858dfdd13637006c",
+      "record_sha256": "a13a57137da86b520f630f1bbc848ac5c46a5c35b81e58385327d012c9a7c320",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "64ecefca31e9e16f2acc6aa12003676fbde17122c6e6fd29858dfdd13637006c",
+        "record_sha256": "a13a57137da86b520f630f1bbc848ac5c46a5c35b81e58385327d012c9a7c320"
+      }
+    },
+    {
+      "record_id": "8e978121b68df36b6f933f33871f01ba10656a259bde6b303727766f9d42666f",
+      "record_sha256": "901b3142d4999d912e0ed176fa00e5c38f2119fe303910e9dd22bba474550cb4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "8e978121b68df36b6f933f33871f01ba10656a259bde6b303727766f9d42666f",
+        "record_sha256": "901b3142d4999d912e0ed176fa00e5c38f2119fe303910e9dd22bba474550cb4"
+      }
+    },
+    {
+      "record_id": "d0ff592ac8b2f2f6ef469cdf4758cc488ce16b03f4da68aab7b6f985193adf29",
+      "record_sha256": "03284a75032f44b9882044ed740779930e916265654584cbc0d5282e4e983c74",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

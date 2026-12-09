@@ -1,0 +1,202 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-medium-b0009",
+  "checkpoint_sha256": "79b2094aa797d0ce05122bcc61c7fccb310a844452c17f69c704ddfc9cc24d3e",
+  "reviewer": "quality_agent_art_medium_b0009",
+  "producer": "hint_agent_art_medium_b0009",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-c98a35a1a283-medium-b0009/0672ec9ac505ade89a32643bdb64988864adfef81f635dfb05537dcd79dc1987.json",
+    "sha256": "0672ec9ac505ade89a32643bdb64988864adfef81f635dfb05537dcd79dc1987"
+  },
+  "records": [
+    {
+      "record_id": "b97370ad30eb47dddf6402764c7e85f8826a57c5292ce5793ac896187ca738d1",
+      "record_sha256": "d40eb2d3078b87eea05044603b2bdc210089d7dc7d5faba2516c53f77af02270",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Kumaşın geleneksel yolculuğu, easy[6] Geleneksel tekstil ile aynı geleneksel kumaş ilişkisi; özgül yeni bağ kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "00910c72f8c518fb23f950b7075bd89eb38850dd2358dd09dbe8dcdd558fe889",
+      "record_sha256": "cab51a5506ad9f9dbd46060782ce4ff001d92ebaadf112d5fe0b6193bd5d2165",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Deseni tutan iğne uçları, medium[1] İğneleme tekniği ile aynı iğne ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Atölyedeki ağır rulo, medium[6] Ustanın rulosu ile aynı araç ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "2f5713595d56cce5d7419a50ade9a32d9c0ba2eeb5b02b8040d5544156650df8",
+      "record_sha256": "46526142c2d12449f1823d77cf20393681dcf1f83f7b3c31967b56d2b8e8a675",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "e658ac1c389adfebfad649d36509638f5c1890fd9f7dd1c566dbb40259cab3df",
+      "record_sha256": "98d490981d041ad7b15d6b2e177bb22e266e08e513b0c787a493eac2316218a8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Montaj masasında birleşen fotoğraflar, medium[2] Fotoğrafların ardışıklığı ile aynı fotoğraf birleştirme ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "db3ae4455c231fc91e7dbc9b8fd503c428dcf56c1f2cc88c3fe98358b14d0eb5",
+      "record_sha256": "b0050f1567d68103429469d32e2485c17b9e89ee436e14584cc74a2fa3aad240",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "fdd071668f51ec68306295cc379f62b793ed0bcd4af1551eba868531c53b38cd",
+      "record_sha256": "e52ce89531eafa84577f0009ae6dedfc74e57e13bce3804177e98ae40945eb73",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Uzun saplı ney, medium[1] Ney taşıyan figür ile aynı müzik aleti ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Çini desenlerinin karşısında bekleyiş, easy[8] Duvardaki çiniler ile aynı çini ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "38505358a6a2ce51086071b02512fb7a9a2344b170830bfe57d55e98cb19b924",
+      "record_sha256": "add8776aead24bfe021defb8ddaf5883684037c64507917655e0c79dc7d70990",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Mavi içinde sarı karşıtlığı, medium[5] Sarı ve mavi karşıtlığı ile eş anlamlı."
+        }
+      ]
+    },
+    {
+      "record_id": "7d64a54a43c18a1b3fae9dceed25f019e883fc5d6914bf2220a36b8a89da8e43",
+      "record_sha256": "bd9ff4fd04e04d76ac6954f440065e6b48a9599c2ae5642a1b05c64b0587b759",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Tepkileri ayıran üçlü gruplar, medium[2] Gruplar hâlindeki havariler ile aynı kompozisyon ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "60c8c05787a7e70bc22d807d7f6f5fec1c9021c2177870cbd53109c8e00e1622",
+      "record_sha256": "cde77bb0db83e453db2c579064a1c5edb0f858a2432e415c3b0e5372040723bd",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Mektup arşivi, medium[3] Kişisel mektuplar ile aynı kaynak ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "İlk serginin tarihi, medium[5] İlk sergi ile aynı kariyer dönüm noktası ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "7f47855acd95e8ff39a1604fcc47ba76787e826faeece8e75562a6c8fbbb3b20",
+      "record_sha256": "c5a5341b0e1a837ae8abc9f9eaf6baf0b7c2d4e38285b832b2bd674965034a89",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "7f47855acd95e8ff39a1604fcc47ba76787e826faeece8e75562a6c8fbbb3b20",
+        "record_sha256": "c5a5341b0e1a837ae8abc9f9eaf6baf0b7c2d4e38285b832b2bd674965034a89"
+      }
+    }
+  ]
+}

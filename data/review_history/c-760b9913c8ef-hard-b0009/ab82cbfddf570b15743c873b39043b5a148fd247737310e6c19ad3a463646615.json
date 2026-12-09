@@ -1,0 +1,186 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-hard-b0009",
+  "checkpoint_sha256": "6ea805204c48739e99044ce96163fcd09a967ae8c2727f08c5980c84001e63b5",
+  "reviewer": "geo_medium_quality_hard_b0009_rereview",
+  "producer": "geo_hard_hints_b0009_rev1",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-760b9913c8ef-hard-b0009/e3188717ab8dad4a5fbd28c03c236143b7f255bc2c1105ca2628ccd72b422945.json",
+    "sha256": "e3188717ab8dad4a5fbd28c03c236143b7f255bc2c1105ca2628ccd72b422945"
+  },
+  "records": [
+    {
+      "record_id": "4d289518b0aa5e23582c8346fd77fec9986c829ebb1407aca4a3505060cfeae4",
+      "record_sha256": "bdca9f713039d145a5db20f1055a5e4e0486298c817bb4ffd14d1f8c862ca108",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "4d289518b0aa5e23582c8346fd77fec9986c829ebb1407aca4a3505060cfeae4",
+        "record_sha256": "bdca9f713039d145a5db20f1055a5e4e0486298c817bb4ffd14d1f8c862ca108"
+      }
+    },
+    {
+      "record_id": "eadc75c085084ffb042c9958749cbc4f655a00899db54494685ba2731828f0b5",
+      "record_sha256": "7bdd9d47f76291f1d1c9c2fa3af90dd9890e8f3168fdb2d74b657e53e2fe321c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "eadc75c085084ffb042c9958749cbc4f655a00899db54494685ba2731828f0b5",
+        "record_sha256": "7bdd9d47f76291f1d1c9c2fa3af90dd9890e8f3168fdb2d74b657e53e2fe321c"
+      }
+    },
+    {
+      "record_id": "6c213c9b76c899b52d18543fb021f643d0aef99c50666494d0dbd4f43e84412b",
+      "record_sha256": "99695d324db40318b17591aae2229dbb8504c27cd2de31500c074bb820c7ba3a",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "619894a408731651258495c1f9cc5373523eb9b2dbaf7c2f1c7408789d1ef322",
+      "record_sha256": "b5646f48007b35ac3bfedac7e9f23ae01f76359c2d24f3e58777badea34399ba",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Yüzen buz kütlesi, medium[4] Deniz buzu ile aynı deniz buzunu yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a2202e390020805e20baf8eca9f851123a1a9476ad5029ce44af0a49cca97010",
+      "record_sha256": "243d0d4bccf5243820cc5f62c0f4198c8259d3d725216bbd58b467b31ecab075",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Perspektif fotoğrafı, easy[5] Turist fotoğrafı ile aynı fotoğraf hilesi/çekimi ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "453e8c6d81db82712fdf1a15e555250a928ab489d388611fb78255753b46f51f",
+      "record_sha256": "b80a32a0d6a6ade4967893ef16ae19eab478004829b6332b662541f27e2240f7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Deniz trafiği, easy[4] Gemi yolu ile aynı gemi ulaşımı ilişkisini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Endonezya adaları, easy[0] Endonezya ve easy[1–2] Cava/Sumatra karşısında yeni, ayırt edici ilişki sunmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2f2c315b7a7d2f119c5ba0733ce955cc0438aeabf747c380243de6cf02fcd9dc",
+      "record_sha256": "b85cae1428df7e667379bf3e1f5d059481669f540103e93564aed07c3d2658de",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "7674d7844382a7774acec1bb386cb96b2debdd193d96ecab9152b4baecb2d6de",
+      "record_sha256": "3e0678264e9c47ec9aa8ddb77f2cb97b26bac16ab8f471dbc718a6470f30f2b5",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "e2487dc2033f67d98a48190163cf7182914d7d5fad4d52e280ff391308cbfebe",
+      "record_sha256": "dd9e46084cc18aa727d19418cd75a4495139acfdacfbf75c941af5b39c19b585",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kargo rotası, easy[4] Gemi yolu ile aynı deniz taşımacılığı güzergâhını yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "148d90b7f1630dc223be67ff501513f6134d51f2e380b67881f126204d9f6492",
+      "record_sha256": "e56cbcb55daab1c93a9e6ecb673d059f49402c891ba0200f7ce8dc5e5a1d6eb7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Güney Okyanusu, adanın doğrudan kıyısı değil; coğrafi konumu yanıltıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Güney yarımküre adası, easy[1] Güneydeki ada ile aynı yön/ada ilişkisini tekrar ediyor."
+        }
+      ]
+    }
+  ]
+}

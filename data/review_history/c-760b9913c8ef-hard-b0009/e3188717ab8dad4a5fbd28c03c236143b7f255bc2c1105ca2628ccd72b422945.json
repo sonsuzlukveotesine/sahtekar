@@ -1,0 +1,207 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-hard-b0009",
+  "checkpoint_sha256": "cb88884ebf4ebe813adc41c77ea83b30a62dc8a97072db096c2e681259428afa",
+  "reviewer": "geo_medium_quality_hard_b0009",
+  "producer": "geo_hard_hints_b0009",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "4d289518b0aa5e23582c8346fd77fec9986c829ebb1407aca4a3505060cfeae4",
+      "record_sha256": "bdca9f713039d145a5db20f1055a5e4e0486298c817bb4ffd14d1f8c862ca108",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "eadc75c085084ffb042c9958749cbc4f655a00899db54494685ba2731828f0b5",
+      "record_sha256": "7bdd9d47f76291f1d1c9c2fa3af90dd9890e8f3168fdb2d74b657e53e2fe321c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "6c213c9b76c899b52d18543fb021f643d0aef99c50666494d0dbd4f43e84412b",
+      "record_sha256": "c26a59cf39259c62690f769fc0b45f3f805a9780c1b9730e6fa81848b7055615",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Kızıldeniz çıkışı, easy[2] Kızıldeniz ile aynı coğrafi bağlantıyı yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "619894a408731651258495c1f9cc5373523eb9b2dbaf7c2f1c7408789d1ef322",
+      "record_sha256": "59f3d155f97bf452e92ec8f236530e109132a7f93de96edaeacc9a16cfd60cc3",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Bering Boğazı, cevabın ayırt edici Bering özel adını doğrudan veriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a2202e390020805e20baf8eca9f851123a1a9476ad5029ce44af0a49cca97010",
+      "record_sha256": "0aafab2537413337127507373a851fee9cf42d5dc19cc5a4a326370e7ab2dd73",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Gün batımı yansıması, easy[6] Yağmur sonrası yansıma ile aynı ayna/yansıma ilişkisini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Salar, tuz düzlüğünün İspanyolca karşılığı ve yerin Salar de Uyuni adının ayırt edici parçası; eş ad üzerinden cevap sızıntısı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Kaktüs adası, hard[1] İncahuasi Adası ile aynı adayı yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "453e8c6d81db82712fdf1a15e555250a928ab489d388611fb78255753b46f51f",
+      "record_sha256": "6392262e9eae0990da4fdd715188d557c58cf9f88ea655c98da27295903ddfc0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Gemi rotası, easy[4] Gemi yolu ile aynı genel deniz ulaşımı ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2f2c315b7a7d2f119c5ba0733ce955cc0438aeabf747c380243de6cf02fcd9dc",
+      "record_sha256": "c9acc460af295df94d100da9b172378666a9bb06a469993426f36b8daf76780b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Geyik sürüsü, easy[1] Ren geyiği ile aynı hayvan ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7674d7844382a7774acec1bb386cb96b2debdd193d96ecab9152b4baecb2d6de",
+      "record_sha256": "7463c60b5f93c4d0bdd72d7ffaec2943c79be69581d48bdcb0f55252d1c94703",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Beyaz doruk, Mont Blanc adının Türkçe anlamını neredeyse doğrudan veriyor; cevap sızıntısı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Avrupa çatısı, Avrupa’nın en yüksek dağı için tartışmalı/yanıltıcı; Elbrus daha yüksektir."
+        }
+      ]
+    },
+    {
+      "record_id": "e2487dc2033f67d98a48190163cf7182914d7d5fad4d52e280ff391308cbfebe",
+      "record_sha256": "08da790a221e8a91c25fba55f9f858e7d44bc8c4d75ac28514a1c37f67e80fd2",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Madagaskar’ın batısı, easy[0] Madagaskar ile aynı kıyı ilişkisini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Afrika’nın doğusu, easy[1] Afrika kıyısı ile aynı kıyı ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "148d90b7f1630dc223be67ff501513f6134d51f2e380b67881f126204d9f6492",
+      "record_sha256": "7ba9b9c86e9fdc019dd6eec37eb18563b7ddcc7b90af35af3f45cf55d6b75c49",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Tazmanya canavarı, cevabın ayırt edici Tazmanya özel adını doğrudan veriyor."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-hard-b0010",
+  "checkpoint_sha256": "d5ff026839ef3a8fb6db758b82775861e430e130c7c711ae402d25c012f645fc",
+  "reviewer": "quality_agent_art_later",
+  "producer": "hint_agent_art_b0010",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-c98a35a1a283-hard-b0010/8058d5db21bb783e249e15fd9d24e7e3894850c52f3b358622375aa4c880f981.json",
+    "sha256": "8058d5db21bb783e249e15fd9d24e7e3894850c52f3b358622375aa4c880f981"
+  },
+  "records": [
+    {
+      "record_id": "b815a115ceb77dfaa4a0c4a437f1d2fdfc8dc13d5a225358c2f1366c7c24dd75",
+      "record_sha256": "eacf36e7492c97d2fe584894042a5a59e354b72a1789696505b2bf67bccc1e75",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Gravür iğnesinin bıraktığı çizgi, medium[5] Gravür ile aynı baskı tekniğini betimleyerek tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Amsterdam sokaklarının ressamı, easy[4] Amsterdam ile aynı yaşadığı şehir ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b0a14b249ec01561b99ee5a1e93c21af989c280f97ea000413e8d060745ce3e8",
+      "record_sha256": "c253fb5037deb75f0e8abc3899108a160bd8cbda4baddf6a949aff268271a389",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Bahçedeki su bitkileri, easy[0] Nilüferler yapıtıyla aynı su çiçeği ilişkisini yeniden betimliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Fırçayı dışarıya çıkaran hava, medium[4] Açık havada çalışma ile aynı dış mekânda resim yapma ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b0b9edf571ae3b4a6b24bf04a96eda6c78755fca84ed6acc92f3b8a0a9b660e2",
+      "record_sha256": "62cc121f7606ca9c3bf25a0f3cad09adfb36e5fc0fe27b61b6cd4244c8770b0d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Tamamlanmamış yüzeye dokunma isteği, medium[8] Bitmemiş yüzey ile aynı tamamlanmamış heykel yüzeyi ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e4bf0230ce0066a1b6ad4e7eb3305840a774160bd2e323be075c2f4d33e9993f",
+      "record_sha256": "96372e76ec496b28252701f36f45cfadb12c186f6133a2a0fddc4ab93dbda8cb",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Bir giyside çiçeklenen desen, medium[6] Çiçekli giysi ile eş anlamlı betimleme."
+        }
+      ]
+    },
+    {
+      "record_id": "0a6f3179a0fd9345dbe7382a35f9e3ffcfe79b8630ec33b72d48f729266922d0",
+      "record_sha256": "808f4d8a603b62346fd5781f0f48af9d07d8ea4c58226d417f4976dc6cd69513",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Müzede dev boyutlu tuval, medium[4] Büyük boy tuval ile aynı boyut ilişkisini yineliyor."
+        }
+      ]
+    }
+  ]
+}

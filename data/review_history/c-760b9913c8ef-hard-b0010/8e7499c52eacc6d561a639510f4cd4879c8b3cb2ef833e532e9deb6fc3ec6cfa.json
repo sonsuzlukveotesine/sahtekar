@@ -1,0 +1,146 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-hard-b0010",
+  "checkpoint_sha256": "c697c2e8a86799b34e7c0a271ac047b0d668c20f8a0586fd6a912bf045474fa1",
+  "reviewer": "quality_agent_geo_hard_b0010",
+  "producer": "hint_agent_geo_hard_b0010",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "330e3fae009b0519b12c11d237581cafb2f9e007baee59d570fe97e112156315",
+      "record_sha256": "d93f954aff0db55f128e5a005d9f6ba4cf9188c6de47fb49758f43477ab720ee",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Küçük bağımsız prenslik easy[6] Andorra ile aynı coğrafi ilişkiyi yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b307bb73a61e32542b4defa0b69d4a39c710b0a7507b58dbe3fc161032cbfc67",
+      "record_sha256": "f7d223f9517d5771b1750aa2d61dbe568799157de273d38cdfb49c3f268d9562",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Yüzen yosun easy[1] Deniz yosunu ile aynı ayırt edici nesneyi yineliyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kuzey Atlantik akıntısı medium[3] Gulf Stream ile aynı akıntı sistemini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "0d5d67c3bd15f353db6ca4f831db16c024c10002e1d6c09405b277f8d0faa0f1",
+      "record_sha256": "ecee2a4a3d5bb0662e71d4202a98392d14b8e9e87e5df69a37bb35ace5c7efc4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Taipei karşısı coğrafi olarak yanıltıcı; şehir boğaz kıyısında değil."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Monson yazımı hatalı; Türkçede Muson kullanılır."
+        }
+      ]
+    },
+    {
+      "record_id": "972486b0f19296a40a2857300ddd44fe586a705d6128f1319bad847a9af03169",
+      "record_sha256": "f89ba06a7f049868aed6988f2f99c1bb58f5debb83629ade86aef8e7e48ad97e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Güney Georgia yaklaşık bin kilometreden fazla uzakta; yakınlık ipucu coğrafi olarak yanıltıcı."
+        }
+      ]
+    },
+    {
+      "record_id": "ae6e38ee7e2c9aac6bcab91ef56e274177f2117bdd6c9f4a737f88f439f91116",
+      "record_sha256": "9343fe2d21fb6c818e86d3a06c7665bb2765c28b70a55d38a70ffc6f373c710e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Pirinç tarlası easy[7] Pirinç ile aynı tarımsal ilişkiyi tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Fransız sömürge mirası medium[1] Sömürge tarihi ile aynı tarihsel ilişkiyi yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Hint ve Çin kültür etkisi cevabın ayırt edici Çinhindi bileşenlerini doğrudan birleştirerek sızdırıyor."
+        }
+      ]
+    }
+  ]
+}

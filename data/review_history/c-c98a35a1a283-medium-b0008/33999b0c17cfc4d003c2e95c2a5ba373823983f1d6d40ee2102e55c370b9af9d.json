@@ -1,0 +1,194 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-medium-b0008",
+  "checkpoint_sha256": "b38834e15e0ae8b331861f4537d4299724c3c5bf88502fd5e95694a235a200fd",
+  "reviewer": "quality_agent_art_later",
+  "producer": "hint_agent_art_b0008",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "941c0fef8b83420c2e62e68ed46dc87d64d665f2a80d4a7c972e421c1d76e73e",
+      "record_sha256": "246c594886344d3d396e01badc5f990efced7c28c567fefcc2f7a0a166422e0b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "6e8e358b22b654d1bbaea8a81404af687e3fafffcbd3df82c127f7b864505a05",
+      "record_sha256": "f5c279e6ef86070de1158b34a04069bd85a981d7549d49379e380d7831b559a9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Seramik, hedef terimin ilk sözcüğünü aynen vererek cevap parçasını açığa çıkarıyor."
+        },
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Sır fırçası, sırlama kökünü açıkça veriyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Sır çatlağı, sırlama kökünü açıkça veriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "bc6c2573435db94eac78cf039de43a5225794ffbb5a658f606cda9ff906001b2",
+      "record_sha256": "ce77369e77293b148e4302a3e905ca4caea12497593bd3303ceda6f51bbeef0b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Tekstil renklendirme, kumaş boyamanın doğrudan tanımı."
+        },
+        {
+          "difficulty": "easy",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Kumaşa desen, hedefin kumaş parçasını ve işlemi birlikte açıkça söylüyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b9f5d77a861ba7b7ec587676f07fdfa777296ba29e3ec5a655717437134ca7e5",
+      "record_sha256": "fdb975675902de7aeaadfd44e717f4059ef1722aab9072acc37b550e52664084",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Kumla resim, hedef kavramın doğrudan açıklayıcı yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "205708e4b98d791d773f8639196b74641af4e982012d7c62232b0ba92b3cd080",
+      "record_sha256": "b512191ae993454d54dbf9c5a97bcc3983308350d044c10c7b2b37ed39b9963a",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b7b609a745fd4081f2d44382d8b6e050d4ddd062bff2ea795cb329a701cd49ef",
+      "record_sha256": "e1fd1f9b2f6eb56bc6519521a2d06d74ecea55bfc4ca91546d6cba6d1660c68d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Oyunun taşınması, easy[0] Gezici oyun ile aynı yolculuk ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "3cd838a194b9d3ab91375e9f9b2692b2a9ab5629566e9613e989b63cf7b32c9a",
+      "record_sha256": "f00b0f183f9ca2546ab283e3b1c8cffbf7dcecd0ffdfdc29ca1b312bf9fb6f84",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Dans grubu, bale topluluğunun doğrudan üst düzey tanımı; hedefi fazla açık ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "6af8f79db233966a99b88407cc188afac6bceaacb97795ab19cd627c6805cce3",
+      "record_sha256": "7d6852a42afdad43a692b95d072455d3a08cdde6295e2fc355d91231bd743069",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Açık alanda ziyaret, hedef kavramın açık hava bölümünü ve sergi deneyimini doğrudan tarif ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "4365338e527fa68300a44f0a2ee1ae5978591b4b2019d1d9ba584b2360f96d1d",
+      "record_sha256": "d40593b2225c6bccedcb00bc58aacae15648f37cbb5c2771ab212123c774ae19",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "9118d4a4227b4fd3741344c0082c49bdd2049d25fc14b3b557229d92c7c4c410",
+      "record_sha256": "5cd07d6d27adb81c9d2b8baf6b66e95601f8df9cd9cf944fd2d17daec979ff5f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Font seçimi, easy[1] Yazı tipi ile aynı yazı karakteri ilişkisini yineliyor."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-hard-b0005",
+  "checkpoint_sha256": "94604782c485bfd8e2393ce24bd3158590c3b270d26efe8fedf028e712739ae9",
+  "reviewer": "quality_agent_art_hard_b0005",
+  "producer": "hint_agent_art_hard_b0005",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "REVISE",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "4a2637f2b68590a8bce98e76487bf55b6430b9a27c3cab38f96a5615d7b4ed12",
+      "record_sha256": "ea1279f196f11be9d4c5b32a5e3acd9992076789852afdfea921bfb4ad3a1d6e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1cc3e6d893205673c08d13e9f671175871dde10e45d5ee69167e6be92eba50be",
+      "record_sha256": "87d000f398be6fa83bff1d2681cdb9cb1736a446425ce999cd6f7a6ffe2eb0e7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Yerleşim, easy[0] Düzen ile aynı öğeleri konumlandırma anlamını yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Boş alanın payı, medium[1] Boşluk ile aynı negatif alan ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "304195f78f77a5b98aeb61d25f39db6c4b1641fed2d4002d05a043bde2280955",
+      "record_sha256": "ad407bdff6937c41de6a5a77a0c154464b6142e84a9ecfe437dc8d67e111a9e3",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Bir şeyi başka şeyle anlatma, easy[0] Görüntüyle benzetme ile aynı mecaz kurma işlevini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Kelimesiz benzetme, easy[0] Görüntüyle benzetme ile aynı görsel benzetme ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "9bd8dbb6f0cba92ff1e65dc065c52a35946d8fac10c727e1bd532f510dc1fb7e",
+      "record_sha256": "79cb03a97e7f7aa17dbedeb746ba94dbf70305c65a92812da6688d387d626504",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Temsilden kopuş, easy[0] Gerçekten uzaklaşma ile aynı gerçeklikten uzaklaşma ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Ayrıntıdan vazgeçme, medium[1] Ayrıntı eleme ile aynı sadeleştirme adımını yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e7422e9270b372a06d26444854df904d3b7abdba6b0e0d1ae537ebc349b9a63a",
+      "record_sha256": "03cbd852d9e14fd0d83aa8fe8a95357e8d17d80bfabfdac322e064b042d2301c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "360953a6fc52dfb355e719b4ea9743c03a0139d43aaa6a581903a42ecd71d696",
+      "record_sha256": "13c78070b7655dc883f344270fc76c9c6137c1dc474a660c0ae9e839ebcef626",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "7e232d1cd916fc9d3a78a16d2b9b0b5dc733d2d5f87b31d910a6d9e7781203c1",
+      "record_sha256": "a762bf897bff92b6f6cdd18ff209368af1e1b2c3db75d89b00f157801971d7be",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "58eda09a8dd6e00658aa79e8de68f36a1990c3a4e306049a025a76a0d906a127",
+      "record_sha256": "1d082ae123e7ef01e06341153d06572d732cb0ce3c926700dd86f01355d57c6b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "00602c5188b2101bdb26a91acf6ea32f9a99bd1ee2c80d4768000231e08e98da",
+      "record_sha256": "5da6129dfaadc3e9564a5c0ee228b836daa690b39498f7dcf36879e24550abeb",
+      "decision": "REVISE",
+      "word_decision": "REVISE",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kelime düzeyinde REVISE: Estetik, mevcut Estetik yargı oyun kelimesiyle güzellik, beğeni, yorum ve yargı alanını büyük ölçüde paylaşıyor; farklı kavram seçilmeli."
+        }
+      ]
+    },
+    {
+      "record_id": "e98a46e19bb24a9e0c59a0dac65a359dfd50d337453a8278be06e57b66cce4cb",
+      "record_sha256": "a95ffd1434c549a883986f58948f11a3a81f85a4ec9aeabfd417c22cc69b607a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Sessiz hikâye, easy[0] Resimle hikâye ile aynı sözsüz görsel anlatı ilişkisini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Görüntülerin kurduğu cümle, easy[0] Resimle hikâye ile aynı görsel hikâye anlamını mecazla yeniden ifade ediyor."
+        }
+      ]
+    }
+  ]
+}

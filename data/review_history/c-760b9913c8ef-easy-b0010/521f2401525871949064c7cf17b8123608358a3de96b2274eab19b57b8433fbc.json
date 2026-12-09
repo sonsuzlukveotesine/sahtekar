@@ -1,0 +1,114 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-760b9913c8ef-easy-b0010",
+  "checkpoint_sha256": "622d8799cfc62883252f50625ee173ff9cc59e5dc5a2380541faab05e85dbfd0",
+  "reviewer": "geo_medium_quality_easy_b0010",
+  "producer": "geo_easy_hints_b0010",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "65ac91303d4c92e5c9b2b072d357bf7e05f20a04850945ebb19a2eca241f56b1",
+      "record_sha256": "f665ceb9e49a3a86114bc66c9996412cf630f9e3fd57b1305bdd9e558e4b52e7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "9e5fd057f5ae1ac5e89c16553d673f0230aa0fc938aba0c338720aea03054f29",
+      "record_sha256": "7248ed1097ff586d82844b04695a0a2f59bf4519aebf81e5b039cb1b79c44707",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Deniz yolu, easy[1] Gemi trafiği ve easy[5] Ticaret rotası ile aynı genel deniz taşımacılığı ilişkisini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Tropik siklon, easy[6] Tayfun ile aynı fırtınanın eş adı."
+        }
+      ]
+    },
+    {
+      "record_id": "2e51276c4ce1a0037cb0a446bc97ac780c58333fa479858fedc08a36e0515a5a",
+      "record_sha256": "4d858db9df13a05c9b45a3e84521198a51d6ed5574d6a5108a038ca013bd6b54",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Yağmur bulutu, easy[3] Yağmur ile aynı iklim/yağış ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "36ff02995a5a564d5aa12f217bfb14a070e890c3b6b18f0e11bce2c4a1d2ea6b",
+      "record_sha256": "e16a4444fa61105f330a9163d1e3edea44702e31073822ea1ef676b64b169693",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "09a1e47a6c1e3f82ed213aeaee02116ed79d69375e0b7b97ebdeb594966a6e7e",
+      "record_sha256": "5a5cc2889511254dbf3daa5cf89282528f66e8f1fb6bc7da12445601b86d665e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kıyı kumulu, medium[4] Kum tepeciği ile aynı kıyı yer şeklinin eş adı."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-easy-b0005",
+  "checkpoint_sha256": "92eefb1854f7c5a130bff6ea99555099d91da7a2164174066889fef718387ff1",
+  "reviewer": "quality_agent_art_easy_b0005",
+  "producer": "hint_agent_art_easy_b0005",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-c98a35a1a283-easy-b0005/900dca2cf5a78d2e7d1fdd51bee4edf868d755365453f60c01ef0b9837c6bd9b.json",
+    "sha256": "900dca2cf5a78d2e7d1fdd51bee4edf868d755365453f60c01ef0b9837c6bd9b"
+  },
+  "records": [
+    {
+      "record_id": "9b439bbb74dcaf1bfab4b45abd9af3bbb03616362c90237d5948fbe5a485985a",
+      "record_sha256": "af72b3b2d216fa4c982dcd7277aeabb6f45417e39195b78f8bc482c7f5988a1e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "9b439bbb74dcaf1bfab4b45abd9af3bbb03616362c90237d5948fbe5a485985a",
+        "record_sha256": "af72b3b2d216fa4c982dcd7277aeabb6f45417e39195b78f8bc482c7f5988a1e"
+      }
+    },
+    {
+      "record_id": "4cb4672ea2746ee635cfcfbf01a874735340843127026c0d362c5cb3d6348b5b",
+      "record_sha256": "f526607aa8062104ff8cbcfc24a60aaf6e481c5c8eecd8db5677fd6c9e83657d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "4cb4672ea2746ee635cfcfbf01a874735340843127026c0d362c5cb3d6348b5b",
+        "record_sha256": "f526607aa8062104ff8cbcfc24a60aaf6e481c5c8eecd8db5677fd6c9e83657d"
+      }
+    },
+    {
+      "record_id": "16b3e7d2ed2aa87eeaddff373a7be201cb6f542c9fe32bd8e64dbed42444f4bf",
+      "record_sha256": "11ccc13d3180ad4b84204cf2e1bfe0eba5046f322b7e70509a06898a34ce9568",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "16b3e7d2ed2aa87eeaddff373a7be201cb6f542c9fe32bd8e64dbed42444f4bf",
+        "record_sha256": "11ccc13d3180ad4b84204cf2e1bfe0eba5046f322b7e70509a06898a34ce9568"
+      }
+    },
+    {
+      "record_id": "7a0ff2c83094698774a64c40e5b6fd64db6900740bffeb0c75eddcbcbad3f646",
+      "record_sha256": "c3256fa477bce68c20c289eb37e682fdf7f3b3b31f4aaf28032cdfd265d45f03",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Doğum günü etkinliği, çok sayıda çocuk etkinliğine uyan genel bağlam; oyun hamuruyla özgül ve güçlü çağrışım kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5f24ce6e832e9665a0060855ed93df8ca4d01ce678a989deb545d83e363b2646",
+      "record_sha256": "3da7604bf047ecd4ff073f2438cfd028b36b35e14507b3cecfa12fb0e65e0f0c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "5f24ce6e832e9665a0060855ed93df8ca4d01ce678a989deb545d83e363b2646",
+        "record_sha256": "3da7604bf047ecd4ff073f2438cfd028b36b35e14507b3cecfa12fb0e65e0f0c"
+      }
+    },
+    {
+      "record_id": "25a93576deff0dd07a2627624c5eb1e7a14a8f61a27d8e255c49bae29dfae948",
+      "record_sha256": "b465ff94a7d745fbf0a42772853809cc858dd64f3615083321fb2f50d360172c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "25a93576deff0dd07a2627624c5eb1e7a14a8f61a27d8e255c49bae29dfae948",
+        "record_sha256": "b465ff94a7d745fbf0a42772853809cc858dd64f3615083321fb2f50d360172c"
+      }
+    },
+    {
+      "record_id": "7b136058cd53480b1aea66c18dba11080f4eecb821eef79d86bec7e9b11ac936",
+      "record_sha256": "3272d522682786a89cdbacb50003320c5f6bd36236bead3fbc3868d9eac75750",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "7b136058cd53480b1aea66c18dba11080f4eecb821eef79d86bec7e9b11ac936",
+        "record_sha256": "3272d522682786a89cdbacb50003320c5f6bd36236bead3fbc3868d9eac75750"
+      }
+    },
+    {
+      "record_id": "5e3da67a04ffd8a3ff5d48d8bf59a9be6b48692e669885189514fe5441b7eb65",
+      "record_sha256": "8457bf72815d9754bebf54c76971454ae2d3f05e2932cf98d77f9fcf33339712",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "5e3da67a04ffd8a3ff5d48d8bf59a9be6b48692e669885189514fe5441b7eb65",
+        "record_sha256": "8457bf72815d9754bebf54c76971454ae2d3f05e2932cf98d77f9fcf33339712"
+      }
+    },
+    {
+      "record_id": "c52c85346c3cbff22d264f690671cd454eccc46565b6d7fcbefeb3fd053d59c0",
+      "record_sha256": "27db0449f3487885b6c6cb41ad6a67df196ff01b11b078616e4c79beeb6753a3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "c52c85346c3cbff22d264f690671cd454eccc46565b6d7fcbefeb3fd053d59c0",
+        "record_sha256": "27db0449f3487885b6c6cb41ad6a67df196ff01b11b078616e4c79beeb6753a3"
+      }
+    },
+    {
+      "record_id": "d67199fea975fb112dde44da9dd75b1956da59cf6cf0fe310e145b5f6dbaf25b",
+      "record_sha256": "75209d25b8402144095ebfd235dd604772d4b28988935698ff3914334b43de3f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "d67199fea975fb112dde44da9dd75b1956da59cf6cf0fe310e145b5f6dbaf25b",
+        "record_sha256": "75209d25b8402144095ebfd235dd604772d4b28988935698ff3914334b43de3f"
+      }
+    }
+  ]
+}

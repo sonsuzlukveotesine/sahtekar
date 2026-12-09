@@ -1,0 +1,169 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-c98a35a1a283-medium-b0004",
+  "checkpoint_sha256": "7eeba7b3db8c856b39b7578be37035bebd39e95a4b98bed37d4f4365453092bc",
+  "reviewer": "quality_agent_art_medium_b0004",
+  "producer": "hint_agent_art_medium_b0004",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "4534352134bedc0308702b2982f4d301708a17e91f9cff9f3abbc8fad8f145b1",
+      "record_sha256": "9fa3c7b3fd8eb7b06bd2f20bf129383f3922a2991b224be0ac4608c5f351274d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Merdanenin sesi, easy[3] Merdane aracına özgü açıklanabilir yeni bir bağ kurmayan genel ses çağrışımı."
+        }
+      ]
+    },
+    {
+      "record_id": "5c018c6f427415173e8421e1b8733475c2695d345d047dec5763c93bbf73b506",
+      "record_sha256": "8f665a57a7efda923ea3e584688a212e2c162c709dbb6f5d242b488152357988",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "22666c71b5b97d3c44512b0da45d122cc10f2ddf1d29306a79494f55a52db73d",
+      "record_sha256": "6bf9a2bbdd68289a07e28de8371ff7631fd1902bb4308459a34b8e1ebc8252b8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Oyuncuya yön veren ses, medium[2] Oyuncu yönlendirme ile aynı yön verme işlevini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7c41dac5eca6c966a9b5867aaf806c12d9b352d68490bcd956a9bb90fb64d48a",
+      "record_sha256": "90a813f55552f01d32d21c9207e5e49d3f10f2e20307af8c78f61c48a059a6b2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "88ad3bff345d7b70698906a23ea5d61990cd8bcc41c1d2472c91f02ac6aed28e",
+      "record_sha256": "59e707496f73347d55aa59f7db4f9d2dc69c0d5e49c370c50d58d79bb96a36ab",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Workshop, easy[6] Atölye sözcüğünün İngilizce karşılığı; aynı etkinlik türü iki kez kullanılmış."
+        }
+      ]
+    },
+    {
+      "record_id": "150af7d8534b7b739e56d9450f49fdcbb0f3a14338bd41a7658cefb91f64dc6e",
+      "record_sha256": "a1281ee3741291753aa36951e8eed05dc90a61785e896850a6c8369f5a83164a",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "3043b0b19f411a8617666b54a4d8c2b3a508c3841afed11c21411f56270c4cfb",
+      "record_sha256": "fa1b21a435a92907749d3fc92cef5613d63359550de42635369792c8656a6487",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "0ff660a9110331518ca41e7c9984fb11080398c0e56063cd1b8bb284dd1e0bbc",
+      "record_sha256": "0dec30bece877a624d5235af34139f7abd1397e331f553dfec2ed7f601f11780",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Hareket için eklem, medium[0] Hareketli eklem ile aynı mekanik parçayı yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "01882ed53ad5bbdfe730c7f2099f36653039e79f4b97c8fa2da4e109c23f6c0b",
+      "record_sha256": "8576c38770f9c103e0de570c2817d16cf280d75ffca9b35630aba0cc8035fab3",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Sıcaklığın görsel hissi, medium[1] Sıcak soğuk ile aynı renk sıcaklığı ilişkisini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2a84f9e6b36395955c56f4deae13f51e1a9bf91dc3b2fcd9b6e0906dcb0cd280",
+      "record_sha256": "7c6a19e21fe68dacede1ded27e2f8108f57d53ae5599fc2de91b592103c41cb0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Silgiye direnç, medium[3] Silinmeyen hata ile aynı silinmezlik özelliğini yeniden ifade ediyor."
+        }
+      ]
+    }
+  ]
+}
