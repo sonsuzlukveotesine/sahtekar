@@ -1,0 +1,292 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "2bb389791bb237f415d272c31163358e4deb69dfb90b32fb19a6120fceffec43",
+    "batch_id": "c-2a56ff781af0-easy-b0010",
+    "runtime": {
+      "word": "Maya",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Hamuru kabartır",
+          "Ekmek yapımı",
+          "Fermantasyon",
+          "Ilık su",
+          "Fırıncılık",
+          "Kuru paket",
+          "Yaş küp",
+          "Hamuru dinlendirme",
+          "Köpürme"
+        ],
+        "medium": [
+          "Şekerle etkinleşme",
+          "Kabın üstünü örtme",
+          "Beklerken hacim artışı",
+          "Sütle karıştırma",
+          "Ele yapışan hamur",
+          "Kabın taşma ihtimali",
+          "Pizzanın tabanı",
+          "Mikroskobik canlı",
+          "Kabaran poğaça"
+        ],
+        "hard": [
+          "Sıcaklık fazla olursa etkisizleşme",
+          "Kabın kenarında kabarcık",
+          "Hamuru iki katına çıkarma",
+          "Fırına girmeden bekletme",
+          "Unun içinde uyuyan canlı",
+          "Yoğurmanın ardından dinlenme",
+          "Bira yapımında kullanma",
+          "Ekşi başlangıç kültürü",
+          "Hava dolu gözenekli iç"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: hamurun kabarması, ekmek, fermantasyon, kuru paket, yoğurma, fırın, bekleme. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7bd73fc1bc2a06dff96748df6045c5ad4b9f52e15442e5e534c36fad244cd24d",
+    "batch_id": "c-2a56ff781af0-easy-b0010",
+    "runtime": {
+      "word": "Salça",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Domates püresi",
+          "Yemeklere renk verir",
+          "Kavanozda saklanır",
+          "Biber çeşidi",
+          "Tencereye kaşıkla konur",
+          "Kırmızı yoğun kıvam",
+          "Çorba yapımı",
+          "Sos tabanı",
+          "Yazdan kışa hazırlık"
+        ],
+        "medium": [
+          "Tavada yağla kavurma",
+          "Domatesin suyunu uçurma",
+          "Tuzla saklama",
+          "Kahvaltıda ekmeğe sürme",
+          "Yemekte kaşığın ucuyla",
+          "Teneke kutuda satılma",
+          "Güneşte kurutma",
+          "Yemek suyunu kızartma",
+          "Makarnanın sosu"
+        ],
+        "hard": [
+          "Kapağın altında koyu tabaka",
+          "Sıcakta suyunu çekmiş meyve",
+          "Kaşıktaki kırmızı leke",
+          "Kışlık kavanoz sırası",
+          "Yağda açılan renk",
+          "Tencerenin dibine tutunma",
+          "Biber kurusundan yoğun tat",
+          "Konserve açınca keskin koku",
+          "Bir kaşıkla bütün tencereyi boyama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: domates/biber yoğunluğu, kavanoz, kırmızı renk, tencere, yemek tabanı, kaşık, kışlık. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e71e7cb3a3feb2cc59900b9f8d4d9b7aa853d015f3985f609e2436a9a657198b",
+    "batch_id": "c-2a56ff781af0-easy-b0010",
+    "runtime": {
+      "word": "Arpa",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Tahıl",
+          "Başak",
+          "Tarlada yetişir",
+          "Bira yapımı",
+          "Hayvan yemi",
+          "Çorbalık tane",
+          "Un yapılabilir",
+          "Sarı başak",
+          "Hasat"
+        ],
+        "medium": [
+          "Malt yapımı",
+          "Buğdaya benzer görünüm",
+          "İki sıralı başak",
+          "Tane kabuğu",
+          "Kavrulmuş tahıl içeceği",
+          "Kışlık ekim",
+          "Taneleri öğütme",
+          "Sapını balya yapma",
+          "Tencerede uzun pişme"
+        ],
+        "hard": [
+          "Filizlenince malt",
+          "Hasat makinesinde ayrılma",
+          "Başakta kılçık",
+          "Çimlenmiş taneyi kurutma",
+          "Bira kazanına giden tahıl",
+          "Yem torbasında tane",
+          "Taş değirmende kırma",
+          "Tarlada rüzgârla eğilen başak",
+          "Çorbada çiğnenen iri tane"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: tahıl tanesi, tarla, çorba, malt, hasat, başak, yem. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3e0df23bef35f3d2a29ffb49d909589f6c81d37f782b4dc8618dd6f6eedf8515",
+    "batch_id": "c-2a56ff781af0-easy-b0010",
+    "runtime": {
+      "word": "Kuru yemiş",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Fındık ve fıstık",
+          "Atıştırmalık",
+          "Tuzlu çeşit",
+          "Çerez tabağı",
+          "Kavrulmuş",
+          "Avuçla yeme",
+          "Paket içinde",
+          "Film izlerken",
+          "Karışık çeşit"
+        ],
+        "medium": [
+          "Leblebiyle karıştırma",
+          "Çay yanında küçük tabak",
+          "Kabuk kırma",
+          "Tuzlu kavurma",
+          "Bayram ikramı",
+          "Bakkalda tartma",
+          "Cam kavanoz",
+          "Yolculuk atıştırması",
+          "Külah içinde satış"
+        ],
+        "hard": [
+          "Avuçta kalan tuz",
+          "Tartıda küçük kâğıt kese",
+          "Kabuğu masada biriktirme",
+          "Kavrulunca yayılan koku",
+          "Karışımdan sevdiğini seçme",
+          "Misafir önüne küçük kâse",
+          "Televizyon karşısında yavaş yeme",
+          "Son taneleri paketten dökme",
+          "Çiğ ve kavrulmuş seçenek"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: fındık/badem karışımı, kavurma, avuç, kâse, atıştırma, paket, kabuk. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "bbbb9b1df1a8c90874cb5332c9b40e269b7b656d7984280a137312937abb552a",
+    "batch_id": "c-2a56ff781af0-easy-b0010",
+    "runtime": {
+      "word": "Buzlu çay",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Soğuk içecek",
+          "Şekerli soğuk yudum",
+          "Buz küpleri",
+          "Yaz sıcağı",
+          "Limonlu çeşit",
+          "Şişede satılır",
+          "Bardakta servis",
+          "Şeftalili çeşit",
+          "Serinletir"
+        ],
+        "medium": [
+          "Demleyip soğutma",
+          "Bardakta limon dilimi",
+          "Pipetle içme",
+          "Buz eriyince sulanma",
+          "Tatlandırılmış çeşit",
+          "Buzdolabında bekleme",
+          "Piknik içeceği",
+          "Soğuk demleme",
+          "Cam sürahide sunum"
+        ],
+        "hard": [
+          "Bardağın dışında su damlası",
+          "Demli tadın serin hâli",
+          "Buzun üstünde yüzen limon",
+          "Güneşte terleyen şişe",
+          "Sıcakta yudum yudum içme",
+          "Sürahide bekleyen demlik rengi",
+          "Buz eridikçe açılan tat",
+          "Şeftali kokan serin yudum",
+          "Pipette kalan renkli damla"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: çay, buz, limon, soğuk bardak, yaz, şişe, serinlik. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

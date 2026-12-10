@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "2e9a5cc198718ff3fe97828578c2c96c50dc5af9bb17b1debb4fe10bcae023d6",
+    "batch_id": "c-2a56ff781af0-easy-b0009",
+    "runtime": {
+      "word": "Pasta",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Doğum günü",
+          "Mum",
+          "Krema",
+          "Dilim",
+          "Üzerinde şekerleme süsleri",
+          "Çikolatalı",
+          "Kutlama",
+          "Kat kat kek",
+          "Üstünde meyve"
+        ],
+        "medium": [
+          "Kutu içinde taşınma",
+          "Kek tabanı",
+          "Sürpriz kutlaması",
+          "Çatal ile yeme",
+          "Kremayı spatulayla yayma",
+          "Üzerine isim yazma",
+          "Buzdolabında bekleme",
+          "Dilimi tabakta devrilme",
+          "Şeker hamuru kaplama"
+        ],
+        "hard": [
+          "İlk dilimi kimin keseceği",
+          "Mumları üfleme dileği",
+          "Kartondan üçgen taban",
+          "Vitrindeki bütün yuvarlak",
+          "Bıçağa yapışan krema",
+          "Kutunun kapağına değen süs",
+          "Kutlama sonrası kalan dilim",
+          "Katlar arasındaki dolgu",
+          "Üstteki yazıyı kesmeye kıyamama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: katman, krema, doğum günü, mum, dilim, pastane, kutlama. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "5354596b4afd7c6266b13c3cb3442935af659026a86c43692dbe63c149ee7c29",
+    "batch_id": "c-2a56ff781af0-easy-b0009",
+    "runtime": {
+      "word": "Kurabiye",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Fırından çıkan küçük tatlı",
+          "Çayın yanında",
+          "Un ve şeker",
+          "Çikolata parçalı",
+          "Tepside pişme",
+          "Kıtır ısırık",
+          "Hamurdan şekil verme",
+          "Kavanozda saklama",
+          "Tereyağlı hamur"
+        ],
+        "medium": [
+          "Merdaneyle açma",
+          "Kalıpla kesme",
+          "Fırın kâğıdı",
+          "Üzerine pudra şekeri",
+          "Süte batırma",
+          "Dağılan kırıntı",
+          "Cevizli çeşit",
+          "Tarçın kokusu",
+          "Bayram ikramı"
+        ],
+        "hard": [
+          "Tel ızgarada soğutma",
+          "Hamura parmak izi bırakma",
+          "Kenarların önce kızarması",
+          "Kavanoz kapağı açılınca koku",
+          "Tepsiye aralıklarla dizme",
+          "Sıcakken yumuşak kalma",
+          "İçine reçel koyma",
+          "Fırın çıkışı avuçta ufalanma",
+          "Bir tanesini çaya daldırma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: küçük fırın tatlısı, tepsi, çay, gevrek doku, hamur, kavanoz, kırıntı. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "88aa3138b7dbd11cc9e3dafdf8903a53ddcdc4e454bb39dced8dfc11dad889d3",
+    "batch_id": "c-2a56ff781af0-easy-b0009",
+    "runtime": {
+      "word": "Puding",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Sütlü tatlı",
+          "Kakaolu çeşit",
+          "Kasede servis",
+          "Kaşıkla yenir",
+          "Hazır paket",
+          "Ocakta koyulaşma",
+          "Çocuk tatlısı",
+          "Üstü kabuk bağlama",
+          "Vanilyalı çeşit"
+        ],
+        "medium": [
+          "Sütle çırpılan toz",
+          "Soğuyunca kıvam alma",
+          "Bisküvi katı",
+          "Kupta sunum",
+          "Tencere dibini sıyırma",
+          "Nişastayla bağlama",
+          "Çikolata rendesi",
+          "Dolapta dinlendirme",
+          "Pürüzsüz doku"
+        ],
+        "hard": [
+          "Karıştırmayı bırakınca topaklanma",
+          "Kâseye paylaştırma",
+          "Yüzeye streç değdirme",
+          "Sıcak karışımı dökerken buhar",
+          "Kaşığın arkasını kaplama",
+          "Toz pakette pişirme tarifi",
+          "Çocukların kâseyi sıyırması",
+          "İki renkli katman",
+          "Buzdolabından çıkan serin kaşık"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: sütlü tatlı, kase, kaşık, toz paket, kıvam, soğuk servis, çikolata. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0b277564004cfac4ec2522b65f2b4dcfec9a6b583870c1d36dcf83fac0676301",
+    "batch_id": "c-2a56ff781af0-easy-b0009",
+    "runtime": {
+      "word": "Muhallebi",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Sütlü beyaz tatlı",
+          "Nişasta",
+          "Kasede kaşıkla yeme",
+          "Ocakta karıştırma",
+          "Üstüne tarçın",
+          "Pürüzsüz kıvam",
+          "Soğuk servis",
+          "Vanilya kokusu",
+          "Üzerine fındık"
+        ],
+        "medium": [
+          "Pirinç unu kullanılan tarif",
+          "Tencere dibini tutturmama",
+          "Sütle pişirme",
+          "Kaseye döküp soğutma",
+          "Sakızlı çeşidi",
+          "Çırpıcıyla topak açma",
+          "Sade beyaz yüzey",
+          "Bebeğe verilen tatlı",
+          "Şekerini pişerken ayarlama"
+        ],
+        "hard": [
+          "Kaynar karışımın kaselere bölünmesi",
+          "Kaşık izi yavaş kapanır",
+          "Beyaz yüzeyde tarçın deseni",
+          "Sıcakken akışkan kalma",
+          "Koyulaşınca ocaktan alma",
+          "Sütlü tatlıcı vitrini",
+          "Kase ters çevrilince kalıp",
+          "Dibindeki koyu kıvam",
+          "Pirinç ununun kokusu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: sütlü tatlı, tencere, nişasta, kase, kaşık, soğutma, yumuşak kıvam. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "041cfb6ce2bfc850200141a2b23330f001d804e579ac431037e0aba2d4e56a4c",
+    "batch_id": "c-2a56ff781af0-easy-b0009",
+    "runtime": {
+      "word": "Poğaça",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Fırın ürünü",
+          "Kahvaltılık hamur işi",
+          "Peynirli iç",
+          "Çay saati",
+          "Yumuşak hamur",
+          "Tepside pişme",
+          "Üzerine yumurta sürme",
+          "Mayalı çeşit",
+          "Pastane vitrini"
+        ],
+        "medium": [
+          "Zeytinli iç",
+          "Açma ile yan yana",
+          "Susam serpilmiş üst",
+          "Sıcak fırın kokusu",
+          "Ele alınan küçük hamur",
+          "Üstü kızarınca çıkarma",
+          "Hamuru dinlendirme",
+          "Okul beslenmesi",
+          "Dışı altın renkli"
+        ],
+        "hard": [
+          "Ortasından bölünce çıkan buhar",
+          "İç harcını kapatma",
+          "Tepside kabaran yuvarlaklar",
+          "Fırın kâğıdında yağ izi",
+          "Sabah pastane kuyruğu",
+          "Sıcakken poşetin buğulanması",
+          "Yolculukta çantaya koyma",
+          "Parmakla açılan hamur yuvası",
+          "Üstündeki çörek otu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: fırın hamur işi, iç harç, kahvaltı, çay, pastane, yumuşak doku, tepsi. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "37dc4b178114b29e7c0fe75aeac33a4dd770f76e9b15132c44842f8041ad9e88",
+    "batch_id": "c-2a56ff781af0-easy-b0009",
+    "runtime": {
+      "word": "Çörek",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Hamur işi",
+          "Fırında pişme",
+          "Çayın yanında",
+          "Tatlı ya da tuzlu",
+          "Mayalı hamur",
+          "Üstüne susam",
+          "Kahvaltı sofrası",
+          "Dilimlenir",
+          "Pastanede satılır"
+        ],
+        "medium": [
+          "Örgülü hamur",
+          "Tarçınlı iç",
+          "Hamuru kabartma",
+          "Fırın tepsisi",
+          "Üzerine yumurta sürme",
+          "Kuru üzümlü çeşit",
+          "Sıcakken koparma",
+          "Haşhaş serpiştirme",
+          "Hamur katlarını sarma"
+        ],
+        "hard": [
+          "Örgünün arasını ayırma",
+          "İçi burgu gibi dolanma",
+          "Tepside dinlenen hamur",
+          "Bayram sabahı fırın kokusu",
+          "Dilimde görünen spiral",
+          "Hamura şekerli dolgu yayma",
+          "Kenarını koparıp çaya batırma",
+          "Üst kabuğun çatlaması",
+          "Sıcakken çıkan tarçın kokusu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: fırın hamuru, yuvarlak biçim, çay, maya, susam, kahvaltı, tepsi. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "10ee57def67be8499e4d8806f79195716a08e0cd42fd6cfd118aa81aa0b191a5",
+    "batch_id": "c-2a56ff781af0-easy-b0009",
+    "runtime": {
+      "word": "Kebap",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Izgara et",
+          "Şiş",
+          "Mangal",
+          "Lavaş",
+          "Adana çeşidi",
+          "Ocakbaşı",
+          "Soğan salatası",
+          "Köz biber",
+          "Acılı sunum"
+        ],
+        "medium": [
+          "Odun kömürü",
+          "Zırhla çekilen et",
+          "Şişe sıvama",
+          "Ayran eşliği",
+          "Pide üstünde",
+          "Sumaklı soğan",
+          "Dumanlı pişirme",
+          "Ustanın şiş çevirmesi",
+          "Közlenmiş domates"
+        ],
+        "hard": [
+          "Ateşe yakın sıra sıra şiş",
+          "Döküm tabakta servis",
+          "Lavaşın yağı çekmesi",
+          "Şişten tabağa sıyırma",
+          "Ocakbaşında uzun maşa",
+          "Közün üstünde damlayan yağ",
+          "Sıcak demirden ayrılan et",
+          "Baharatı yoğururken avuç",
+          "Ateş başında bekleyen usta"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: ızgara et, şiş, ateş, lokanta, lavaş, baharat, yanında soğan. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3c88fdcdd0f144b2707e26adb86b5eb04742823b84c3c5c4389a4a80c004d3a9",
+    "batch_id": "c-2a56ff781af0-easy-b0009",
+    "runtime": {
+      "word": "Ayçekirdeği",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Çitleme",
+          "Kabuk",
+          "Tuzlu atıştırmalık",
+          "Siyah beyaz çizgili",
+          "Çiçekten gelir",
+          "Avuç dolusu",
+          "Parkta yeme",
+          "Kavrulmuş",
+          "İçinden küçük tane çıkar"
+        ],
+        "medium": [
+          "Dudakla kabuk açma",
+          "Kabukları tabağa ayırma",
+          "Televizyon izlerken",
+          "Kâğıt külah",
+          "Tuz parmakta kalır",
+          "Çiçek tablasındaki sıra",
+          "İçini ayıklama",
+          "Paket hışırtısı",
+          "Kavrulunca koku"
+        ],
+        "hard": [
+          "Tek elle kabuk kırma",
+          "Maç seyrederken avuçta döndürme",
+          "Külahın dibinde tuz",
+          "Bahçedeki sarı baştan hasat",
+          "Kabuk yığınının büyümesi",
+          "Bir taneyi diş arasında ayırma",
+          "Kuş yemliğinde de görülme",
+          "Tavada kuru kavurma",
+          "Bitince dudakta tuz izi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: kabuk çitleme, avuç, kavurma, tuz, ayçiçeği, tribün, paket. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "eee02d305373d96b0a72712c83bd3f75740ecec195f96e9e8a6757851ad46f03",
+    "batch_id": "c-2a56ff781af0-easy-b0009",
+    "runtime": {
+      "word": "Krema",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Süt ürünü",
+          "Tatlı üstü",
+          "Çırpılınca kabarır",
+          "Pastaya sürülür",
+          "Beyaz kıvam",
+          "Yemekte sos",
+          "Çilekle yenir",
+          "Çikolatalı tatlı",
+          "Kahve üstü"
+        ],
+        "medium": [
+          "Sıkma torbası",
+          "Yağlı süt tabakası",
+          "Çırpıcıyla koyulaşma",
+          "Soğuk dolapta saklama",
+          "Çorbayı yumuşatma",
+          "Köpük gibi tepe",
+          "Ganaj yapımı",
+          "Pasta katları",
+          "Sosun rengini açma"
+        ],
+        "hard": [
+          "Torbanın ucundan şekil verme",
+          "Fazla çırpınca kesilme",
+          "Tencerede kıvamı bağlama",
+          "Kahvede beyaz girdap",
+          "Sıcak sosu yuvarlama",
+          "Meyvenin yanında bir kaşık",
+          "Buzdolabından soğuk kullanma",
+          "Kek arasına spatula",
+          "Yağ oranı pakette yazılı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: süt ürünü, akışkan kıvam, pasta, çırpma, sos, buzdolabı, beyaz renk. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a85162bc40eb939e446fc60105ef9654bac65ce78136083a5fba096d18fa3954",
+    "batch_id": "c-2a56ff781af0-easy-b0009",
+    "runtime": {
+      "word": "Tereyağı",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kahvaltıda ekmeğe sürme",
+          "Sütten yapılır",
+          "Tavada erir",
+          "Sarı renk",
+          "Yemeklere lezzet",
+          "Buzdolabında sertleşir",
+          "Kızarmış ekmek",
+          "Hamur işinde kullanılır",
+          "Tuzlu çeşidi"
+        ],
+        "medium": [
+          "Yayıktan çıkarma",
+          "Eriyince köpürme",
+          "Bıçakla ince kesme",
+          "Pilavın üstüne",
+          "Kurabiye hamuru",
+          "Sıcakta yumuşama",
+          "Tavada cızırdama",
+          "Süt yağı",
+          "Kahvaltıda küçük kap"
+        ],
+        "hard": [
+          "Erimiş hâlinin kokusu",
+          "Soğuk paketten küp kesme",
+          "Tavanın dibinde altın köpük",
+          "Hamura ufalayarak katma",
+          "Sıcakta kâğıdına yapışma",
+          "Yayık çalkalama",
+          "Üstündeki suyu ayırma",
+          "Kızgın tavaya değer değmez ses",
+          "Dolaptan çıkarınca bekletme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "easy: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: süt yağı, ekmek üstü, tavada erime, sarı renk, kahvaltı, buzdolabı, koku. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

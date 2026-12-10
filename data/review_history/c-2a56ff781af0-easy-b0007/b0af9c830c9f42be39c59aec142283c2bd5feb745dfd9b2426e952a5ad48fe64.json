@@ -1,0 +1,293 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-easy-b0007",
+  "checkpoint_sha256": "1e53951dd0bb94632a19e30ea9df1ed6b9b3ec5c9bf96cc4b2e9b464efe56fde",
+  "reviewer": "food_quality_agent_easy_b0007",
+  "producer": "food_hints_agent_easy_b0007",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "1f11879d7e58028cd220e53ed79039c704d2b8e3411137373991ac2a9b17c832",
+      "record_sha256": "961a01a1f31f9bdb860f2ea260826f46d6fa5c8cbbc7f406b20c009786d95033",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Taze sıkım, easy[0] sıkılmış meyve ile aynı üretim ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Presle çıkarılan sıvı, easy[0] ve medium[0] sıkma ilişkisini tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Meyvenin lifli kalıntısı, easy[6] posa ile aynı artık."
+        }
+      ]
+    },
+    {
+      "record_id": "c2e2e8b1e8d5f76e8a325f8de3421c82e26582d638a693513f9d422257cbf549",
+      "record_sha256": "2cd6955609e4e4739f565cece9e1caab4a533345836f1bf20bd4b836f0075c6c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Bardakta yükselen kabarcık, easy[6] kabarcık ipucunun yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kapak açınca tıslama, easy[5] kapak açma sesi ile aynı olay."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Şişe dibinde köpük, medium[3] köpüren döküş ile aynı köpük ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "4cbfdaf13eb5e7bffd501b736a35c84dd878ed9f21e675c10f92670aa2e03d3c",
+      "record_sha256": "d21296f298adcb0d0299bd771a309e102cbf9759fbbb75036bebc3030e8dca0c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Ekmekleri üst üste kapatma, easy[0] iki ekmek dilimi ve medium[2] arasına dizme ile aynı temel yapı."
+        }
+      ]
+    },
+    {
+      "record_id": "1a3ec257654b882412bdce457018e1af68da166d83028300811e5b8ed3b1754a",
+      "record_sha256": "af89b49cd5dc68317c56e93202ea01c0746858b013d049fd8ead49f7741522bc",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Sosisli sandviç cevap kelimesini aynen içeriyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Ekmek arası, easy[1] hot dog ile aynı sunum."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Hot dog arabası, easy[1] hot dog ile aynı yemek/tezgâh ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Sıcak ekmek içinde tek uzun parça, easy[1] hot dog ile aynı sunum."
+        }
+      ]
+    },
+    {
+      "record_id": "e75a601cccb07c1d749d0aa3e84c77cde0bda02407db19f21085058df4007c24",
+      "record_sha256": "c52426bce5060395e99309c57090d98e83b5d99b562c4175e6979c732efecf1f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Sütlü kahvaltı tabağı salamla belirgin bir ilişki kurmuyor; sütlü ifadesi yanıltıcı."
+        },
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Ekmek arası, easy[2] sandviç ile aynı kullanım."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Sandviçte yumuşak kat, easy[2] sandviç ile aynı kullanım."
+        }
+      ]
+    },
+    {
+      "record_id": "8955b71079f8680befc88f04d67c4782f451d259affb92beba70f13fa959d46d",
+      "record_sha256": "6423d6972209edc2c894708b51da77b574c0eaaa2b796a719f998dd20cba3628",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Kıymalı börek cevap kelimesini türev olarak aynen içeriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "1f3690ceb96574b6fe276a482e442e7a06704db3a90792f55f82b04e843fcc12",
+      "record_sha256": "e2213f8aa3ed732164619c3d469af4b37f3d9858763c7b29b8b7f42951a6d96f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Yumurta sarısı, easy[1] yumurta ve hard[2] sarıyla bağlama ilişkisini tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Sıkma şişesinde beyaz iz, easy[5] şişeden sıkma ile aynı sunum."
+        }
+      ]
+    },
+    {
+      "record_id": "a1a3c43510d98cb59ece1c5202fa71d874df4203ef21bcdd809918b3ef87fc9d",
+      "record_sha256": "2c123acf037339b7836d5eca98c8b8665589f4f60d2b7b17a112bd64b324f6df",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Sos şişesi, easy[4] şişeden sıkma ile aynı kap ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Patatesi banma, easy[2] patates kızartması ile aynı tüketim."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Hamburgerin ekmeğine sürme, easy[3] hamburger ile aynı kullanım."
+        }
+      ]
+    },
+    {
+      "record_id": "00c0679c61048985325a5924cc3f8798dc9e28f0b4a8025985368661580ec236",
+      "record_sha256": "0cf5ca2d56c94aaaf952e5c356ceac16415b32851ab76da5c5d1d28f36d88f44",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Asitli tat, easy[0] ekşi sıvı ile aynı tat/asit ilişkisi."
+        },
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Turşu suyuna dökme, easy[2] turşu ile aynı kullanım."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kışlık turşu suyu, easy[2] turşu ve medium[6] turşu suyu ile aynı kullanım."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Keskin kokunun buruna vurması, medium[4] keskin koku ile aynı koku ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Yağla çalkalanan sos, medium[1] zeytinyağıyla sos ile aynı sos hazırlama."
+        }
+      ]
+    },
+    {
+      "record_id": "ca9e808fc549288acdbb4bc430acd3c0b9fa3907e8dd78e2f76aa327cb00d63c",
+      "record_sha256": "52f1774c077fa6c157a3024f68d27ffcdf2767ee3fd64d2484c699729791a5b7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Elekte ince yağmur, easy[7] eleme ile aynı işlem."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-hard-b0009",
+  "checkpoint_sha256": "abec3dad592f7cc0902fe3cbb5c907fa27336b7e51cb980c84d5823cdc635e3d",
+  "reviewer": "quality-agent-independent-hard-resume",
+  "producer": "hint-agent-hard",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-hard-b0009/113ea5972e402f874934b2f22c4a1eec7bb1c4ba682d2b9d04324ebd6e1aec6a.json",
+    "sha256": "113ea5972e402f874934b2f22c4a1eec7bb1c4ba682d2b9d04324ebd6e1aec6a"
+  },
+  "records": [
+    {
+      "record_id": "d2f5444fb0fd89bcb8c7e1b49d000085aa342a5795bc1888d76e151dd7773232",
+      "record_sha256": "6b84f7d14335c9329e5f244336778d1e215aef72d048b497c66db387891cd88e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "d2f5444fb0fd89bcb8c7e1b49d000085aa342a5795bc1888d76e151dd7773232",
+        "record_sha256": "6b84f7d14335c9329e5f244336778d1e215aef72d048b497c66db387891cd88e"
+      }
+    },
+    {
+      "record_id": "6fe9f6bc3ecfe36e2b653726a542722d6d218de4c9eb915fbbc28285be86880f",
+      "record_sha256": "6f09b0556431feca03aea95d042ca9800c8c05f6742cb7bdd627b08f1c176399",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Pilav kaşığı cevabın pilav kökünü doğrudan içeriyor; önceki issue bu metni hedefliyordu."
+        },
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Hindi dolması, easy[8] Doldurulmuş hindi ile aynı ilişkiyi yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2213ef69519c3136e00280bbd4033d1e8324d159cb40d98f06e0b5887143efe7",
+      "record_sha256": "e1f18a841f246e77fbacc330d2ae693fd1b81bdbb9065f2c53372be514c1b412",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Lifli iç, hard[0] Tel tel kopan iç ile aynı doku çağrışımının yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "009e97a260369cccc0a1722d7c9cfb9f6d9c6017895c3ddead9abe00985a15ad",
+      "record_sha256": "fab0d8c33dbc23fb444d541dcd85e82040eb50df3d43edf5f2a0ed764c07dc57",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "009e97a260369cccc0a1722d7c9cfb9f6d9c6017895c3ddead9abe00985a15ad",
+        "record_sha256": "fab0d8c33dbc23fb444d541dcd85e82040eb50df3d43edf5f2a0ed764c07dc57"
+      }
+    },
+    {
+      "record_id": "05a7f6ca3a74181170baf371a9e49b8cd5d39c94f83729675c73578543cd365a",
+      "record_sha256": "3376184335cbc409d361d4a465d4aa4516b9e2832874e661754822a805384f4e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c9d660e37afbce011dbc97356a25d8e3dfc233adaf7a570ea7489ca22cd11cf7",
+      "record_sha256": "46d332554a1174e948c78772f7d41fecfa9cd8cd6c14c940e598bf22a983595d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "c9d660e37afbce011dbc97356a25d8e3dfc233adaf7a570ea7489ca22cd11cf7",
+        "record_sha256": "46d332554a1174e948c78772f7d41fecfa9cd8cd6c14c940e598bf22a983595d"
+      }
+    },
+    {
+      "record_id": "53eb2c45881a2d5c0ff39f817a883f6019f746ac992db848e99aa02b79444819",
+      "record_sha256": "990e28832cced6b10d7e92771f6d1b511d6ea302f792bdf3619962172d499a09",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "6b21c88789b73b79004b952534a3c19457865ab484e1cfa846db6e106855978d",
+      "record_sha256": "823dba9b18ee3efd7b2b4b0e916ade7240da1c1cbb91c047e51a6bf82d4e1c17",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "6b21c88789b73b79004b952534a3c19457865ab484e1cfa846db6e106855978d",
+        "record_sha256": "823dba9b18ee3efd7b2b4b0e916ade7240da1c1cbb91c047e51a6bf82d4e1c17"
+      }
+    },
+    {
+      "record_id": "c659c4ef5290988705dfa4c3f33911238cf74bf7f9f95de91a282d31d1570c50",
+      "record_sha256": "360460ccc516701cc9e18c4577c002920ca7b60a47905c8a73494d793b382a04",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "c659c4ef5290988705dfa4c3f33911238cf74bf7f9f95de91a282d31d1570c50",
+        "record_sha256": "360460ccc516701cc9e18c4577c002920ca7b60a47905c8a73494d793b382a04"
+      }
+    },
+    {
+      "record_id": "441908047a6860fcd778a0d8839b4e07d79000352a4cc10f69a82552049adb6c",
+      "record_sha256": "97e91c5ab58780dc193d04ceaef1e050e605db9bef74d34b66c991f40f72cbe3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "441908047a6860fcd778a0d8839b4e07d79000352a4cc10f69a82552049adb6c",
+        "record_sha256": "97e91c5ab58780dc193d04ceaef1e050e605db9bef74d34b66c991f40f72cbe3"
+      }
+    }
+  ]
+}

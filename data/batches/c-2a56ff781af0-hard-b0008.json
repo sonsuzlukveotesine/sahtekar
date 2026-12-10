@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "c556ff7935281049861ba25251f045638ebc21f96c444303114e19520f8108d8",
+    "batch_id": "c-2a56ff781af0-hard-b0008",
+    "runtime": {
+      "word": "Höşmerim",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Sütlü tatlı",
+          "Peynir",
+          "İrmik",
+          "Şeker",
+          "Balıkesir",
+          "Sarı renk",
+          "Kaşık",
+          "Yöresel",
+          "Sıcak servis"
+        ],
+        "medium": [
+          "Taze peynir",
+          "Tereyağı",
+          "Pişirerek koyulaşma",
+          "Hafif tuzlu tat",
+          "Tepsi dilimi",
+          "Anadolu tatlısı",
+          "Ev mutfağı",
+          "Kıvamlı karışım",
+          "Fıstık süsü"
+        ],
+        "hard": [
+          "Asker dönüşü rivayeti",
+          "Peynir altı suyu",
+          "Bölgesel tarif farkı",
+          "Tavada karıştırma",
+          "Süt proteini",
+          "Misafir tatlısı",
+          "İrmiğin şişmesi",
+          "Trakya çeşidi",
+          "Altın sarı yüz"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "hard: Höşmerim, Türkçe oyuncular için tanınabilir, fakat günlük temel gıdalardan daha özel bir kavramdır. HIGH hintability: malzeme, hazırlama, sunum, bölgesel bağlam ve deneyimsel çağrışımlarla 27 farklı ipucu sınanabilir. Önceki Poke adayı kültürel aşinalık veya yakın ad tekrarı riski nedeniyle değiştirildi; Hint Agent ön elemesi gereklidir."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d8d8901e28586abec7bda17ce6f87dfaacf248d85c31a69197ae7e029acc044e",
+    "batch_id": "c-2a56ff781af0-hard-b0008",
+    "runtime": {
+      "word": "Ceviche",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Çiğ balık",
+          "Limon",
+          "Deniz ürünü",
+          "Soğuk tabak",
+          "Peru",
+          "Soğan",
+          "Ekşi",
+          "Kişniş",
+          "Restoran"
+        ],
+        "medium": [
+          "Asitte bekletme",
+          "Lime suyu",
+          "Küp doğrama",
+          "Acı biber",
+          "Kıyı mutfağı",
+          "Turunçta dönüşüm",
+          "Patates eşliği",
+          "Sokak lokantası",
+          "Buzlu servis"
+        ],
+        "hard": [
+          "Leche de tigre",
+          "Pasifik kıyısı",
+          "Denatürasyon",
+          "Kısa marine",
+          "Tatlı patates",
+          "Mısır tanesi",
+          "Balığın opaklaşması",
+          "Narenciye asidi",
+          "Latin Amerika öğünü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "hard: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: narenciye suyunda bekletilen balık, soğuk servis, Peru, ekşilik. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "acb90e2c38db5a6e83a919c3a2bb5b258bd15715f6f1f33e04888c5cca3f80ca",
+    "batch_id": "c-2a56ff781af0-hard-b0008",
+    "runtime": {
+      "word": "Et tartarı",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Çiğ kırmızı et",
+          "Yumurta sarısı",
+          "Bistro tabağı",
+          "İnce kıyım",
+          "Kapari",
+          "Soğuk servis",
+          "Hardal",
+          "Kızarmış ekmek",
+          "Restoran başlangıcı"
+        ],
+        "medium": [
+          "Bıçakla doğrama",
+          "Daire kalıp",
+          "Turşu parçaları",
+          "Sarı merkez",
+          "Soğan kıyımı",
+          "Baharat karışımı",
+          "Karıştırarak yeme",
+          "Fransız mutfağı",
+          "Tabakta halka"
+        ],
+        "hard": [
+          "Steak house geleneği",
+          "Bıçak ritmi",
+          "Çiğ servis kültürü",
+          "Keskin sos dengesi",
+          "Kaşığın tersiyle biçim",
+          "Bistro menüsü",
+          "Soğutulmuş tabak",
+          "Soğuk zincir hassasiyeti",
+          "Kıyma yerine doğrama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "hard: Çiğ etten hazırlanan steak tartare yemeğini açıkça tanımlar; tartar sosu ve balık tartarıyla karışmasını önler. MEDIUM hintability: hazırlama, çiğ servis, garnitür ve restoran bağlamlarıyla farklı ipuçları sınanmalı. 27 ipucu Hint Agent tarafından yeniden üretilecek."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2f25f6712c3792bc1934d8000c19060056d9491540aedfab8583240165280f75",
+    "batch_id": "c-2a56ff781af0-hard-b0008",
+    "runtime": {
+      "word": "Fondü",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Erimiş peynir",
+          "Ekmek batırma",
+          "Ortak tencere",
+          "İsviçre",
+          "Sıcak",
+          "Uzun çatal",
+          "Kış",
+          "Masa ortası",
+          "Kremamsı"
+        ],
+        "medium": [
+          "Gruyère",
+          "Şarap",
+          "Seramik kap",
+          "Alttan alev",
+          "Toplu paylaşım",
+          "Küp ekmek",
+          "Peynir ipliği",
+          "Dağ evi",
+          "Karıştırma"
+        ],
+        "hard": [
+          "Caquelon",
+          "Kirsch",
+          "Alp geleneği",
+          "Sekiz çizerek karıştırma",
+          "Tencere dibindeki kabuk",
+          "Kuru beyaz şarap",
+          "Çatalda kayıp lokma",
+          "Mum ısısı",
+          "Kış gecesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "hard: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: eritilmiş peynir/çikolata, ortak kap, batırma çubuğu, İsviçre. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "60e6b7d6226b9856b44a37b4fc1f3a7bc154b1122c1cb5f257ab6c175dc065a4",
+    "batch_id": "c-2a56ff781af0-hard-b0008",
+    "runtime": {
+      "word": "Zerde",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Sarı tatlı",
+          "Pirinç",
+          "Şeker",
+          "Safran",
+          "Kâse",
+          "Soğuk",
+          "Üzüm",
+          "Fıstık",
+          "Osmanlı mutfağı"
+        ],
+        "medium": [
+          "Suda pişen tane",
+          "Altın renk",
+          "Gül suyu",
+          "Nişasta kıvamı",
+          "Aşureye benzer",
+          "Düğün sofrası",
+          "Tarçın süsü",
+          "Şeffaf tatlı",
+          "Küçük kâse"
+        ],
+        "hard": [
+          "Zerdeçal alternatifi",
+          "Safran ipliği",
+          "Saray tatlısı",
+          "Sütsüz kıvam",
+          "Pirinç nişastası",
+          "Kırmızı meyve süsü",
+          "Bayram ikramı",
+          "İran etkisi",
+          "Renkli şerbet"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "hard: Zerde, Türkçe oyuncular için tanınabilir, fakat günlük temel gıdalardan daha özel bir kavramdır. HIGH hintability: malzeme, hazırlama, sunum, bölgesel bağlam ve deneyimsel çağrışımlarla 27 farklı ipucu sınanabilir. Önceki Raclette adayı kültürel aşinalık veya yakın ad tekrarı riski nedeniyle değiştirildi; Hint Agent ön elemesi gereklidir."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ebd6af7f977d8016b9d982a8e2c9287836c8603f6b592b5ee724e2cbac9510e3",
+    "batch_id": "c-2a56ff781af0-hard-b0008",
+    "runtime": {
+      "word": "Sangria",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "İspanya",
+          "Kırmızı şarap",
+          "Meyve dilimleri",
+          "Sürahi",
+          "Soğuk içecek",
+          "Portakal",
+          "Yaz",
+          "Buz",
+          "Arkadaş sofrası"
+        ],
+        "medium": [
+          "Elma parçası",
+          "Narenciye",
+          "Meyveli karışım",
+          "Bekleterek aroma",
+          "Büyük bardak",
+          "Şarap bazlı",
+          "Tatlı yudum",
+          "Akşam yemeği",
+          "Bahçe partisi"
+        ],
+        "hard": [
+          "İber yazı",
+          "Meyve maserasyonu",
+          "Soda ekleme",
+          "Tarçın çubuğu",
+          "Punch akrabası",
+          "Sürahide dinlenme",
+          "Güneşli teras",
+          "Beyaz varyant",
+          "Şarabın meyveyle yumuşaması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "hard: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: meyve parçalı şarap içeceği, sürahi, buz, İspanya, yaz. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0a24ff32f59a257ad3583ef43b58cff3676c21a37b052312d91693c2f81a581a",
+    "batch_id": "c-2a56ff781af0-hard-b0008",
+    "runtime": {
+      "word": "Sorbe",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Dondurulmuş tatlı",
+          "Meyve",
+          "Soğuk",
+          "Kaşık",
+          "Yaz",
+          "Buzlu",
+          "Sütsüz",
+          "Limon",
+          "Tatlı menüsü"
+        ],
+        "medium": [
+          "Meyve püresi",
+          "Ara öğün",
+          "Damak temizleme",
+          "Buz kristali",
+          "Şerbet kıvamı",
+          "Dondurma akrabası",
+          "Çilek aroması",
+          "Hafif doku",
+          "Kâsede top"
+        ],
+        "hard": [
+          "İtalyan granitası",
+          "Çalkalayarak dondurma",
+          "Süt yağı yokluğu",
+          "Restoran arası",
+          "Narenciye asidi",
+          "Kristal kontrolü",
+          "Sıcak gün molası",
+          "Şurupla donma",
+          "Kaşıkta erime"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "hard: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: süt içermeyen buzlu meyve tatlısı, kaşık, serinlik, püre. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "bdd7cd9f26a45de439f716a8e8ed99ed7bba6b19878f379701435d2941acf49e",
+    "batch_id": "c-2a56ff781af0-hard-b0008",
+    "runtime": {
+      "word": "Parfe",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Soğuk tatlı",
+          "Krema",
+          "Meyve",
+          "Dondurma",
+          "Dilim",
+          "Buzdolabı",
+          "Katman",
+          "Şık sunum",
+          "Çikolata"
+        ],
+        "medium": [
+          "Fransız kökeni",
+          "Donmuş krem",
+          "Bardakta sunum",
+          "Bisküvi kırığı",
+          "Yumurta köpüğü",
+          "Meyve sosu",
+          "Uzun kap",
+          "Katlı renkler",
+          "Tatlı kaşığı"
+        ],
+        "hard": [
+          "Fırına girmeyen pastane tatlısı",
+          "Çırpılmış taban",
+          "Kalıpta dondurma",
+          "Yumuşak donuş",
+          "Çeşitli içler",
+          "Mascarpone seçeneği",
+          "Kafe vitrini",
+          "Meyveli kesit",
+          "Kremanın havalanması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "hard: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: soğuk katmanlı tatlı, krema, dondurma benzeri doku, kalıp. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "cf0d7fbb013484d7f9837e2b4494f2617c0648b98f96a78e57db2d8613932349",
+    "batch_id": "c-2a56ff781af0-hard-b0008",
+    "runtime": {
+      "word": "Pretzel",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Düğümlü ekmek",
+          "Tuz",
+          "Almanya",
+          "Fırın",
+          "Atıştırmalık",
+          "Kahverengi kabuk",
+          "Hamur",
+          "Bira",
+          "Kıvrımlı şekil"
+        ],
+        "medium": [
+          "Soda banyosu",
+          "Üç delik",
+          "İri tuz",
+          "Çıtır dış",
+          "Yumuşak iç",
+          "Fırın tepsisi",
+          "Sokak satıcısı",
+          "Bavyera",
+          "Mayalı hamur"
+        ],
+        "hard": [
+          "Laugengebäck",
+          "Alkali yüzey",
+          "Fırında koyulaşma",
+          "Kollara benzeyen kıvrım",
+          "Bavyera festivali",
+          "Tereyağı eşliği",
+          "Hamurun çaprazı",
+          "Bakır renk",
+          "Avuçta sarma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "hard: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: düğümlü hamur, iri tuz, fırın, Almanya, kahverengi kabuk. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7007a61fdc744cc48d1f206ffd00eafe1e5fd0d46d9a172ed02b42a741aa951f",
+    "batch_id": "c-2a56ff781af0-hard-b0008",
+    "runtime": {
+      "word": "Bagel",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Halka ekmek",
+          "Susam",
+          "Kahvaltı",
+          "Krem peynir",
+          "Fırın",
+          "Ortası delik",
+          "Sandviç",
+          "Haşlama",
+          "New York"
+        ],
+        "medium": [
+          "Kaynar su banyosu",
+          "Çiğneme dokusu",
+          "Somon eşliği",
+          "Haşhaş tohumu",
+          "İki yarım dilim",
+          "Parlak kabuk",
+          "Fırın tezgâhı",
+          "Yahudi mutfağı",
+          "Sertçe dış"
+        ],
+        "hard": [
+          "Polonya göçü",
+          "Loks",
+          "Hamur halkası",
+          "Malt şurubu",
+          "Ön haşlama",
+          "Sabah kuyruğu",
+          "Yoğun iç doku",
+          "Manhattan büfesi",
+          "Mayalı halka"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "hard: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: halka ekmek, haşlama sonra fırın, krem peynir, sandviç. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

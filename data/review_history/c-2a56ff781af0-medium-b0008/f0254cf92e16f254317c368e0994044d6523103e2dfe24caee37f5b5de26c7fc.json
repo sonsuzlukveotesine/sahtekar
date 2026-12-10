@@ -1,0 +1,141 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-medium-b0008",
+  "checkpoint_sha256": "62323ea3a583f53124e349566c1063b74ba2e15d5a5eb364bb8e8a91493e3033",
+  "reviewer": "quality-agent-independent-medium-resume",
+  "producer": "hint-agent-medium-resume",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "19c4ce0e5e48af50c19d78d592f117b9704376a249dc0581d03b023bfa29e051",
+      "record_sha256": "46a485cdd412a5f12e2e689de874265d01eddef017082393bdd440e35b5bff9c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "6f00f19a7bfc1435b1c546e63aa446c6b09a40a01dd64663e345d106244b7c2f",
+      "record_sha256": "54ccc40e5161f918c66f5f461dcde443a0b28309727778964628392779614817",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Karadeniz vapuru lokması hamsiyle yerleşik ve açıklanabilir bir ilişki sunmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "88756a37b6ed83ec7b93b60e2eeacb246cd3ce7e05b345dc7d5fbe613db91725",
+      "record_sha256": "b2eec2ecfce18a868b8c4ff1e7a85575fc1f9c6b5f5696d883640239b4c90dd3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "703e7126184e25d83551058b05014c3acb7ad42fd4acef42121c3fcb2c818660",
+      "record_sha256": "143eba84b2e2219c226444e4c9f2fc892bcd268a2189b433fa544086c3c890aa",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "a317f410e52810adac6f10840437b1f87e68626f743161fbdf976b0227a950b9",
+      "record_sha256": "a0a6aa05510f4387080eec471508fdd224a3c137fc49fa62a18986d3a6a0d464",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Isınınca şişen tanecik hard[5] tanelerin sıvı çekmesi ile aynı kıvam mekanizmasını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2acfb8c12d0cab6cd9b4c966402c1012d545f5428e08632df519367ac8f8172c",
+      "record_sha256": "698dd2a32e6a5b5f4d1c73bfcea2309651e91eef003e872ed90183cffa56b2c8",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "01049a903388af710422240e59d6028e72a8860865ea424cbbd7ef36cdead9ba",
+      "record_sha256": "2312c1588ca19ae33527d2e2e4bfe75bf57cda67e30e050ea83b04922df9088e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f50ca7745bb361601efa5b1aa88ff9a21f6074eab4bb839d4df992cfd32c506e",
+      "record_sha256": "2b8ca319ca0d7307929683aac362e9bd8fda0e109fc1f5be8ca340baf2a6d743",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "ae965cf29c48aad44d4ab6d8116a055033188cb42437ce2a8dde99df905d33d6",
+      "record_sha256": "602b6cb5b954b49f031bde5fcca77d88b5581edc5cc1b3e827565fcfb26ebd9a",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b8995fb4569c5e692e0ed5b75d3ed821dcc2154e4c6401d9f0b2aeb7b4124752",
+      "record_sha256": "7301dd7edb6bb25095897554531d0b4eb7beb3dfbd51cfa8163f239b3ef65772",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-medium-b0006",
+  "checkpoint_sha256": "ab92f6ba87ee4a3b0f855f262b0fc457a732c0a7dacf4e33cc063ae3dec53d5f",
+  "reviewer": "food_quality_agent_medium_b0006",
+  "producer": "food_hints_agent_medium_b0006",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-medium-b0006/fdc6f99215a8343c21c590e01807e41be24b0d845fa12072a59174bc55c53e8e.json",
+    "sha256": "fdc6f99215a8343c21c590e01807e41be24b0d845fa12072a59174bc55c53e8e"
+  },
+  "records": [
+    {
+      "record_id": "fe7c0cdfc04c88ac038595ea3098cc9f3d468f8c9f284f18a8c4dfa648a2873a",
+      "record_sha256": "ab1dcb921e28f2aa73d4a47027e6e7bdc2c8d2ddb82bf0a427a913dda227b637",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "04cb3b35493f7d4c92f4c44c5444b93f0e6ce35da277b5f2d7820b81fd109963",
+      "record_sha256": "9ec831b45fbac4482ab873278432663d19b986443efce339124722a9a8561915",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "4d228897737ae2bbdaca70885c07b62ebe47835c0512d79c90bc136a5f0d06b4",
+      "record_sha256": "fcbd410d06cd99edcdfe7098bade2a0892f191d81ec1342222a100fb5b315b70",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "185f952fd912a9b0fe2d5ecaa8cf33583e8166e950d134ee814c0f53d519724e",
+      "record_sha256": "69b8c22386f685e964ee23ccfd735a7144c26f0fe6949e73a56bbe6fd61ddc3f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Meyve filesinde kış kokusu, easy[4] kış ve easy[6] kokulu kabuk çağrışımlarının birleşik tekrarı."
+        }
+      ]
+    },
+    {
+      "record_id": "1164ed01f04268841a2556c27de5ecbcb3e7153d679562916303bb32dd26fce3",
+      "record_sha256": "c018252d93b8f652b9a67510bd7ebe0fe842f7c2087e911ce2fbd6219d3ff029",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kabukları iki parmakla ayırma, easy[3] kabuk soyma ve medium[2] iki parmakla kırma ile aynı ayıklama."
+        },
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Tuzlu film atıştırması, easy[0] çerez, easy[2] tuzlu ve medium[8] film izlerken yeme ile aynı bağlam."
+        }
+      ]
+    },
+    {
+      "record_id": "fdb3656e9664d376512f387dd3542bd90478c213f9ee3b24f390fdb219fdddfc",
+      "record_sha256": "0a4189216b62d322e659cdf009f26da94d259c1739a0d97eaba1580819224c8c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Limonla asit dengesi, easy[7] limon ve easy[1] acı ilişkilerinin birleşik tekrarı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Küçük porsiyonları tepsiye sıralama, hard[2] sokakta tepside sıra sıra dizme ile aynı sunum."
+        }
+      ]
+    },
+    {
+      "record_id": "b12c97e229464e6838c9716d0732701b27f59e29bc42944bdbed25cd09f92adf",
+      "record_sha256": "ffa6c3d093703c43725674fac5f1ea78c6fd88df8164a8d0a08240c7f697570c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Sıcak peynirin iplikleri, easy[2] kaşar ve hard[1] peynirin sıcak içte erimesi ile aynı eriyen peynir ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "42031358bcc9d5d844eb18e064283572e6e6d5d83a8f1a1e3fef8892bf402cae",
+      "record_sha256": "dc1979a282422ea4389f960c0fc65bcddf10177ce627e264c58aa0a0523cf5bf",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Tanelerin kıvamı artırması, hard[3] buğdayın koyulaştırdığı su ile aynı kıvam etkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Kuru meyveyle tatlandırma, easy[4] kuru meyve ile aynı malzeme ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Üstüne öğütülmüş tarçın, easy[5] tarçın ile aynı süsleme malzemesi."
+        }
+      ]
+    },
+    {
+      "record_id": "ca97018da8592a7900c28ae277e7f264bec0d235a2e7db811e7645e38f85105f",
+      "record_sha256": "edf40d818883fe37b244950eb1e431eaf63990cf0c3e216c9a8044682c5300b4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "a2771401b7963a4c8ca31a68373369754c02ac6e940bdca73e33520619c9e66e",
+      "record_sha256": "be73b439a0fb532d6697b36b9676f7a8bca75c0c4c468d4fd9e4ca61244e3e83",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

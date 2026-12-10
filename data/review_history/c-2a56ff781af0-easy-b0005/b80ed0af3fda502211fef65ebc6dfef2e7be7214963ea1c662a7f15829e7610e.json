@@ -1,0 +1,168 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-easy-b0005",
+  "checkpoint_sha256": "eefbdfdea9d19384132429efd7b85596f217342cf307a146744013315ceb237b",
+  "reviewer": "food_quality_agent_easy_b0005",
+  "producer": "food_hints_agent_easy_b0005",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-easy-b0005/1be88a05fb6fd3a4bbdd994e0bbaada9d6ee5079ba88b75c720f0b9fde8fa97f.json",
+    "sha256": "1be88a05fb6fd3a4bbdd994e0bbaada9d6ee5079ba88b75c720f0b9fde8fa97f"
+  },
+  "records": [
+    {
+      "record_id": "ec9dc11f449c388033d7441b441aed5076709d9b0c44b8024333133dfe62dbdc",
+      "record_sha256": "84f641564d58822685576912ae0a46596d768e6df1b411a9436e7fe1a07dbf21",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "4596486a3b45923d63e8ebf0f055925e4c8f8a3755afcfb4cd1979ba959ab935",
+      "record_sha256": "c9f4a4d16b3dce3e2c04ea6bf9a4b317bc33ccb170cda0edce649d06105158d9",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "4596486a3b45923d63e8ebf0f055925e4c8f8a3755afcfb4cd1979ba959ab935",
+        "record_sha256": "c9f4a4d16b3dce3e2c04ea6bf9a4b317bc33ccb170cda0edce649d06105158d9"
+      }
+    },
+    {
+      "record_id": "3356ba2e3dcf9e2f86b55a4d181d2aae9550ff2129a4c3e5eee9d73d2f4ac41f",
+      "record_sha256": "0f253577673011e88cf54f9961278dfc67bfe4cb8e7cde5f7473b49005d36967",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Tanelerden çıkarılan nişasta, medium[3] nişasta ve easy[6] un ile aynı işlenmiş tane ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "944d3567be1bab75b5c920d24220f781f6dbdb824d6f028e1fc004f92f331b42",
+      "record_sha256": "a04d5fa6028c9da3394bc5194ce838d4d4279fa9f3b92148030ddf123ac43005",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kremalı çorba, medium[5] yeşil çorba ile aynı yemek kullanımı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Pilavda yeşil nokta, easy[6] pilav içine ile aynı kullanım."
+        }
+      ]
+    },
+    {
+      "record_id": "f1fd47ee409999563a18f4c70027a5d3138527cc6cdf2aa676abcafdbd001d18",
+      "record_sha256": "e05fa1b71930a8f009357c8e917610f971c852cd4af91d057e9751b07e8b4517",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f9157e34dc326cd1d7d364ce2ba7e8cdb60645a8a24ec8747ebfbe18c7d00346",
+      "record_sha256": "4ccba6f439b8c17925414a45ceaa35cde7dea0b1f4d548fdcb619626ca6240e1",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f3c42fa8f52ba0945d35c6986340779c6c991521a5cb0253735105c5a302d39e",
+      "record_sha256": "5a9dca8fb52491544f7ab9e3e5c53ebb16fa3fe261b7c4212bb861dd59774fb1",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "0b99570ba685f52a52d2e8ed90b4f58e30dc1b26d7d5876716bfbd1d2896963c",
+      "record_sha256": "287965c145078d98903341fb33adf6a68e126965536517e2e58370ad725649a8",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f465bda45191208c5cc84d181a5fcf4a1704b33fcf110b52dec1ff91eaf3d6db",
+      "record_sha256": "cd18440fcc4704c5521cb462e8ba8f0ce5633cce1069453362edf88ec90a8820",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Ekmek dilimlerinin incelmesi, easy[7] bastırma ile aynı presleme işlemi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kağıt poşette sıcak kalma, medium[6] paket servis ile aynı paketli sunum."
+        }
+      ]
+    },
+    {
+      "record_id": "1c9e80e68f654857494e0750095857fbee8db3d3f32684474c90769d014042ab",
+      "record_sha256": "480faf4c1d1e480d810401a17a0dbd4c65a89f52dd2f4ce619ddca5c0b1cbe65",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "014e14fa1651fe2f1e409e86a50f7ec7e10c1ced6ca92a1bad9a0e155ad727a7",
+    "batch_id": "c-2a56ff781af0-medium-b0004",
+    "runtime": {
+      "word": "Pide",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Fırın ekmeği",
+          "Uzun oval hamur",
+          "Kıymalı iç",
+          "Peynirli çeşit",
+          "Taş fırın",
+          "Ramazan",
+          "Dilim",
+          "Sıcak servis",
+          "Fırın küreği"
+        ],
+        "medium": [
+          "Kenarlarını kıvırma",
+          "Üstüne yumurta",
+          "Kapalı çeşit",
+          "Mayalı hamur",
+          "İftar sofrası",
+          "Sucuklu iç",
+          "Tahtada kesme",
+          "Erimiş peynir",
+          "Hamur teknesi"
+        ],
+        "hard": [
+          "İki ucu sivrilen tekne şekli",
+          "Kenarında çıtır hamur",
+          "Fırından kâğıt üzerinde geliş",
+          "Ortasındaki harç",
+          "Üstüne tereyağı sürme",
+          "Açık uzun taban",
+          "İki ucundan tutup bölme",
+          "Keskin bıçakla parçalara ayırma",
+          "Peynirin uzadığı sıcak lokma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen fırın yemeği; uzun hamur, iç harç, taş fırın, dilim, Ramazan, kıymalı sunum, kenar. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "cd8bdd0abb510113738c15939d3eeca3c370a24df541bacc134edc41dba46064",
+    "batch_id": "c-2a56ff781af0-medium-b0004",
+    "runtime": {
+      "word": "Gözleme",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sacda pişme",
+          "İnce hamur",
+          "Peynirli iç",
+          "Ispanaklı çeşit",
+          "Katlama",
+          "Köy kahvaltısı",
+          "Tereyağı",
+          "Sıcak servis",
+          "Çay eşliği"
+        ],
+        "medium": [
+          "Oklavayla açma",
+          "Sacın üstünde çevirme",
+          "Patatesli harç",
+          "Yufkayı kapatma",
+          "Kızarmış lekeler",
+          "Yol kenarı tezgâhı",
+          "Elde yoğrulan hamur",
+          "Dilimleme",
+          "Kenarları bastırma"
+        ],
+        "hard": [
+          "Açık ateş üstündeki sac",
+          "Hamuru yarım ay kapatma",
+          "Yağla parlayan yüzey",
+          "Sacdan alınca buhar",
+          "İncecik açılan tabaka",
+          "İçten taşan peynir",
+          "Köy pazarında sıcak ikram",
+          "Alt yüzeyde kahverengi benek",
+          "Büyük yuvarlağı katlama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen sac hamuru; açma, iç harç, sac, katlama, kır evi, çay, sıcak servis. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7e822c57d4c5a830c0935a6e7e9b9d4bbbdf89baf175a25990226c6259dcaa07",
+    "batch_id": "c-2a56ff781af0-medium-b0004",
+    "runtime": {
+      "word": "Helva",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tatlı",
+          "İrmik",
+          "Un",
+          "Tahin",
+          "Kavurma",
+          "Şeker",
+          "Özel gün ikramı",
+          "Kaşıkla servis",
+          "Sıcak çeşit"
+        ],
+        "medium": [
+          "Tereyağı kokusu",
+          "Sütlü şerbet",
+          "Tencerede karıştırma",
+          "Cevizli sunum",
+          "Dilimli paket",
+          "Yas evinde ikram",
+          "Kıvam tutturma",
+          "Kavrulmuş renk",
+          "Susamlı tür"
+        ],
+        "hard": [
+          "İrmiğin tencerede tane tane olması",
+          "Şerbetle kabarma",
+          "Tahinli çeşidin lifleri",
+          "Kaşıkla şekil verme",
+          "Unun tavada renginin dönmesi",
+          "Küçük kâsede sıkıştırma",
+          "Rengin koyulaşmasını bekleme",
+          "Komşuya tabakla götürme",
+          "Kavrulmuş kütlenin dağılması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen geleneksel tatlı; irmik veya un, kavurma, yağ, şeker, kaşık, tören, kıvam. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "534371e55d1db249633831895dc2b8e25a7a24328e9968a7c93fd46d0d70999a",
+    "batch_id": "c-2a56ff781af0-medium-b0004",
+    "runtime": {
+      "word": "Lokum",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Küçük tatlı küp",
+          "Pudra şekeri",
+          "Türk kahvesi",
+          "Gül aroması",
+          "Hediye kutusu",
+          "Yumuşak çiğnenme",
+          "Fıstıklı çeşit",
+          "Şekerleme",
+          "Renkli parçalar"
+        ],
+        "medium": [
+          "Nişasta",
+          "Nar aromalı çeşit",
+          "Hindistan cevizi kaplama",
+          "Küpleri kesme",
+          "Kahve tabağı",
+          "Şeker kazanı",
+          "Çifte kavrulmuş",
+          "Misafir ikramı",
+          "Yapışmayı önleme"
+        ],
+        "hard": [
+          "Bakır kazanda uzun pişirme",
+          "Nişastalı yüzey",
+          "Kesim sonrası tozlama",
+          "Kahvenin yanındaki tek parça",
+          "İçinde bütün fıstık",
+          "Kutuda sıralı küpler",
+          "Çiğnendikçe uzayan doku",
+          "Gül suyu kokusu",
+          "Küçük lokmada yoğun şeker"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen geleneksel şekerleme; pudra şekeri, küp, kutu, kahve yanı, yumuşak doku, fıstık, hediye. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "118d9bb1c9a11c9a871d62b3b7fd60be7dbc20f251cd279dae79cb993f31ec21",
+    "batch_id": "c-2a56ff781af0-medium-b0004",
+    "runtime": {
+      "word": "Şerbet",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tatlı içecek",
+          "Şekerli su",
+          "Soğuk servis",
+          "Meyve aroması",
+          "İftar",
+          "Sürahi",
+          "Bardak",
+          "Gül kokusu",
+          "Osmanlı mutfağı"
+        ],
+        "medium": [
+          "Kaynatılmış şeker",
+          "Demirhindi",
+          "Buzla sunum",
+          "Misafir ikramı",
+          "Baharatlı çeşit",
+          "Süzme",
+          "Renkli içecek",
+          "Ev yapımı",
+          "Tatlı sonrası"
+        ],
+        "hard": [
+          "Karanfille demleme",
+          "Gül yaprağı aroması",
+          "Şişeden sürahiye dökme",
+          "Tülbentten geçirme",
+          "Baharatın suda kokusu",
+          "Buz eridikçe hafifleme",
+          "Tatlı şuruptan içecek",
+          "Kışlık konsantre",
+          "Şeker oranıyla kıvam"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen geleneksel tatlı içecek; meyve/çiçek aroması, su, şeker, sürahi, serinlik, iftar, ikram. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2a867c3de73aa52172c96e305513ea4651ab46b97a582c60c57125e8e15d50e9",
+    "batch_id": "c-2a56ff781af0-medium-b0004",
+    "runtime": {
+      "word": "Komposto",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Haşlanmış meyve",
+          "Tatlı su",
+          "Kuru kayısı",
+          "Yemek yanında",
+          "Kase",
+          "Soğuk servis",
+          "Şeker",
+          "Meyve taneleri",
+          "Ev yapımı"
+        ],
+        "medium": [
+          "Meyvenin şurupta yüzmesi",
+          "Kuru üzüm",
+          "Tarçın",
+          "İftar sofrası",
+          "Sulu tatlı",
+          "Meyveleri bütün bırakma",
+          "Meyve suyundan farklı",
+          "Buzdolabında soğutma",
+          "Kaşıkla meyve alma"
+        ],
+        "hard": [
+          "Tanelerin şurupta şişmesi",
+          "Kuru meyveyi canlandırma",
+          "Ana yemekten sonra kase",
+          "Çekirdeği önceden ayıklama",
+          "Suyu ve meyvesi birlikte",
+          "Kaynamış tarçın çubuğu",
+          "Süzülmeden sunma",
+          "Kışlık kuru meyve paketi",
+          "Kasedeki yumuşak dilim"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen pişmiş meyve içeceği/tatlısı; tencere, meyve parçası, şeker, soğutma, kase, ev sofrası. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fb3bdf8e039a2c2d31a256fdd5a57ca414f590f6f8b8e5f53914a3ffa41d0391",
+    "batch_id": "c-2a56ff781af0-medium-b0004",
+    "runtime": {
+      "word": "İrmik",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Buğdaydan",
+          "Küçük sarı taneler",
+          "Helva",
+          "Tatlı",
+          "Tencere",
+          "Sütlü pişirme",
+          "Kuru paket",
+          "Makarna hamuru",
+          "Tane doku"
+        ],
+        "medium": [
+          "İri öğütülmüş buğday",
+          "Şerbetli tatlı",
+          "Kavurma",
+          "Sütle koyulaşma",
+          "Unla farkı",
+          "Kek harcı",
+          "Kalburabastı",
+          "Kuru erzak",
+          "Kahvaltılık lapa"
+        ],
+        "hard": [
+          "Kavrulurken renk değiştirme",
+          "Sütte şişen tanecik",
+          "Şerbet dökülünce cızırdama",
+          "Tatlıda tane tane ağız hissi",
+          "Durum buğdayı",
+          "Kalıba dökülmüş sütlü tatlı",
+          "Helvada tereyağı emme",
+          "Tencere dibine tutma",
+          "Kuru tanelerin dökülme sesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen ama özgül öğütülmüş buğday ürünü; helva, sütlü tatlı, sarımsı tane, tencere, kıvam, un alternatifi. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "31633e45625fe5a3a68ec2059d86bd4f7f8fd87ddfbc7ce25c3e61546f720a07",
+    "batch_id": "c-2a56ff781af0-medium-b0004",
+    "runtime": {
+      "word": "Ayva",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sarı meyve",
+          "Sert doku",
+          "Reçel",
+          "Tatlı",
+          "Ağaç",
+          "Çekirdek",
+          "Sonbahar",
+          "Dilim",
+          "Hoş koku"
+        ],
+        "medium": [
+          "Fırında tatlı",
+          "Karanfille pişirme",
+          "Pişince pembeleşme",
+          "Meyve kompostosu",
+          "Sert kabuğu soyma",
+          "Çekirdek yatağı",
+          "Kış meyvesi",
+          "Ekşi buruk tat",
+          "Dilimleri şerbete yatırma"
+        ],
+        "hard": [
+          "Çekirdeklerin kıvam verme gücü",
+          "Çiğken ağız kuruluğu",
+          "Pişince yumuşama",
+          "Ortadaki çekirdekleri ayıklama",
+          "Kabuğun sarı tüyü",
+          "İkiye kesilen sert gövde",
+          "Kaymakla servis",
+          "Bahçede geç hasat",
+          "Meyvenin odada koku bırakması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen fakat mevsimlik meyve; sert doku, sarı kabuk, çekirdek, reçel, tatlı, sonbahar, komposto. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7d3c882c16ee6e8710c59ba13fa20e5bcbe76df378e403702a3bb6f8e92b39b9",
+    "batch_id": "c-2a56ff781af0-medium-b0004",
+    "runtime": {
+      "word": "Kereviz",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kök sebze",
+          "Keskin koku",
+          "Zeytinyağlı yemek",
+          "Yaprak",
+          "Çorba",
+          "Portakallı tarif",
+          "Beyaz iç",
+          "Salata",
+          "Rende"
+        ],
+        "medium": [
+          "Kökü soyma",
+          "Limonlu suda bekletme",
+          "Sap çeşidi",
+          "Yoğurtlu meze",
+          "Toprak kokusu",
+          "Kış sebzesi",
+          "Küp doğrama",
+          "Havuç eşliği",
+          "Yaprakla aroma"
+        ],
+        "hard": [
+          "Soyulunca kararma",
+          "Pürüzlü büyük kök",
+          "Suda kaynayınca yumuşama",
+          "Sapın lifli yapısı",
+          "Kökten çıkan ince damar",
+          "Saplarının çıtır doğranması",
+          "Yaprak kokusunu çorbaya verme",
+          "Zeytinyağlı soğuk servis",
+          "Kökte oyuklar"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen fakat daha az sevilen kök sebze; sap, yaprak, zeytinyağı, limon, toprak kokusu, tencere, kış. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "10d8d5ee5476b6cd6aad4302be49a70868149b424818bd5991a943786a19aaf4",
+    "batch_id": "c-2a56ff781af0-medium-b0004",
+    "runtime": {
+      "word": "Hindistan cevizi",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tropik meyve",
+          "Sert kahverengi kabuk",
+          "Beyaz iç",
+          "Sütü",
+          "Tatlı üstü",
+          "Rende",
+          "Palmiye",
+          "Yağ",
+          "Yuvarlak biçim"
+        ],
+        "medium": [
+          "Kabuk kırma",
+          "İçindeki su",
+          "Kurutulmuş beyaz pul",
+          "Kremalı içecek",
+          "Körili yemek",
+          "Pasta kaplama",
+          "Üç göz izi",
+          "Sahil ağacı",
+          "Kokulu yağ"
+        ],
+        "hard": [
+          "Kalın lifli dış kabuk",
+          "Delikten suyu boşaltma",
+          "Kabuğu çekiçle çatlatma",
+          "İç etini kazıma",
+          "Kuruyunca çıtır pul",
+          "Kremanın yağlı kıvamı",
+          "Ada mutfağı malzemesi",
+          "Beyaz parçanın kurutulması",
+          "Tropik ağacın tepesinde salkım"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen tropik ürün; sert kabuk, beyaz iç, süt, rende, tatlı, palmiyeye benzer ağaç, tropik. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

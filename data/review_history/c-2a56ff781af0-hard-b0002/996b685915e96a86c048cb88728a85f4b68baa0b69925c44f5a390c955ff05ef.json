@@ -1,0 +1,198 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-hard-b0002",
+  "checkpoint_sha256": "0a8084381ace64c5db0ffe81beee81479083c4cac7478775e656da2c1da29458",
+  "reviewer": "food_quality_agent_hard_b0002",
+  "producer": "food_hints_agent_hard_b0002",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-hard-b0002/2a5f258663726bc8fbe3c3e6a30a158f88808346f7973e5581f9e6c54a031a33.json",
+    "sha256": "2a5f258663726bc8fbe3c3e6a30a158f88808346f7973e5581f9e6c54a031a33"
+  },
+  "records": [
+    {
+      "record_id": "42459dbb2f129cd17103a3946da29ab951bbf1289c679cfecc4fb3d97eb2d7fd",
+      "record_sha256": "ff5f32c642103f6dccc2b3010f8a01a2c0c004a06ebb564daa214165238e6323",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d88d1da285068e89ba6c71640eb1a03314e28f5ae305522dcb96210783619569",
+      "record_sha256": "da2a59409a9390b553185b2a2f48f14bd3f22eb9967eff7d1b1df2e32b7da956",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "e5780ceb3dc48340d416e32f1b8e49fabcc8919297b34c9bb0bc2fbdbab5337a",
+      "record_sha256": "e4072f98caa9a547dc7cdaa238698490a02e3acf111dccdc95fea870c75c87ff",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "2d1a66ababcc20cf5d9378d99504881eff6987b4baeb6e577f2c65f96aada50b",
+      "record_sha256": "b4d2e6eee1e7f7e64f1f4a4b008781356df61c5c082d1872d5c0c95722481a15",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Şekerle koyulaştırma, medium[0] şekerle karamelize olma ile aynı işlem."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Tatlı ve tuzlunun aynı lokması, easy[2] tatlı tuzlu ipucunun yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Zencefilli marinatta bekleme, medium[4] zencefil ve easy[8] et marine etmenin birleşik tekrarı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Tavada sosu çektirme, medium[1] koyulaştırma ile aynı işlem."
+        }
+      ]
+    },
+    {
+      "record_id": "f66cf89aaf837dfe1b736401b68d85636a86a0ca77b19b601186f848df67efa8",
+      "record_sha256": "97a3c390dfdf4f32ecbd6ee56ad60911ea4d639891984a116a835312155b68f7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "f66cf89aaf837dfe1b736401b68d85636a86a0ca77b19b601186f848df67efa8",
+        "record_sha256": "97a3c390dfdf4f32ecbd6ee56ad60911ea4d639891984a116a835312155b68f7"
+      }
+    },
+    {
+      "record_id": "32d0b26e84de06b1f23659a94e3f2d711bd902fce7b5d8e4448d8859153eed46",
+      "record_sha256": "29bf83f42fd9cc2ca1d53bbc9de6857bc33d6fee60746d8b0a3d49bdb43e9478",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kesitinde fasulye taneleri, easy[2] fasulye ve medium[7] kesilince katmanlar ipuçlarının birleşik tekrarı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Sıcak tabanı folyoya sarma, medium[1] folyo sarma ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "9b867ed6c87589e72e8d3224b530d4de0e2d87d707128a35bc85033bc8f486de",
+      "record_sha256": "0f08bfb586b1122edf8197cac9f014e935c66e80bc77f8f9b1daaebf57fefffc",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Küçük kare parçalar, easy[8] kare parçalar ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "f8e8470f48aa7ffe12802cef71c02a0bf0990117321169a618d3375781f252f7",
+      "record_sha256": "78424a179f2f0397477f68eab927b3a1fe7a9acc3da905435f8db90bb59ced28",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Narin yaprağın elde morarması, hard[8] nazik yaprağın kararması ile aynı zedelenme ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "fde5c27e5ad67fdfe8f78d67c362b9e4dc87cdf7e5b3dfbb3582f67b973dd86f",
+      "record_sha256": "05e7e588e40f2a7402d8f2e5386466e8e69ddd64fd3ad674c7b68598abf9a0b6",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Damlalık şişeden ince akış, medium[4] şişenin ince ağzı ile aynı şişe/akış ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "53eac88d53ea40f69d87e53a07afcf25da903d8f24ee76a04f0b3ff3a14c22b2",
+      "record_sha256": "cf1ef4ac45979de570bfd2089d83f4ff8b5d8e5f12ba77bfd1304cbed7e0ae1b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "53eac88d53ea40f69d87e53a07afcf25da903d8f24ee76a04f0b3ff3a14c22b2",
+        "record_sha256": "cf1ef4ac45979de570bfd2089d83f4ff8b5d8e5f12ba77bfd1304cbed7e0ae1b"
+      }
+    }
+  ]
+}

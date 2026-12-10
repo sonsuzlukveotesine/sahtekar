@@ -115,7 +115,8 @@ def write_batch(root, identifier, records, *, owner, target_state, expected_hash
         manifest = read_json(path)
         require(manifest.get('writer') == owner, 'Batch yazma sahibi uyuşmuyor')
         require(manifest['checkpoint_sha256'] == expected_hash, 'Önceki checkpoint hash beklentisi uyuşmuyor')
-        require(target_state in TRANSITIONS[manifest['status']] and
+        word_revision = manifest['status'] == target_state == 'WORDS_GENERATED'
+        require((target_state in TRANSITIONS[manifest['status']] or word_revision) and
                 target_state in ('WORDS_GENERATED', 'HINTS_GENERATED'),
                 'Bu yazma için durum geçişi geçersiz')
         batch_file = batch_path(root, identifier)

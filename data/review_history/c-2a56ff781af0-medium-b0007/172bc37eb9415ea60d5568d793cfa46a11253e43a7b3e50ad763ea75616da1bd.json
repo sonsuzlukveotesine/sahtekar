@@ -1,0 +1,323 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-medium-b0007",
+  "checkpoint_sha256": "d3c9dca6f083a6b34ca14d459957b099396bc7ad28ce1445e6dff8e6ae0aae67",
+  "reviewer": "food_quality_agent_medium_b0007",
+  "producer": "food_hints_agent_medium_b0007",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "209bb72b454d34e9963c11bd94c2ef1e8243db4ae7364f4a77b47d8efa33cf3f",
+      "record_sha256": "6fa7e47a38702866da3834ba4a3c9cd0ab8cac0ab98a1642549607fdf39f97d1",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Fırından çıkma, easy[2] fırın ile aynı pişirme ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Dilimde görünen katlar, easy[3] kat kat ile aynı yapı."
+        }
+      ]
+    },
+    {
+      "record_id": "8483aecece72dc37638585339f027df50c6eaa54bfd2a255bd12b406328f18fd",
+      "record_sha256": "ca8de59d64c2da144fa08de14bb83401d49103d7bd7f5841702704b3c5980520",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Üstüne et, easy[2] et sote ve medium[6] püre üstünde et ile aynı üst kat ilişkisi."
+        },
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Püre üstünde et, easy[0] patlıcan püresi ve easy[3] üstüne et birleşik tekrarı."
+        },
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Saray yemeği, easy[4] Osmanlı mutfağı ile aynı tarihsel bağlam."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Tabanda açık renkli ezme, easy[0] patlıcan püresi ve easy[8] kremamsı taban ile aynı alt kat."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Üstte koyu et parçaları, easy[3] üstüne et ile aynı üst kat."
+        }
+      ]
+    },
+    {
+      "record_id": "bef211ce67862caeb9c576e703c88a0154a0b65b989e1fcd4dfa767e1657faf5",
+      "record_sha256": "0d162eb5a41b4c3334b697637775debd95566dcde16612a3305747bc30072ecb",
+      "decision": "REVISE",
+      "word_decision": "REVISE",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Yoğurtlu meze, Haydari ve Cacıkla örtüşüyor; bu kayıt ceviz-ekmek-sarımsaklı tarator sosu olarak netleştirilmeli."
+        },
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Ekmek kırıntısı, easy[3] ekmek içi ile aynı bağlayıcı malzeme."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Ekmekle bağlanan sos, easy[3] ekmek içi ve medium[0] ekmek kırıntısı ile aynı bağlama."
+        }
+      ]
+    },
+    {
+      "record_id": "f8442f5ce0c30abfff639b6d4e797761e2a8947d18144323fe89cc1a3e7f7b92",
+      "record_sha256": "95108c03874fefd2a6e5f2d148f088ab07204a8fc29c9c4a6956e349364a7161",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Katı yoğurt, easy[0] süzme yoğurt ile aynı kıvam/malzeme."
+        },
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Zeytinyağı gezdirme, easy[4] zeytinyağı ile aynı malzeme/sunum."
+        },
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Yoğurdun süzülmesi, easy[0] süzme yoğurt ile aynı üretim."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Bez torbada kıvam koyulaştırma, medium[7] yoğurdun süzülmesi ile aynı işlem."
+        }
+      ]
+    },
+    {
+      "record_id": "a1029157a7527db782cb5e0e8617ca0bd585dd045922591b0895b8bbaf71e500",
+      "record_sha256": "5cf6d0c99a524055f77acafd403438bc47b8ee702ebad482b820f560ede8a823",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Yoğurtla karıştırma, easy[0] yoğurt ile aynı temel malzeme."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Soğuk kâsede yoğurtlu sıvı, easy[4] soğuk kase ve medium[6] sulu kıvamı tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Kaşıkta sulu doku, medium[6] koyu veya sulu ve hard[1] suyla açılma ile aynı kıvam."
+        }
+      ]
+    },
+    {
+      "record_id": "2f6a544565b774a433a556da8eaaecd3a8d7fcda4354beb30151f4fcae0a9249",
+      "record_sha256": "e8ef4a8c7238ed7ff77df9af9c6a990daaf1bc52ada6888ada2d3454230a5058",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "İftar sonrası, easy[0] Ramazan tatlısı ile aynı dönem/tüketim."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kuru yaprağın sütte açılması, medium[1] sütle ıslatma ile aynı hazırlama."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Gül suyu kokusu, easy[4] gül suyu ile aynı malzeme."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Üstte kırmızı nar taneleri, easy[5] nar süsü ile aynı süsleme."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "İftar masasında hafif kapanış, easy[0] Ramazan tatlısı ve medium[3] iftar sonrası ile aynı bağlam."
+        }
+      ]
+    },
+    {
+      "record_id": "b5d0613e44922c22cf21a27ef2d5a48b62cf80f332a472477b7a7d2db283e278",
+      "record_sha256": "49eef1f48353ee5bb39cb8fc8f7843cfb4a1724bc729d3a420ad41006e647f19",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "İnce tel yumağı, easy[0] tel tel hamur ile aynı yapı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Şerbetin çıtır tele işlemesi, medium[3] şerbet dökme ile aynı şerbetleme."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Fırından çıkınca renk, medium[8] kızarmış tel ile aynı pişme görünümü."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Cevizin ortada kalması, medium[6] içine ceviz serme ile aynı dolgu."
+        }
+      ]
+    },
+    {
+      "record_id": "61c879cf7c836c89a62a588af2916608f68da77e9ff133085c5345add1494d46",
+      "record_sha256": "16c33ce39142b0d0c46d5f06cd030c1935a795f75fdd63025b6e458279d6e3be",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Halkalı kesitte çizgiler, medium[4] dilimde halka ile aynı kesit özelliği."
+        }
+      ]
+    },
+    {
+      "record_id": "a5eb808e4bb136aaf06faa23b0b3882b4a30f5f90f1c4c33dcdddd293ea72cb1",
+      "record_sha256": "103fd70a11e4b9c8157d43f817192313d536b7e7991f80fa4ca707f7489410dc",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Dokunaç, easy[6] kollar ile aynı anatomik unsur."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kızgın yağda halka kabarma, easy[1] halka kızartma ve medium[0] unlayıp kızartma ile aynı pişirme."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Sosa batırılan gevrek halka, easy[5] sos ve easy[1] halka kızartma birleşik tekrarı."
+        }
+      ]
+    },
+    {
+      "record_id": "db606ad80e3a0e08719ce0e76caa89912734a3ab363a6e7a7536d3ae88bcd7bc",
+      "record_sha256": "d1438147b8c005a5193a1010a618ddf5d4fef87da1f97c9fb5c592dc9f57e2ee",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Suda yukarı göç, medium[6] nehirde yumurtlama ile aynı üreme göçü."
+        }
+      ]
+    }
+  ]
+}

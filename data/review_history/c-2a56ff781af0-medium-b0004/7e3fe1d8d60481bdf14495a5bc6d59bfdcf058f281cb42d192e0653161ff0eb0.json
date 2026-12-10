@@ -1,0 +1,190 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-medium-b0004",
+  "checkpoint_sha256": "24d1755a9fd1628c62b0f8718b1d27ea7b993bf14015e06238d526fe67280908",
+  "reviewer": "food_quality_agent_medium_b0004",
+  "producer": "food_hints_agent_medium_b0004",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "014e14fa1651fe2f1e409e86a50f7ec7e10c1ced6ca92a1bad9a0e155ad727a7",
+      "record_sha256": "b731ec8e66f9ef00e3a3ec1a11a98c4a99dae4e20204dd92b09d460951ebf45f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Ramazanda sıra, easy[5] Ramazan ve medium[4] iftar sofrası ile aynı dönem/tüketim bağlamını tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "cd8bdd0abb510113738c15939d3eeca3c370a24df541bacc134edc41dba46064",
+      "record_sha256": "612bd0a229fd55a9732fb7073cf66bdde507d9f0c3c9e537aa63b913f73f0823",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "7e822c57d4c5a830c0935a6e7e9b9d4bbbdf89baf175a25990226c6259dcaa07",
+      "record_sha256": "55a4c0fe9a1ac8783f600cb84d5b65c2aeb3c6e4acf126173e89de1abafc7089",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Un kokusunun dönmesi Türkçede yapay ve belirsiz bir ifade; açıklanabilir ipucu kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "534371e55d1db249633831895dc2b8e25a7a24328e9968a7c93fd46d0d70999a",
+      "record_sha256": "42e0b44c7b55063ba204fa97d88ef0d32038fe85c8d3dbe7752db6c8f2b499c5",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Kuş lokumu cevap kelimesini aynen içeriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "118d9bb1c9a11c9a871d62b3b7fd60be7dbc20f251cd279dae79cb993f31ec21",
+      "record_sha256": "724d0873abfd59948cbf647bf4c1878ca0c3bef83b18bb051502b83b0768e508",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "İftar topundan sonra yudum, easy[4] iftar ipucunun aynı bağlamını tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2a867c3de73aa52172c96e305513ea4651ab46b97a582c60c57125e8e15d50e9",
+      "record_sha256": "f21eb0ff93086b57c4a115ae39e8fe553bd25c61c9fd30f05011248f033e41cb",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kaynatma, easy[0] haşlanmış meyve ile aynı hazırlama işlemini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fb3bdf8e039a2c2d31a256fdd5a57ca414f590f6f8b8e5f53914a3ffa41d0391",
+      "record_sha256": "0a0f459bdb9afeb43d4c5a0ac34684012b053a07e7f686df26af77d473fba89f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Un değil kırık tane, medium[0] iri öğütülmüş buğday ile aynı tane yapısını yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "31633e45625fe5a3a68ec2059d86bd4f7f8fd87ddfbc7ce25c3e61546f720a07",
+      "record_sha256": "60cef5348077665a971c4f678a05fd2e91b8af265f1cd4649c7265906fbca079",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Fırından kırmızı çıkma, medium[2] pişince pembeleşme ile aynı renk değişimini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7d3c882c16ee6e8710c59ba13fa20e5bcbe76df378e403702a3bb6f8e92b39b9",
+      "record_sha256": "c63ad8f505c761755607a333a3f39ac11d47b7f10c65f4f36c5c160ca83cf081",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Portakal suyuyla pişirme, easy[5] portakallı tarif ile aynı tarif ilişkisini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "10d8d5ee5476b6cd6aad4302be49a70868149b424818bd5991a943786a19aaf4",
+      "record_sha256": "e81b5df2ab6a872e1a2698ee12c083d5dd767b6879453f5b9dfb35b1c0bd6011",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kabuğun sertliğiyle içteki sıvı, easy[1] sert kabuk ve medium[1] içindeki su ipuçlarının birleşik tekrarı."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-medium-b0005",
+  "checkpoint_sha256": "6658994da853465b6d94609a8ee7d568ae421a1fd586c74dab2a5d358a981a01",
+  "reviewer": "food_quality_agent_medium_b0005",
+  "producer": "food_hints_agent_medium_b0005",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "9b532a0f983dacd8b63316c6e3d60067f97e7a836063a014e7cd90ce986f30a1",
+      "record_sha256": "2ffcc51647bd20d635d6dd55386fa714062c4439865011b492331dd8be51f773",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Pirinç taneleri, easy[1] pirinç ile aynı temel malzeme ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Fırında üst yüzeyin kararması, medium[2] üstte yanık kabuk ile aynı pişme görünümü."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Tarçını servis öncesi serpme, easy[3] tarçın ile aynı malzeme ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "b4951be8a8889e813ce7601c1d58151ccd8211b0842d732c86339655d708ee39",
+      "record_sha256": "d5f54e0476dc610563c5659f7deef6f9c1f9eaf7851222c72d78f310eb541ef3",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Fazla suyunu bezle çıkarma, medium[0] kabağın suyunu sıkma ile aynı hazırlama adımı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Yoğurda banma, easy[3] yoğurt eşliği ile aynı tüketim ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "d0bd5762d16babf20631c5453d8b07fddf6cdd5e65290d6e28d24acdcfeef375",
+      "record_sha256": "83baea6229d13fc46434ab1ee3e206bd50615483effa7f8959f392a304f12e08",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Dışı tahıllı içi etli, easy[0] kıymalı iç ve easy[1] bulgurlu dış ipuçlarının birleşik tekrarı."
+        }
+      ]
+    },
+    {
+      "record_id": "546e548e320445bcac7e56fa8bf596b78d52651122329be1296d111bb81885f8",
+      "record_sha256": "3e40a7388c5094297374c44c0e98eb4e90e9d7cbed6967d593b6c7712641bfaf",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Tokmağın ritmi, medium[2] tahta tokmakla dövme ile aynı dövme ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Ağır ateşte gece pişmesi, easy[2] uzun pişirme ile aynı süre ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "00bf9b960b008f9f166063c595b9b4847da55636b24b411da5726690e6f812ea",
+      "record_sha256": "a4579abb58a1247527ef9726c32c7f6d8f79715f3f6e5f9ddbfe87e4bf823c66",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Tavada çevirme, hard[0] kabarcık çıkınca çevirme ile aynı hazırlama adımı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Tabakta kule gibi dizme, easy[3] üst üste dizme ile aynı sunum."
+        }
+      ]
+    },
+    {
+      "record_id": "5dfe80e0bb7e82dae0edca39d424b7f45bbf57d1b04530e4861551fc9a8c986c",
+      "record_sha256": "73b96c893c24721ffb93b62a24fa4410ea20b3cb305028422e3bc85d254626c9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Şekerli çıtır, easy[7] çıtır karışım ile aynı doku ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "7990d22cc8f72cd76a9749f5ee7366aea8e53aa76f2de4d4e0511539e5863933",
+      "record_sha256": "54ae625a5f68a64ff7453a4f10a98500381ee21da4e6689270ec1f14e39a8587",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Küçük parçalara ayırma, medium[2] doğrama ile aynı işlem."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Ustanın bıçağıyla kıyma, medium[2] doğrama ile aynı işlem."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Ekmek içine hızlı doldurma, easy[4] ekmek arası ile aynı sunum."
+        }
+      ]
+    },
+    {
+      "record_id": "c9ff979833b3491124556e1d59fa5139ae2ec62814d422025acd03164f58ec55",
+      "record_sha256": "bbdcbb2b696498f0cfcc373a47ee9750480e9bb164a3b450612271f15b05d7db",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Et parçasını bastırma, medium[1] baskı altında kuruma ile aynı üretim adımı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Keskin bıçakla ince kesim, easy[2] ince dilim ile aynı biçim."
+        }
+      ]
+    },
+    {
+      "record_id": "a732975e96617578ad6bfe15206f52e3a3d08da1b1ddcc26161b54841a30b7ae",
+      "record_sha256": "d24b58f8bfd9f4679af5a2a8dc14e03c8a638871e84c149815803cae1328fd3b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Ortadaki boşluğun kalması, medium[1] içi boş küçük meyve ile aynı yapı."
+        }
+      ]
+    },
+    {
+      "record_id": "1fcda25cf511cec890faa16d5df3ccc4050eae1333ddb21d0bf67e941b0fd391",
+      "record_sha256": "5cd9647e6e4ffe7c8c8e836d14b52c9397d734ccda87f0b4c5c5d754ec49f99b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Tozun avuçta yoğun kokusu, easy[1] keskin koku ile aynı aroma ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kızgın yağda kısa açma, hard[0] tohumun yağda kokusunu salması ile aynı işlem."
+        }
+      ]
+    }
+  ]
+}

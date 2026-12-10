@@ -1,0 +1,188 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-hard-b0001",
+  "checkpoint_sha256": "888e8b7cff6c57f0297b68bc0decc5b72600bb79338fa1acfaa3b6ffe9f9d8c4",
+  "reviewer": "food_quality_agent_hard_b0001",
+  "producer": "food_hints_agent_hard_b0001",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "e14aa27a5a1b97f6cfb1497e93161e697ab6081db8b855b205c8e712d3f44e8e",
+      "record_sha256": "12394953be6d45ec72f15abb184b20cffeb3a8c1b2be2f9e5d982eda68a184c8",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c911ad6be778b8d1dec669ecef823e0ea90bd94bf4144b317b2150e2194e0204",
+      "record_sha256": "df6b7d80265adeee8db1a35fb32a73dce8a6621caf1e5022c69785d94f5d0d90",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Havada asılı toz, matchaya özgü anlamlı bağ kurmuyor; herhangi bir öğütülmüş ürüne uyar."
+        }
+      ]
+    },
+    {
+      "record_id": "2db70c9836eb4e88cbcb04ac308f161ebddd36666b231449b157bfff0ff4afe9",
+      "record_sha256": "f480fc345ca4fd100074d62dee28273e71c51433efb259b1a5d1e63efbe1b7c6",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "a7484d455d804805e7eea2e9e3956ac730f036d7822295a4f9e220ce4dfb6d3a",
+      "record_sha256": "065505223105729759dec9d64554998780807137cc799813cfd9d1b3721d026a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Socarrat tek başına uzmanlık terimi; genel kültür oyununda açıklanabilir ilişki kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "290c3ffc6aced92b579ef89d3ab976ba5b0925c9eff556eedadd81bb5ec4ebe4",
+      "record_sha256": "b1df2585d446d5cca878bf0cb485e4d723b29e6f021a9e257a9feb1ff30be3c8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Gimjang tek başına uzmanlık terimi; genel kültür oyununda açıklanabilir ilişki kurmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Acının zamanla yumuşaması güvenilir ayırt edici özellik olarak doğrulanmadı; fermantasyon değişimi ürün ve sürece bağlı."
+        }
+      ]
+    },
+    {
+      "record_id": "6be4eb48d8ca158ea7d46226f02cbbaff9262598ab278e3cf1946cfcad052a76",
+      "record_sha256": "1bc9e3c214941d62b17dd39dfc91563b54815de36964235db2a14375bb5e36ec",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Pasta filata tek başına uzmanlık terimi; Türkçe oyuncu için anlaşılır çağrışım kurmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Taze peynir suyu, easy[7] salamura suyu ve medium[4] suda saklama ile aynı ilişkiyi tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "872adecaea51e6c6bd3671932d4294dd838b4fc67cab667f567eaf5a97ac21e2",
+      "record_sha256": "a620d38ae703a6562baa1f0403fec8b1cb7dbfbdbbdd8eb1031078ad05a8c4e6",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Çiçeğin üç dişi organı botanik açıdan hatalı: üç ayrı dişi organ değil, tek dişi organın üç tepeciği söz konusudur."
+        }
+      ]
+    },
+    {
+      "record_id": "55110b94cbcb3f757d3df000ad6c11fc25d10c90c745719eb5faff996ec53002",
+      "record_sha256": "978588f936bf28beaf48e773a3969dcbe0fbc15e842e519b965cdc9a88b50abf",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Üst yüzeyin yükselmesi, medium[1] kabarma anı ve hard[1] köpükle yükselme ile aynı olayı yeniden anlatıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "24b5b5ebe90f911686fc34744bc9103943b7990ad26a3aa43d2dca627b8e88db",
+      "record_sha256": "1b1b4faa60ce1c8a3c2c4b9db7d6a770bbfd90022c19c2fab918007f983909f3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "fdcc0492134af85a7da88225b0e56ae00ca6f3f2df586a8fe4ed916b02631e3b",
+      "record_sha256": "4747d218250bda708d4d141d87b136237ea75d0ecb534d5cb14e752a746823e0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Çekirdeğin çevresini oyma, medium[7] çekirdek çıkarma ile aynı hazırlama adımını yeniden ifade ediyor."
+        }
+      ]
+    }
+  ]
+}

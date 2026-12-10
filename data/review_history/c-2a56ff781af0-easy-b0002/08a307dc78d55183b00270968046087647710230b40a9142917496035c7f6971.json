@@ -1,0 +1,164 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-easy-b0002",
+  "checkpoint_sha256": "29584d12bca4440d814429803124a209560baa0654c4e40464dae2496ad5b608",
+  "reviewer": "food_quality_agent_easy_b0002",
+  "producer": "food_hints_agent_easy_b0002",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-easy-b0002/824ef29638f8f786bc335cd6d99847fe58bcf9e22eef0a33833e720110c5ebe3.json",
+    "sha256": "824ef29638f8f786bc335cd6d99847fe58bcf9e22eef0a33833e720110c5ebe3"
+  },
+  "records": [
+    {
+      "record_id": "e11703e3a44fad28f943621ca7aa4bf08f3383c483b8ffc3f432c08331db1ade",
+      "record_sha256": "6c07aefcda214c6746a069fb9b39c9687ad441ae21ed4b918d19397b92629d41",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "e11703e3a44fad28f943621ca7aa4bf08f3383c483b8ffc3f432c08331db1ade",
+        "record_sha256": "6c07aefcda214c6746a069fb9b39c9687ad441ae21ed4b918d19397b92629d41"
+      }
+    },
+    {
+      "record_id": "ef4e29178ad8dd2bdbd93167d65b6eb9377d1484addd65479f605e8333da5bf2",
+      "record_sha256": "7b529dc42bf6d6c48c69123855ffb7b644dace2044adc2183c393f78d1a94c7b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "ef4e29178ad8dd2bdbd93167d65b6eb9377d1484addd65479f605e8333da5bf2",
+        "record_sha256": "7b529dc42bf6d6c48c69123855ffb7b644dace2044adc2183c393f78d1a94c7b"
+      }
+    },
+    {
+      "record_id": "3db0f5d1ab58426b9f70d813cd76457a1ac51531cbf01d2c66ab7130d4a59a64",
+      "record_sha256": "04eb6b53cd7cf3a2ac59ff6cd30d25b6bc51db0e50c477bfe6f770cf8b68a0ca",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "6185d4bf472778cb3c74d0acde57def4fc7b6fc19873b2e3ae3f777c33759d13",
+      "record_sha256": "38c448b06309412e39ebc1453dc7c92a9da57c894f7ffccc4351e631d0c414da",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "dc4c694f35d3be936033167c4a45dca1cba2e1b18b39b2f81ba66fc883bdefe7",
+      "record_sha256": "8a9caf4490871e61f05914404f725f271e9970bfc08a8714472cc14dfd05a722",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "6d59974135a927682398cd43dfd920df3bc7a7ea329eac6e0ed373870a559df0",
+      "record_sha256": "5f0779c729341d7434b08a2e3b9e10caca52bee4a38d0365ef680713b712c702",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Tuzun dibe inmesi çözünmüş tuz için tipik ve güvenilir özellik değil."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Yayıkta uzun çalkalama, medium[3] yayık ve easy[6] çalkalama ipuçlarının birleşik tekrarı."
+        }
+      ]
+    },
+    {
+      "record_id": "93c6ec0ede1a4918ab65ae6b14d533d728c97ae9f68194e07cf34ffd97815ad2",
+      "record_sha256": "aaa114bb11f73a50481938f80aa27cc02903c5bdf7e04988035a757ee8747da2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "93c6ec0ede1a4918ab65ae6b14d533d728c97ae9f68194e07cf34ffd97815ad2",
+        "record_sha256": "aaa114bb11f73a50481938f80aa27cc02903c5bdf7e04988035a757ee8747da2"
+      }
+    },
+    {
+      "record_id": "f869ed1e1d64b45f76042b85169476a2c35b5e80abb6b378206dacc9b6f2d0c1",
+      "record_sha256": "41a08efe0401b37b681273e4b9961bfc3e7cc01a523ff34d68a5256767302bf2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "f869ed1e1d64b45f76042b85169476a2c35b5e80abb6b378206dacc9b6f2d0c1",
+        "record_sha256": "41a08efe0401b37b681273e4b9961bfc3e7cc01a523ff34d68a5256767302bf2"
+      }
+    },
+    {
+      "record_id": "26a91cff4128e150f4dddd05bb06ebec30b35d948f23e0c40bf09281dbd4dc44",
+      "record_sha256": "184f8fd8a75905c562d1bd82f427dad43b9b90a709ac799c8e2bd5a9b9018e8c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "26a91cff4128e150f4dddd05bb06ebec30b35d948f23e0c40bf09281dbd4dc44",
+        "record_sha256": "184f8fd8a75905c562d1bd82f427dad43b9b90a709ac799c8e2bd5a9b9018e8c"
+      }
+    },
+    {
+      "record_id": "3b6cf7d7fe931b32c8349c458ad660439f64d15f33423e7b95c708fd93c3bf97",
+      "record_sha256": "c25e3927fe9d6fd88e5bfb084b82149e31e76bd370692c6cfd762025d11cf311",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

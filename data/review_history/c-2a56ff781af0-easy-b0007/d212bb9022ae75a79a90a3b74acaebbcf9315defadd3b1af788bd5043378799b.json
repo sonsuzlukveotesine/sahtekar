@@ -1,0 +1,159 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-easy-b0007",
+  "checkpoint_sha256": "ca117bedc1ae4d2ae6bc59848fe5dd301df424da151798ec3318f70f044efb39",
+  "reviewer": "quality_agent_easy_recovery",
+  "producer": "food_hints_agent_easy_b0007",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "1f11879d7e58028cd220e53ed79039c704d2b8e3411137373991ac2a9b17c832",
+      "record_sha256": "8550292d3633fecf49fee3a27269d884e58174b9a5113abe688cc5c97f888111",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Renkli içim doğal veya ayırt edici bir meyve suyu çağrışımı değil; yapay ifade."
+        }
+      ]
+    },
+    {
+      "record_id": "c2e2e8b1e8d5f76e8a325f8de3421c82e26582d638a693513f9d422257cbf549",
+      "record_sha256": "5b6d6f7ebdf06f473922f93a22217c412bc7d31410f7fd6d90607f7036bbdf47",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kapak altında renkli şurup bulunması gazoz için genel/geçerli bir özellik değil."
+        }
+      ]
+    },
+    {
+      "record_id": "4cbfdaf13eb5e7bffd501b736a35c84dd878ed9f21e675c10f92670aa2e03d3c",
+      "record_sha256": "ce8767b4607748d254ea6e77174aa2be0d61e501e80beccc641780441225cc04",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1a3ec257654b882412bdce457018e1af68da166d83028300811e5b8ed3b1754a",
+      "record_sha256": "3a07033edb084de5e45b4366cb06e3207bc7dfb3a6bb7e8f491286a719678ce1",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "e75a601cccb07c1d749d0aa3e84c77cde0bda02407db19f21085058df4007c24",
+      "record_sha256": "657e2fa55cfffc858576f89ac2eaceabdc23e3cbd914e9960a54b1a820a3765e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Paket açılınca dilimlerin yapışması hard[1] ile aynı ilişkiyi yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "8955b71079f8680befc88f04d67c4782f451d259affb92beba70f13fa959d46d",
+      "record_sha256": "cafce3202912f2e72a31bfcadc1cfd979408945a2f45cb1e3ec875b0268f6397",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1f3690ceb96574b6fe276a482e442e7a06704db3a90792f55f82b04e843fcc12",
+      "record_sha256": "f8feca3ab4f2694345fa2eb43aecd62303ec43f7313a17d83165d8a3ac962ec0",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "a1a3c43510d98cb59ece1c5202fa71d874df4203ef21bcdd809918b3ef87fc9d",
+      "record_sha256": "f1ae67a73da384dddff7db88d4d409760c814d5d45752210937ead4c687f5116",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "00c0679c61048985325a5924cc3f8798dc9e28f0b4a8025985368661580ec236",
+      "record_sha256": "409462ed3a52b988b8107852aafb0ff90ff94fea0687cb9183d5c326e6c405eb",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Göze kaçan keskin damla sirkeyi güvenilir biçimde çağrıştırmıyor; alakasız kazaya dayanıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "ca9e808fc549288acdbb4bc430acd3c0b9fa3907e8dd78e2f76aa327cb00d63c",
+      "record_sha256": "5f9759b495f2d1aa2d4ec7ce00ae567045c53c583ec5fe8415b2b87e6dfe8650",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ],
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-easy-b0007/b0af9c830c9f42be39c59aec142283c2bd5feb745dfd9b2426e952a5ad48fe64.json",
+    "sha256": "b0af9c830c9f42be39c59aec142283c2bd5feb745dfd9b2426e952a5ad48fe64"
+  }
+}

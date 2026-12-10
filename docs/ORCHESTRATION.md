@@ -12,7 +12,9 @@ Custom agent TOML dosyalarının runtime tarafından otomatik keşfi henüz doğ
 - Bu CLI için doğrulanmış bir maksimum delegation depth yapılandırma anahtarı yoktur. Tek seviyeli görev ağacı kuralı görev talimatlarıyla uygulanır: yalnızca Orchestrator subagent başlatır; subagent başka subagent başlatmaz. Bu kural teknik sandbox sınırı olarak sunulmaz.
 - Başlangıç batch boyutu **10 oyun kelimesidir**; pilot sonuçlarındaki kalite, süre ve bağlam kullanımı ölçülerek değiştirilebilir.
 - Sıra: kategori bazlı kelime adayları ve sınıflandırma → seçilmiş kelimeler için ipuçları → bağımsız semantik inceleme ve yapısal doğrulama → onaylı kayıtların kontrollü merge işlemi → oyun testleri ve strict validation → production build. Bağımsız batch'ler uygun slotlar içinde paralel işlenebilir.
-- `Ülkeler` kategorisinde 300 benzersiz ve kaliteli öğe hedefi çözülmemiş ürün kararıdır. Kullanıcı onayı olmadan kategori kapsamı değiştirilmez veya sayı yapay veriyle doldurulmaz.
+- Kategori üretim sırası `ROADMAP.md` içinde tanımlıdır. Tamamlanan Doğa ve kamp, Spor, Coğrafya ve Sanat'tan sonra Yiyecek ve içecek üretilir. Ünlüler, diğer 29 kategori tamamlandıktan sonra son sırada başlatılır. Bu plan kategori kimliklerini, veri şemasını, legacy kayıtları veya oyun arayüzündeki sırayı değiştirmez.
+- Bir kategori 300 runtime kelimeye ve 100/100/100 zorluk kotasına ulaşıp planlı batch'leri MERGED olduğunda `AGENTS.md` checkpoint'i uygulanır; sonraki kategoriye kullanıcı talimatı olmadan geçilmez.
+- `Ülkeler` BLOCKED durumunda kalır. Onaylanan gelecek kapsam “Ülkeler ve tarihi devletler”dir; bugünkü blokajı kaldırmaz. Kaliteyi düşürerek hedef doldurulmaz.
 
 ## Görev sözleşmesi ve dosya sahipliği
 

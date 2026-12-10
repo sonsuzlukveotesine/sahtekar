@@ -1,0 +1,256 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-easy-b0005",
+  "checkpoint_sha256": "56b95b794f7b98cb4f383812ed93a6ad11b9fdb19312473a8d152a54dfc3ea9f",
+  "reviewer": "food_quality_agent_easy_b0005",
+  "producer": "food_hints_agent_easy_b0005",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "ec9dc11f449c388033d7441b441aed5076709d9b0c44b8024333133dfe62dbdc",
+      "record_sha256": "a97d388160dca9ca95a1dbb1335c5686f695279910018b11ccd84a2cb289f06c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Topraktan çıkan yumru, easy[0] toprak altı yumru ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "4596486a3b45923d63e8ebf0f055925e4c8f8a3755afcfb4cd1979ba959ab935",
+      "record_sha256": "c9f4a4d16b3dce3e2c04ea6bf9a4b317bc33ccb170cda0edce649d06105158d9",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "3356ba2e3dcf9e2f86b55a4d181d2aae9550ff2129a4c3e5eee9d73d2f4ac41f",
+      "record_sha256": "aea17eab6103d626c994be4b0c52016480031d709c79af4b34752dc71285787c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Mısır nişastası cevap kelimesini aynen içeriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "944d3567be1bab75b5c920d24220f781f6dbdb824d6f028e1fc004f92f331b42",
+      "record_sha256": "6587bf043df5c6ea9218934dfae89a980af0239a53f9b720ea1b620dfde75b53",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kabuktan çıkarma, easy[7] ayıklama ile aynı işlem."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Sarı çiçekten kılıf güvenilir değil; bezelye çiçekleri çoğunlukla beyaz veya mor tonludur."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Bıçaksız ayıklama, easy[7] ayıklama ile aynı işlem."
+        }
+      ]
+    },
+    {
+      "record_id": "f1fd47ee409999563a18f4c70027a5d3138527cc6cdf2aa676abcafdbd001d18",
+      "record_sha256": "04381fe30ffe5f9f07aec6356c819504e39a63199db0844381051480fb3fb43c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Küçük ağaççıkların dallanması, easy[0] yeşil küçük ağaç ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "f9157e34dc326cd1d7d364ce2ba7e8cdb60645a8a24ec8747ebfbe18c7d00346",
+      "record_sha256": "6db3c142c9395e0cb20ddddf4c6e9f8f5fa295297d531969923f9e4cbc15feba",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Ekşi tat, easy[0] ekşi kırmızı meyve ipucunun aynı tat ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Çekirdek çıkarıcı aparatı, medium[0] çekirdeği çıkarma ile aynı işlem."
+        }
+      ]
+    },
+    {
+      "record_id": "f3c42fa8f52ba0945d35c6986340779c6c991521a5cb0253735105c5a302d39e",
+      "record_sha256": "23ac9ad763ee952d5b68deb2882c53b98c7e1c09cd380ce4c51086e1db0aa340",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Can eriği cevabın erik kökünü doğrudan içeriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "0b99570ba685f52a52d2e8ed90b4f58e30dc1b26d7d5876716bfbd1d2896963c",
+      "record_sha256": "94533b9b71993775a6a06204fffb944880039633cc7fc0f93c21fc7431de3294",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Kremalı kat, easy[7] sandviç kremalı ile aynı dolgu."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Tatlıda ufalanmış taban, medium[2] tatlı tabanı ve medium[3] ufalanan doku birleşik tekrarı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "İki kat arasında krema, easy[7] sandviç kremalı ile aynı ürün çeşidi."
+        }
+      ]
+    },
+    {
+      "record_id": "f465bda45191208c5cc84d181a5fcf4a1704b33fcf110b52dec1ff91eaf3d6db",
+      "record_sha256": "6638f7ab8c2ec17cec5b9c68efefd3c9685e3d76ee4b7269bebe46dfb5775210",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Tost makinesi cevap kelimesini aynen içeriyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Bastırılmış ekmek, easy[7] bastırma ile aynı işlem."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Kızarmış çizgiler, medium[0] ızgara izleri ile aynı görünüm."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Ortadan çapraz kesme, medium[3] üçgen kesim ile aynı kesim."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Dışına yağ sürme, medium[2] tereyağı sürme ile aynı hazırlama."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kâğıda sarılmış üçgen, medium[3] üçgen kesim ve medium[6] paket servis ilişkilerinin birleşik tekrarı."
+        }
+      ]
+    },
+    {
+      "record_id": "1c9e80e68f654857494e0750095857fbee8db3d3f32684474c90769d014042ab",
+      "record_sha256": "57d2f5516d752031db76dfaa9b20e4b90cce78dd25a6ad7e0630123c945b8aad",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Dönen pişirme cevabın dön- kökünü ve adının doğrudan türevini veriyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Dik duran et kulesi, easy[0] dikey şiş ve easy[1] et ilişkilerinin birleşik tekrarı."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "9d01f7300c54f72460018a1a583eeaf8cc25fbce503c8d8934b4d49311bc23b7",
+    "batch_id": "c-2a56ff781af0-easy-b0003",
+    "runtime": {
+      "word": "Çilek",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kırmızı meyve",
+          "Yeşil yapraklı taç",
+          "Küçük çekirdekler",
+          "Yaz meyvesi",
+          "Reçel",
+          "Pasta üstü",
+          "Tatlı koku",
+          "Meyve sepeti",
+          "Sütlü tatlı"
+        ],
+        "medium": [
+          "Meyve sapını ayıklama",
+          "Kremayla eşlik",
+          "Tarlada toplama",
+          "Yıkanınca çabuk ezilme",
+          "Dilimlenmiş sunum",
+          "Yoğurda karıştırma",
+          "Meyve suyu",
+          "Küçük kalp şekli",
+          "Sulu kırmızı iç"
+        ],
+        "hard": [
+          "Bitkinin alçak gövdesi",
+          "Fidede beyaz çiçek",
+          "Toprağa yayılan sürgün",
+          "Soğuk tatlıya renk",
+          "Elle koparınca sap",
+          "Meyve sosunda püre",
+          "Kısa raf ömrü",
+          "İri seçme",
+          "Çikolata kaplı lokma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "easy: Yaygın meyve; kırmızı renk, çekirdekli yüzey, ilkbahar, reçel, pasta, süt, seracılık. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "232270889228935d452c391bcbfde768e71a30c6fc3377fe5d3c8db9b36dc699",
+    "batch_id": "c-2a56ff781af0-easy-b0003",
+    "runtime": {
+      "word": "Üzüm",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Salkım",
+          "Asma",
+          "Küçük taneler",
+          "Çekirdek",
+          "Bağ",
+          "Meyve suyu",
+          "Şarap",
+          "Mor renk",
+          "Yeşil çeşit"
+        ],
+        "medium": [
+          "Dalından koparma",
+          "Kuru çeşidi",
+          "Pekmez",
+          "Bağ bozumu",
+          "Taneli kabuk",
+          "Çekirdeksiz tür",
+          "Salata eşliği",
+          "Yaprak sarma",
+          "Meyve tabağı"
+        ],
+        "hard": [
+          "Tane patlayınca su",
+          "Olgun salkım ağırlığı",
+          "Bağ makası",
+          "Şıra",
+          "Güneşte kurutma",
+          "Asmanın gölgesi",
+          "Sapından tek tek ayırma",
+          "Mayalanan su",
+          "Tanelerde puslu yüzey"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "easy: Yaygın salkım meyvesi; asma, tane, çekirdek, bağ, pekmez, kuru meyve, sonbahar. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c2b57723d5053b1a9bff57c332eb56c2abfba91f709ed4c8606ddcdf5d59896b",
+    "batch_id": "c-2a56ff781af0-easy-b0003",
+    "runtime": {
+      "word": "Armut",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Meyve",
+          "Yeşil kabuk",
+          "Sap",
+          "Tatlı sulu iç",
+          "Ağaç",
+          "Meyve sepeti",
+          "Çekirdek",
+          "Uzun boyunlu biçim",
+          "Komposto"
+        ],
+        "medium": [
+          "Olgunlaşınca yumuşama",
+          "Kabuk soyma",
+          "Dilim kararması",
+          "Reçel",
+          "Kışlık meyve",
+          "Tatlıda pişirme",
+          "Suyu damlayan lokma",
+          "Sarı çeşit",
+          "Pazar tezgâhı"
+        ],
+        "hard": [
+          "Dar boyundan genişleyen gövde",
+          "Ağaçtan düşen meyve",
+          "Şurupta bütün pişirme",
+          "İçte çekirdek yuvası",
+          "Elle bastırıp olgunluk anlama",
+          "Püreye dönüşme",
+          "Meyve presi",
+          "Kabukta kahverengi benek",
+          "Çatalda yumuşak dilim"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "easy: Yaygın meyve; ağaç, sap, biçim, kabuk, sulu doku, komposto, meyve tabağı. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4a5adcc501ec06d0b5b56ff7d2d9c7efe997fd25fd78f79fd29677cf514c682b",
+    "batch_id": "c-2a56ff781af0-easy-b0003",
+    "runtime": {
+      "word": "Kiraz",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kırmızı meyve",
+          "Çift sap",
+          "Tek çekirdek",
+          "Yaz",
+          "Ağaç",
+          "Küçük yuvarlak tane",
+          "Meyve tabağı",
+          "Tatlı tat",
+          "Kulağa küpe şakası"
+        ],
+        "medium": [
+          "Sapından koparma",
+          "Çekirdeği çıkarma",
+          "Pazarda küçük kasa",
+          "Koyu bordo çeşit",
+          "Meyve reçeli",
+          "Soğuk servis",
+          "İnce kabuk",
+          "Pasta üstünde tek tane",
+          "Ağızda sulu lokma"
+        ],
+        "hard": [
+          "Çiçeğinden yaz meyvesi",
+          "Çekirdek çıkarma aparatı",
+          "Ağaçta erken yaz hasadı",
+          "Meyve suyu lekesi",
+          "Yüksek dalda toplama",
+          "Parlak yuvarlak yüzey",
+          "Sapın yeşil kalması",
+          "Pasta süsü",
+          "Kompostoda bütün tane"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "easy: Yaygın yaz meyvesi; çift sap, çekirdek, kırmızı renk, ağaç, mevsim, tatlılık, meyve tabağı. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d9f3674a510d9cea7e17f0de875f7960ba844708dd99aec139f7777bc2360f54",
+    "batch_id": "c-2a56ff781af0-easy-b0003",
+    "runtime": {
+      "word": "Soğan",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kat kat kabuk",
+          "Doğrarken göz yaşartma",
+          "Yemek başlangıcı",
+          "Kuru kabuk",
+          "Tava",
+          "Keskin koku",
+          "Kök sebze",
+          "Halka dilim",
+          "Salata"
+        ],
+        "medium": [
+          "Kavurma",
+          "Mor çeşit",
+          "Karamelize etme",
+          "Küp doğrama",
+          "Yeşil filiz",
+          "Sarımsak eşliği",
+          "Tencere tabanı",
+          "Çiğ tüketim",
+          "Çorbanın temel aroması"
+        ],
+        "hard": [
+          "Keserken uçucu gaz",
+          "İnce zarlı katlar",
+          "Kızarınca tatlılaşma",
+          "Kabuk altındaki halka",
+          "Pazarda file",
+          "Yemeklik doğrama sesi",
+          "Közde yumuşama",
+          "Turşuluk küçük tür",
+          "Kuru yerde saklama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "easy: Yaygın mutfak sebzesi; katman, soyma, göz yaşarması, kavurma, salata, halka, keskin koku. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "70d434667cd1751edef400eed1bb153afe146cf80f137ce75e8122598eda7a28",
+    "batch_id": "c-2a56ff781af0-easy-b0003",
+    "runtime": {
+      "word": "Sarımsak",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Dişler",
+          "Keskin koku",
+          "Beyaz baş",
+          "Ezme",
+          "Yemek baharatı",
+          "Yoğurt sosu",
+          "Tava",
+          "Kuru kabuk",
+          "Mutfak"
+        ],
+        "medium": [
+          "Havanda dövme",
+          "İnce doğrama",
+          "Zeytinyağında kızarma",
+          "Közleme",
+          "Turşu",
+          "Başından diş ayırma",
+          "Soluk mor kabuk",
+          "Çiğ acılık",
+          "Ağızda kalan koku"
+        ],
+        "hard": [
+          "Allicin kokusu",
+          "Bıçakla ezince koku",
+          "Kızgın yağda çabuk yanma",
+          "Bir başta çok diş",
+          "Kabuk sıyırma",
+          "Akdeniz soslarında ezme",
+          "Asılı örgü",
+          "Közde kremamsı iç",
+          "Dövülmüş dişin suyunu salması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "easy: Yaygın aromatik sebze; diş, kabuk, ezme, yoğun koku, yoğurtlu sos, tencere, bağ. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0b1544348df91caa2230b6effd4fb13c95f4eb81db5e2b0b80e0f62094c1ce27",
+    "batch_id": "c-2a56ff781af0-easy-b0003",
+    "runtime": {
+      "word": "Biber",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kırmızı veya yeşil",
+          "Acı tat",
+          "Dolmalık tür",
+          "Çekirdekli iç",
+          "Salata",
+          "Közleme",
+          "Yemeklik sebze",
+          "Uzun şekil",
+          "Sap"
+        ],
+        "medium": [
+          "Kırmızı baharat tozu",
+          "Kapya",
+          "Tavada kızartma",
+          "Çekirdeğini çıkarma",
+          "Turşu",
+          "Kavrulmuş kabuk",
+          "Sivri çeşit",
+          "Sos yapımı",
+          "Sera"
+        ],
+        "hard": [
+          "Acılık ölçüsü",
+          "Kızarınca yumuşayan et",
+          "Dumanlı köz kokusu",
+          "Kışlık ipe dizme",
+          "Çekirdek yuvası",
+          "Renk değiştirerek olgunlaşma",
+          "İnce halka kesim",
+          "Kışlık kurutma",
+          "Mangalda kabarma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "easy: Yaygın sebze; yeşil/kırmızı renk, çekirdek, acılık, dolma, salata, közleme, sap. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "702dd500dc3d2cda9a0a2be1843129be8a56d27754622b0613f059c72a43d06f",
+    "batch_id": "c-2a56ff781af0-easy-b0003",
+    "runtime": {
+      "word": "Pirinç",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Beyaz taneler",
+          "Pilav",
+          "Suda haşlama",
+          "Tencere",
+          "Çuval",
+          "Nişasta",
+          "Sütlaç",
+          "Küçük uzun tane",
+          "Asya mutfağı"
+        ],
+        "medium": [
+          "Suyla yıkama",
+          "Suyu çekme",
+          "Yapışkan çeşit",
+          "Tarlada su",
+          "Lapa",
+          "Tane tane",
+          "Dolma içi",
+          "Nişastalı su",
+          "Paket ölçüsü"
+        ],
+        "hard": [
+          "Çeltik bitkisi",
+          "Kabuk soyma",
+          "Hasattan sonra kurutma",
+          "Basmati çeşidi",
+          "Tencere dibinde tutma",
+          "Buharda pişirme",
+          "Islak taneleri süzme",
+          "Kremalı tatlıda şişme",
+          "Ölçüyle su ekleme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "easy: Yaygın tahıl ürünü; beyaz tane, pilav, haşlama, su çekme, sütlaç, çuval, elek. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3071d71410a0160c02b7f36495d336de0d9a035e25f31dfa46db6469fef8a727",
+    "batch_id": "c-2a56ff781af0-easy-b0003",
+    "runtime": {
+      "word": "Erişte",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kesilmiş hamur",
+          "Haşlama",
+          "Tencere",
+          "Yoğurt sosu",
+          "Un",
+          "Şerit biçimi",
+          "Ev yapımı",
+          "Kuru paket",
+          "Tereyağı"
+        ],
+        "medium": [
+          "Hamur açma",
+          "İnce dilimleme",
+          "Güneşte kurutma",
+          "Çorba içine",
+          "Cevizli servis",
+          "Evde kış hazırlığı",
+          "Süzgeç",
+          "Kavurarak pişirme",
+          "Yumurta hamuru"
+        ],
+        "hard": [
+          "Unlu bez üstünde kuruma",
+          "Kışlık bez torbada saklama",
+          "Kavanozda saklama",
+          "Hamurun rulo kesimi",
+          "Kuru tanelerin kırılması",
+          "Kaynar suda yumuşama",
+          "Köy mutfağı hazırlığı",
+          "Yağda hafif kavurma",
+          "Büyük hamur bezesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "easy: Evde ve markette tanınan hamur ürünü; kesme şerit, kurutma, kaynatma, yoğurt, tencere, un, tabak. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "70f015e23f33082aeb333f24cef41358916d60fe5f5a19ee3fd366c5a5a2c0e9",
+    "batch_id": "c-2a56ff781af0-easy-b0003",
+    "runtime": {
+      "word": "Su",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Susuzluk",
+          "Bardak",
+          "Şeffaf",
+          "İçmek",
+          "Musluk",
+          "Şişe",
+          "Yaşam kaynağı",
+          "Soğuk içecek",
+          "Kaynama"
+        ],
+        "medium": [
+          "Buz",
+          "Yağmur",
+          "Çeşme",
+          "Arıtma",
+          "Pınar",
+          "Termos",
+          "Matarada taşıma",
+          "Yemekte eşlik",
+          "Hidrasyon"
+        ],
+        "hard": [
+          "H2O",
+          "Denizden buhar",
+          "Damla",
+          "Donunca genişleme",
+          "Tatsız içim",
+          "Buharlaşma",
+          "Vücut sıcaklığında terleme",
+          "Mineral içeriği",
+          "Camda buğu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "easy: En temel içecek; bardak, susuzluk, şişe, pınar, soğukluk, yemek masası, kaynatma. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

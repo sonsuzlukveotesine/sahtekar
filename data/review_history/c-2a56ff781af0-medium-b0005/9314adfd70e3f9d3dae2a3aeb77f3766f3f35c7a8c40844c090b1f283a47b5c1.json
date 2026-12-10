@@ -1,0 +1,198 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-medium-b0005",
+  "checkpoint_sha256": "fcbad86c3b90493576bc07efcd9a13f5ca4172fc17d2f8c7e57d166ca96b483b",
+  "reviewer": "food_quality_agent_medium_b0005",
+  "producer": "food_hints_agent_medium_b0005",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-medium-b0005/3d0bc92b3e93146c610a804ebe0a40017838f502099cf2471f2334837d36fe84.json",
+    "sha256": "3d0bc92b3e93146c610a804ebe0a40017838f502099cf2471f2334837d36fe84"
+  },
+  "records": [
+    {
+      "record_id": "9b532a0f983dacd8b63316c6e3d60067f97e7a836063a014e7cd90ce986f30a1",
+      "record_sha256": "c2d42048910b230b7124f7d1349b7a8c54ce32d462ccebf7a2d1628eb82131e6",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b4951be8a8889e813ce7601c1d58151ccd8211b0842d732c86339655d708ee39",
+      "record_sha256": "298d29ededaf3679ade526ad18626794d3e55fea37d9eda0e4d8d5e9c58ff4d9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Dereotu kokulu harç, easy[5] dereotu ipucunun aynı malzeme ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Sebze hamurunun kızgın yağla buluşması, easy[2] tavada kızartma ve medium[2] kızgın yağ ile aynı pişirme."
+        }
+      ]
+    },
+    {
+      "record_id": "d0bd5762d16babf20631c5453d8b07fddf6cdd5e65290d6e28d24acdcfeef375",
+      "record_sha256": "a9d8661cde01c195419cd47359f4d36a781a07fa51526b91b1743db3b2a6df75",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Dış kabuğu ince tutma, hard[0] avuçta ince duvar açma ile aynı biçimlendirme işlemi."
+        }
+      ]
+    },
+    {
+      "record_id": "546e548e320445bcac7e56fa8bf596b78d52651122329be1296d111bb81885f8",
+      "record_sha256": "e7a7880178295bd64f5cecaa322e5f959abaf494d6d7f69c7bc998df1f23a798",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Üstte baharatlı yağ izi, medium[4] üstüne kızgın yağ ve hard[5] tereyağlı kırmızı üst ile aynı sunum."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kazan başında kalabalık, easy[3] düğün sofrası ve medium[8] toplu yemek ilişkisini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "00bf9b960b008f9f166063c595b9b4847da55636b24b411da5726690e6f812ea",
+      "record_sha256": "4c247386c32e39c5e13fe22d5fdfefc544f140a624e6786465a76e4f77efdba7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Şurubun katların arasına akması, easy[2] şurup ve easy[3] üst üste dizme ipuçlarının birleşik tekrarı."
+        }
+      ]
+    },
+    {
+      "record_id": "5dfe80e0bb7e82dae0edca39d424b7f45bbf57d1b04530e4861551fc9a8c986c",
+      "record_sha256": "d0678b9926449964be27eec5f1f424e6112ebdf15a61a0d40f3da8fe42d43065",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "7990d22cc8f72cd76a9749f5ee7366aea8e53aa76f2de4d4e0511539e5863933",
+      "record_sha256": "6940a58635935f8c237afed18d703309179524985058decf340e47b78107cc04",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Tuzla kekik ekleme, medium[0] kekik ve easy[3] baharat ile aynı baharatlama ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Şişteki katmanların kıvrımı, easy[5] şiş ve hard[0] şişe sarılıp pişirme ile aynı şiş düzeni."
+        }
+      ]
+    },
+    {
+      "record_id": "c9ff979833b3491124556e1d59fa5139ae2ec62814d422025acd03164f58ec55",
+      "record_sha256": "a04c7d68e3f63d2950f8f17f668e521a66d26758ed934965d45a67c7639aac39",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Tavada yumurtayla buluşma, easy[4] yumurtalı pişirme ile aynı yemek kullanımı."
+        }
+      ]
+    },
+    {
+      "record_id": "a732975e96617578ad6bfe15206f52e3a3d08da1b1ddcc26161b54841a30b7ae",
+      "record_sha256": "b8ab3824ef7796704b03968654f2deefd8550c8f64e5bfac9b6163733222dee5",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1fcda25cf511cec890faa16d5df3ccc4050eae1333ddb21d0bf67e941b0fd391",
+      "record_sha256": "84130336db7780cd20587b75069e22182a650aabe0678eabe2c4969fd390cdc4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Turşu salamurasına katma kimyon için yaygın ve ayırt edici kullanım değil; daha tipik baharat ilişkisi gerekli."
+        }
+      ]
+    }
+  ]
+}

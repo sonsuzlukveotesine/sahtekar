@@ -1,0 +1,232 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-hard-b0003",
+  "checkpoint_sha256": "b66a52b4309da3d9639f1c8979688fc4c5a8cb0f2d9baa3cb7269d363c1d65fe",
+  "reviewer": "food_quality_agent_hard_b0003",
+  "producer": "food_hints_agent_hard_b0003",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "30b4cdcf5496a88bd6f2a7caf8b72aaa045434a6e7b5eb12397ca3aef37d1d25",
+      "record_sha256": "819529df22076b8c5c2e38d0240007b169a2aa4b8208d3b15f82ce47a0bdfa27",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "0802a7670cbf201ef8837935bd118e57f7bbef7c9f63b4eda92918c841651cf7",
+      "record_sha256": "f3e3e8a13d06db9e068baa603d4ed3f2e6830f22169b40998ae8222d8e0270b8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Parmigiano Reggiano cevap kelimesinin aynı ürüne ait tam adıdır; alternatif isim cevabı sızdırıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Aylarca olgunlaşma, medium[1] uzun bekletme ipucunun aynı üretim aşaması."
+        }
+      ]
+    },
+    {
+      "record_id": "792dbec1c05e39412e5edc4039f5f38da934d39aadbcfbbe2cbad04ae128a482",
+      "record_sha256": "f9ffb08c1bc08f7b6af67a1448ea1fe0543f276f8eeea4c83075199a09bcbe03",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Hamura bastırma, easy[5] üstte parmak çukurları ile aynı çukur açma ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Parmakla açılan oyuklar, easy[5] üstte parmak çukurları ipucunun yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kabuk üstünde tuz, medium[3] iri tuz kristalleri ile aynı yüzey malzemesi."
+        }
+      ]
+    },
+    {
+      "record_id": "a72b490f254e398c5376f22b04763962960a43587408e33d0dbb01b3e9e298e8",
+      "record_sha256": "d24be3558ec8b385169c5090f5bbf38e4ac37acc6b165fb7d27539751d2d823a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Bir lokmalık seçenekler, easy[8] küçük porsiyon ile aynı boyut ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Küçük tabak kültürü, easy[0] İspanyol küçük tabak ipucunun yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "İçeceğin yanında sunma, medium[2] içecek yanında ipucunun yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Çeşitleri paylaşma, easy[1] paylaşmalık lokma ile aynı tüketim bağlamı."
+        }
+      ]
+    },
+    {
+      "record_id": "b4fcd079bf6cba4aedabb6d0cb75a62f4637f79517b02d16479f79a177220c65",
+      "record_sha256": "7d40ec41273f49556bbb8f3736b927b306d096c0b4befc15b24443534128e976",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Meze tabağı, easy[2] meze ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "51e5c985c03bc1e8674a385409291a243b9996bad180d004804ceb43582e9b70",
+      "record_sha256": "47890d8ff14c306beeeb9eecdcb5bbe8541f21785105cd9c190bbcdafda57055",
+      "decision": "REVISE",
+      "word_decision": "REVISE",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Baharat karışımı cevabı toz baharat olarak kurarken medium[3] soslu yemek cevabı yemek/sos anlamına kaydırıyor; tek kayıt içinde anlam tutarsızlığı."
+        },
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Soslu yemek, easy[0] baharat karışımıyla tanımlanan başka anlamı kullanıyor; oyuncuya hangi kavramın cevap olduğunu belirsizleştiriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d8eb8ca3d5505bb22ba5a86fa6df6719eec0368b4d6c52ae8ea4ed00a0cbc4bc",
+      "record_sha256": "9653b056868cf7ac7e230ef9797e05c2f3a2df9a97ff6e1b81a8f37aa6b075fa",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Peynirle uzayan sıcak doku polentanın kendisine ait ayırt edici bir özellik değil; eklenen peynire bağlı."
+        }
+      ]
+    },
+    {
+      "record_id": "c50f2cb4b2c550b2c309c8f7466c1f1bb96f92396762ba62879dc97ac2ab397c",
+      "record_sha256": "99dc05a78ec2acffcb48a5a36f2d729ef8769d11c183032ee4281c22cf500dfe",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Cheddar kasabası cevap kelimesinin İngilizce özgün yazılışını doğrudan veriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a0348b08c1a53dc955ab108e32935ee903a4130f4390fc7ac8c887d3a742877b",
+      "record_sha256": "8a129752db5d519160b069a6c46902833e26871b6c4eb4813846040936bafc11",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Fıstık ezmesi cevabın ayırt edici fıstık kökünü doğrudan veriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "bc57a289b05b7c57d3aa629a07d6d8a95f685bfa417bb6ba5516c728e758361a",
+      "record_sha256": "58a5da517ffd91e2dbb488c5d0aee250b45e981d6cd410d9d59dd8ad53fca35e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Balzamik kokunun yükselmesi, cevap kelimesinin yazım varyantını doğrudan içeriyor."
+        }
+      ]
+    }
+  ]
+}

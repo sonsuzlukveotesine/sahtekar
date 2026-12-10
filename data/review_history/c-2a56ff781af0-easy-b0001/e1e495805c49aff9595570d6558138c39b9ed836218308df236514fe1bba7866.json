@@ -1,0 +1,157 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-easy-b0001",
+  "checkpoint_sha256": "bafae47df9ab88341db717c70e9f10ca7487464d8c3985d535291baf421d176c",
+  "reviewer": "food_quality_agent_easy_b0001",
+  "producer": "food_hints_agent_easy_b0001",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-easy-b0001/e9d661ef914cb66e807e195d79b446ef3e5525940dc98b96deec4f5abb53c099.json",
+    "sha256": "e9d661ef914cb66e807e195d79b446ef3e5525940dc98b96deec4f5abb53c099"
+  },
+  "records": [
+    {
+      "record_id": "aa698266bd2ada1783bbf7c63e1205093fd8c06fc4dfe1484ab399a0635bbc35",
+      "record_sha256": "dcbc2c90dc5f2b09d3058a5367ee6f8f82274658cb28c628e87d26246141c8b2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "228665462b05b02892e4038ace78016bc438b1674682c5929034e483c947e2c4",
+      "record_sha256": "e313866e3de1c7b9ded80b45e4df4774ef5919f7646dceb77cca6274983af07e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "228665462b05b02892e4038ace78016bc438b1674682c5929034e483c947e2c4",
+        "record_sha256": "e313866e3de1c7b9ded80b45e4df4774ef5919f7646dceb77cca6274983af07e"
+      }
+    },
+    {
+      "record_id": "8c32981dc6a98c4af65a428e194d9d2a1f629e55b526b3fbf16b132bd998432d",
+      "record_sha256": "3b411eca9b80bf995d57e5344573af501631cef1b3163df9c40d188daa910e63",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "90472607eb79db85cc48e48c21dd69617dbccd2fb153cdf964110c14606c005a",
+      "record_sha256": "67b4a51d751e05204117f7acb315762bbea0b1130c364193245aadc65342e180",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "90472607eb79db85cc48e48c21dd69617dbccd2fb153cdf964110c14606c005a",
+        "record_sha256": "67b4a51d751e05204117f7acb315762bbea0b1130c364193245aadc65342e180"
+      }
+    },
+    {
+      "record_id": "575386552a3ee5558b6e72e17e81292ddc1b00eae21b6d35c6e9db01dc06872f",
+      "record_sha256": "893b6c36efa040bfbee2758f1a21c4e27e1e82ac55483a4ae42dd96d720c963a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "İtalyan sofrasında ilk sıcak tabak, easy[1] İtalyan sofrası çağrışımını yeniden ifade ediyor; farklı ilişki gerekli."
+        }
+      ]
+    },
+    {
+      "record_id": "7b8e3bb11c416f3f28ba6e953fbe9294633b3837c19858c44d7a7b7fbfb098e7",
+      "record_sha256": "f2e3c7c93e32d7d2ab801b247b5729dcce70300314ad519c62bbc1190a839818",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Ekşi şerbetin karafı, medium[2] şerbet ve easy[5] sürahi ilişkisinin birleşik yeniden ifadesi; ayrı ilişki değil."
+        }
+      ]
+    },
+    {
+      "record_id": "c6c6a320a63fd80e54d3ef902585fbc21da089f32cfb516524cc18c4fe332fc0",
+      "record_sha256": "ce4b691e8a61e26b5de8fd38f0b9777c38eab8fc8827dd800f826b98cccf28e9",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "472e4d9ebb391a5659cdc74befbb748a694e5158876b3a00905bd41b0af3a89c",
+      "record_sha256": "045e873c2a3df0a811284e24c3a8b5a4d67b61781ef603947024d253b3d6ef32",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "94e10ea557a969794679b0f1947512a5e53ad59e6746f5c2eee02e7744838424",
+      "record_sha256": "4822128c4e74b738db18eef490e2f26410899f4f7b1c74021280e05d87461315",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "e817c8677feee856ce157332231f92cee3c68a56b70632519fa55495d1bf228a",
+      "record_sha256": "911bdbfa22f8a86832349dd316c0d0a4e4d21fd47fdc2dc3ba9970e7517d77fb",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "e817c8677feee856ce157332231f92cee3c68a56b70632519fa55495d1bf228a",
+        "record_sha256": "911bdbfa22f8a86832349dd316c0d0a4e4d21fd47fdc2dc3ba9970e7517d77fb"
+      }
+    }
+  ]
+}

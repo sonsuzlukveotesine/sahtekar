@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "a8c9ce9f4442576aca213685f2d951cde2a8cb6ace7c96246ddd7609f318b541",
+    "batch_id": "c-2a56ff781af0-hard-b0005",
+    "runtime": {
+      "word": "Keten tohumu",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Lif",
+          "Omega üç",
+          "Kahvaltı kasesi",
+          "Yoğurt",
+          "Bitkisel yağ",
+          "Küçük taneler",
+          "Kahverengi",
+          "Sağlıklı beslenme",
+          "Öğütme"
+        ],
+        "medium": [
+          "Suda bekletme",
+          "Jelleşme",
+          "Kraker",
+          "Smoothie",
+          "Ekmeğin üstü",
+          "Altın sarısı",
+          "Şişen kabuk",
+          "Salata dokusu",
+          "Bitkisel protein"
+        ],
+        "hard": [
+          "Kumaş bitkisi",
+          "Kapsül hasadı",
+          "Bağırsak ritmi",
+          "Çözünebilir lif",
+          "Tarlada mavi çiçek",
+          "Tohum presi",
+          "İskandinav mutfağı",
+          "Fırın bağlayıcısı",
+          "Vegan hamur"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "hard: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: küçük tohum, öğütme, lif, yoğurt, ekmek, salata, kahverengi/altın renk. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fc561c074c44d60560b190b61a67579ee93a6f7af9b0a1c467107f32bc886e34",
+    "batch_id": "c-2a56ff781af0-hard-b0005",
+    "runtime": {
+      "word": "Istakoz",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Deniz ürünü",
+          "Kıskaç",
+          "Kırmızı kabuk",
+          "Restoran",
+          "Haşlama",
+          "Lüks yemek",
+          "Kuyruk eti",
+          "Akvaryum",
+          "Tereyağı"
+        ],
+        "medium": [
+          "Kabuk kıracağı",
+          "Okyanus tabanı",
+          "Canlı pişirme",
+          "Deniz mahsulü tabağı",
+          "Büyük eklem",
+          "Limon dilimi",
+          "Soğuk su",
+          "Yengeç akrabası",
+          "Sert zırh"
+        ],
+        "hard": [
+          "Termidor",
+          "Avcılık sepeti",
+          "Renk değiştiren kabuk",
+          "Resif yarığı",
+          "Pişirme süresi",
+          "Atlantik kıyısı",
+          "Kabuklu ziyafet",
+          "Erimiş yağ kasesi",
+          "Uzun duyarga"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "hard: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: deniz kabuklusu, kıskaç, kırmızı pişmiş kabuk, restoran, kaynatma, et çıkarma. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "769042513a5e7ba1c2c0164a27407b12503fb0850e50f41515174c5276cf5d63",
+    "batch_id": "c-2a56ff781af0-hard-b0005",
+    "runtime": {
+      "word": "Tortilla",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Meksika",
+          "İnce ekmek",
+          "Dürüm",
+          "Taco",
+          "Un",
+          "Mısır",
+          "Tava",
+          "Yuvarlak hamur",
+          "Fajita"
+        ],
+        "medium": [
+          "Katlanan taban",
+          "Salsa taşıyıcısı",
+          "Burrito sarımı",
+          "Kuru sac",
+          "Sıcak pres",
+          "İki malzeme seçeneği",
+          "Sokak yemeği",
+          "Çıtır kabuk",
+          "Araya dolgu"
+        ],
+        "hard": [
+          "Aztek mirası",
+          "Nixtamal",
+          "Comal",
+          "Masa hamuru",
+          "El presi",
+          "Köy öğünü",
+          "Yumuşak disk",
+          "Tostada dönüşümü",
+          "Enchilada katı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "hard: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: ince yuvarlak ekmek, mısır/buğday unu, taco, sarma, ısıtma, Meksika sofrası. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c9a6dea24a0a9f08584589c806cc842191a357127edbb8c01228c805417875c2",
+    "batch_id": "c-2a56ff781af0-hard-b0005",
+    "runtime": {
+      "word": "Quesadilla",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Meksika",
+          "Peynir",
+          "Katlanmış ekmek",
+          "Tavada ısıtma",
+          "Salsa",
+          "Eriyen iç",
+          "Üçgen dilim",
+          "Atıştırmalık",
+          "Mısır hamuru"
+        ],
+        "medium": [
+          "İki yüz kızarma",
+          "Peynir uzaması",
+          "Araya sebze",
+          "Taco akrabası",
+          "Sıcak sac",
+          "Tek katlama",
+          "Guacamole eşliği",
+          "Sokak tezgâhı",
+          "Kesilerek servis"
+        ],
+        "hard": [
+          "Oaxaca peyniri",
+          "Comal yüzeyi",
+          "Sincronizada",
+          "Dolgu cebi",
+          "Kenar baskısı",
+          "Güney sınırı",
+          "Mantar içi",
+          "Yarım ay şekli",
+          "Masa geleneği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "hard: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: katlanmış tortilla, eriyen peynir, tava, üçgen dilim, Meksika, salsa eşliği. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f3696ff0ef6e96c157054cc51291bf4d79333a8d78d9f8b80f08fc1acad4f01c",
+    "batch_id": "c-2a56ff781af0-hard-b0005",
+    "runtime": {
+      "word": "Kakule",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Baharat",
+          "Yeşil kapsül",
+          "Kahve",
+          "Çay",
+          "Tatlı aroması",
+          "Küçük tohum",
+          "Keskin koku",
+          "Hint mutfağı",
+          "Öğütme"
+        ],
+        "medium": [
+          "Aromatik kabuk",
+          "Pilav kokusu",
+          "Chai",
+          "Tarçın komşusu",
+          "Kapsül ezme",
+          "Parfümsü tat",
+          "Köri tenceresi",
+          "Sütlü tatlı",
+          "Tohum çekirdeği"
+        ],
+        "hard": [
+          "Malabar kıyısı",
+          "Zencefil ailesi",
+          "Uçucu yağ",
+          "Arap cezvesi",
+          "Kapsülden ayırma",
+          "Sütlü hamur aroması",
+          "Siyah tür",
+          "Baharat yolu",
+          "Sıcak iklim bitkisi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "hard: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: aromatik kapsül, küçük tohum, kahve/çay, öğütme, keskin koku, baharat rafı. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fe2e0fa9d600ffb521f1d8b7d5d996842b8e8ee3066ace28f7c85a8edfbebdf7",
+    "batch_id": "c-2a56ff781af0-hard-b0005",
+    "runtime": {
+      "word": "Sumak",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Ekşi baharat",
+          "Kırmızı toz",
+          "Soğan salatası",
+          "Kebap",
+          "Serpme",
+          "Limon alternatifi",
+          "Mor renk",
+          "Salata",
+          "Baharatlık"
+        ],
+        "medium": [
+          "Taneli çalı",
+          "Kurutulmuş meyve",
+          "Ekşilik katmanı",
+          "Zeytinyağlı tabak",
+          "Anadolu mutfağı",
+          "Tohum öğütme",
+          "Şiş et eşliği",
+          "Yoğurt sosu",
+          "Baharat karışımı"
+        ],
+        "hard": [
+          "Za’atar",
+          "Tanenli kabuk",
+          "Dağ yamacı",
+          "Kızıl salkım",
+          "Asitli dokunuş",
+          "Levant sofrası",
+          "Soğan piyazı",
+          "Kurutma elekleri",
+          "Çalı hasadı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "hard: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: kırmızımsı baharat, ekşi tat, soğan salatası, öğütülmüş meyve, kebap eşliği. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "84500439f4ed87122316bf49ebac0e2332fc301fd57c8c4081a52650042c15de",
+    "batch_id": "c-2a56ff781af0-hard-b0005",
+    "runtime": {
+      "word": "Kadayıf dolması",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Tatlı",
+          "Şerbet",
+          "Ceviz",
+          "Erzurum",
+          "Kızartma",
+          "Çıtır tel",
+          "İçi doldurulmuş",
+          "Bayram sofrası",
+          "Kaymak"
+        ],
+        "medium": [
+          "Sarılmış hamur",
+          "Yumurta banyosu",
+          "Yağda kızarma",
+          "Altın renk",
+          "Pudra yerine şerbet",
+          "Tel doku",
+          "İç harcı",
+          "Bölgesel lezzet",
+          "Sıcak servis"
+        ],
+        "hard": [
+          "Doğu Anadolu tepsisi",
+          "Avuçta sıkma",
+          "Şerbet kazanı",
+          "İftar sonu",
+          "Tel lifleri",
+          "Yağdan süzme",
+          "Ceviz kırığı",
+          "Kıvrılmış silindir",
+          "Çifte pişirme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "hard: Kadayıf dolması, yöresel bir tatlı olarak tanınabilir; kadayıf, ceviz, şerbet, kızartma, Erzurum ve sunum bağlamlarıyla ipucu çeşitliliği sınanmalıdır. Önceki Künefe adayı legacy kelimeyle tam tekrar olduğu için değiştirildi."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "fcd02ddc9870b3a5aaa6b013cb406414298f75f60bb7376cd721debfd88a1a6d",
+    "batch_id": "c-2a56ff781af0-hard-b0005",
+    "runtime": {
+      "word": "Kazandibi",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Sütlü tatlı",
+          "Yanık taban",
+          "Şeker",
+          "Dilim",
+          "Buzdolabı",
+          "Beyaz katman",
+          "Karamel",
+          "Tatlıcı",
+          "Kaşık"
+        ],
+        "medium": [
+          "Ters çevirme",
+          "Tepsi tabanı",
+          "Muhallebi kıvamı",
+          "Kahverengi yüz",
+          "Soğuk servis",
+          "Süt köpüğü",
+          "Sıyırma izi",
+          "Osmanlı mutfağı",
+          "Tarçın serpiştirme"
+        ],
+        "hard": [
+          "Bakır kazan",
+          "Şekerin kavrulması",
+          "Alt yüzün gösterisi",
+          "Tavukgöğsü akrabası",
+          "Yüzey yakma",
+          "Bıçakla kaldırma",
+          "Süt nişastası",
+          "Eski tatlı dükkânı",
+          "İnce karamel katı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "hard: Kazandibi, Türkçe oyuncular için tanınabilir, fakat günlük temel gıdalardan daha özel bir kavramdır. HIGH hintability: malzeme, hazırlama, sunum, bölgesel bağlam ve deneyimsel çağrışımlarla 27 farklı ipucu sınanabilir. Önceki Dim sum adayı kültürel aşinalık veya yakın ad tekrarı riski nedeniyle değiştirildi; Hint Agent ön elemesi gereklidir."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "85d257af20b1aa7e6fa9a678c8d3daec0e50d69b260b59efdff18e965c7b03c8",
+    "batch_id": "c-2a56ff781af0-hard-b0005",
+    "runtime": {
+      "word": "Çılbır",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Yumurta",
+          "Yoğurt",
+          "Sarımsak",
+          "Tereyağı",
+          "Kahvaltı",
+          "Sıcak su",
+          "Pul biber",
+          "Kaşık",
+          "Ekmek banma"
+        ],
+        "medium": [
+          "Poşe pişirme",
+          "Süzme yoğurt",
+          "Erimiş yağ",
+          "Sarı akışı",
+          "Sirkeli su",
+          "Tabakta katman",
+          "Beyaz sos",
+          "Osmanlı sofrası",
+          "Geniş kâse"
+        ],
+        "hard": [
+          "Kaynamayan su",
+          "Delikli kepçe",
+          "Acı yağ gezdirme",
+          "Yumurta girdabı",
+          "Sarımsağı ezme",
+          "Ilık-soğuk karşılaşması",
+          "Kırmızı benekler",
+          "Ekmekle sıyırma",
+          "Saray kayıtları"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "hard: Çılbır, Türkçe oyuncular için tanınabilir, fakat günlük temel gıdalardan daha özel bir kavramdır. HIGH hintability: malzeme, hazırlama, sunum, bölgesel bağlam ve deneyimsel çağrışımlarla 27 farklı ipucu sınanabilir. Önceki Udon adayı kültürel aşinalık veya yakın ad tekrarı riski nedeniyle değiştirildi; Hint Agent ön elemesi gereklidir."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "910cb7883da26e96b9d77e70102ce2589a34c9ca5dc0ff561ef63404fe0008e3",
+    "batch_id": "c-2a56ff781af0-hard-b0005",
+    "runtime": {
+      "word": "Tantuni",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Mersin",
+          "Dürüm",
+          "Et",
+          "Lavaş",
+          "Soğan",
+          "Domates",
+          "Sokak yemeği",
+          "Sac",
+          "Limon"
+        ],
+        "medium": [
+          "Küçük doğranmış et",
+          "Pamuk yağı",
+          "Maydanoz",
+          "Sıcak lavaş",
+          "Tavada çevirme",
+          "Baharatlı lokma",
+          "Ayran eşliği",
+          "Tezgâh buharı",
+          "Acı biber"
+        ],
+        "hard": [
+          "Sacın ortasında su",
+          "Pamuk yağı kokusu",
+          "Çift lavaş",
+          "Mersin tezgâhı",
+          "Minik et parçaları",
+          "Sarım sırası",
+          "Ekmek arası seçenek",
+          "Yağlı kâğıt",
+          "Kıyı kentinin öğünü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "hard: Tantuni, Türkçe oyuncular için tanınabilir, fakat günlük temel gıdalardan daha özel bir kavramdır. HIGH hintability: malzeme, hazırlama, sunum, bölgesel bağlam ve deneyimsel çağrışımlarla 27 farklı ipucu sınanabilir. Önceki Rikotta adayı kültürel aşinalık veya yakın ad tekrarı riski nedeniyle değiştirildi; Hint Agent ön elemesi gereklidir."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

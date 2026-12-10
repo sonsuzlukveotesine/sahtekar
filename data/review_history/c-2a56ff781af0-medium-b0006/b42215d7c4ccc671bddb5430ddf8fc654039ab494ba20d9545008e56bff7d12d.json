@@ -1,0 +1,168 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-medium-b0006",
+  "checkpoint_sha256": "82625f3c3dd74c88eabc4104c2a18ae173a65362561285294343befc23bb33da",
+  "reviewer": "quality-agent-independent-medium-resume",
+  "producer": "hint-agent-medium-resume",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "fe7c0cdfc04c88ac038595ea3098cc9f3d468f8c9f284f18a8c4dfa648a2873a",
+      "record_sha256": "ab1dcb921e28f2aa73d4a47027e6e7bdc2c8d2ddb82bf0a427a913dda227b637",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Toplayınca el boyama medium[3] ile meyve sapı dışında aynı toplama/leke ilişkisidir."
+        }
+      ]
+    },
+    {
+      "record_id": "04cb3b35493f7d4c92f4c44c5444b93f0e6ce35da277b5f2d7820b81fd109963",
+      "record_sha256": "9ec831b45fbac4482ab873278432663d19b986443efce339124722a9a8561915",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "04cb3b35493f7d4c92f4c44c5444b93f0e6ce35da277b5f2d7820b81fd109963",
+        "record_sha256": "9ec831b45fbac4482ab873278432663d19b986443efce339124722a9a8561915"
+      }
+    },
+    {
+      "record_id": "4d228897737ae2bbdaca70885c07b62ebe47835c0512d79c90bc136a5f0d06b4",
+      "record_sha256": "fcbd410d06cd99edcdfe7098bade2a0892f191d81ec1342222a100fb5b315b70",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "4d228897737ae2bbdaca70885c07b62ebe47835c0512d79c90bc136a5f0d06b4",
+        "record_sha256": "fcbd410d06cd99edcdfe7098bade2a0892f191d81ec1342222a100fb5b315b70"
+      }
+    },
+    {
+      "record_id": "185f952fd912a9b0fe2d5ecaa8cf33583e8166e950d134ee814c0f53d519724e",
+      "record_sha256": "b78ddff55ce1e577373e9aca14ca1d469f097ddd9a17c14e2cb5256c2cf5665a",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1164ed01f04268841a2556c27de5ecbcb3e7153d679562916303bb32dd26fce3",
+      "record_sha256": "66121713c9ad1e5da0ae80450c11e2bd1e2de691c32aced65e7c92f28c14348c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Sebzenin içinden çıkarılma medium[0] ile aynı işlemdir."
+        }
+      ]
+    },
+    {
+      "record_id": "fdb3656e9664d376512f387dd3542bd90478c213f9ee3b24f390fdb219fdddfc",
+      "record_sha256": "947981fa027d49ae9e461674a2a98c600ba180468a27339edcbe8bbe0a7c708c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b12c97e229464e6838c9716d0732701b27f59e29bc42944bdbed25cd09f92adf",
+      "record_sha256": "cb577672368a06db476e0498aa11afd249a949239049c96b2c3ce448bcc58167",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "42031358bcc9d5d844eb18e064283572e6e6d5d83a8f1a1e3fef8892bf402cae",
+      "record_sha256": "1b9e2d6c1fc04de6d2c33b4f38aac91c4d898a2ea85ff1ca46ffbc036cd8e4f5",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Şekerin kazana sonradan girmesi hard[6] ile aynı hazırlık adımı."
+        }
+      ]
+    },
+    {
+      "record_id": "ca97018da8592a7900c28ae277e7f264bec0d235a2e7db811e7645e38f85105f",
+      "record_sha256": "edf40d818883fe37b244950eb1e431eaf63990cf0c3e216c9a8044682c5300b4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "ca97018da8592a7900c28ae277e7f264bec0d235a2e7db811e7645e38f85105f",
+        "record_sha256": "edf40d818883fe37b244950eb1e431eaf63990cf0c3e216c9a8044682c5300b4"
+      }
+    },
+    {
+      "record_id": "a2771401b7963a4c8ca31a68373369754c02ac6e940bdca73e33520619c9e66e",
+      "record_sha256": "be73b439a0fb532d6697b36b9676f7a8bca75c0c4c468d4fd9e4ca61244e3e83",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "a2771401b7963a4c8ca31a68373369754c02ac6e940bdca73e33520619c9e66e",
+        "record_sha256": "be73b439a0fb532d6697b36b9676f7a8bca75c0c4c468d4fd9e4ca61244e3e83"
+      }
+    }
+  ],
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-medium-b0006/ef6923a2f2a94b1507678cf87d5eb985ca3576a1586a33ba72da2db9348753d2.json",
+    "sha256": "ef6923a2f2a94b1507678cf87d5eb985ca3576a1586a33ba72da2db9348753d2"
+  }
+}

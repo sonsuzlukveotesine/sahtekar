@@ -1,0 +1,188 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-hard-b0003",
+  "checkpoint_sha256": "dd05678513a17593e1a9b1bb009badee73e53702654971a45d95ed20ec3c2739",
+  "reviewer": "food_quality_agent_hard_b0003",
+  "producer": "food_hints_agent_hard_b0003",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-hard-b0003/370936b085fc52c18c2ea3055cdd0ba35de2e9301a75d379d8ebc5c1a6720eca.json",
+    "sha256": "370936b085fc52c18c2ea3055cdd0ba35de2e9301a75d379d8ebc5c1a6720eca"
+  },
+  "records": [
+    {
+      "record_id": "30b4cdcf5496a88bd6f2a7caf8b72aaa045434a6e7b5eb12397ca3aef37d1d25",
+      "record_sha256": "819529df22076b8c5c2e38d0240007b169a2aa4b8208d3b15f82ce47a0bdfa27",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "30b4cdcf5496a88bd6f2a7caf8b72aaa045434a6e7b5eb12397ca3aef37d1d25",
+        "record_sha256": "819529df22076b8c5c2e38d0240007b169a2aa4b8208d3b15f82ce47a0bdfa27"
+      }
+    },
+    {
+      "record_id": "0802a7670cbf201ef8837935bd118e57f7bbef7c9f63b4eda92918c841651cf7",
+      "record_sha256": "64ef4abdcb08fef9eea67d9e3ba3b743da2a5ea55ba16c7c038329453e622a09",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Makarnada son anda talaş, easy[1] makarna üstüne rende ile aynı kullanım ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "792dbec1c05e39412e5edc4039f5f38da934d39aadbcfbbe2cbad04ae128a482",
+      "record_sha256": "d7a5525431eaf7028be2499c62e7dbce0b360b788cf2dcbb2d4d6b53f6f0ebb9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Yağ emen hamur çukurları, easy[5] parmak çukurları ve hard[0] yağ havuzcuklarının birleşik tekrarı."
+        }
+      ]
+    },
+    {
+      "record_id": "a72b490f254e398c5376f22b04763962960a43587408e33d0dbb01b3e9e298e8",
+      "record_sha256": "24764c0934c59f912c3822a88201b1297fd198f0b73eaee4ea43dbb61a93ca26",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Tabakların sırayla gelmesi, hard[4] masaya ardışık tabak ile aynı sunum sırası."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Barlar arasında tatma, hard[1] barlar arasında dolaşma ile aynı bağlam."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Akşamüstü sohbeti, hard[3] yemekten önce sohbet ile aynı sosyal bağlam."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Sıcak ve soğuk seçimleri, medium[1] soğuk ve sıcak çeşit ile aynı seçenek."
+        }
+      ]
+    },
+    {
+      "record_id": "b4fcd079bf6cba4aedabb6d0cb75a62f4637f79517b02d16479f79a177220c65",
+      "record_sha256": "99b25d7aa2ff989d3bf8e78383481245348b4fb9799b68f12b8743e6f82b60ab",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "51e5c985c03bc1e8674a385409291a243b9996bad180d004804ceb43582e9b70",
+      "record_sha256": "b931cf5e759d31b7a0bf3bc7c6eaa894b73ba03eea431682bacc33c32fc054a1",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d8eb8ca3d5505bb22ba5a86fa6df6719eec0368b4d6c52ae8ea4ed00a0cbc4bc",
+      "record_sha256": "a38505ff30f227f342f663ceb8ba9954f1721fb9a8c6be398588ba8be6e25ed5",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Soğuyunca dilimlenen kütle, medium[2] soğuyunca katılaşma ve easy[7] dilimlenebilir ipuçlarının birleşik tekrarı."
+        }
+      ]
+    },
+    {
+      "record_id": "c50f2cb4b2c550b2c309c8f7466c1f1bb96f92396762ba62879dc97ac2ab397c",
+      "record_sha256": "206168feb867cc017851f37019ebe9dfe876ce56a3bb1cb0145bddcaaf5f09ad",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "a0348b08c1a53dc955ab108e32935ee903a4130f4390fc7ac8c887d3a742877b",
+      "record_sha256": "63e1665647356b6b28c65dccda87ccef44082851adfcab38831f073223424116",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Öğütülmüş yeşil iç, easy[0] yeşil iç ve medium[8] yeşil toz ipuçlarının birleşik tekrarı."
+        }
+      ]
+    },
+    {
+      "record_id": "bc57a289b05b7c57d3aa629a07d6d8a95f685bfa417bb6ba5516c728e758361a",
+      "record_sha256": "8e219f2c8c10c85e0092251e61dabfc18236076b678cdf51b6f5a4cb3cf39f88",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

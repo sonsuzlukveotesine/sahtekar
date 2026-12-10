@@ -1,0 +1,140 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-hard-b0007",
+  "checkpoint_sha256": "f55625c746cddb95730f856c3daccc1852a2c97d3d853fcd2db8a10c23e32118",
+  "reviewer": "quality-agent-independent-hard-resume",
+  "producer": "hint-agent-hard",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "9ff1303f4b08bd3cfe9983fe24b07884b015d12a9b48a49a87a0136c99c8dfd8",
+      "record_sha256": "97eb75092a831d2b1b5bf3a41a8693eff3087b0eb49f9bd9a230a1b0c20b1cca",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "596786399f40c25d42ddcf142f1bf8a1a51cf7a8d5451941a1dc33081242a52e",
+      "record_sha256": "48bec98506bf3cc66beb95ddbd4d6cce874be3d32843d453bd053e3ada23235d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kuymak, mıhlama için kullanılan alternatif addır; cevabı açıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "60980267f225a42618af9d7ac216d3fb8058456bbd461d2950bc194f77c4a06f",
+      "record_sha256": "a1e7e30f609b3d01b591dd7aa4b7d05e7730424b6fdb89a8bb5fd2e14cbfeaaa",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "ec46ded53325d72240ffa448e411d2da06f90d33080d3c795b304fa6f974bec8",
+      "record_sha256": "245d724aad5e108845266c29169b6a7b2801e07ed54e83b03a9e5652ff3d7299",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "0222f51d3a1a94486745bae29384e56bcddf1fab670399be2737e8cdefcf08ea",
+      "record_sha256": "e4b0ba7136f18a7dbf1500b696e848c27ba63c9985b181a48b565eb6b924d313",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "786fbb17eb8c1d189c9cb2231f3c9603ad8fa16f41da7aa5fd20f67f774ebd36",
+      "record_sha256": "7042ffaf309e4a30279fa03bf20c875b7c5c4fe6ed86c4b078742a0471fd2d04",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f722e98bf422220b945be2a75c5f59ac50219227637ba23733818eaddf269ae5",
+      "record_sha256": "f728fe29a37cb91920c4bb28b298af3cf94634428e8129bf5157d0406393935d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "2f8ef10849ceb864c6d14f434ce4ac8ad391d0777ebbfa544fdf728a89659130",
+      "record_sha256": "a68d9be723e5a0faa428ced366e480de270bd395c515ec626b37533cfb0a3672",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Crème brûlée cevabın Fransızca özgün yazımıdır."
+        }
+      ]
+    },
+    {
+      "record_id": "ea397053aa5ee9a7bb89e3eb91a549e60f424c49d41f87351a5ac5514bdef32b",
+      "record_sha256": "d5cff757c6f10040e193aa1b26179a1d7b6d8746f4872fbaec733a30b73a86fc",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d0882b62875ac1bf50f3f2e6eca417713c189683721f1438af1d9b9bd23d0ac2",
+      "record_sha256": "a50002a8bf1ccadec57f3d76c07406ca61716584071a7f0eaaf2512d346f50d0",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

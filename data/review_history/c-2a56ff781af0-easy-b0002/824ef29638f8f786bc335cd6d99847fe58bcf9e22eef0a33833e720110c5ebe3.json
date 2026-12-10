@@ -1,0 +1,180 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-easy-b0002",
+  "checkpoint_sha256": "6cfa6b8f397d65a9de0291df1df5273692596998c77b06c57c80f3a2a396dad7",
+  "reviewer": "food_quality_agent_easy_b0002",
+  "producer": "food_hints_agent_easy_b0002",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "e11703e3a44fad28f943621ca7aa4bf08f3383c483b8ffc3f432c08331db1ade",
+      "record_sha256": "6c07aefcda214c6746a069fb9b39c9687ad441ae21ed4b918d19397b92629d41",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "ef4e29178ad8dd2bdbd93167d65b6eb9377d1484addd65479f605e8333da5bf2",
+      "record_sha256": "7b529dc42bf6d6c48c69123855ffb7b644dace2044adc2183c393f78d1a94c7b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "3db0f5d1ab58426b9f70d813cd76457a1ac51531cbf01d2c66ab7130d4a59a64",
+      "record_sha256": "a80dbda44ff1002f214249fee592c6948891a85f915106885ba2ca3a80e4aa6b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Turunçgil bahçesi, easy[1] narenciye ile aynı genel sınıf çağrışımını tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "6185d4bf472778cb3c74d0acde57def4fc7b6fc19873b2e3ae3f777c33759d13",
+      "record_sha256": "8ca5f966ead4ef15e0beb3818a8d662596732de737b7f4eb4cfdb021e684b53a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Dondurulmuş dilim, medium[7] donmuş meyve ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "dc4c694f35d3be936033167c4a45dca1cba2e1b18b39b2f81ba66fc883bdefe7",
+      "record_sha256": "7123780bc9d1db42446b7323322b19b171a3626087a93a1ce762b7792ffb040a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Sütlaç cevap kelimesini başta aynen içeriyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Süt köpürtücü sesi cevap kelimesini aynen içeriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "6d59974135a927682398cd43dfd920df3bc7a7ea329eac6e0ed373870a559df0",
+      "record_sha256": "ae16fa5835ca09f067497967b8baf1ca3d82c16c75fe8ba926d754d5c73de096",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Köpüklü yüzey, easy[2] köpük ipucunun yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Köpüğü üste toplama, easy[2] köpük ile aynı belirgin ilişkiyi yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Açık renkli köpük izi, easy[2] ve hard[2] köpük çağrışımını tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "93c6ec0ede1a4918ab65ae6b14d533d728c97ae9f68194e07cf34ffd97815ad2",
+      "record_sha256": "aaa114bb11f73a50481938f80aa27cc02903c5bdf7e04988035a757ee8747da2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f869ed1e1d64b45f76042b85169476a2c35b5e80abb6b378206dacc9b6f2d0c1",
+      "record_sha256": "41a08efe0401b37b681273e4b9961bfc3e7cc01a523ff34d68a5256767302bf2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "26a91cff4128e150f4dddd05bb06ebec30b35d948f23e0c40bf09281dbd4dc44",
+      "record_sha256": "184f8fd8a75905c562d1bd82f427dad43b9b90a709ac799c8e2bd5a9b9018e8c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "3b6cf7d7fe931b32c8349c458ad660439f64d15f33423e7b95c708fd93c3bf97",
+      "record_sha256": "dc7ff6cb96714b9aa0d0633ad7d576c35e4970a0703f102e56e1ad221c98c070",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Meyve suyunu damlatma, easy[3] çaya sıkma ve hard[4] ikiye kesip sıkma ile aynı sıkma işlemini tekrar ediyor."
+        }
+      ]
+    }
+  ]
+}

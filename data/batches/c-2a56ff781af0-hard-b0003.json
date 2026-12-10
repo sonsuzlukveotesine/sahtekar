@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "30b4cdcf5496a88bd6f2a7caf8b72aaa045434a6e7b5eb12397ca3aef37d1d25",
+    "batch_id": "c-2a56ff781af0-hard-b0003",
+    "runtime": {
+      "word": "Tofu",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Soya peyniri",
+          "Beyaz küp",
+          "Bitkisel protein",
+          "Tavada kızartma",
+          "Yumuşak doku",
+          "Asya mutfağı",
+          "Çorba içine",
+          "Marine etme",
+          "Tatsız taban"
+        ],
+        "medium": [
+          "Soya sütünü pıhtılaştırma",
+          "Suyu süzme",
+          "İpeksi çeşit",
+          "Sert çeşit",
+          "Wok yemeği",
+          "Sosu emme",
+          "Buharda pişirme",
+          "Vakumlu paket",
+          "Küp doğrama"
+        ],
+        "hard": [
+          "Pıhtının kalıba basılması",
+          "Çorbada dağılan beyaz parça",
+          "Bitkisel süt dönüşümü",
+          "Kızarınca dış kabuk",
+          "Suyu sıkılmış blok",
+          "Baharatla tat kazanma",
+          "Proteinli et alternatifi",
+          "Dondurulunca gözenek",
+          "Japon sofrası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Genel kültürde bilinen soya ürünü; küp, yumuşak doku, bitkisel protein, tavada kızartma, Asya mutfağı, marinasyon. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0802a7670cbf201ef8837935bd118e57f7bbef7c9f63b4eda92918c841651cf7",
+    "batch_id": "c-2a56ff781af0-hard-b0003",
+    "runtime": {
+      "word": "Parmesan",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "İtalyan sert peynir",
+          "Makarna üstüne rende",
+          "Sarı teker",
+          "Yoğun tuzlu tat",
+          "Rende",
+          "Olgunlaşmış süt ürünü",
+          "Pizza üstü",
+          "Sert kabuk",
+          "İnce talaş"
+        ],
+        "medium": [
+          "Emilia Romagna bölgesi",
+          "Uzun bekletme",
+          "Tekerden parça kırma",
+          "Çorbaya tat",
+          "Kristalli doku",
+          "Keskin aroma",
+          "Salata üstünde pul",
+          "Rendelenmiş paket",
+          "İtalya"
+        ],
+        "hard": [
+          "Sütü bakır kazanda ısıtma",
+          "Tekerin kabuğunda damga",
+          "Dişe gelen kristal",
+          "Çorbaya kabuk atma",
+          "Küçük rende delikleri",
+          "Sert parça koparma",
+          "Tuzlu umami dokunuşu",
+          "Sofrada son anda rende",
+          "Peynir mahzeni"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen özgül sert peynir; rende, makarna, İtalya, olgunlaştırma, tuzlu tat, blok, salata. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "792dbec1c05e39412e5edc4039f5f38da934d39aadbcfbbe2cbad04ae128a482",
+    "batch_id": "c-2a56ff781af0-hard-b0003",
+    "runtime": {
+      "word": "Focaccia",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "İtalyan ekmeği",
+          "Zeytinyağı",
+          "Biberiye",
+          "Fırın tepsisi",
+          "Yassı hamur",
+          "Üstte parmak çukurları",
+          "Deniz tuzu",
+          "Sıcak dilim",
+          "Sandviç"
+        ],
+        "medium": [
+          "Mayalı hamur",
+          "Yağlı yüzey",
+          "Domates üstü",
+          "İri tuz kristalleri",
+          "Kalın kabuk",
+          "Tepside uzun mayalanma",
+          "İtalya fırını",
+          "Tereyağı yerine yağ",
+          "Paylaşılan tepsi"
+        ],
+        "hard": [
+          "Hamurda yağ havuzcukları",
+          "Fırından çıkınca yağ sürme",
+          "Kabaran yassı yüzey",
+          "Ot dallarının fırında kokması",
+          "Alt kabuğun kızarması",
+          "Tepside kare kesim",
+          "Zeytinyağına banma",
+          "Uzun mayalanma",
+          "Alt kabukta fırın izi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen İtalyan ekmeği; zeytinyağı, parmak çukurları, otlar, fırın, yassı hamur, dilim, sofra. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a72b490f254e398c5376f22b04763962960a43587408e33d0dbb01b3e9e298e8",
+    "batch_id": "c-2a56ff781af0-hard-b0003",
+    "runtime": {
+      "word": "Tapas",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "İspanyol küçük tabak",
+          "Paylaşmalık lokma",
+          "Bar atıştırması",
+          "Zeytin",
+          "Peynir",
+          "Birden çok çeşit",
+          "Arkadaş masası",
+          "Akşam aperitifi",
+          "Küçük porsiyon"
+        ],
+        "medium": [
+          "Patatas bravas",
+          "Soğuk ve sıcak çeşit",
+          "İçecek yanında",
+          "Bar tezgâhı",
+          "Tabak tabak sipariş",
+          "İspanya",
+          "Şarküteri",
+          "Kızarmış patates",
+          "Ortak masada tatma"
+        ],
+        "hard": [
+          "Sarımsaklı karides tabağı",
+          "Barlar arasında dolaşma",
+          "Zeytinli küçük şiş",
+          "Yemekten önce sohbet",
+          "Masaya ardışık tabak",
+          "Patatesli kroket",
+          "Peynirli biber lokması",
+          "Şişte küçük atıştırma",
+          "Akşamüstü kalabalığı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen İspanyol küçük tabakları; paylaşma, bar, zeytin, küçük porsiyon, meze benzeri sunum, atıştırma. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b4fcd079bf6cba4aedabb6d0cb75a62f4637f79517b02d16479f79a177220c65",
+    "batch_id": "c-2a56ff781af0-hard-b0003",
+    "runtime": {
+      "word": "Şakşuka",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kızarmış patlıcan",
+          "Domates sosu",
+          "Meze",
+          "Biber",
+          "Yoğurtlu sunum",
+          "Sarımsak",
+          "Soğuk servis",
+          "Zeytinyağı",
+          "Sebze kızartması"
+        ],
+        "medium": [
+          "Küp doğranmış sebze",
+          "Sosun üstüne dökülmesi",
+          "Yaz sofrası",
+          "Kızarmış kabak çeşidi",
+          "Ekmek banma",
+          "Kızaran sebzeleri süzme",
+          "Domatesli üst kat",
+          "Tavada yağ",
+          "Sarımsaklı yoğurt eşliği"
+        ],
+        "hard": [
+          "Sebzelerin ayrı kızarması",
+          "Sosla sonradan buluşma",
+          "Kırmızı sos altında küpler",
+          "Tepsiden servis tabağına",
+          "Patlıcanın yağ çekmesi",
+          "Sıcak pişip soğuk yenme",
+          "Domatesin koyulaşması",
+          "Paylaşmalı meze masası",
+          "Kızarmış sebzede yumuşak iç"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen ama daha özgül yemek; patlıcan, kızartma, domates sosu, meze, tabak, sarımsak, soğuk/sıcak servis. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "51e5c985c03bc1e8674a385409291a243b9996bad180d004804ceb43582e9b70",
+    "batch_id": "c-2a56ff781af0-hard-b0003",
+    "runtime": {
+      "word": "Köri",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Öğütülmüş baharatlar",
+          "Sarı renk",
+          "Hint mutfağı",
+          "Tavuk sosu",
+          "Yoğun koku",
+          "Pirinç eşliği",
+          "Acılı seçenek",
+          "Zerdeçal",
+          "Tencere"
+        ],
+        "medium": [
+          "Toz veya ezme",
+          "Baharatların kavrulması",
+          "Hindistan cevizi sütü",
+          "Sosun baharat tabanı",
+          "Kimyon",
+          "Baharat dükkânı",
+          "Kremalı kıvam",
+          "Etli sebzeli çeşit",
+          "Sıcak öğün"
+        ],
+        "hard": [
+          "Baharatların yağda açılması",
+          "Farklı karışımlar",
+          "Sarı sosun taneleri kaplaması",
+          "Güney Asya sofrası",
+          "Acılık derecesinin değişmesi",
+          "Kuru tozdan sos",
+          "Tencere kapağında baharat kokusu",
+          "Pilav üstüne dökme",
+          "Sebzelerin sosu emmesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen baharat karışımı/yemek bağlamı; sarı renk, yoğun koku, tavuk, sos, pirinç, Güney Asya, tencere. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak. Bu kayıt baharat karışımını ifade eder; yemek bağlamlı ipuçları bu karışımın kullanımını anlatır."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "d8eb8ca3d5505bb22ba5a86fa6df6719eec0368b4d6c52ae8ea4ed00a0cbc4bc",
+    "batch_id": "c-2a56ff781af0-hard-b0003",
+    "runtime": {
+      "word": "Polenta",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Mısır irmiği",
+          "İtalyan yemeği",
+          "Sarı lapa",
+          "Tencerede karıştırma",
+          "Peynirle sunum",
+          "Kremamsı kıvam",
+          "Et yanında",
+          "Dilimlenebilir",
+          "Sıcak servis"
+        ],
+        "medium": [
+          "Mısır ununun suyla pişmesi",
+          "Sürekli karıştırma",
+          "Soğuyunca katılaşma",
+          "Izgarada dilim",
+          "Tereyağı",
+          "Kuzey İtalya",
+          "Tabağa yayma",
+          "Tahta kaşık",
+          "Sos yatağı"
+        ],
+        "hard": [
+          "Topaklanmayı önleme",
+          "Sarı tanelerin şişmesi",
+          "Tencereden kalıba dökme",
+          "Soğuk dilimlerin kızarması",
+          "Yavaş pişen mısır özü",
+          "Çatalla ezilen yumuşak kütle",
+          "Tabağa serilen alt kat",
+          "Köy mutfağı lapa geleneği",
+          "İplikle dilim kesme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen fakat özel mısır irmiği yemeği; sarı tane, kaynatma, lapa, dilim, İtalya, garnitür, tereyağı. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c50f2cb4b2c550b2c309c8f7466c1f1bb96f92396762ba62879dc97ac2ab397c",
+    "batch_id": "c-2a56ff781af0-hard-b0003",
+    "runtime": {
+      "word": "Çedar",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Turuncu peynir",
+          "Hamburger dilimi",
+          "Eriyen tabaka",
+          "Tost",
+          "Süt ürünü",
+          "Sarı blok",
+          "Sandviç",
+          "İngiltere",
+          "Peynir sosu"
+        ],
+        "medium": [
+          "İngiliz mandıra geleneği",
+          "Olgunlaşmış sert çeşit",
+          "Rende",
+          "Fırın patates üstü",
+          "Keskin tat",
+          "Makarnaya sos",
+          "Dilimli paket",
+          "Sıcak ekmek arası",
+          "Tuzlu süt aroması"
+        ],
+        "hard": [
+          "Peynir kütlesini kesme",
+          "Olgunlaştıkça keskinleşme",
+          "Burgerde eriyen turuncu şerit",
+          "Mac and cheese",
+          "Bıçakla bloktan dilim",
+          "Fırında üst kabuk",
+          "Sertken ufalanma",
+          "Sütte mayalanma",
+          "Sandviçte sarı çizgi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen özgül peynir; turuncu renk, erime, burger, tost, dilim, süt, yoğun tat. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a0348b08c1a53dc955ab108e32935ee903a4130f4390fc7ac8c887d3a742877b",
+    "batch_id": "c-2a56ff781af0-hard-b0003",
+    "runtime": {
+      "word": "Antep fıstığı",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Yeşil iç",
+          "Sert açık kabuk",
+          "Baklava",
+          "Gaziantep",
+          "Kuruyemiş",
+          "Çerez",
+          "Kavrulmuş tane",
+          "Tatlı süsü",
+          "İki parçalı kabuk"
+        ],
+        "medium": [
+          "Kabuk çatlağı",
+          "Dondurma üstü",
+          "Hasat sonrası güneşte kurutma",
+          "Şerbetli tatlı",
+          "Tuzlu paket",
+          "İç zar",
+          "Hasat",
+          "Kabuğu parmakla açma",
+          "Yeşil toz"
+        ],
+        "hard": [
+          "Dalında kırmızımsı kabuk",
+          "Baklavada yeşil kat",
+          "Kabukların masada birikmesi",
+          "Olgunlukta kabuğun açılması",
+          "Parmak ucunda yeşil iz",
+          "Tatlı hamuruna öğütme",
+          "Tuzlu kavurma kokusu",
+          "Ağaçtan toplanan salkım",
+          "İç kısmın mor zarı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen ama özgül kuruyemiş; yeşil iç, kabuk, baklava, kavurma, Gaziantep, tatlı, çıtırtı. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "bc57a289b05b7c57d3aa629a07d6d8a95f685bfa417bb6ba5516c728e758361a",
+    "batch_id": "c-2a56ff781af0-hard-b0003",
+    "runtime": {
+      "word": "Balsamik sirke",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Koyu sirke",
+          "İtalyan mutfağı",
+          "Salata sosu",
+          "Üzüm",
+          "Ekşi tat",
+          "Şişe",
+          "Yavaş akan damla",
+          "Peynir tabağı",
+          "Koyu kahverengi"
+        ],
+        "medium": [
+          "Üzüm şırası",
+          "Ahşap fıçı",
+          "Olgunlaşma",
+          "Çilek üstü",
+          "Tatlı ekşi",
+          "Glaze",
+          "Zeytinyağıyla karıştırma",
+          "Modena",
+          "Az miktar damlatma"
+        ],
+        "hard": [
+          "Fıçıdan fıçıya aktarım",
+          "Yoğunlaştırılmış şıra",
+          "Tabağa koyu çizgi",
+          "Uzun beklemeyle yumuşama",
+          "Üzümün koyu asidi",
+          "Fırın sebzeye son dokunuş",
+          "Küçük cam şişe",
+          "Peynirin üstünde siyah damla",
+          "Fıçıdan gelen odunsu koku"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen özgül sirke; koyu renk, salata, tatlı-ekşi, şişe, damla, İtalya, yoğun kıvam. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

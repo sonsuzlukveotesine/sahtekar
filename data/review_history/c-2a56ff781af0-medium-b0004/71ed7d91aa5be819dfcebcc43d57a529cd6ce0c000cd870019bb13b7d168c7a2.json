@@ -1,0 +1,163 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-medium-b0004",
+  "checkpoint_sha256": "cb0b654c9b64b2da69b0f99edf9d7524cd2624eda341c84d69eebcc70b67ee3f",
+  "reviewer": "food_quality_agent_medium_b0004",
+  "producer": "food_hints_agent_medium_b0004",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-medium-b0004/7e3fe1d8d60481bdf14495a5bc6d59bfdcf058f281cb42d192e0653161ff0eb0.json",
+    "sha256": "7e3fe1d8d60481bdf14495a5bc6d59bfdcf058f281cb42d192e0653161ff0eb0"
+  },
+  "records": [
+    {
+      "record_id": "014e14fa1651fe2f1e409e86a50f7ec7e10c1ced6ca92a1bad9a0e155ad727a7",
+      "record_sha256": "5fdd77cb87ea2d7950e529d588d1181e19dcc36e5069ca31ff96b67cf7f3af9f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Fırından çıkınca tereyağı sürme, hard[4] üstüne tereyağı sürme ile aynı uygulama."
+        }
+      ]
+    },
+    {
+      "record_id": "cd8bdd0abb510113738c15939d3eeca3c370a24df541bacc134edc41dba46064",
+      "record_sha256": "612bd0a229fd55a9732fb7073cf66bdde507d9f0c3c9e537aa63b913f73f0823",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "cd8bdd0abb510113738c15939d3eeca3c370a24df541bacc134edc41dba46064",
+        "record_sha256": "612bd0a229fd55a9732fb7073cf66bdde507d9f0c3c9e537aa63b913f73f0823"
+      }
+    },
+    {
+      "record_id": "7e822c57d4c5a830c0935a6e7e9b9d4bbbdf89baf175a25990226c6259dcaa07",
+      "record_sha256": "71e8b3ce3fbfdf1e1e18461d87cb2171bef5dc15db07b86f559e95ae253c266b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "534371e55d1db249633831895dc2b8e25a7a24328e9968a7c93fd46d0d70999a",
+      "record_sha256": "fad082040b704e6a82560ea3e1496bc0510de07131c22da4035372390f9a3900",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Küçük kuşluk parça doğal veya açıklanabilir bir lokum ipucu değil; kuşluk zamanıyla ilgisiz."
+        }
+      ]
+    },
+    {
+      "record_id": "118d9bb1c9a11c9a871d62b3b7fd60be7dbc20f251cd279dae79cb993f31ec21",
+      "record_sha256": "8a1a1205cc847d37856e5efd3ec5e48de42c897aeaecd33a06fca4e47b5c6615",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Tülbentte süzülen baharat, hard[3] tülbentten geçirme ve medium[5] süzme ile aynı adımı tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2a867c3de73aa52172c96e305513ea4651ab46b97a582c60c57125e8e15d50e9",
+      "record_sha256": "db83b9d4f838168dd22e01003f938d5577da48e6eff8ca438e59a23e3f9a03ee",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Taneleri kaşıkla çıkarma, medium[8] kaşıkla meyve alma ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "fb3bdf8e039a2c2d31a256fdd5a57ca414f590f6f8b8e5f53914a3ffa41d0391",
+      "record_sha256": "0a6fa267efc8492c7cf2309d4e3f5bd4dc93a881452f711122e20efd3bc92379",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "31633e45625fe5a3a68ec2059d86bd4f7f8fd87ddfbc7ce25c3e61546f720a07",
+      "record_sha256": "b5c8ad261b820820b15af7d21d7dafba4e56d0a62c22b68fe612ddcf54ac9fd7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "7d3c882c16ee6e8710c59ba13fa20e5bcbe76df378e403702a3bb6f8e92b39b9",
+      "record_sha256": "aa4eca9f82710757376320bf9bfe1d649357c0f12726b3516c0d4b16a3559db3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "10d8d5ee5476b6cd6aad4302be49a70868149b424818bd5991a943786a19aaf4",
+      "record_sha256": "4f4e6c86a2e8e9161129305b65e965d91bb10b704dae5824acb47fdfde4ca63b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

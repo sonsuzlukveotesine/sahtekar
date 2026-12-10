@@ -1,0 +1,170 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-hard-b0002",
+  "checkpoint_sha256": "f75a8f95d29c6d172a42cae4cd99712c5e983dece130444d9ba9a626c0f1b8cf",
+  "reviewer": "food_quality_agent_hard_b0002",
+  "producer": "food_hints_agent_hard_b0002",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-hard-b0002/560659ead93cc97acaee95bcbb7ad580c972b06f484d52d0a12b9478b3391ab1.json",
+    "sha256": "560659ead93cc97acaee95bcbb7ad580c972b06f484d52d0a12b9478b3391ab1"
+  },
+  "records": [
+    {
+      "record_id": "42459dbb2f129cd17103a3946da29ab951bbf1289c679cfecc4fb3d97eb2d7fd",
+      "record_sha256": "ff5f32c642103f6dccc2b3010f8a01a2c0c004a06ebb564daa214165238e6323",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "42459dbb2f129cd17103a3946da29ab951bbf1289c679cfecc4fb3d97eb2d7fd",
+        "record_sha256": "ff5f32c642103f6dccc2b3010f8a01a2c0c004a06ebb564daa214165238e6323"
+      }
+    },
+    {
+      "record_id": "d88d1da285068e89ba6c71640eb1a03314e28f5ae305522dcb96210783619569",
+      "record_sha256": "da2a59409a9390b553185b2a2f48f14bd3f22eb9967eff7d1b1df2e32b7da956",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "d88d1da285068e89ba6c71640eb1a03314e28f5ae305522dcb96210783619569",
+        "record_sha256": "da2a59409a9390b553185b2a2f48f14bd3f22eb9967eff7d1b1df2e32b7da956"
+      }
+    },
+    {
+      "record_id": "e5780ceb3dc48340d416e32f1b8e49fabcc8919297b34c9bb0bc2fbdbab5337a",
+      "record_sha256": "e4072f98caa9a547dc7cdaa238698490a02e3acf111dccdc95fea870c75c87ff",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "e5780ceb3dc48340d416e32f1b8e49fabcc8919297b34c9bb0bc2fbdbab5337a",
+        "record_sha256": "e4072f98caa9a547dc7cdaa238698490a02e3acf111dccdc95fea870c75c87ff"
+      }
+    },
+    {
+      "record_id": "2d1a66ababcc20cf5d9378d99504881eff6987b4baeb6e577f2c65f96aada50b",
+      "record_sha256": "a89f64e8c0208a12e2608cf0ff20715c3166986336ee37ae723dd6c1d8cc7533",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Izgara çizgilerinin koyulaşması teriyakiye özgü değil; sosla açıklanmayan genel ızgara izi zayıf ilişki."
+        }
+      ]
+    },
+    {
+      "record_id": "f66cf89aaf837dfe1b736401b68d85636a86a0ca77b19b601186f848df67efa8",
+      "record_sha256": "97a3c390dfdf4f32ecbd6ee56ad60911ea4d639891984a116a835312155b68f7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "f66cf89aaf837dfe1b736401b68d85636a86a0ca77b19b601186f848df67efa8",
+        "record_sha256": "97a3c390dfdf4f32ecbd6ee56ad60911ea4d639891984a116a835312155b68f7"
+      }
+    },
+    {
+      "record_id": "32d0b26e84de06b1f23659a94e3f2d711bd902fce7b5d8e4448d8859153eed46",
+      "record_sha256": "89ae1f4a7572a0fd0c9fedfe8f335234bc0c01893a4370d71cd98ac33d93d832",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "32d0b26e84de06b1f23659a94e3f2d711bd902fce7b5d8e4448d8859153eed46",
+        "record_sha256": "89ae1f4a7572a0fd0c9fedfe8f335234bc0c01893a4370d71cd98ac33d93d832"
+      }
+    },
+    {
+      "record_id": "9b867ed6c87589e72e8d3224b530d4de0e2d87d707128a35bc85033bc8f486de",
+      "record_sha256": "b49761ca20ce2a327e159b6308f954e99b3806ad9b1a1d98e6c8c13745dd56fe",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "9b867ed6c87589e72e8d3224b530d4de0e2d87d707128a35bc85033bc8f486de",
+        "record_sha256": "b49761ca20ce2a327e159b6308f954e99b3806ad9b1a1d98e6c8c13745dd56fe"
+      }
+    },
+    {
+      "record_id": "f8e8470f48aa7ffe12802cef71c02a0bf0990117321169a618d3375781f252f7",
+      "record_sha256": "5d3a3c62711bf4fc12989b54bdb6e3a9e63aa39d5f24459ea2bf1d23a09f5a85",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "fde5c27e5ad67fdfe8f78d67c362b9e4dc87cdf7e5b3dfbb3582f67b973dd86f",
+      "record_sha256": "64beb25acbe3a1811205832a788dcfa2136f7b99ca279a5bfd8e9c99e41edb42",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "fde5c27e5ad67fdfe8f78d67c362b9e4dc87cdf7e5b3dfbb3582f67b973dd86f",
+        "record_sha256": "64beb25acbe3a1811205832a788dcfa2136f7b99ca279a5bfd8e9c99e41edb42"
+      }
+    },
+    {
+      "record_id": "53eac88d53ea40f69d87e53a07afcf25da903d8f24ee76a04f0b3ff3a14c22b2",
+      "record_sha256": "cf1ef4ac45979de570bfd2089d83f4ff8b5d8e5f12ba77bfd1304cbed7e0ae1b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "53eac88d53ea40f69d87e53a07afcf25da903d8f24ee76a04f0b3ff3a14c22b2",
+        "record_sha256": "cf1ef4ac45979de570bfd2089d83f4ff8b5d8e5f12ba77bfd1304cbed7e0ae1b"
+      }
+    }
+  ]
+}

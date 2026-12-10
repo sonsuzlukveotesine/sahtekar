@@ -1,0 +1,201 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-medium-b0003",
+  "checkpoint_sha256": "775bc50097d4e17199f436b95a07199c20f9015891d217ed74fa8ab3207f918d",
+  "reviewer": "food_quality_agent_medium_b0003",
+  "producer": "food_hints_agent_medium_b0003",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "6d6a1e903db27809cf9bef9c70e861d0c0775a8fafb166272424d79e33e8f5b9",
+      "record_sha256": "c32c34cde91418520a02c638136d02ae8459d931177b5fca61b3696eb9d77bb7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f37c3bb2119ffb5f4d3bf220bcb3fb4adb135117365bf35f00969c6337c2473d",
+      "record_sha256": "5d1aa74a435fdc4f9607be4709a59c8026034d215f8ea1a757f21d5342d37111",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Sıcak suyla ıslatma, easy[6] kaynar suyla şişme ipucunun aynı hazırlama adımı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Islatılınca kabarma, easy[6] kaynar suyla şişme ile aynı ilişkiyi tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "11c0a4f038253509259e9c71b21f29ea1db90f253076fa96b5fbca70740be498",
+      "record_sha256": "7498b798a5b394759d8cdc0a4861b1d9f7f9b27660b23cd097e7050113c94bdc",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Fındık yağı cevap kelimesini aynen içeriyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Yerdeki dikenli kılıf fındığın yapraklı dış çanağını yanlış betimliyor; dikenli değil."
+        }
+      ]
+    },
+    {
+      "record_id": "076baf69a4d7b5a3916331424d76f0bbb1ba281649fc36770cdba9cbabd9e014",
+      "record_sha256": "59bd534ebcc94c4b29feef5fc4cb5ff4ce36395619b4524134398483f4ef477e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "İftarın ilk lokması, easy[7] iftar ipucunun aynı tüketim bağlamını tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "bec33d08d3a516fd8a4193910c5e46539b3d7de8a682b17f8b78b5763b2cc74f",
+      "record_sha256": "397c5cfaecbfbb1f1fffa345c26d764d89ea908c96e7ecbebc4fd16bf5f786e5",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "3d5cd533a55d4e8d788f3209b4e6ceb07e3cc696bcc6cdcc3dfb98fa999285e8",
+      "record_sha256": "c994365892cdfef420e14b0c1a89e5bfdd5f1b5fbfc91bb05a125315d0de0ec7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Kakao yağı cevap kelimesini aynen içeriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "83223be54fb5ab141f2a6c38832a496f160b216125f322f484d11327240c2fbd",
+      "record_sha256": "1e78e074312749c2ddb52e662c102d12f852ecb1010e6e314119436718bc43e5",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Açık sarı renk, easy[0] sarı sos ile aynı renk çağrışımını tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kremamsı sarı çizgi, easy[0] sarı sos ve easy[8] renk ile aynı görünümü tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "3fcbc8c04717edaed20f4394f11e32aed07a932334fa0bb3871c6e496c50afde",
+      "record_sha256": "4cc40021d9b3a6962b05308f9ec2ed186f2381f2bb36480e88d15a34a0c04a8a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Nohutun dönüşümü, easy[0] kavrulmuş nohut ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "3aacb0277d8ee3110f506a67cdffba9143f1efbe9bfcafc32979061d1a0b585c",
+      "record_sha256": "28e57265d4e8d1ed3fdc3e30178f23935c109fd32dec4b6d81bfc397246d23d6",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Bez üstünde serme, medium[1] güneşte kurutma ile aynı kurutma aşamasının yakın yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "aca5a40c1b52dc8edfc1f257e3615f9fb0cc062e5917060c63dd82ebd6e4a4f9",
+      "record_sha256": "8dd6fe626437da3ba1ae2d56293d678feb61a6de73274ca3a3b0fa31dfb62b4c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kabuk içinde iki yarım, easy[8] iki parçalı iç ipucunun yeniden ifadesi."
+        }
+      ]
+    }
+  ]
+}

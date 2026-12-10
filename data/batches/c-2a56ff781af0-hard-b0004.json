@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "b36a21cf317f572518cb432a393ee537b7688671c4da0b9aa99e14f7a988490d",
+    "batch_id": "c-2a56ff781af0-hard-b0004",
+    "runtime": {
+      "word": "Kiş",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Tuzlu tart",
+          "Yumurta",
+          "Krema",
+          "Fırın",
+          "Hamur tabanı",
+          "Dilim",
+          "Fransız mutfağı",
+          "Peynirli iç",
+          "Sebzeli seçenek"
+        ],
+        "medium": [
+          "Kalıpta pişme",
+          "Lorraine çeşidi",
+          "Ispanaklı iç",
+          "Kısa hamur",
+          "Kenar kıvrımı",
+          "Sıcak veya ılık",
+          "Kahvaltı tabağı",
+          "Fırından altın yüzey",
+          "Dilimlenmiş servis"
+        ],
+        "hard": [
+          "Kremalı yumurta dolgusunun tutması",
+          "Hamur kenarının kör pişmesi",
+          "Yuvarlak tart kalıbı",
+          "İç harcın sallanmayı bırakması",
+          "Kırılgan taban",
+          "Fransız piknik tabağı",
+          "Tart diliminin dik kenarı",
+          "Hamur kabuğunda tuzlu dolgu",
+          "Tart kabuğunun altını çatalla delme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Genel kültürde bilinen özgül tuzlu tart; tart kalıbı, yumurta, krema, fırın, dilim, Fransız mutfağı. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "00607a2b67cdc9b3cb3c8e1e437d019be0db9b4036e099b89a6442727ad79e46",
+    "batch_id": "c-2a56ff781af0-hard-b0004",
+    "runtime": {
+      "word": "Gulaş",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Etli yahni",
+          "Macar mutfağı",
+          "Kırmızı biber",
+          "Tencere",
+          "Sıcak yemek",
+          "Soğan",
+          "Kazan yemeği",
+          "Sulu et",
+          "Ekmek banma"
+        ],
+        "medium": [
+          "Uzun pişirme",
+          "Dana eti",
+          "Küp kesim",
+          "Biberli sos",
+          "Orta Avrupa",
+          "Patatesli çeşit",
+          "Kış yemeği",
+          "Çorba ile yahni arası",
+          "Ağır ateş"
+        ],
+        "hard": [
+          "Paprika kokusunun yağa çıkması",
+          "Macar çoban yemeği",
+          "Etin lif lif yumuşaması",
+          "Kazan tenceresi",
+          "Kırmızı sosun koyulaşması",
+          "Soğanla başlayan pişirme",
+          "Soğuk günde sıcak kase",
+          "Küp etlerin suyunu salması",
+          "Yavaş kaynayan tencere"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen Orta Avrupa et yemeği; tencere, paprika, et, sos, uzun pişirme, Macaristan, sıcak servis. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7a6df6d7971da18ea27255a11d604e3f44e694b4ab8a473369e7bb9d646a2bc5",
+    "batch_id": "c-2a56ff781af0-hard-b0004",
+    "runtime": {
+      "word": "Tempura",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Japon kızartması",
+          "İnce hamur kaplama",
+          "Karides",
+          "Sebze",
+          "Kızgın yağ",
+          "Çıtır dış",
+          "Sosla yeme",
+          "Hafif hamur",
+          "Japon restoranı"
+        ],
+        "medium": [
+          "Buzlu hamur",
+          "Hızlı kızartma",
+          "Kabak dilimi",
+          "Daldırma sosu",
+          "Pirinç kasesi",
+          "Altın kabuk",
+          "Kâğıtta yağ süzme",
+          "Daldırma sosunda turp rendesi",
+          "Deniz ürünü"
+        ],
+        "hard": [
+          "Hamurun fazla karıştırılmaması",
+          "Soğuk karışımın yağa girmesi",
+          "İnce kabukta hava boşlukları",
+          "Sebzede diri iç",
+          "Kızartma sepetinden alma",
+          "Sosa kısa batırma",
+          "Hafif çıtır ses",
+          "Hamur damlasını yağda sınama",
+          "Parça parça servis"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen Japon kızartması; hafif kaplama, sıcak yağ, sebze/karides, çıtır doku, sos, Japonya. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "283883c0e5d1eb5806dc3a041c69fb59a8ede814e685fccd0ba34fb83fee2cf7",
+    "batch_id": "c-2a56ff781af0-hard-b0004",
+    "runtime": {
+      "word": "Churros",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Kızarmış hamur",
+          "Tarçınlı şeker",
+          "Çikolataya batırma",
+          "Uzun çubuk",
+          "İspanyol tatlısı",
+          "Kızgın yağ",
+          "Çıtır dış",
+          "Sıkma torbası",
+          "Sıcak servis"
+        ],
+        "medium": [
+          "Yıldız uçlu torba",
+          "Oluklu yüzey",
+          "Sokak tezgâhı",
+          "Sıcak çikolata",
+          "Şeker serpme",
+          "Hamur şeritleri",
+          "Kâğıt külah",
+          "Kahvaltı tatlısı",
+          "Kızartma kazanı"
+        ],
+        "hard": [
+          "Yağa sıkılan hamurun kabarması",
+          "Yağa sıkılan uzun çizgi",
+          "Makasla hamuru kesme",
+          "Sıcakken şekere bulama",
+          "Kâğıt külahın yağlanması",
+          "Dışı çıtır içi yumuşak",
+          "Külah içindeki çubuklar",
+          "Gece pazarında tatlı koku",
+          "Olukların şekeri tutması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen İspanyol tatlısı; kızartılmış hamur, uzun çubuk, tarçın, şeker, çikolata sosu, sokak. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "79d7f05a69cb88f96b6c47e59d98ce811664d11a7aaffde63ad3bff7c799b098",
+    "batch_id": "c-2a56ff781af0-hard-b0004",
+    "runtime": {
+      "word": "Biryani",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Baharatlı pirinç",
+          "Hint mutfağı",
+          "Tavuklu çeşit",
+          "Safran",
+          "Kat kat",
+          "Büyük tencere",
+          "Yoğurtlu eşlik",
+          "Uzun taneler",
+          "Şenlik yemeği"
+        ],
+        "medium": [
+          "Basmati pirinci",
+          "Etli katman",
+          "Aromatik baharat",
+          "Kapak kapalı demleme",
+          "Kızarmış soğan",
+          "Raita",
+          "Sarı beyaz taneler",
+          "Güney Asya",
+          "Kuzu etli seçenek"
+        ],
+        "hard": [
+          "Tencere ağzını hamurla mühürleme",
+          "Katları karıştırmadan servis",
+          "Baharat kokulu buhar",
+          "Uzun tanelerin ayrı kalması",
+          "Dum usulü pişirme",
+          "Soğanların kızıl gevrekliği",
+          "Etin pirinç altında kalması",
+          "Özel gün kazanı",
+          "Yoğurtla serinletme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen Güney Asya pirinç yemeği; baharat, katman, et/sebze, pilav benzeri, büyük tencere, koku. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "59ce0bc913ee993b7959aa6353ca20bca19189ad9df842a1ebc4faacd7c0ccd5",
+    "batch_id": "c-2a56ff781af0-hard-b0004",
+    "runtime": {
+      "word": "Mascarpone",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "İtalyan krem peynir",
+          "Tiramisu",
+          "Kremamsı kıvam",
+          "Tatlı",
+          "Süt ürünü",
+          "Kaşıkla sürme",
+          "Beyaz renk",
+          "Krema",
+          "Pasta dolgusu"
+        ],
+        "medium": [
+          "Tuzsuz tat",
+          "Bisküvi katmanı",
+          "İtalyan mutfağı",
+          "Sıcakta koyulaşan krema",
+          "Soğuk tatlı",
+          "Kremayla çırpma",
+          "Pürüzsüz doku",
+          "Küçük kap",
+          "Meyve üstü"
+        ],
+        "hard": [
+          "Kremanın asitle koyulaşması",
+          "Lifli olmayan yoğun doku",
+          "Tatlı katlar arasında kalma",
+          "Süt yağı yüksek kıvam",
+          "Çırpınca kabarma",
+          "Pişirilmeden tatlıya katma",
+          "Bıçaksız sürülebilme",
+          "Kremalı dolgu",
+          "İnce elekten süzme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen özgül İtalyan süt ürünü; kremsi doku, tiramisu, tatlı, kaşık, yumuşak peynir, soğuk saklama. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b852f7e7f25b0360db6db30b0eecce3e68057216a5abc3a3c0da9054d5e7ed1c",
+    "batch_id": "c-2a56ff781af0-hard-b0004",
+    "runtime": {
+      "word": "Acuka",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Cevizli biber ezmesi",
+          "Kahvaltı",
+          "Ekmek üstü",
+          "Kırmızı renk",
+          "Sarımsak",
+          "Baharatlı tat",
+          "Kavanoz",
+          "Meze",
+          "Salça"
+        ],
+        "medium": [
+          "Ceviz öğütme",
+          "Zeytinyağı",
+          "Pul biber",
+          "Sürmelik kıvam",
+          "Kimyon kokusu",
+          "Domates salçası",
+          "Ekmek banma",
+          "Acı seçenek",
+          "Mutfak robotu"
+        ],
+        "hard": [
+          "Ezmede ceviz kırıntısı",
+          "Biber aromasının yayılması",
+          "Ekmek kırıntısıyla koyulaştırma",
+          "Baharatla koyulaşma",
+          "Kavanozda yağ tabakası",
+          "Sarımsağın keskinliği",
+          "Ceviz yağıyla yumuşama",
+          "Paylaşımlık küçük kase",
+          "Kırmızı sürme izi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen ama daha özgül kahvaltılık ezme; biber salçası, ceviz, baharat, ekmek, kavanoz, kırmızı renk. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "88a220e3c4278da40f9bd1a60d1c4779662231f68287414f565aace3635b88e7",
+    "batch_id": "c-2a56ff781af0-hard-b0004",
+    "runtime": {
+      "word": "Zencefil",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Baharat kökü",
+          "Keskin tat",
+          "Çay",
+          "Sarı iç",
+          "Kök biçimi",
+          "Kurabiye",
+          "Toz çeşidi",
+          "Sıcak içecek",
+          "Asya mutfağı"
+        ],
+        "medium": [
+          "Rende",
+          "Kabuk soyma",
+          "Turşu çeşidi",
+          "Limonla demleme",
+          "İnce dilim",
+          "Hafif yakıcı koku",
+          "Sote yemeği",
+          "Bal eşliği",
+          "Düğümlü kök"
+        ],
+        "hard": [
+          "Toprak altı rizom",
+          "İnce kabuğu kaşıkla kazıma",
+          "Rendelenince lif",
+          "Ağızda ısıtan baharat",
+          "Taze ve kuru farkı",
+          "Japon tabağında pembe dilim",
+          "Kaynar suda demlenme",
+          "Kökün boğumları",
+          "Tatlı hamurda sıcak aroma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen aromatik kök; çay, keskin tat, rende, kurabiye, taze dilim, baharat, kış. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "1b04a9a317a5382a1968ac0bd1302ddac306cb4bb19498d0f81311fefea28606",
+    "batch_id": "c-2a56ff781af0-hard-b0004",
+    "runtime": {
+      "word": "Salsa",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Meksika sosu",
+          "Domates",
+          "Acı biber",
+          "Tortilla cipsi",
+          "Daldırma",
+          "Kırmızı renk",
+          "Soğan",
+          "Kişniş",
+          "Taco eşliği"
+        ],
+        "medium": [
+          "Çiğ doğranmış sebze",
+          "Lime",
+          "Piknik kasesi",
+          "Acılık derecesi",
+          "Sebze parçalarının diri kalması",
+          "Küp doğranmış domates",
+          "Et üstü",
+          "Meksika restoranı",
+          "Kavanoz"
+        ],
+        "hard": [
+          "Pico de gallo",
+          "Kesilince su salan domates",
+          "Cips ucunda parçalar",
+          "Asitle tazelik",
+          "İnce kıyılmış kişniş",
+          "Acı biber çekirdeği",
+          "Soğuk doğranmış karışım",
+          "Tortilla yanında ortak kap",
+          "Közlenmiş domatesli çeşit"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen Meksika esintili sos; domates, doğrama, acılık, tortilla, dip sos, kase, canlı renk. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a7d4a3e90d2874060efe96cf408fe4582e9448876fd2d71ad98b9c6189856359",
+    "batch_id": "c-2a56ff781af0-hard-b0004",
+    "runtime": {
+      "word": "Rokfor",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "hard",
+      "hints": {
+        "easy": [
+          "Mavi damarlı peynir",
+          "Keskin koku",
+          "Fransız",
+          "Küflü çeşit",
+          "Süt ürünü",
+          "Salata",
+          "Tuzlu tat",
+          "Peynir tabağı",
+          "Kremalı sos"
+        ],
+        "medium": [
+          "Aveyron bölgesi",
+          "Olgunlaşma",
+          "Koyun sütü",
+          "Mağara",
+          "Ufalanan doku",
+          "Armut eşliği",
+          "Şarap tabağı",
+          "Sandviçte az miktar",
+          "Keskin aroma"
+        ],
+        "hard": [
+          "Küf damarlarının içe yayılması",
+          "Kireçtaşı mağarasında bekleme",
+          "Bıçakta ufalanan parça",
+          "Tuzlu mavi lekeler",
+          "Koyun sütlü olgunlaşma",
+          "Sos içinde eriyen kırıntı",
+          "Peynir tekerinden üçgen",
+          "Damakta uzun kalan aroma",
+          "Salatada ceviz eşliği"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "hard: Bilinen özgül mavi damarlı peynir; keskin koku, küf damarları, Fransa, salata, olgunlaşma, yoğun tat. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

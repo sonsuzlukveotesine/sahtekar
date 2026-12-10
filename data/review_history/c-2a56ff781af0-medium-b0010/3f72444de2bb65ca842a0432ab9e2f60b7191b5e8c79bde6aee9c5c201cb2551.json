@@ -1,0 +1,101 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-medium-b0010",
+  "checkpoint_sha256": "2b626d7cedb86f9c1034195b770622d1a46dd9145f45f3a8e5a4bd4b43a9f3a9",
+  "reviewer": "quality-agent-independent-medium-resume",
+  "producer": "hint-agent-medium-resume",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "20ecb7b17ae2606040ff3b7343a328f3db4159edcde8087bdc26e7c8836c1bda",
+      "record_sha256": "b4d5ac3ca202eef34cd6a63dc710055a074762dffd8e23d51ff5e1657b560725",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Urfa biberi isotun alternatif adıdır; cevabı açığa çıkarıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "9c7d5353d06811e23b97efa417c2b3494cc87c1fe98122755b8529f1f46bbec4",
+      "record_sha256": "86ee19a9a780f967581d35c7079609ca2575ef58a9e58787a9e712b89de5c8c7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "ed13ffdf767ad564cbe2770778a25504fe3912d390ba3497553a2248f39db019",
+      "record_sha256": "8c217169d0099ccb123b09feee906987ea644df9e549895919cbdfafa94bc850",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "66052b1dce556d8f2606debd28cc4fca54223e2bcaf1197cb4638f11708504d5",
+      "record_sha256": "4453b900a028a4054035abdbaf6610829954da038d18d9677d0e8df356b2f918",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Konya lokantası easy[0] Konya yemeği ile aynı coğrafi ilişkiyi yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5cf4dc97c83f58d7424bdb089614bca971c321970c5d1a923bd16cf43b3c6d44",
+      "record_sha256": "0e01e9af7f2835e43fc8e9b961870e65914db1c61e60d355998a1f3fe77995e7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

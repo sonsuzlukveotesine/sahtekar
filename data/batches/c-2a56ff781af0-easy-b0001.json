@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "aa698266bd2ada1783bbf7c63e1205093fd8c06fc4dfe1484ab399a0635bbc35",
+    "batch_id": "c-2a56ff781af0-easy-b0001",
+    "runtime": {
+      "word": "Elma",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Meyve bahçesi",
+          "Kırmızı kabuk",
+          "Ağaç dalı",
+          "Isırık",
+          "Dalda asılı meyve",
+          "Tatlı ekşi",
+          "Meyve sepeti",
+          "Okul çantası",
+          "Turta"
+        ],
+        "medium": [
+          "Tarçın eşliği",
+          "Komposto",
+          "Soyacak",
+          "Dilim kararması",
+          "Sonbahar hasadı",
+          "Sıkılmış meyve suyu",
+          "Pazar tezgâhı",
+          "Parlak cila",
+          "Çıtır lokma"
+        ],
+        "hard": [
+          "Newton anlatısı",
+          "Soyulduğunda açık renkli iç",
+          "Bebek maması püresi",
+          "Sirkeli fermantasyon",
+          "Sapından koparma",
+          "Masalda zehirli lokma",
+          "Fırında tarçın kokusu",
+          "Meyve presi",
+          "Bahçede yere düşüş"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:34:23.710569+00:00",
+      "rationale": "Günlük tüketilen yaygın meyve; easy. HIGH: ağaç, kabuk, çekirdek, renk, tat, turta, komposto ve okul atıştırmalığı gibi ayrı ilişki alanları."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "228665462b05b02892e4038ace78016bc438b1674682c5929034e483c947e2c4",
+    "batch_id": "c-2a56ff781af0-easy-b0001",
+    "runtime": {
+      "word": "Domates",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Kırmızı sebze",
+          "Salata kasesi",
+          "Çekirdekli iç",
+          "Kahvaltı tabağı",
+          "Sulu dilim",
+          "Yemek sosu",
+          "Menemen",
+          "Yeşil sap",
+          "Pazar kasası"
+        ],
+        "medium": [
+          "Rende",
+          "Salça",
+          "Fide",
+          "Asitli tat",
+          "Sandviç dilimi",
+          "Yaz hasadı",
+          "Kabuk soyma",
+          "Tencere tabanı",
+          "Zeytinyağlı sos"
+        ],
+        "hard": [
+          "Botanikte meyve",
+          "Sera yetiştiriciliği",
+          "Olgunlaşan salkım",
+          "Kışlık konserve",
+          "Çiğ pişmiş dönüşümü",
+          "Akdeniz sofrası",
+          "Püre kıvamı",
+          "Sap çevresi kokusu",
+          "Çekirdekli etli yapı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:34:23.710569+00:00",
+      "rationale": "Sofra ve mutfakta çok yaygın sebze/meyve; easy. HIGH: salata, sos, tarla, kabuk, çekirdek, renk, kahvaltı ve pişirme bağlamları."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8c32981dc6a98c4af65a428e194d9d2a1f629e55b526b3fbf16b132bd998432d",
+    "batch_id": "c-2a56ff781af0-easy-b0001",
+    "runtime": {
+      "word": "Peynir",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Süt ürünü",
+          "Kahvaltı tabağı",
+          "Beyaz dilim",
+          "Tost içi",
+          "Tuzlu tat",
+          "Sandviç",
+          "Buzdolabı",
+          "Zeytin eşliği",
+          "Eriyen dilim"
+        ],
+        "medium": [
+          "Mayalanma",
+          "Salamura",
+          "Olgunlaşma",
+          "Süt kesilmesi",
+          "Rende",
+          "Lor",
+          "Şarküteri tezgâhı",
+          "Börek içi",
+          "Küflü çeşit"
+        ],
+        "hard": [
+          "Teleme",
+          "Mandıra",
+          "Süzme kalıbı",
+          "Damakta yoğunluk",
+          "Sert kabuklu teker",
+          "Saklama tenekesi",
+          "Şarap eşliği",
+          "Meze tabağı",
+          "Pastörize süt dönüşümü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:34:23.710569+00:00",
+      "rationale": "Kahvaltıda ve yemeklerde tanınan süt ürünü; easy. HIGH: süt, mayalama, kahvaltı, sandviç, tuz, doku, soğuk saklama ve çeşitler."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "90472607eb79db85cc48e48c21dd69617dbccd2fb153cdf964110c14606c005a",
+    "batch_id": "c-2a56ff781af0-easy-b0001",
+    "runtime": {
+      "word": "Çorba",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Sıcak kase",
+          "Kaşık",
+          "Tencere",
+          "Mercimek",
+          "Yemek başlangıcı",
+          "Ekmek banma",
+          "Kış akşamı",
+          "Sulu yemek",
+          "Buhar"
+        ],
+        "medium": [
+          "Terbiye",
+          "Kıvam",
+          "Kepçe",
+          "Limon sıkma",
+          "Nane yağı",
+          "Et suyu",
+          "Ezogelin",
+          "Püre haline getirme",
+          "Lokanta menüsü"
+        ],
+        "hard": [
+          "Taneli ya da süzme",
+          "İftar açılışı",
+          "Üşütmede içme",
+          "Kaynama yüzeyi",
+          "Kruton",
+          "Ağır ateş",
+          "Tek kapta öğün",
+          "Kase kenarında buğu",
+          "Unla bağlama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:34:23.710569+00:00",
+      "rationale": "Günlük öğünlerde yaygın yemek türü; easy. HIGH: kaşık, kase, sıcaklık, başlangıç, tencere, kıvam, kış ve lokanta ilişkileri."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "575386552a3ee5558b6e72e17e81292ddc1b00eae21b6d35c6e9db01dc06872f",
+    "batch_id": "c-2a56ff781af0-easy-b0001",
+    "runtime": {
+      "word": "Makarna",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Haşlanan hamur",
+          "İtalyan sofrası",
+          "Çatalda sarma",
+          "Domates sosu",
+          "Kaynar su",
+          "Süzgeç",
+          "Spagetti",
+          "Peynir rendesi",
+          "Paketli kuru gıda"
+        ],
+        "medium": [
+          "Al dente",
+          "Fesleğen sosu",
+          "Farklı şekiller",
+          "Tuzlu haşlama suyu",
+          "Fırın tepsisi",
+          "Kremalı sos",
+          "Buğday irmiği",
+          "Tane tane değil",
+          "Kısa pişirme süresi"
+        ],
+        "hard": [
+          "Dirilik testi",
+          "Hamur kesiti",
+          "Sos tutan yüzey",
+          "Çizgili boru biçimi",
+          "Yumurta ile yoğurma",
+          "Su süzüldükten sonra karıştırma",
+          "Makineyle hamur açma",
+          "Uzun şerit sarma",
+          "Un ve suyla kurutma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:34:23.710569+00:00",
+      "rationale": "Yaygın ve kolay tanınan ana yemek; easy. HIGH: hamur, kaynatma, süzgeç, sos, tabak, çatal, İtalya ve farklı biçimler."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "7b8e3bb11c416f3f28ba6e953fbe9294633b3837c19858c44d7a7b7fbfb098e7",
+    "batch_id": "c-2a56ff781af0-easy-b0001",
+    "runtime": {
+      "word": "Limonata",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ekşi meyveli içecek",
+          "Soğuk içecek",
+          "Buzlu bardak",
+          "Yaz serinliği",
+          "Ekşi tat",
+          "Sürahi",
+          "Şekerli su",
+          "Sarı renk",
+          "Pipet"
+        ],
+        "medium": [
+          "Kabuk rendesi",
+          "Nane yaprağı",
+          "Ev yapımı şerbet",
+          "Sıkacak",
+          "Dilim garnitürü",
+          "Şeker oranı",
+          "Bahçe ikramı",
+          "İçecek standı",
+          "Soğuk servis"
+        ],
+        "hard": [
+          "Narenciye aroması",
+          "Buz eriyince hafifleme",
+          "Süzülen posa",
+          "Sıcak günde susuzluk",
+          "Tatlı ekşi dengesi",
+          "Sürahide bekletme",
+          "Kabuğun yağı",
+          "Şekerin dibe çökmesi",
+          "Meyve sıkma sesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:34:23.710569+00:00",
+      "rationale": "Yaygın serinletici içecek; easy. HIGH: limon, su, şeker, buz, yaz, sürahi, ekşilik ve ev yapımı tüketim."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "c6c6a320a63fd80e54d3ef902585fbc21da089f32cfb516524cc18c4fe332fc0",
+    "batch_id": "c-2a56ff781af0-easy-b0001",
+    "runtime": {
+      "word": "Bal",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Arı",
+          "Petek",
+          "Tatlı kahvaltı",
+          "Kavanoz",
+          "Çiçek özü",
+          "Yapışkan kıvam",
+          "Kaşıktan akma",
+          "Ekmek üstü",
+          "Altın sarısı"
+        ],
+        "medium": [
+          "Kovan",
+          "Nektar",
+          "Polen",
+          "Kristalleşme",
+          "Süzme",
+          "Ilık çay",
+          "Arıcılık",
+          "Çiçek çeşitleri",
+          "Tahin eşliği"
+        ],
+        "hard": [
+          "Arıcı maskesi",
+          "Arının kanat sesi",
+          "Kışlık arı stoğu",
+          "Yavaş akan damla",
+          "Çiçekten kovana yol",
+          "Yoğurtta tatlandırma",
+          "Koyu kehribar",
+          "Petekten çıkarma",
+          "Kavanoz kapağında iz"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:34:23.710569+00:00",
+      "rationale": "Günlük bilinen doğal tatlandırıcı; easy. HIGH: arı, petek, çiçek, kavanoz, kahvaltı, tatlılık, akışkanlık ve çay ilişkileri."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "472e4d9ebb391a5659cdc74befbb748a694e5158876b3a00905bd41b0af3a89c",
+    "batch_id": "c-2a56ff781af0-easy-b0001",
+    "runtime": {
+      "word": "Pilav",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Pirinç",
+          "Tane tane",
+          "Tencere",
+          "Tereyağı",
+          "Yemek yanına",
+          "Kaşık",
+          "Beyaz tabak",
+          "Tavuk eşliği",
+          "Bulgur"
+        ],
+        "medium": [
+          "Demlenme",
+          "Suyu çekme",
+          "Şehriye",
+          "Ölçülü su",
+          "Düğün yemeği",
+          "Nohutlu tabak",
+          "Kısık ateş",
+          "Kapak altı buhar",
+          "Tane yıkama"
+        ],
+        "hard": [
+          "Bezle dinlendirme",
+          "Dibi tutma",
+          "Tereyağında kavurma",
+          "Et suyuyla demlenme",
+          "Sıcak su oranı",
+          "Bakır tencere",
+          "Tanelerin ayrılması",
+          "Misafir sofrası",
+          "Köriyle sararma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:34:23.710569+00:00",
+      "rationale": "Sofrada yaygın temel yemek; easy. HIGH: pirinç, tencere, tane, tereyağı, garnitür, kaşık, düğün ve yemek eşlikçisi."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "94e10ea557a969794679b0f1947512a5e53ad59e6746f5c2eee02e7744838424",
+    "batch_id": "c-2a56ff781af0-easy-b0001",
+    "runtime": {
+      "word": "Yumurta",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Tavuk",
+          "Kabuk",
+          "Sarı ve beyaz",
+          "Kahvaltı",
+          "Haşlama",
+          "Tavada kırma",
+          "Omlet",
+          "Kuluçka",
+          "Civciv"
+        ],
+        "medium": [
+          "Çırpma teli",
+          "Rafadan",
+          "Protein",
+          "Kek harcı",
+          "Sarının akışkanlığı",
+          "Beyazın köpürmesi",
+          "Kabuğun çatlaması",
+          "Tavada göz göz",
+          "Kolinin gözleri"
+        ],
+        "hard": [
+          "Benedict usulü",
+          "Benmari kreması",
+          "Suflede kabarma",
+          "Emülsiyon",
+          "Kabuk zarı",
+          "Kaynayan suda süre",
+          "Poşe pişirme",
+          "Horozsuz da oluşma",
+          "Bıçakla sarıyı dağıtma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:34:23.710569+00:00",
+      "rationale": "Çok yaygın gıda ürünü; easy. HIGH: kabuk, tavuk, kahvaltı, haşlama, tava, sarı, beyaz ve hamur işi ilişkileri."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e817c8677feee856ce157332231f92cee3c68a56b70632519fa55495d1bf228a",
+    "batch_id": "c-2a56ff781af0-easy-b0001",
+    "runtime": {
+      "word": "Karpuz",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yaz meyvesi",
+          "Yeşil kabuk",
+          "Kırmızı iç",
+          "Siyah çekirdek",
+          "Büyük dilim",
+          "Soğuk servis",
+          "Piknik",
+          "Sulu lokma",
+          "Peynir eşliği"
+        ],
+        "medium": [
+          "Tarlada büyüme",
+          "Kabuk çizgileri",
+          "Çekirdek ayıklama",
+          "Kavun akrabası",
+          "Buzdolabında yer kaplama",
+          "Dilimden akan su",
+          "Yaz pazarı",
+          "Kalın dış kabuk",
+          "Tatlı serinlik"
+        ],
+        "hard": [
+          "Tok sesle seçme",
+          "Kabuk reçeli",
+          "Tarladaki sarı leke",
+          "Yuvarlak ağır yük",
+          "Çekirdek tükürme oyunu",
+          "Üçgen kesit",
+          "Sofrada damlayan su",
+          "Güneşte olgunlaşma",
+          "Buzlu meyve salatası"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:34:23.710569+00:00",
+      "rationale": "Yazın yaygın tanınan meyve; easy. HIGH: dilim, çekirdek, kırmızı iç, yeşil kabuk, serinlik, piknik ve peynir eşliği."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

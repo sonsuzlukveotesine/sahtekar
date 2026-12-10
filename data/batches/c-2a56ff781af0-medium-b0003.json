@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "6d6a1e903db27809cf9bef9c70e861d0c0775a8fafb166272424d79e33e8f5b9",
+    "batch_id": "c-2a56ff781af0-medium-b0003",
+    "runtime": {
+      "word": "Dolma",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "İçi doldurulmuş sebze",
+          "Biber",
+          "Pirinçli harç",
+          "Tencere",
+          "Yoğurt eşliği",
+          "Yaprak çeşidi",
+          "Zeytinyağlı",
+          "Kıymalı iç",
+          "Tane tane pirinç"
+        ],
+        "medium": [
+          "Oyulmuş kabak",
+          "Üstüne kapak",
+          "Sarımsaklı sos",
+          "Sıcak veya soğuk",
+          "Limonlu pişirme",
+          "Dizilmiş tencere",
+          "İnce doğranmış soğan",
+          "Baharatlı harç",
+          "Ev yemeği"
+        ],
+        "hard": [
+          "Sebzenin içini boşaltma",
+          "Harç taşmasın diye boşluk",
+          "Tencereye dik dizme",
+          "Pişerken tabakla bastırma",
+          "Artan harcı değerlendirme",
+          "Biberin kapağını geri koyma",
+          "Suyunu çekene dek pişirme",
+          "Üzüm yaprağı sarılı çeşidi",
+          "Sofrada tek tek porsiyon"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen ama hazırlama ayrıntısı gerektiren yemek; iç harç, oyma, biber, pirinç, tencere, zeytinyağı, yoğurt. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f37c3bb2119ffb5f4d3bf220bcb3fb4adb135117365bf35f00969c6337c2473d",
+    "batch_id": "c-2a56ff781af0-medium-b0003",
+    "runtime": {
+      "word": "Bulgur",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Buğday taneleri",
+          "Pilav",
+          "Kısır",
+          "Sarı renk",
+          "Köfte",
+          "Kuru erzak",
+          "Kaynar suyla şişme",
+          "Tane tane",
+          "Tencere"
+        ],
+        "medium": [
+          "İnce ve iri çeşit",
+          "Kırılmış buğday",
+          "Domatesli pilav",
+          "Etsiz köfte",
+          "Lifli gıda",
+          "Çuval",
+          "Köftelik ince kırık",
+          "Yayla mutfağı",
+          "Yeşillikle karışma"
+        ],
+        "hard": [
+          "Önceden haşlanıp kurutma",
+          "Çatlatılmış tane",
+          "İri taneli yan yemek",
+          "Pişince ekmeksi koku",
+          "Tencerede suyunu çekme",
+          "Kışlık ambar",
+          "Çorbalık ince kırık",
+          "Pirinçten farklı sertlik",
+          "Dövülmüş buğday dokusu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen tahıl ürünü; kırılmış buğday, pilav, kısır, tane, ıslatma, tencere, salata. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "11c0a4f038253509259e9c71b21f29ea1db90f253076fa96b5fbca70740be498",
+    "batch_id": "c-2a56ff781af0-medium-b0003",
+    "runtime": {
+      "word": "Fındık",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kuruyemiş",
+          "Sert kabuk",
+          "Çikolata",
+          "Karadeniz",
+          "Kavrulmuş tane",
+          "Kremalı ezme",
+          "Çerez",
+          "Küçük yuvarlak",
+          "Tatlı içi"
+        ],
+        "medium": [
+          "Kabuk kıracağı",
+          "Bahçe toplama",
+          "Yeşil dış çanak",
+          "Ağaç dallarında salkım",
+          "Ezmeye dönüşme",
+          "Kurabiye üstü",
+          "Pasta kreması",
+          "Kavurma kokusu",
+          "Çuval dolusu hasat"
+        ],
+        "hard": [
+          "Yeşil yapraklı çanak",
+          "İç kabuk soyma",
+          "Çiğ ve kavrulmuş farkı",
+          "Karadeniz yamaçları",
+          "Yağlı tane",
+          "Çikolata içinde çıtırtı",
+          "Kabuğu çatlatma sesi",
+          "Ezmede pürüzsüzlük",
+          "Ağaçtan düşen sert meyve"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen kuruyemiş; kabuk, kavurma, çikolata, ezme, Karadeniz, avuç, çıtırtı. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "076baf69a4d7b5a3916331424d76f0bbb1ba281649fc36770cdba9cbabd9e014",
+    "batch_id": "c-2a56ff781af0-medium-b0003",
+    "runtime": {
+      "word": "Hurma",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tatlı meyve",
+          "Kuru tüketim",
+          "Ramazan",
+          "Çekirdek",
+          "Palmiye",
+          "Kahverengi",
+          "Yumuşak doku",
+          "İftar",
+          "Paketli kuru meyve"
+        ],
+        "medium": [
+          "Çekirdeği çıkarma",
+          "Şekerli yapışkanlık",
+          "Çöl iklimi",
+          "Sütle eşlik",
+          "İçi cevizli",
+          "Dalında salkım",
+          "Ezme yapımı",
+          "Sıcak ülkeler",
+          "Tek lokmalık"
+        ],
+        "hard": [
+          "Çekirdeğin uzun oluğu",
+          "Salkımdan tek tek toplama",
+          "Kurutulunca buruşma",
+          "Doğal şeker yoğunluğu",
+          "Çekirdeği çıkarıp doldurma",
+          "Tropik palmiyenin gölgesi",
+          "İçine fıstık doldurma",
+          "Yapışkan kabuk izi",
+          "Kuru meyvede lif"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen ama daha özel meyve; çekirdek, kuru doku, Ramazan, tatlılık, palmiye, iftar, paket. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "bec33d08d3a516fd8a4193910c5e46539b3d7de8a682b17f8b78b5763b2cc74f",
+    "batch_id": "c-2a56ff781af0-medium-b0003",
+    "runtime": {
+      "word": "Kuru fasulye",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Beyaz bakliyat",
+          "Tencere yemeği",
+          "Pilav eşliği",
+          "Suda bekletme",
+          "Domatesli sos",
+          "Etli çeşit",
+          "Lokanta",
+          "Kış yemeği",
+          "Küçük beyaz taneler"
+        ],
+        "medium": [
+          "Düdüklü tencere",
+          "Soğanla kavurma",
+          "Bir gece ıslatma",
+          "Tane yumuşaması",
+          "Sulu servis",
+          "Pastırmalı seçenek",
+          "Toprak güveç",
+          "Salça",
+          "Kuru erzak"
+        ],
+        "hard": [
+          "Tane kabuğunun açılması",
+          "Islanınca şişme",
+          "Yanına turşu",
+          "Esnaf lokantası menüsü",
+          "Pilav üstüne dökme",
+          "Suyunda ekmek banma",
+          "Güveçte ağır pişirme",
+          "Beyaz tanelerin sosla renklenmesi",
+          "Bakliyat ayıklama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen bakliyat yemeği ve ürünü; ıslatma, tencere, pilav, beyaz tane, salça, lokanta, kış. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3d5cd533a55d4e8d788f3209b4e6ceb07e3cc696bcc6cdcc3dfb98fa999285e8",
+    "batch_id": "c-2a56ff781af0-medium-b0003",
+    "runtime": {
+      "word": "Kakao",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Çikolata hammaddesi",
+          "Kahverengi toz",
+          "Sıcak içecek",
+          "Tatlı",
+          "Bitter tat",
+          "Kek",
+          "Çekirdek",
+          "Pasta",
+          "Sütle karıştırma"
+        ],
+        "medium": [
+          "Tropik ağaç",
+          "Çekirdeğin kavrulması",
+          "Tropik çekirdek yağı",
+          "Toz eleme",
+          "Çikolatalı puding",
+          "Acı ham tat",
+          "Sıcak fincanda köpük",
+          "Kurabiye hamuru",
+          "Kabuklu meyve"
+        ],
+        "hard": [
+          "Fermantasyon sonrası çekirdek",
+          "Öğütülmüş koyu kütle",
+          "Tropik meyve kapsülü",
+          "Kavurma kokusu",
+          "Açık renkli yağ ayrımı",
+          "Tortuda yoğun aroma",
+          "Çekirdekten tablete yol",
+          "Tatlı hamurda renk",
+          "Şekersiz tozun acılığı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen fakat ham ürün olarak daha özgül; toz, çekirdek, çikolata, süt, acı tat, sıcak içecek, pasta. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "83223be54fb5ab141f2a6c38832a496f160b216125f322f484d11327240c2fbd",
+    "batch_id": "c-2a56ff781af0-medium-b0003",
+    "runtime": {
+      "word": "Hardal",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sarı sos",
+          "Sandviç",
+          "Keskin tat",
+          "Sosis",
+          "Et eşliği",
+          "Kavanoz",
+          "Tohum",
+          "Mayonez yanında",
+          "Sosisli ekmek üstü çizgi"
+        ],
+        "medium": [
+          "Taneli çeşidi",
+          "Sirke",
+          "Baharatlı acılık",
+          "Salata sosu",
+          "Izgara et",
+          "Küçük tohumları ezme",
+          "Dijon usulü",
+          "Hot dog",
+          "Şişeden sıkma"
+        ],
+        "hard": [
+          "Burun yakan keskinlik",
+          "Sarı çiçekli bitki",
+          "Öğütülmüş tohum",
+          "Asitle açılan tat",
+          "Etin kenarına sürme",
+          "Salata sosunda yağla birleşme",
+          "Taneleri ağızda patlama",
+          "Kışlık sos kavanozu",
+          "Marinatta baharat"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen özgül sos; sarı renk, keskin tat, sandviç, sosis, tane, kavanoz, et eşliği. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3fcbc8c04717edaed20f4394f11e32aed07a932334fa0bb3871c6e496c50afde",
+    "batch_id": "c-2a56ff781af0-medium-b0003",
+    "runtime": {
+      "word": "Leblebi",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kavrulmuş nohut",
+          "Çerez",
+          "Sarı tane",
+          "Atıştırmalık",
+          "Küçük paket",
+          "Çıtır ısırık",
+          "Kuruyemişçi",
+          "Tuzlu çeşit",
+          "Avuç dolusu"
+        ],
+        "medium": [
+          "Şeker kaplı çeşidi",
+          "Kavurma kazanı",
+          "Çorum",
+          "Kabuğu soyulmuş tane",
+          "Çay yanında",
+          "Kese kağıdı",
+          "Çorum tezgâhı",
+          "Taze kavurma kokusu",
+          "Yol atıştırması"
+        ],
+        "hard": [
+          "İki kez kavurma",
+          "Sert tanenin hafiflemesi",
+          "Dişte kuru çıtırtı",
+          "Unundan kurabiye",
+          "Ağızda dağılan iç",
+          "Kavrulurken rengin açılması",
+          "Çerez tabağında açık renk",
+          "Köpüklü içeceğe eşlik",
+          "Avuçta yuvarlanan tane"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen kavrulmuş bakliyat; nohut, çıtır tane, paket, atıştırma, sarı/beyaz tür, kavurma, avuç. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3aacb0277d8ee3110f506a67cdffba9143f1efbe9bfcafc32979061d1a0b585c",
+    "batch_id": "c-2a56ff781af0-medium-b0003",
+    "runtime": {
+      "word": "Tarhana",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kuru çorbalık",
+          "Yoğurt",
+          "Domates",
+          "Kırmızı toz",
+          "Kış hazırlığı",
+          "Sıcak çorba",
+          "Tencere",
+          "Nane",
+          "Köy mutfağı"
+        ],
+        "medium": [
+          "Hamur mayalama",
+          "Güneşte kurutma",
+          "Elekte ufalama",
+          "Suyla açma",
+          "Baharatlı tat",
+          "Bez torbada kuru saklama",
+          "Kavanozda saklama",
+          "Ekşi koku",
+          "Unlu karışım"
+        ],
+        "hard": [
+          "Fermente hamur kırıntısı",
+          "Yazdan kışa saklama",
+          "Tencereye girmeden ıslatma",
+          "Serilen hamurun çatlaması",
+          "Kuruyan parçaları ovma",
+          "Yoğurtla ekşime",
+          "Sıcak kaseye dönüşen toz",
+          "Anadolu ev erzağı",
+          "Kurutulmuş mayalı karışım"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen geleneksel kurutulmuş çorba karışımı; yoğurt, un, kurutma, kış, toz, kaynatma, kase. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "aca5a40c1b52dc8edfc1f257e3615f9fb0cc062e5917060c63dd82ebd6e4a4f9",
+    "batch_id": "c-2a56ff781af0-medium-b0003",
+    "runtime": {
+      "word": "Ceviz",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sert kabuk",
+          "Beyin biçimli iç",
+          "Kuruyemiş",
+          "Tatlıda",
+          "Kabuk kıracağı",
+          "Ağaç",
+          "Kahverengi",
+          "Baklava",
+          "İki parçalı iç"
+        ],
+        "medium": [
+          "Yeşil dış kabuk",
+          "İç zar",
+          "Yağlı tat",
+          "Kek içine",
+          "Salataya serpmek",
+          "Sonbahar hasadı",
+          "Kabuk çatlatma",
+          "Ezmeye dönüşme",
+          "Reçellik yeşil hâl"
+        ],
+        "hard": [
+          "Avuçta iki kabuk çarpma",
+          "İçindeki kıvrımlar",
+          "Yeşil kabuğun el boyaması",
+          "Kışlık iç saklama",
+          "Kurutulmuş iç",
+          "Yağ salgılayan öğütme",
+          "Ağaç gölgesindeki hasat",
+          "Kırınca çıkan zar",
+          "Çatlak kabuktan iç çıkarma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:39:00.172518+00:00",
+      "rationale": "medium: Bilinen sert kabuklu ürün; kıracak, iç kıvrımı, baklava, ağaç, kuruyemiş, salata, yağ. HIGH hintability: belirtilen içerik, fiziksel özellik, hazırlama, sunum ve tüketim bağlamları 27 ayrı ipucuna ön eleme olanağı verir; Hint Agent sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

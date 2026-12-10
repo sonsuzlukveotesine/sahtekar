@@ -1,0 +1,219 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-hard-b0004",
+  "checkpoint_sha256": "1bd9a5bd09342477187b596096ca984eea90b3ffb8740259c3d80a87e4aad1f2",
+  "reviewer": "food_quality_agent_hard_b0004",
+  "producer": "food_hints_agent_hard_b0004",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "b36a21cf317f572518cb432a393ee537b7688671c4da0b9aa99e14f7a988490d",
+      "record_sha256": "79212b7cfb1b5df56187957b50ef257ef2c77537d6a260039f904a706f9e77a4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Krema ve yumurta birleşimi, hard[0] kremalı yumurta dolgusunun tutması ile aynı temel dolgu."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Soğuyunca düzgün dilim, medium[8] dilimlenmiş servis ile aynı sunum özelliği."
+        }
+      ]
+    },
+    {
+      "record_id": "00607a2b67cdc9b3cb3c8e1e437d019be0db9b4036e099b89a6442727ad79e46",
+      "record_sha256": "0ce05e5c33abccc3e6c1c5c49908bf27ddd90cf23ecb4c437544f9e321513a6f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Paprika, easy[2] kırmızı biberin eş anlamlı yabancı adıdır."
+        }
+      ]
+    },
+    {
+      "record_id": "7a6df6d7971da18ea27255a11d604e3f44e694b4ab8a473369e7bb9d646a2bc5",
+      "record_sha256": "21762c26604e86b8f29b151a5fce0248d655b78dc9df856b144f11f89bd21630",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Açık renkli çıtırlık, easy[5] çıtır dış ile aynı doku ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "283883c0e5d1eb5806dc3a041c69fb59a8ede814e685fccd0ba34fb83fee2cf7",
+      "record_sha256": "9552f3b58e6510c1b2fca02d615f4f564628336764a857a2656eb91758f52ece",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Yıldız kesitli hamur, medium[0] yıldız uçlu torba ile aynı biçimi yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Çikolataya uçtan batırma, easy[2] çikolataya batırma ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "79d7f05a69cb88f96b6c47e59d98ce811664d11a7aaffde63ad3bff7c799b098",
+      "record_sha256": "fcf1d356bf6b6b45c2767dad15c559f2bdddef5cd0c86e46d8818423ad49733c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "59ce0bc913ee993b7959aa6353ca20bca19189ad9df842a1ebc4faacd7c0ccd5",
+      "record_sha256": "cba59c87fd01f6db3c51236b1bf0d9f7949fa93b2cb4b38f9b34b1d4b8b3df9b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kahveyle tatlı, easy[1] tiramisu ile aynı tatlı ilişkisini yeniden anlatıyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Yumuşak peynir, easy[0] İtalyan krem peynir ile aynı ürün sınıfı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kahveli tatlıda beyaz kat, easy[1] tiramisu ile aynı kullanım bağlamını tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b852f7e7f25b0360db6db30b0eecce3e68057216a5abc3a3c0da9054d5e7ed1c",
+      "record_sha256": "38aaab657d0922acfbc3e1c92dd04bb47e7e271578e5d0b77436764d983f00e4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Kahvaltı tabağı, easy[1] kahvaltı ipucunun yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Kızarmış ekmeğe ince kat, easy[2] ekmek üstü ile aynı sürme ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "88a220e3c4278da40f9bd1a60d1c4779662231f68287414f565aace3635b88e7",
+      "record_sha256": "64cdd80141e5dd11f45e317a7192c1fa856c7d7d1ca707108dd5d7345b90135b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1b04a9a317a5382a1968ac0bd1302ddac306cb4bb19498d0f81311fefea28606",
+      "record_sha256": "3eb0329efe0e86193e527577cd55b48b4741e25c26469ddae8ebdd85ee99c3ef",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Dip sos, easy[4] daldırma ile aynı tüketim işlevini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a7d4a3e90d2874060efe96cf408fe4582e9448876fd2d71ad98b9c6189856359",
+      "record_sha256": "6671062eabe2f70e54ef85923c464d5fba866df00c9b9322e9da99b84032a561",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Mavi yeşil çizgiler, easy[0] mavi damarlı peynir ile aynı görünüm özelliği."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Beyaz gövdedeki mavi damar, easy[0] mavi damarlı peynir ile aynı görünüm özelliği."
+        }
+      ]
+    }
+  ]
+}

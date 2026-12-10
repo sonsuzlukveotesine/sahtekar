@@ -1,0 +1,133 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-hard-b0005",
+  "checkpoint_sha256": "6d18db41349b3915ae01c1746722df4f9e05f6673234ba1a5974812b797ea3f2",
+  "reviewer": "quality-agent-independent-hard-resume",
+  "producer": "hint-agent-hard",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "a8c9ce9f4442576aca213685f2d951cde2a8cb6ace7c96246ddd7609f318b541",
+      "record_sha256": "f9aa7ed4aa993661635efefbb4d35f0009a3ad4bf91b0a18897491436fbebb31",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "fc561c074c44d60560b190b61a67579ee93a6f7af9b0a1c467107f32bc886e34",
+      "record_sha256": "afd06ca5bc6bc395d1b02f123992fceebdc9d44045a7395c7c86b88f012113be",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "769042513a5e7ba1c2c0164a27407b12503fb0850e50f41515174c5276cf5d63",
+      "record_sha256": "521191a79672653c6dba8f4fa75f1cf2eaec71fb60208bc3127d40d88bcbfcf8",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c9a6dea24a0a9f08584589c806cc842191a357127edbb8c01228c805417875c2",
+      "record_sha256": "e30c03bd166d19a8e65e4ff8fbd0497355efca0292c39eea68bdefd61286f2bf",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f3696ff0ef6e96c157054cc51291bf4d79333a8d78d9f8b80f08fc1acad4f01c",
+      "record_sha256": "ab1427fe79085d81728bf41710bb0b35bc00d51d548248451fc25c9721404d22",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kakuleli kurabiye cevap kökünü doğrudan içeriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fe2e0fa9d600ffb521f1d8b7d5d996842b8e8ee3066ace28f7c85a8edfbebdf7",
+      "record_sha256": "5ab705b4d8bd874da7e63f8202d03bcbe2a4c18a1bffb0c2c2140af2bab1d8b5",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "84500439f4ed87122316bf49ebac0e2332fc301fd57c8c4081a52650042c15de",
+      "record_sha256": "baf8a25c39e345fc58e408bf14e3bd220bbe40e141e0646485306f49998ab3ac",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "fcd02ddc9870b3a5aaa6b013cb406414298f75f60bb7376cd721debfd88a1a6d",
+      "record_sha256": "c1cc81a62e25e83db302891532b5b1ca5a41d91f7341be180c38964352102d57",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "85d257af20b1aa7e6fa9a678c8d3daec0e50d69b260b59efdff18e965c7b03c8",
+      "record_sha256": "57913be18ad7c3789b8115807cd6fa681c4af277c3f9299d5cc5625264e52116",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "910cb7883da26e96b9d77e70102ce2589a34c9ca5dc0ff561ef63404fe0008e3",
+      "record_sha256": "ee5df65ebf2f42cf05ca0b13aa115abdaf84212828c7ebb11294895cbc1f4f4e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

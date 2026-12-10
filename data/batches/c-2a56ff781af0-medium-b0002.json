@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "e9bc17fa71f660ef1c116b716f7a6f88ad56897244b0958a0d944c7cb6123eb3",
+    "batch_id": "c-2a56ff781af0-medium-b0002",
+    "runtime": {
+      "word": "Kısır",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "İnce bulgur",
+          "Salça",
+          "Maydanoz",
+          "Limon suyu",
+          "Yeşil soğan",
+          "Soğuk salata",
+          "Marul yaprağı",
+          "Gün tabağı",
+          "Nar ekşisi"
+        ],
+        "medium": [
+          "Şişen taneler",
+          "Bulguru ıslatma",
+          "Çay saati",
+          "Bol yeşillik",
+          "Domatesli karışım",
+          "Kaşıkla karıştırma",
+          "Acı biber",
+          "Paylaşım tabağı",
+          "Ekşi tat"
+        ],
+        "hard": [
+          "Yoğurmadan harmanlama",
+          "Isıtılmadan servis",
+          "Tanelerin renklenmesi",
+          "Marula sararak yeme",
+          "Sıcak suyla bekletme",
+          "Komşu günü sofrası",
+          "İncecik kıyılmış otlar",
+          "Yağla parlatma",
+          "Baharatlı tane tane doku"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:37:12.676086+00:00",
+      "rationale": "medium: bilinen bulgur yemeği, hazırlama ve servis ayrıntısı ister. HIGH: bulgur, salça, maydanoz, limon, yoğurma, gün sofrası ve marul."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e483cedf0d66eb9affdd6ca598500b069c00f9e77011ee3ccca15f1ba20f2fed",
+    "batch_id": "c-2a56ff781af0-medium-b0002",
+    "runtime": {
+      "word": "Menemen",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Yumurta",
+          "Domates",
+          "Biber",
+          "Tava",
+          "Kahvaltı",
+          "Ekmek banma",
+          "Sıcak servis",
+          "Soğan tartışması",
+          "Sulu karışım"
+        ],
+        "medium": [
+          "Tavada çırpma",
+          "Domatesin suyunu salması",
+          "Biber kavurma",
+          "Kısık ateş",
+          "Bakır sahan",
+          "Kaşıkla yeme",
+          "Yumurtanın kıvamı",
+          "Kırmızı sarı karışım",
+          "Köy kahvaltısı"
+        ],
+        "hard": [
+          "Sahanda ortak yeme",
+          "Tavadaki kırmızı yağ halkası",
+          "Kabuk soyulmuş domates",
+          "Ekmekle dibini sıyırma",
+          "Biberin önce yumuşaması",
+          "Yumurtanın sonradan eklenmesi",
+          "Tavadan sofraya geçiş",
+          "Tuzun en son atılması",
+          "Günün ilk sıcak tabağı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:37:12.676086+00:00",
+      "rationale": "medium: bilinen kahvaltı yemeği, malzeme ve pişirme üzerinde konuşulur. HIGH: yumurta, domates, biber, tava, ekmek banma ve sıcak servis."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f4df817ccfaff878f4b17747df43d1d14c5f9659e55e47f56e12e5014bedb3bf",
+    "batch_id": "c-2a56ff781af0-medium-b0002",
+    "runtime": {
+      "word": "Lahmacun",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "İnce hamur",
+          "Kıymalı harç",
+          "Taş fırın",
+          "Limon sıkma",
+          "Maydanoz",
+          "Rulo yapma",
+          "Ayran",
+          "Acılı seçenek",
+          "Fırından sıcak çıkma"
+        ],
+        "medium": [
+          "İnce yuvarlak taban",
+          "Kıyılmış sebze harcı",
+          "Fırın küreği",
+          "Soğan salatası",
+          "Elle yeme",
+          "Yeşillikle sarma",
+          "Çıtır kenar",
+          "Tepsiye dizme",
+          "Sipariş üzerine pişme"
+        ],
+        "hard": [
+          "Hamurun üstüne harç yayma",
+          "Nar gibi kızarmış kenar",
+          "Fırından kağıt üzerinde geliş",
+          "İnce tabanı katlama",
+          "Ekşi damlalarla bitirme",
+          "Fırıncı tezgâhı",
+          "Harcın taş fırında pişmesi",
+          "Dilim değil bütün servis",
+          "Yeşilliği içine koyma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:37:12.676086+00:00",
+      "rationale": "medium: yaygın fakat özgül hazırlama biçimli yemek. HIGH: ince hamur, kıyma, fırın, limon, maydanoz, dürüm ve taş fırın."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "85056b02bd6680c84f652692730868f1bc90f6eefa19caa787fae13cf7f5cf2d",
+    "batch_id": "c-2a56ff781af0-medium-b0002",
+    "runtime": {
+      "word": "Sucuk",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Baharatlı et",
+          "Dilim",
+          "Tavada kızartma",
+          "Yumurtayla pişme",
+          "Kahvaltı",
+          "Sarımsak",
+          "Kırmızı renk",
+          "Izgara",
+          "Ekmek arası"
+        ],
+        "medium": [
+          "Kurutulmuş halka",
+          "Bağırsak kılıfı",
+          "Yağ bırakma",
+          "Kimyon kokusu",
+          "İnce dilim kesme",
+          "Pizza üstü",
+          "Tost içi",
+          "Kasap vitrini",
+          "Kızgın tavada kıvrılma"
+        ],
+        "hard": [
+          "Havada kurutma",
+          "Yağlı kağıtta iz",
+          "Dilimlerin kenarının kızarması",
+          "Baharatlı kıyma doldurma",
+          "Askıda halka biçimi",
+          "Çemensiz et çeşidi",
+          "Mangaldaki duman",
+          "Tava yağında yumurta",
+          "Sıcak ekmeğe kırmızı iz"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:37:12.676086+00:00",
+      "rationale": "medium: tanınan baharatlı et ürünü. HIGH: dilim, tava, yumurta, sarımsak, kurutma, kahvaltı ve ızgara."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "1e34c95bf28e919d6063c21937284674d5aee39c69fda746fd0638c5970e1249",
+    "batch_id": "c-2a56ff781af0-medium-b0002",
+    "runtime": {
+      "word": "Mercimek",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Bakliyat",
+          "Kırmızı taneler",
+          "Çorba",
+          "Yeşil çeşidi",
+          "Köfte",
+          "Haşlama",
+          "Tencere",
+          "Protein",
+          "Küçük yuvarlak taneler"
+        ],
+        "medium": [
+          "Süzgeçten geçirme",
+          "Bulgurla yoğurma",
+          "Kış çorbası",
+          "Filizlendirme",
+          "Kuru paket",
+          "Düdüklü tencere",
+          "Limon eşliği",
+          "Püre kıvamı",
+          "Tarla bitkisi"
+        ],
+        "hard": [
+          "Kırmızısının pişince dağılması",
+          "Yeşilinin diri kalması",
+          "Bakliyat eleği",
+          "Çorba üstüne kızgın yağ",
+          "Yassı küçük tohum",
+          "Islatmadan pişen tür",
+          "Bitkisel demir",
+          "Köfteye şekil verme",
+          "Tane tane ayıklama"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:37:12.676086+00:00",
+      "rationale": "medium: yaygın bakliyat, çeşitli yemek bağlamları vardır. HIGH: kırmızı/yeşil tane, çorba, köfte, haşlama, kuru bakliyat ve protein."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2238a25707e7857687e1f2a3695223f86b087fd18386189e09d003cc089d3ed1",
+    "batch_id": "c-2a56ff781af0-medium-b0002",
+    "runtime": {
+      "word": "Nohut",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Yuvarlak bakliyat",
+          "Humus",
+          "Suda bekletme",
+          "Etli yemek",
+          "Sarı bej tane",
+          "Düdüklü tencere",
+          "Pilav üstü",
+          "Kavrulunca leblebi",
+          "Kabuklu tane"
+        ],
+        "medium": [
+          "Bir gece ıslatma",
+          "Tencerede yumuşatma",
+          "Salata içine",
+          "Bakliyat unu",
+          "Baharatlı fırın atıştırması",
+          "Suda şişme",
+          "Süzülmüş haşlama suyu",
+          "Bakliyat paketi",
+          "Falafel harcı"
+        ],
+        "hard": [
+          "İki yarım yapraklı tane",
+          "Kabuk soyulunca pürüzsüzlük",
+          "Haşlama suyunda köpük",
+          "Topraksı tat",
+          "Kuru tanenin sertliği",
+          "Humusta ezilme",
+          "Kışlık erzak kavanozu",
+          "Yemeğe et suyuyla girme",
+          "Leblebiye dönüşen tane"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:37:12.676086+00:00",
+      "rationale": "medium: bilinen bakliyat, hazırlama ve kullanım çeşitliliği vardır. HIGH: ıslatma, tencere, humus, pilav, leblebi ve tane."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e0ef5cdc50ce9fb2cc2d2b981bc8d97003348909e3adec49b7ffe0e9ce360f02",
+    "batch_id": "c-2a56ff781af0-medium-b0002",
+    "runtime": {
+      "word": "Karides",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Deniz ürünü",
+          "Pembe renk",
+          "Kabuk soyma",
+          "Tava",
+          "Kuyruk",
+          "Sarımsaklı sos",
+          "Kokteyl",
+          "Deniz tabağı",
+          "Küçük kıvrım"
+        ],
+        "medium": [
+          "Ayıklama",
+          "Izgara şiş",
+          "Limon sıkma",
+          "Dondurulmuş paket",
+          "Tereyağında sote",
+          "Kabuğun kızarması",
+          "Başını çıkarma",
+          "Makarna eşliği",
+          "Aşçı cımbızı"
+        ],
+        "hard": [
+          "C biçiminde pişme",
+          "Kabuk altında et",
+          "Deniz kabuğu ayıklama",
+          "Tavada hızla renk değiştirme",
+          "Kuyruktan tutarak yeme",
+          "Soğuk kokteyl kadehi",
+          "Acılı yağda sote",
+          "Dondurulunca çözme",
+          "İnce bacakları temizleme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:37:12.676086+00:00",
+      "rationale": "medium: tanınan deniz ürünü, günlük sofrada daha seyrek. HIGH: kabuk, deniz, tava, kokteyl, pembe renk, ayıklama ve limon."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "cc2ddb42fd2efb9dd25fd7e39134409f14272760e1112a71c87f3787d40d99c1",
+    "batch_id": "c-2a56ff781af0-medium-b0002",
+    "runtime": {
+      "word": "Ananas",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tropik meyve",
+          "Dikenli kabuk",
+          "Yapraklı taç",
+          "Sarı iç",
+          "Dilim halkası",
+          "Tatlı ekşi",
+          "Meyve salatası",
+          "Meyve suyu",
+          "Sert gövde"
+        ],
+        "medium": [
+          "Gözlerini çıkarma",
+          "İri bıçakla soyma",
+          "Pizza üstü tartışması",
+          "Konserve halkalar",
+          "Ortadaki sert lif",
+          "Tropik koku",
+          "Salkımsı dış yüzey",
+          "Küp doğrama",
+          "Kokteyl süsü"
+        ],
+        "hard": [
+          "Bromelain enzimi",
+          "Keserken dilde hafif sızı",
+          "Taçtan yeni bitki",
+          "Spiral göz dizisi",
+          "Sert çekirdek sütunu",
+          "Kabuk dışındaki altıgenler",
+          "Koyu yeşil sivri yaprak",
+          "Olgunken ağır koku",
+          "Ters çevirip suyunu dağıtma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:37:12.676086+00:00",
+      "rationale": "medium: tanınan tropik meyve, gündelik yerli meyvelerden daha az yaygın. HIGH: dikenli kabuk, taç yaprak, halka dilim, tatlı-ekşi ve meyve suyu."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "63e3ea717073751759ec24517e0467f8263b7386da785acf518d087b5b147268",
+    "batch_id": "c-2a56ff781af0-medium-b0002",
+    "runtime": {
+      "word": "Nar",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kırmızı taneler",
+          "Kalın kabuk",
+          "Meyve suyu",
+          "Tane ayıklama",
+          "Sonbahar meyvesi",
+          "Ekşi tat",
+          "Çok çekirdek",
+          "Salata süsü",
+          "Beyaz zar"
+        ],
+        "medium": [
+          "İkiye bölüp vurma",
+          "Sıçrayan kırmızı su",
+          "Ayıklama sabrı",
+          "Şurup yapımı",
+          "Taneleri kaşıklama",
+          "Koyu kırmızı kabuk",
+          "Tatlı ekşi çeşit",
+          "Meyve presi",
+          "Dilimlenmeyen meyve"
+        ],
+        "hard": [
+          "Taç biçimli uç",
+          "Zar bölmelerinde taneler",
+          "Giyside zor leke",
+          "İç duvarın beyazlığı",
+          "Tanelerin cam gibi görünmesi",
+          "Kışlık ekşi sos",
+          "Avuçta tek tek ayırma",
+          "Taneleri su dolu kapta ayırma",
+          "Taçlı sap ucu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:37:12.676086+00:00",
+      "rationale": "medium: tanınan meyve, ayıklama ve kullanım üzerine konuşma gerektirir. HIGH: taneler, kırmızı su, kabuk, salata, ekşi tat ve sonbahar."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "53da5023e45ed56f1a30250eb1376e5b2e109c4143ad12402f8adc3670478f4b",
+    "batch_id": "c-2a56ff781af0-medium-b0002",
+    "runtime": {
+      "word": "Tahin",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Susam ezmesi",
+          "Pekmez",
+          "Kahvaltı",
+          "Kavanoz",
+          "Açık bej renk",
+          "Yoğun kıvam",
+          "Humus",
+          "Helva",
+          "Kaşığa yapışma"
+        ],
+        "medium": [
+          "Üstte biriken yağ",
+          "Karıştırarak açma",
+          "Susam kavurma",
+          "Limonla meze sosu",
+          "Pide üstüne sürme",
+          "Tatlıda kullanma",
+          "Dipte koyu tortu",
+          "Akışkan macun",
+          "Fırında kurabiye"
+        ],
+        "hard": [
+          "Taş değirmende öğütme",
+          "Pekmeze karışınca açılan renk",
+          "Pekmezle çizgili karışım",
+          "Susamın kabuğunu ayırma",
+          "Damakta yoğun susam tadı",
+          "Damakta susam yoğunluğu",
+          "Sosa kremsi gövde",
+          "Helvada lifli doku",
+          "Kıvamını suyla inceltme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:37:12.676086+00:00",
+      "rationale": "medium: bilinen susam ezmesi; kullanım bağlamı özgüldür. HIGH: susam, pekmez, humus, kıvam, kavanoz, kahvaltı ve helva."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

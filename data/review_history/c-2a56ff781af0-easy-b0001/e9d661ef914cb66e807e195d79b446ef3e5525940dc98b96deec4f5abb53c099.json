@@ -1,0 +1,200 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-easy-b0001",
+  "checkpoint_sha256": "d94fa6ec33d3645cc8f3675f9c2592aa23f441143fba19afcd71799b74035470",
+  "reviewer": "food_quality_agent_easy_b0001",
+  "producer": "food_hints_agent_easy_b0001",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "aa698266bd2ada1783bbf7c63e1205093fd8c06fc4dfe1484ab399a0635bbc35",
+      "record_sha256": "c0cd16f73132c08f4b056e4f5912e310d4e6f7efd57b3b8b7abf39290f86b781",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Çekirdek evi doğal Türkçe ipucu değil; çekirdek yuvası ile aynı ilişkiyi tekrarlıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Günlük bir porsiyon elmaya özgü değil; zayıf çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Şekerli şıra elmaya özgü değil ve ilişki belirsiz."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Çekirdek yuvası easy[4] ile aynı kavramın yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "228665462b05b02892e4038ace78016bc438b1674682c5929034e483c947e2c4",
+      "record_sha256": "e313866e3de1c7b9ded80b45e4df4774ef5919f7646dceb77cca6274983af07e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "8c32981dc6a98c4af65a428e194d9d2a1f629e55b526b3fbf16b132bd998432d",
+      "record_sha256": "164c5be81d919f84543fa1b206073a32299e438209c6415c723f92e01dbc45e1",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Peynir altı suyu cevap kelimesini doğrudan içeriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "90472607eb79db85cc48e48c21dd69617dbccd2fb153cdf964110c14606c005a",
+      "record_sha256": "67b4a51d751e05204117f7acb315762bbea0b1130c364193245aadc65342e180",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "575386552a3ee5558b6e72e17e81292ddc1b00eae21b6d35c6e9db01dc06872f",
+      "record_sha256": "d00bf7abed4ba5c7dc65834edb0938fc78403f5103d786153f95c32f2978f638",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "İtalyan primi piatti Türkçe oyuncu için doğal bir ipucu değil; yabancı terim ilişkiyi gereksiz belirsizleştiriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7b8e3bb11c416f3f28ba6e953fbe9294633b3837c19858c44d7a7b7fbfb098e7",
+      "record_sha256": "cbce382ac4557c6fff500b64d2c396e5abb3b7d8fbb1c987a1e3bc46c15a0680",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Limon suyu cevap kelimesinin ayırt edici kökünü doğrudan veriyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Limon dilimli karaf cevap kelimesinin ayırt edici kökünü doğrudan veriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "c6c6a320a63fd80e54d3ef902585fbc21da089f32cfb516524cc18c4fe332fc0",
+      "record_sha256": "31f32a57d44746d7817ee8fc2e6f0165810ab2f771a2b867d344ee573b24ab0c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Balmumu gözleri cevap kelimesini başta aynen içeriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "472e4d9ebb391a5659cdc74befbb748a694e5158876b3a00905bd41b0af3a89c",
+      "record_sha256": "f7a735fc009e35e7c5152285e2bcc12addde41d692a70ea7167db1b1ce252f02",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Yan yemek görevi yapay ifade; pilava özgü açıklanabilir bir çağrışım kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "94e10ea557a969794679b0f1947512a5e53ad59e6746f5c2eee02e7744838424",
+      "record_sha256": "65628e0d32b3e7eb38991c4240ff9aff0683dc3512bf045cafa7104196d9bda0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Yumurtalık cevap kelimesinin türevini doğrudan içeriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e817c8677feee856ce157332231f92cee3c68a56b70632519fa55495d1bf228a",
+      "record_sha256": "911bdbfa22f8a86832349dd316c0d0a4e4d21fd47fdc2dc3ba9970e7517d77fb",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

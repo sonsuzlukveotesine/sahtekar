@@ -1,0 +1,198 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-hard-b0004",
+  "checkpoint_sha256": "d0e0fbcf29aec34c1c12aca320b1503f22e066687e0196147fe75ab7aa151220",
+  "reviewer": "food_quality_agent_hard_b0004",
+  "producer": "food_hints_agent_hard_b0004",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-hard-b0004/42277f28811fe09f26ea2633cc014098b1e2dc0ea584059e1bf887771cc391cd.json",
+    "sha256": "42277f28811fe09f26ea2633cc014098b1e2dc0ea584059e1bf887771cc391cd"
+  },
+  "records": [
+    {
+      "record_id": "b36a21cf317f572518cb432a393ee537b7688671c4da0b9aa99e14f7a988490d",
+      "record_sha256": "a8c1fa9138a6b6d3e7de66aac217bf27abd6fede84bb68760f4ab955795fe464",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Tuzlu harcın kalıpta sallanması, hard[3] iç harcın sallanmayı bırakması ile aynı kıvam kontrolünü tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "00607a2b67cdc9b3cb3c8e1e437d019be0db9b4036e099b89a6442727ad79e46",
+      "record_sha256": "140bc1af883b0312bfe0c20bfd072cf609e55d737243421c1cf4374ccb770306",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "7a6df6d7971da18ea27255a11d604e3f44e694b4ab8a473369e7bb9d646a2bc5",
+      "record_sha256": "d7598b76a6817ea8d21991efe21aff4332a3a62fea0271534d52c6cee8674459",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Kızartma hamurunun soğukluğu, medium[0] buzlu hamur ile aynı sıcaklık ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "283883c0e5d1eb5806dc3a041c69fb59a8ede814e685fccd0ba34fb83fee2cf7",
+      "record_sha256": "f1176257449bba0bd23a44db8e7115bff0f3e496a5a56f4540c96e488f0c0c50",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "79d7f05a69cb88f96b6c47e59d98ce811664d11a7aaffde63ad3bff7c799b098",
+      "record_sha256": "fcf1d356bf6b6b45c2767dad15c559f2bdddef5cd0c86e46d8818423ad49733c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "79d7f05a69cb88f96b6c47e59d98ce811664d11a7aaffde63ad3bff7c799b098",
+        "record_sha256": "fcf1d356bf6b6b45c2767dad15c559f2bdddef5cd0c86e46d8818423ad49733c"
+      }
+    },
+    {
+      "record_id": "59ce0bc913ee993b7959aa6353ca20bca19189ad9df842a1ebc4faacd7c0ccd5",
+      "record_sha256": "f339f42af55f05551e155471da3f6e2e08f339cb7eb611bd7d9e64bea8c17981",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kremaya benzeyen süt yağı, easy[7] krema ve easy[2] kremamsı kıvam çağrışımlarının yeniden ifadesi."
+        },
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Süzülmüş yoğun krema üretim yöntemini yanıltıcı kuruyor; mascarpone asitle koyulaştırılan kremadır, süzme ana ayırt edici adım değil."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Meyve tabağında beyaz kaşık, medium[8] meyve üstü ile aynı sunum bağlamı."
+        }
+      ]
+    },
+    {
+      "record_id": "b852f7e7f25b0360db6db30b0eecce3e68057216a5abc3a3c0da9054d5e7ed1c",
+      "record_sha256": "95d58a17d19a94a06594dcf305d00ce9cf8e2052f96f698454158802bc854927",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Cevizin ince öğütülmesi, medium[0] ceviz öğütme ile aynı işlem."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Kırmızı ezmede yağ izi, easy[3] kırmızı renk ve medium[1] zeytinyağı ipuçlarının birleşik tekrarı."
+        }
+      ]
+    },
+    {
+      "record_id": "88a220e3c4278da40f9bd1a60d1c4779662231f68287414f565aace3635b88e7",
+      "record_sha256": "64cdd80141e5dd11f45e317a7192c1fa856c7d7d1ca707108dd5d7345b90135b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "88a220e3c4278da40f9bd1a60d1c4779662231f68287414f565aace3635b88e7",
+        "record_sha256": "64cdd80141e5dd11f45e317a7192c1fa856c7d7d1ca707108dd5d7345b90135b"
+      }
+    },
+    {
+      "record_id": "1b04a9a317a5382a1968ac0bd1302ddac306cb4bb19498d0f81311fefea28606",
+      "record_sha256": "7d70098a0733faea7245c356af301fd3cad90a8b9ec709bd42d21f9e70bcad5b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "a7d4a3e90d2874060efe96cf408fe4582e9448876fd2d71ad98b9c6189856359",
+      "record_sha256": "8d12d2bdcbd8902ae96c51789e36a6e151303951e4e60d616e647c986c5de525",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Koyun sütüyle yapılma, medium[2] koyun sütü ipucunun yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kesitte ufalanan kenar, medium[4] ufalanan doku ile aynı doku ilişkisi."
+        }
+      ]
+    }
+  ]
+}

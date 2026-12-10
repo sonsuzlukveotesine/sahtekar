@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "209bb72b454d34e9963c11bd94c2ef1e8243db4ae7364f4a77b47d8efa33cf3f",
+    "batch_id": "c-2a56ff781af0-medium-b0007",
+    "runtime": {
+      "word": "Musakka",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Patlıcan",
+          "Kıyma",
+          "Fırın",
+          "Kat kat",
+          "Domates sosu",
+          "Tencere yemeği",
+          "Yoğurt eşliği",
+          "Sıcak servis",
+          "Sebzeli et"
+        ],
+        "medium": [
+          "Patatesli çeşit",
+          "Beşamel",
+          "Tepsi",
+          "Yunan mutfağı",
+          "Üstü kızarma",
+          "Dilimleme",
+          "Soğanlı harç",
+          "Biberli et harcı",
+          "Etli katman"
+        ],
+        "hard": [
+          "Sebzelerin önce kızarması",
+          "Sosun katlar arasına girmesi",
+          "Üst yüzeyin kabuk tutması",
+          "Fırın kabında kesme",
+          "Patlıcan dilimlerinin sıralanması",
+          "Baharatlı kıymanın yayılması",
+          "Fırın kabında sosun fokurdaması",
+          "Sıcakken dağılma",
+          "Dinlenince düzgün kesim"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: patlıcan, kıyma, fırın/tencere, katman, domates sosu, sıcak tabak. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "8483aecece72dc37638585339f027df50c6eaa54bfd2a255bd12b406328f18fd",
+    "batch_id": "c-2a56ff781af0-medium-b0007",
+    "runtime": {
+      "word": "Hünkarbeğendi",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Patlıcan püresi",
+          "Közleme",
+          "Et sote",
+          "Kuzu etli çeşit",
+          "Osmanlı mutfağı",
+          "Beşamel",
+          "Tereyağı",
+          "Sıcak tabak",
+          "Kremamsı taban"
+        ],
+        "medium": [
+          "Köz patlıcanın ezilmesi",
+          "Dana eti",
+          "Sütlü sos",
+          "Dumanlı tat",
+          "Kaşıkla yayma",
+          "Misafir sofrası",
+          "Kaşar rendesi",
+          "Unla kıvam",
+          "Sütle açılan püre"
+        ],
+        "hard": [
+          "Köz kabuğunu temizleme",
+          "Et suyunun püreye karışması",
+          "Közlenmiş sebzenin çekirdeklerini ayırma",
+          "Et suyuyla üst sos",
+          "Patlıcanın is kokusu",
+          "Sütle yumuşak doku",
+          "Servis öncesi tereyağı",
+          "Etin uzun pişmesi",
+          "Tabağın ortasında iki kat"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: patlıcan püresi, et, beşamel, Osmanlı mutfağı, tabak, köz kokusu. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "bef211ce67862caeb9c576e703c88a0154a0b65b989e1fcd4dfa767e1657faf5",
+    "batch_id": "c-2a56ff781af0-medium-b0007",
+    "runtime": {
+      "word": "Tarator",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Akdeniz usulü soğuk sos",
+          "Ceviz",
+          "Sarımsak",
+          "Ekmek içi",
+          "Zeytinyağı",
+          "Soğuk servis",
+          "Balık yanında",
+          "Dip sos",
+          "Beyaz kıvam"
+        ],
+        "medium": [
+          "Zeytinyağlı emülsiyon",
+          "Limon",
+          "Ceviz öğütme",
+          "Meze tabağı",
+          "Maydanoz",
+          "Çırpma",
+          "Koyu kıvam",
+          "Ege sofrası",
+          "Sebzeye eşlik"
+        ],
+        "hard": [
+          "Soğuk sosta yağ tabakası",
+          "Cevizin hafif acılığı",
+          "Sarımsağı havanda ezme",
+          "Kızarmış balığın yanına",
+          "Yağla parlatma",
+          "Soğuk küçük kase",
+          "Pürüzsüz olana dek karıştırma",
+          "Kavrulmuş ekmeğe sürme",
+          "Limonla açılan tat"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: yoğurt veya ceviz tabanlı meze, sarımsak, dip sos, kase, balık eşliği. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak. Buradaki tek kavram ceviz, ekmek içi ve sarımsak temelli soğuk sostur; yoğurt temelli Haydari veya Cacık değildir."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f8442f5ce0c30abfff639b6d4e797761e2a8947d18144323fe89cc1a3e7f7b92",
+    "batch_id": "c-2a56ff781af0-medium-b0007",
+    "runtime": {
+      "word": "Haydari",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Süzme yoğurt",
+          "Sarımsak",
+          "Dereotu",
+          "Soğuk meze",
+          "Zeytinyağı",
+          "Ekmek banma",
+          "Beyaz kıvam",
+          "Meze tabağı",
+          "Nane"
+        ],
+        "medium": [
+          "Rakılı sofrada ilk meze",
+          "Ezilmiş peynirli çeşit",
+          "Küçük kase",
+          "Fesleğenli çeşidi",
+          "Sarımsak ezme",
+          "Koyu sürme",
+          "Nane yağını kızdırma",
+          "Tuzla tat dengeleme",
+          "Yeşil ot parçaları"
+        ],
+        "hard": [
+          "Sarımsak kokusunun yoğunluğu",
+          "Kaşığın bıraktığı iz",
+          "Tabağa yassı yayma",
+          "Kızarmış ekmeğe sürme",
+          "Otların ince kıyılması",
+          "Süzülürken ayrılan yoğurt suyu",
+          "Servisten önce soğutma",
+          "Üstüne kırmızı biber yağı",
+          "Meze masasında ilk lokma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: süzme yoğurt, sarımsak, nane, meze tabağı, koyu kıvam, ekmek. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a1029157a7527db782cb5e0e8617ca0bd585dd045922591b0895b8bbaf71e500",
+    "batch_id": "c-2a56ff781af0-medium-b0007",
+    "runtime": {
+      "word": "Cacık",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Yoğurt",
+          "Salatalık",
+          "Sarımsak",
+          "Nane",
+          "Soğuk kase",
+          "Su",
+          "Yaz serinliği",
+          "Kaşık",
+          "Kebap eşliği"
+        ],
+        "medium": [
+          "Rendelenmiş sebze",
+          "İnce doğrama",
+          "Tuz",
+          "Zeytinyağı",
+          "Buz",
+          "Meze",
+          "Koyu veya sulu",
+          "Kıyılmış dereotu",
+          "Çorba gibi içme"
+        ],
+        "hard": [
+          "Çekirdekli yeşil parçalar",
+          "Yoğurdun suyla açılması",
+          "Nanenin yüzeyde yüzmesi",
+          "Üstüne pul biber serpme",
+          "Sarımsağın havanda ezilmesi",
+          "Yaz öğle yemeği",
+          "Tuzla sulanan sebze",
+          "Öğle sıcağında serin yan yemek",
+          "Sofraya soğuk çıkarma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: yoğurt, salatalık, nane, kase, serinlik, suyla açma, yaz. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2f6a544565b774a433a556da8eaaecd3a8d7fcda4354beb30151f4fcae0a9249",
+    "batch_id": "c-2a56ff781af0-medium-b0007",
+    "runtime": {
+      "word": "Güllaç",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Ramazan tatlısı",
+          "İnce yaprak",
+          "Süt",
+          "Şeker",
+          "Gül suyu",
+          "Nar süsü",
+          "Ceviz",
+          "Soğuk servis",
+          "Hafif tatlı"
+        ],
+        "medium": [
+          "Nişastalı yaprak",
+          "Sütle ıslatma",
+          "Kat kat dizme",
+          "Geniş tepsiden kare kesme",
+          "Büyük tepsi",
+          "Beyaz renk",
+          "Fıstık üstü",
+          "Yaprakların yumuşaması",
+          "Dilime kesme"
+        ],
+        "hard": [
+          "Yaprakların makasla kesilmesi",
+          "Sütü azar azar dökme",
+          "Çilekli üst süs",
+          "Beyaz katların şeffaflaşması",
+          "Tepside dinlendirme",
+          "Sütle dolu tepsinin taşınması",
+          "Ortada ceviz katmanı",
+          "Soğuk dilimde süt izi",
+          "Tatlı bıçağında süt izi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: ince yaprak, süt, gül suyu, Ramazan, nar, soğuk tatlı. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "b5d0613e44922c22cf21a27ef2d5a48b62cf80f332a472477b7a7d2db283e278",
+    "batch_id": "c-2a56ff781af0-medium-b0007",
+    "runtime": {
+      "word": "Kadayıf",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Tel tel hamur",
+          "Şerbetli tatlı",
+          "Ceviz",
+          "Fıstık",
+          "Fırın",
+          "Çıtır yüzey",
+          "Tepsi",
+          "Sıcak servis",
+          "Dondurma eşliği"
+        ],
+        "medium": [
+          "Altı kızarana dek pişirme",
+          "Tereyağı",
+          "Altın rengi",
+          "Şerbet dökme",
+          "Künefe akrabası",
+          "Dilimleme",
+          "İçine ceviz serme",
+          "Tatlı vitrini",
+          "Kızarmış tel"
+        ],
+        "hard": [
+          "Telleri avuçta ayırma",
+          "Tereyağıyla telin kavrulması",
+          "Tellerin yağla ayrılması",
+          "Kızaran yüzeye fıstık serpme",
+          "Tepside bastırarak dizme",
+          "Tel liflerinin ağza gelişi",
+          "Dondurmayla sıcak soğuk karşıtlığı",
+          "Şerbetin kenardan birikmesi",
+          "Tatlı tabağında saçaklar"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: ince tel hamur, şerbet, fırın, ceviz, çıtır doku, tatlı. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "61c879cf7c836c89a62a588af2916608f68da77e9ff133085c5345add1494d46",
+    "batch_id": "c-2a56ff781af0-medium-b0007",
+    "runtime": {
+      "word": "Pancar",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kırmızı kök",
+          "Toprak altı",
+          "Turşu",
+          "Salata",
+          "Rende",
+          "Eli boyama",
+          "Haşlama",
+          "Sebze",
+          "Koyu mor renk"
+        ],
+        "medium": [
+          "Fırında pişirme",
+          "Yaprakları yenir",
+          "Kabuğu soyma",
+          "Yoğurtlu meze",
+          "Dilimde halka",
+          "Şeker türü",
+          "Suyu içilir",
+          "Pazar demeti",
+          "Kök kokusu"
+        ],
+        "hard": [
+          "Kesince tahtada kırmızı iz",
+          "Tencerede suyu renklendirme",
+          "Fırından tatlı kök",
+          "Kabuğu eldivenle soyma",
+          "Bıçakta kalan mor leke",
+          "Yeşil yapraklı tepesi",
+          "Turşu kavanozunda mor su",
+          "Topraktan ağır yumru",
+          "Soslara doğal boya"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: kırmızı kök, toprak, haşlama, turşu, salata, renk verme. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "a5eb808e4bb136aaf06faa23b0b3882b4a30f5f90f1c4c33dcdddd293ea72cb1",
+    "batch_id": "c-2a56ff781af0-medium-b0007",
+    "runtime": {
+      "word": "Kalamar",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Deniz ürünü",
+          "Halka kızartma",
+          "Ahtapot akrabası",
+          "Tava",
+          "Limon",
+          "Sos",
+          "Kollar",
+          "Beyaz et",
+          "Restoran"
+        ],
+        "medium": [
+          "Unlayıp kızartma",
+          "Mürekkep",
+          "Izgara çeşidi",
+          "Deniz mahsulleri tabağı",
+          "Tartar sos",
+          "Yumuşaklık için kısa pişirme",
+          "Gövdenin içindeki şeffaf kıkırdak",
+          "Dondurulmuş halka",
+          "Balıkçı tezgâhı"
+        ],
+        "hard": [
+          "İnce gövdeyi şerit kesme",
+          "Fazla pişince lastik doku",
+          "Gövdenin içini temizleme",
+          "Şeffaf kıkırdak çıkarma",
+          "Mürekkep kesesi",
+          "Kısa ızgara çizgisi",
+          "Deniz sofrasında küçük tabak",
+          "Kızarmış halkanın boş merkezi",
+          "Tavada hızlı renk açılması"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: deniz ürünü, halka kesim, kızartma, limon, beyaz et, meze. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "db606ad80e3a0e08719ce0e76caa89912734a3ab363a6e7a7536d3ae88bcd7bc",
+    "batch_id": "c-2a56ff781af0-medium-b0007",
+    "runtime": {
+      "word": "Somon",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Pembe balık",
+          "Deniz ürünü",
+          "Izgara",
+          "Fırın",
+          "Limon",
+          "Fileto",
+          "Sushi",
+          "Yağlı et",
+          "Dereotu"
+        ],
+        "medium": [
+          "Soğuk sularda yaşama",
+          "Füme çeşidi",
+          "Çiğ servis",
+          "Buharda pişirme",
+          "Balık derisi",
+          "Omega üç",
+          "Nehirde yumurtlama",
+          "Kremalı sos",
+          "Kalın dilim"
+        ],
+        "hard": [
+          "Pembe etin pişince açılması",
+          "Derisi tavada çıtırlaşma",
+          "Derinin altında yağ çizgisi",
+          "Füme dilimin ince kesimi",
+          "Filetonun ortasında çizgiler",
+          "Dilimde yağlı parlaklık",
+          "Fırın kâğıdında sebze eşliği",
+          "Çatalda pul pul ayrılma",
+          "Soğuk füme sandviç"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: balık, turuncu et, fırın, ızgara, limon, fileto, deniz. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

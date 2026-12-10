@@ -1,0 +1,207 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-easy-b0003",
+  "checkpoint_sha256": "65ff75e13511fd70352d3511b565a6b98761fa4ec2accd706c84b5430bb9b8a7",
+  "reviewer": "food_quality_agent_easy_b0003",
+  "producer": "food_hints_agent_easy_b0003",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "9d01f7300c54f72460018a1a583eeaf8cc25fbce503c8d8934b4d49311bc23b7",
+      "record_sha256": "bb4807cfe65acf7035fe99a387e49c41c56492e7f7d38167c4734f1492d5b66c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Dış yüzeyde çekirdek, easy[2] küçük çekirdekler ipucunun aynı yapısal ilişkiyi tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Dışındaki benekler, easy[2] ve medium[0] dış çekirdek görünümünün yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "232270889228935d452c391bcbfde768e71a30c6fc3377fe5d3c8db9b36dc699",
+      "record_sha256": "6003b47f7a156dff3f54d9dfe6320311cf60faaa555feeb50ca91749309692e1",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c2b57723d5053b1a9bff57c332eb56c2abfba91f709ed4c8606ddcdf5d59896b",
+      "record_sha256": "20c670c61cac31b3039e82ad3058f12e58380c5649a08ff7ee29f97a252aeddc",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "4a5adcc501ec06d0b5b56ff7d2d9c7efe997fd25fd78f79fd29677cf514c682b",
+      "record_sha256": "6e2eeb5eb211f9c59f759dfbe557ee91557ca201e916f090aabbc73ab3fcb39c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Salkım değil çiftli meyve, easy[1] çift sap ipucunun aynı ikili görünümünü tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Küpe gibi iki sap, easy[8] kulağa küpe şakası ve easy[1] çift sap ilişkilerini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d9f3674a510d9cea7e17f0de875f7960ba844708dd99aec139f7777bc2360f54",
+      "record_sha256": "f6d06d66a422fa65231f734462aaad9f5edc2eff61e7f8fe143c93594b4a9460",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Soteleme, medium[0] kavurma ile aynı pişirme işleminin eş anlamlısı."
+        }
+      ]
+    },
+    {
+      "record_id": "70d434667cd1751edef400eed1bb153afe146cf80f137ce75e8122598eda7a28",
+      "record_sha256": "a942e6d0adfafdec4c3a922f46544c890c93a8fac7c4788b9e01be4a6bda9b1e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Sarımsaklı ekmek cevap kelimesini aynen içeriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "0b1544348df91caa2230b6effd4fb13c95f4eb81db5e2b0b80e0f62094c1ce27",
+      "record_sha256": "7fae66658aa265f02d54c061fbe9d3315ffed196f466834eb29f1a7626b226e6",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Pul biber cevap kelimesini aynen içeriyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kabuk soyulan közleme, easy[5] közleme ve medium[5] kavrulmuş kabuk ile aynı hazırlama ilişkisini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "702dd500dc3d2cda9a0a2be1843129be8a56d27754622b0613f059c72a43d06f",
+      "record_sha256": "54648498b69ac92e30e01f093a0d99f4ea0db15c041d548610bdf4c6338fa8e4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Sulu tarla, medium[3] tarlada su ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "3071d71410a0160c02b7f36495d336de0d9a035e25f31dfa46db6469fef8a727",
+      "record_sha256": "dd8d84da5fd9a7eb54fde820e597037ac0951781b3f71ca25ca939a55a65d81a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Kesici bıçakla şerit, easy[0] kesilmiş hamur ve easy[5] şerit biçimi ile aynı kesme/biçim ilişkisini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "70f015e23f33082aeb333f24cef41358916d60fe5f5a19ee3fd366c5a5a2c0e9",
+      "record_sha256": "6534c746bef0935b016c7e08742205c9b4b1fb239c4cdcf43fd47f4725be39c7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Sıvı aşırı genel; içme suyuna ayırt edici, açıklanabilir çağrışım sağlamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Yüzde yetmiş beden kesin oran gibi sunuluyor; yetişkin vücut su oranı bu sabit düzeyde değil."
+        }
+      ]
+    }
+  ]
+}

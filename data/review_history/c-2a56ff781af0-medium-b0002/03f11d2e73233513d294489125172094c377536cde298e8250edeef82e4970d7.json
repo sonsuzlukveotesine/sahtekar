@@ -1,0 +1,167 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-medium-b0002",
+  "checkpoint_sha256": "50b8b909985b5ddb301b86b9f4dcb25b808e6b8f1e51cbfc7037c42c8a06c876",
+  "reviewer": "food_quality_agent_medium_b0002",
+  "producer": "food_hints_agent_medium_b0002",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "e9bc17fa71f660ef1c116b716f7a6f88ad56897244b0958a0d944c7cb6123eb3",
+      "record_sha256": "a86ee101967a4ac3a113969a5a54201f9efe6ec8f46f3f6bff45c366c335e66d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "e483cedf0d66eb9affdd6ca598500b069c00f9e77011ee3ccca15f1ba20f2fed",
+      "record_sha256": "eefd002598f97365c52c504fa9569e20fcf4c0517035d88fa66f23e77110cbed",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Soğanın yeri tartışması, easy[7] soğan tartışması ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "f4df817ccfaff878f4b17747df43d1d14c5f9659e55e47f56e12e5014bedb3bf",
+      "record_sha256": "ca775afd1fdc49fffeb1daccc0144194a3e9e08f2ea6b111b37258ed3e8c92ad",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "85056b02bd6680c84f652692730868f1bc90f6eefa19caa787fae13cf7f5cf2d",
+      "record_sha256": "446385c84082c530895b71ee910fd99d24a59b4acdae0adf1266c91475a84982",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1e34c95bf28e919d6063c21937284674d5aee39c69fda746fd0638c5970e1249",
+      "record_sha256": "b45d6363e67419ad413b7e1d963495ce3e1df0f32e583d3d22692509a5ebdb60",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "2238a25707e7857687e1f2a3695223f86b087fd18386189e09d003cc089d3ed1",
+      "record_sha256": "32d14d48f4563e79eb613896c816aa69315989d2c07013f60d425fd720a3130e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Nohut unu cevap kelimesini aynen içeriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e0ef5cdc50ce9fb2cc2d2b981bc8d97003348909e3adec49b7ffe0e9ce360f02",
+      "record_sha256": "3b6d6b806b8d3f09c8047bce73a626cf3b8e9acc4c22df346971cbede6566d21",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "cc2ddb42fd2efb9dd25fd7e39134409f14272760e1112a71c87f3787d40d99c1",
+      "record_sha256": "8cd886f83005103b781bec74773d529399c25af9af078b41d4662eb4f37413fc",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "63e3ea717073751759ec24517e0467f8263b7386da785acf518d087b5b147268",
+      "record_sha256": "7b6bde3d34188fc4938e923eeae0d703897d693a68ad5ab110e761b2529d46ea",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Yarım kabuğa kaşıkla vurma, medium[0] ikiye bölüp vurma ile aynı ayıklama yöntemini tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Meyvenin içindeki bölmeler, hard[1] zar bölmelerinde taneler ile aynı yapıyı tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "53da5023e45ed56f1a30250eb1376e5b2e109c4143ad12402f8adc3670478f4b",
+      "record_sha256": "c5fcb1edf6ec3dea634313a1e6a9d5d14ab1847f624c8bd80f066d857c830a25",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Yağı ayrılan ezme, medium[0] üstte biriken yağ ile aynı özelliği tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kavanoz kapağı altındaki yağ, medium[0] üstte biriken yağ ile aynı ayrışma ilişkisini tekrar ediyor."
+        }
+      ]
+    }
+  ]
+}

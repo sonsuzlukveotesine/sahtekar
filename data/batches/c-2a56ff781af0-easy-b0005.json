@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "ec9dc11f449c388033d7441b441aed5076709d9b0c44b8024333133dfe62dbdc",
+    "batch_id": "c-2a56ff781af0-easy-b0005",
+    "runtime": {
+      "word": "Patates",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Toprak altı yumru",
+          "Kızartma",
+          "Püre",
+          "Sarı iç",
+          "Kabuk soyma",
+          "Haşlama",
+          "Fırın",
+          "Cips",
+          "Yemek yanında"
+        ],
+        "medium": [
+          "Gözlerinden filizlenme",
+          "Kumpir",
+          "Dilim doğrama",
+          "Nişasta",
+          "Tencerede yumuşama",
+          "Bahçede sökme",
+          "İnce çubuk kesim",
+          "Salata",
+          "Kızgın yağ"
+        ],
+        "hard": [
+          "Yeşillenince yenmemesi",
+          "Sapından çıkan mor çiçek",
+          "İçindeki gözenekler",
+          "Kabuğuyla fırınlama",
+          "Soğuyunca sertleşen nişasta",
+          "Eziciyle pürüzsüzleştirme",
+          "Fırın tepsisinde köşe kızarması",
+          "Tuzla çıtır dış",
+          "Külde pişen kabuk"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "easy: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: kök yumru, kabuk, kızartma, haşlama, püre, fırın, nişasta. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "4596486a3b45923d63e8ebf0f055925e4c8f8a3755afcfb4cd1979ba959ab935",
+    "batch_id": "c-2a56ff781af0-easy-b0005",
+    "runtime": {
+      "word": "Marul",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yeşil yaprak",
+          "Salata",
+          "Sandviç",
+          "Çıtır doku",
+          "Baş hâlinde",
+          "Yıkama",
+          "Burger içinde",
+          "Çiğ tüketim",
+          "Yaprak ayırma"
+        ],
+        "medium": [
+          "Kıvırcık çeşit",
+          "Göbek çeşidi",
+          "Limonlu sos",
+          "Suda bekletme",
+          "İnce doğrama",
+          "Bahçe fidesi",
+          "Yaprakları kurutma",
+          "Taze tüketim",
+          "Sebze tezgâhı"
+        ],
+        "hard": [
+          "Salata kurutucusu",
+          "Kökten yaprak koparma",
+          "Sıcakta gevşeme",
+          "Buzlu suda dirilme",
+          "Dış yaprakları ayıklama",
+          "Sandviçte gevrek kat",
+          "Yaprak damarları",
+          "Sosun yaprağa tutunması",
+          "Başını ikiye bölme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "easy: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: yeşil yaprak, salata, demet, yıkama, sandviç, çıtırlık, bahçe. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3356ba2e3dcf9e2f86b55a4d181d2aae9550ff2129a4c3e5eee9d73d2f4ac41f",
+    "batch_id": "c-2a56ff781af0-easy-b0005",
+    "runtime": {
+      "word": "Mısır",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Sarı taneler",
+          "Koçan",
+          "Haşlama",
+          "Patlamış çeşidi",
+          "Tereyağı",
+          "Yaz tezgâhı",
+          "Un",
+          "Konserve",
+          "Közde pişme"
+        ],
+        "medium": [
+          "Koçan yaprağı",
+          "Taneleri koparma",
+          "Çorba içine",
+          "Sütlü tane",
+          "Tarlada uzun sap",
+          "Püskül",
+          "Salata",
+          "İri taneler",
+          "Kızarmış koçan"
+        ],
+        "hard": [
+          "Koçandan dişle yeme",
+          "Püskülleri temizleme",
+          "Yaprak içinde haşlama",
+          "Patlama sesi",
+          "Yaprağın altında nemli koçan",
+          "Koçanda tane sıraları",
+          "Közde siyah noktalar",
+          "Taneleri bıçakla sıyırma",
+          "Tarlada uzun sıra"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "easy: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: koçan, sarı tane, haşlama, közleme, un, tarlada yetişme, yaz. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "944d3567be1bab75b5c920d24220f781f6dbdb824d6f028e1fc004f92f331b42",
+    "batch_id": "c-2a56ff781af0-easy-b0005",
+    "runtime": {
+      "word": "Bezelye",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yeşil taneler",
+          "Bakla gibi kılıf",
+          "Tencere yemeği",
+          "Havuç eşliği",
+          "Dondurulmuş paket",
+          "Küçük yuvarlak",
+          "Pilav içine",
+          "Ayıklama",
+          "Bahar sebzesi"
+        ],
+        "medium": [
+          "Taze baklagil tatlılığı",
+          "Zeytinyağlı",
+          "Sebze garnitürü",
+          "Yumuşak tane",
+          "Patatesli yemek",
+          "Yeşil çorba",
+          "Taze kabuk",
+          "Konserve",
+          "Tencerede kısa pişme"
+        ],
+        "hard": [
+          "Kılıf açılınca sıra",
+          "Avuçta yuvarlanan taneler",
+          "Kabuklu halde büyüme",
+          "Dondurucuya bez torba",
+          "Küçük tanelerin tabakta dağılması",
+          "Beyaz çiçekten kılıf",
+          "Şekerli taze tane",
+          "Kabakla sebze yemeği",
+          "Omlette küçük yeşil taneler"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "easy: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: yeşil tane, bakla, tencere, dondurulmuş paket, pilav, ayıklama, bahar. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f1fd47ee409999563a18f4c70027a5d3138527cc6cdf2aa676abcafdbd001d18",
+    "batch_id": "c-2a56ff781af0-easy-b0005",
+    "runtime": {
+      "word": "Brokoli",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yeşil küçük ağaç",
+          "Haşlama",
+          "Sebze",
+          "Çiçek başları",
+          "Buharda pişme",
+          "Limon",
+          "Kış",
+          "Salata",
+          "Sap"
+        ],
+        "medium": [
+          "Kremalı çorba",
+          "Fırın tepsisi",
+          "Parçalara ayırma",
+          "Sarımsaklı sos",
+          "Karnabahar akrabası",
+          "Kısa pişirme",
+          "Diri doku",
+          "Çocuk tabağı",
+          "Koyu yeşil renk"
+        ],
+        "hard": [
+          "Tomurcukların sık dizilişi",
+          "Sapı soyup pişirme",
+          "Aşırı pişince soluk renk",
+          "Buharda canlı yeşil kalma",
+          "Fırında kızaran uç",
+          "Fırında üzerine peynir eritme",
+          "Çiçek açmadan hasat",
+          "Yoğurtlu meze",
+          "Bıçakla gövdeden ayırma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "easy: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: yeşil çiçek başı, buharda pişirme, haşlama, sap, çorba, tabak, sebze. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f9157e34dc326cd1d7d364ce2ba7e8cdb60645a8a24ec8747ebfbe18c7d00346",
+    "batch_id": "c-2a56ff781af0-easy-b0005",
+    "runtime": {
+      "word": "Vişne",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Ekşi kırmızı meyve",
+          "Reçel",
+          "Komposto",
+          "Tek çekirdek",
+          "Yaz",
+          "Meyve suyu",
+          "Ağaç",
+          "Küçük yuvarlak",
+          "Koyu kırmızı"
+        ],
+        "medium": [
+          "Çekirdeği çıkarma",
+          "Şerbet",
+          "Tatlı üstü",
+          "Dondurulmuş paket",
+          "Koyu renkli leke",
+          "Taneleri şekerle bekletme",
+          "Pasta dolgusu",
+          "Sulu lokma",
+          "Saplı meyve"
+        ],
+        "hard": [
+          "Kiraza göre ekşi",
+          "Sos kıvamına indirme",
+          "Çekirdeksiz dondurulma",
+          "Şurupta bütün tane",
+          "Yapraklı dalda çift meyve",
+          "Kışlık kavanoz",
+          "Ekşi pastaya renk",
+          "Meyve suyunda yoğun asit",
+          "Dondurmada ekşi sos"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "easy: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: ekşi kırmızı meyve, çekirdek, reçel, komposto, yaz, ağaç, meyve suyu. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f3c42fa8f52ba0945d35c6986340779c6c991521a5cb0253735105c5a302d39e",
+    "batch_id": "c-2a56ff781af0-easy-b0005",
+    "runtime": {
+      "word": "Erik",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Yaz meyvesi",
+          "Yeşil çeşit",
+          "Mor çeşit",
+          "Ekşi tat",
+          "Tuz serpme",
+          "Tek çekirdek",
+          "Ağaç",
+          "Meyve tabağı",
+          "Çıtır ısırık"
+        ],
+        "medium": [
+          "İlkbaharda yeşil hâl",
+          "Pazar mevsimi",
+          "Dalı silkeleyerek toplama",
+          "Komposto",
+          "Olgunlaşınca yumuşama",
+          "Kuru meyve",
+          "Marmelat",
+          "Yıkanmış kase",
+          "Çekirdeği çıkarma"
+        ],
+        "hard": [
+          "Çiğken ağız buruşturma",
+          "Yeşilden mora dönüşüm",
+          "İnce kabukta pus",
+          "Kütür kütür ses",
+          "Tuzlu ekşi atıştırma",
+          "Çekirdeğin ete yapışması",
+          "Bahçede erken hasat",
+          "Kurutulmuş koyu tane",
+          "Meyve sosunda mayhoşluk"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "easy: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: ağaç, çekirdek, yeşil/mor kabuk, ekşilik, tuzla yeme, yaz, meyve tabağı. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0b99570ba685f52a52d2e8ed90b4f58e30dc1b26d7d5876716bfbd1d2896963c",
+    "batch_id": "c-2a56ff781af0-easy-b0005",
+    "runtime": {
+      "word": "Bisküvi",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Paketli atıştırmalık",
+          "Çay yanına",
+          "Kıtır",
+          "Kurabiye benzeri",
+          "Un",
+          "Şeker",
+          "Sütle ıslatma",
+          "Sandviç kremalı",
+          "Küçük parça"
+        ],
+        "medium": [
+          "Kakaolu çeşit",
+          "Petibör",
+          "Tatlı tabanı",
+          "Ufalanan doku",
+          "Fırın",
+          "Raf ömrü",
+          "Paket hışırtısı",
+          "Kahve yanında tek parça",
+          "Kahveye batırma"
+        ],
+        "hard": [
+          "Dişte kuru kırılma",
+          "Fırın tepsisinde eşit aralık",
+          "Paket içinde kırık parçalar",
+          "Kalıpla şekil verme",
+          "Kenarında tırtık",
+          "Süt çekince yumuşama",
+          "Dikdörtgen delikli çeşit",
+          "Fırından sonra sertleşme",
+          "Kakao kaplı yüzey"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "easy: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: paket, çay, gevrek doku, fırın, tatlı, kırıntı, atıştırma. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "f465bda45191208c5cc84d181a5fcf4a1704b33fcf110b52dec1ff91eaf3d6db",
+    "batch_id": "c-2a56ff781af0-easy-b0005",
+    "runtime": {
+      "word": "Tost",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "İki ekmek dilimi",
+          "Eriyen peynir",
+          "Sıcak baskı makinesi",
+          "Kahvaltı",
+          "Sıcak sandviç",
+          "Çıtır ekmek",
+          "Sucuklu çeşit",
+          "Bastırma",
+          "Çay eşliği"
+        ],
+        "medium": [
+          "Izgara izleri",
+          "Kaşar",
+          "Tereyağı sürme",
+          "Üçgen kesim",
+          "Ekmek arası",
+          "Kısa pişirme",
+          "Paket servis",
+          "Dilim domates",
+          "Makinenin kapağı"
+        ],
+        "hard": [
+          "Peynirin kenardan taşması",
+          "Ekmek kenarında sert kabuk",
+          "Makineden çıkan buhar",
+          "Sıcak plakaların sesi",
+          "Sucuk diliminin yağ bırakması",
+          "Ekmek kabuğunda yanık köşe",
+          "Ekmek arasındaki buhar",
+          "Okul kantini",
+          "Sıcakken iki elle tutma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "easy: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: iki ekmek dilimi, peynir, tost makinesi, sıcaklık, kahvaltı, kızarmış yüzey, kantin. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "1c9e80e68f654857494e0750095857fbee8db3d3f32684474c90769d014042ab",
+    "batch_id": "c-2a56ff781af0-easy-b0005",
+    "runtime": {
+      "word": "Döner",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "easy",
+      "hints": {
+        "easy": [
+          "Dikey şiş",
+          "Et",
+          "Ekmek arası",
+          "Lavaş",
+          "Keskin bıçak",
+          "Ayran",
+          "Tavuklu çeşit",
+          "Lokanta",
+          "Sıcak et tezgâhı"
+        ],
+        "medium": [
+          "İnce et dilimleri",
+          "Isıtıcı karşısında",
+          "Porsiyon tabağı",
+          "Pilav üstü",
+          "Yağlı pide",
+          "Sokak yemeği",
+          "Turşu eşliği",
+          "Etin dışının kızarması",
+          "Şişten kesme"
+        ],
+        "hard": [
+          "Etin üst üste dizilmesi",
+          "Dış katman piştikçe sıyırma",
+          "Şişin yavaş dönmesi",
+          "Tezgâhtaki uzun bıçak",
+          "Alt tepside biriken yağ",
+          "Sıcak ekmeğe ince yapraklar",
+          "Kesilen etin tabakta yığılması",
+          "Ustadan hızlı kesim",
+          "Etin ateşe bakan yüzü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:40:35.875157+00:00",
+      "rationale": "easy: Türkçe oyuncuların genel kültüründe tanınabilir; bu seviye günlük aşinalık ve hakkında konuşma güçlüğüne göre önerilir. HIGH hintability: dikey şiş, et, lavaş/ekmek, kesme, lokanta, sos, sokak yemeği. 27 ipucu nihai olarak Hint Agent tarafından sınanacak."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

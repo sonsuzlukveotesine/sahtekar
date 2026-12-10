@@ -1,0 +1,188 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-easy-b0004",
+  "checkpoint_sha256": "d48644611fdc59d4908876f8a60cf2e213ea6e055fdaa43659bcacb4b19f3850",
+  "reviewer": "food_quality_agent_easy_b0004",
+  "producer": "food_hints_agent_easy_b0004",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-easy-b0004/7769c840eed71b0720072ac70d603aae5434aa11b4a9ec6495dd7dbaaa38fce6.json",
+    "sha256": "7769c840eed71b0720072ac70d603aae5434aa11b4a9ec6495dd7dbaaa38fce6"
+  },
+  "records": [
+    {
+      "record_id": "801ed9e1f52061a66b82feda96d5f50742ca9b1808335ffd48d75ab8a12e6d35",
+      "record_sha256": "75ad235c2e9f84dd344a49fd59033de44f2020994a5557e9f439459e9a15f402",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "af8c4c7db426e756f0a63a02bb151a10ce3b00b5aba9eb03a87773b00ecb2fe1",
+      "record_sha256": "4aa061206997527f079a55ff671b190ace4c89b7bf8f0ea28c494be4873fb10d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Olgun meyvenin kokusu, easy[5] tatlı koku ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "c378ec9645440611e818b4d060711b185adca9985230a0f468d9cb56657861f8",
+      "record_sha256": "b8b6e125fbc3b9db991c4d9753b03c981e8eb3b729a395baf73d969f66f026d5",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "İncir arıcığıyla döllenme cevap kelimesini aynen içeriyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kabuğun içe doğru kıvrılması incire özgü güvenilir ve tanınır bir özellik değil."
+        }
+      ]
+    },
+    {
+      "record_id": "0b50ff9668fc1c037775a18a15a3952ba2fdc5f21ef13738a482335feca5e118",
+      "record_sha256": "23853bf1cf432069a9278037ec0310e7b0ae49bcdd8b50e8b202c9fb3c866a02",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Çiğ yaprağın çıtırtısı ıspanağın yumuşak yaprağı için ayırt edici ve güvenilir bir çağrışım değil."
+        }
+      ]
+    },
+    {
+      "record_id": "7469dcf4384e536ab2bda777b3e251f2a546a2746c327f663047f0262e914041",
+      "record_sha256": "178bc1fc729a20e6de57caaaa008b9cec51ead1d3276315dccd77bccd9574ed7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "34a3dac5c7c2d5a3db6bdf5303ba92c73812c5cf9d6b28600d0723af64faafbd",
+      "record_sha256": "17719749026272cb778ddd8ab2e6af0530ad8a326970512f143f847509dbb7e8",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "569d26c2efff445f957fb369f220cc6216f7ee71f8fac4fdc348eab74917fd09",
+      "record_sha256": "8a7b6eeb07a482622ac207e5f218005aea1d8a48d2c0b664806f849045c8a47d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "569d26c2efff445f957fb369f220cc6216f7ee71f8fac4fdc348eab74917fd09",
+        "record_sha256": "8a7b6eeb07a482622ac207e5f218005aea1d8a48d2c0b664806f849045c8a47d"
+      }
+    },
+    {
+      "record_id": "b7054116c83d886e36f2d50f82fe09d8dad606aec40377e8a5d6dee74ed97995",
+      "record_sha256": "8cac17b7cfc5c411d12152027589bd3f7f797643657a37e980c4b284f4918d82",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Çilek parçaları, easy[6] çilekli tür ile aynı meyve çeşidi ilişkisi."
+        }
+      ]
+    },
+    {
+      "record_id": "6adfed6f402b5a47419d332f85bcc1a006ca9a2f774c728b821b51f8df9e11ae",
+      "record_sha256": "7cee9f815efa927996e7ae175c9c4b2dd7d4d6f450f37bdd160f389d56229d1b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1e4de121d13f8eb064c0f1cad0ecd834fa773f87b111d4dc68a2c6bad6678249",
+      "record_sha256": "35743ed56750ad9b57e61c4f8b8661052a6796751f38ef9070bc0df3890fe3f3",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kafeinli öğle molası, easy[4] kafein ipucunun bağlam eklenmiş yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Dilde karıncalanma, hard[7] dilde hafif karıncalanma ipucunun aynısı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Buz eriyince tat değişimi, hard[2] buz eriyince seyrelme ile aynı olayı tekrar ediyor."
+        }
+      ]
+    }
+  ]
+}

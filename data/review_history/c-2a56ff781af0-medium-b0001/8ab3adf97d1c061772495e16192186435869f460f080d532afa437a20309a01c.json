@@ -1,0 +1,194 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-medium-b0001",
+  "checkpoint_sha256": "06717cf76f4986d6a93d553ef81b46950aff1e7c65fe3df049b2501145ebd98a",
+  "reviewer": "food_quality_agent_medium_b0001",
+  "producer": "food_hints_agent_medium_b0001",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "0bef1135128913d083d36dca2304e0eadd30377c2c6827f90b515c54d47abbfe",
+      "record_sha256": "09e9a93c9a765a4b6ec4c1ad39c03a260c020ac0459603a523ea15d8290e5be9",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d023dc0609e9b92fc003dc7f72dbc0e1ed93f000f5c087202f86aaf5b09f1f46",
+      "record_sha256": "0d02a3b81f5d3562353f1b2af7ebec3c1e611358b0ed151b308d1bca279a92b2",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "İnce katmanlar, easy[4] kat kat ipucunun yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Bayram ziyareti kutusu, easy[5] bayram ikramı ile aynı tüketim bağlamını yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "71258e8e76da8e8664da82273b9ba4ee7bb4806d61a6067bb1786a5774f2dbf7",
+      "record_sha256": "0d8214fe4ca3004283f04dcdf7afb4a29eb120cfd744be9f940d34b0540762a7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "8264c86bf6680b0da13f2707cf96617d4a96236295c7017e4a69e66e99728291",
+      "record_sha256": "6d90652a742db41355292818e9cfb67b997c0f2f0ed99dc6fb5e1715fc784c6d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Soya kâsesi, easy[5] soya sosu ve medium[7] sosa batırma ile aynı ilişkiyi yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "da5b33d34f3d0532168b42a47b52e481839c81b75ad8ac99459615b2ab8deb19",
+      "record_sha256": "aadf2a5f134a6b81064051d1123309ef081218b5a115ec7473e01ad43b687946",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "İç harcın saklanması böreğin hazırlanışında belirgin veya açıklanabilir bir özellik değil; ilişki belirsiz."
+        }
+      ]
+    },
+    {
+      "record_id": "c68738ceb25f83974aec5bdb883ff19c68b998ef69912ae9b3eb3bd7938ced71",
+      "record_sha256": "c1175852c4048a8a2e3159bbc2a5a7513d31f80f43ae70e035a29ed4534a729a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Katı meyve yerine parçalama Türkçede doğal bir hazırlama ifadesi değil; işlemi anlaşılır biçimde kurmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "İçilebilir püre, medium[2] püre gibi içim ipucunun eş anlamlı yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "07b7d8a2cbf51025a6af67df6aea8629e0615e1d0670c36d8874c84e68579a34",
+      "record_sha256": "49f6618cab8a7857180286c81ca6dc0f41de55aafc3904913fe47a36fc912db6",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kış sofrasına saklama, easy[5] kışlık hazırlık ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "b6cbecc2ae76a9e8ba1dc63354a27035948c5fc62af42f7c0ef369e721b8861e",
+      "record_sha256": "ce7607d366ed30cb277f19cbc4be4602f2c1e4c9d9c52f5cd54acd8e923c5318",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "af209eea2e6a4fbea56261ef964eb7beb1874df93079bf61a10aace35383f777",
+      "record_sha256": "1595584382befc50bea594bc53b98c9058c0d65092ed54ea9ee67cb2954ab0c2",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Ortada tek iri çekirdek, easy[1] büyük çekirdek ve medium[3] çekirdeği çıkarma ile aynı çekirdek çağrışımını tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "8334223ed1730ec77532ea1fef5db111646d533d42acd69a30dcf8fb06af1d3b",
+      "record_sha256": "4f33be9e8f341d6bd88f0085a5d50a3a83c6bb72fa9e92de265d7a7f09965e97",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Bardakta mor leke, medium[5] koyu mor iz ile aynı görsel ilişkinin yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Açık renkli köpük şalgam suyuna özgü doğrulanabilir ve tanınır bir özellik değil."
+        }
+      ]
+    }
+  ]
+}

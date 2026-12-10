@@ -1,0 +1,155 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-easy-b0006",
+  "checkpoint_sha256": "d124c1557c8c73d50d2a4f856c924235cf1261515148d2fc599257d84e5bf90b",
+  "reviewer": "food_quality_agent_easy_b0006",
+  "producer": "food_hints_agent_easy_b0006",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-easy-b0006/ee9b27bccd21571dbec63bfce013e3f4221b537d74855fb676772063d5ecf89b.json",
+    "sha256": "ee9b27bccd21571dbec63bfce013e3f4221b537d74855fb676772063d5ecf89b"
+  },
+  "records": [
+    {
+      "record_id": "967b9617655695540a9c118347d1066880d4cf96e734c8b7d6b24ec8ab4001a4",
+      "record_sha256": "ee935e9beba4c6884860ab211f2c966214df6e63a9e0d1722c5533d19a966ca2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "a4ed1ee597d10ab8925adf1815f7e6af959c0f6c1f5cf6ae89935916cdef5bd6",
+      "record_sha256": "96eb3bb6a914d3efc685caf9c39b4b1459f24fba3c94c510ba8261ff4f9022d0",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "a4ed1ee597d10ab8925adf1815f7e6af959c0f6c1f5cf6ae89935916cdef5bd6",
+        "record_sha256": "96eb3bb6a914d3efc685caf9c39b4b1459f24fba3c94c510ba8261ff4f9022d0"
+      }
+    },
+    {
+      "record_id": "1406d31a1acae62081ddc7915224ab5da234201f5534f03955b8a9f4c0aa56a8",
+      "record_sha256": "b7ba91d51a13e877985d8af812eb714b4e2bbe505339997951c1d76aac7acdd0",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "265983fefbf1107c5302d68db3a6ad6a49ecd3552eeebbe2c1ab93fa50b30e11",
+      "record_sha256": "a8ef67a72c06f772c8af143aa0943658fbc70513caa15df99d7cb076fa24803d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b8a1d5ba2f157623659224b5de5d150f831a4104d3ab96a552cfdf8467f12044",
+      "record_sha256": "d40eacc4d932ee6a14efb2445eefd1cee4b76860afb9170f90f316d55b1b3326",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d335c042a8252438463ed5aad5ddd21bce7700d6e1ae86f5b9216e6286c568ed",
+      "record_sha256": "90747b5dd0c3876b265f5da2caf12b2977318d8d35dc7ceda4c9d647bc109937",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "6c8a987dba95c83d293dd6d635e618f14536318c828ca5b8cc7f35c27b74e425",
+      "record_sha256": "b883e1b3c5bf6f7697c966906331afa8b613ab4870bf501bd8f485d7a3fe7daf",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kazanın yüzeyinde köpük, hard[5] sıcak kazanda köpük ile aynı kaynama görünümü."
+        }
+      ]
+    },
+    {
+      "record_id": "a9a7c5fc6dfb2ab5f30c3f3b10d4e98a7d7b9171b570846c8674cc43548a23c4",
+      "record_sha256": "114d3b904d7791a1a853fed21a23232eaee2d3de76aeaf5233dacc12b27af635",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f13bc179a16d52b3e54deb69c93fbb65a445ea6b74c23c41f20b4f7ba5b9531f",
+      "record_sha256": "b3bc629af8779f55304f7dfed9466f1b70051f055aaa38a31435dfffcbd9faa4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Köftenin üstünde eriyen peynir, easy[3] peynirli çeşit ve hard[5] peynirin köfteye erimesi ile aynı malzeme/olay."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Susamların ekmekten dökülmesi, medium[0] susamlı üst ekmek ile aynı üst malzemeye dayanıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "29530848800c23ff6a88032b775c7bcd98730b555323814363a146a5707ca715",
+      "record_sha256": "8396e722da04f0123b7876c7042193435e07e949b1ddb9c7b7c48e285f448723",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

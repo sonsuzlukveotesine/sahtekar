@@ -1,0 +1,293 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-medium-b0006",
+  "checkpoint_sha256": "02c0958726a491a990c33d3aa038222ea7164a0818e36c415b375c6f99e2f070",
+  "reviewer": "food_quality_agent_medium_b0006",
+  "producer": "food_hints_agent_medium_b0006",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "fe7c0cdfc04c88ac038595ea3098cc9f3d468f8c9f284f18a8c4dfa648a2873a",
+      "record_sha256": "a5c79ef882eb5911123ea8c01df3771e21ca37d38b531461f481c6f96adbee60",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Karadutun mor izi, medium[1] koyu leke ve medium[3] el boyama ile aynı leke ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Yaprakla ipek üretimi, medium[2] ipek böceği yaprağı ile aynı kullanım."
+        }
+      ]
+    },
+    {
+      "record_id": "04cb3b35493f7d4c92f4c44c5444b93f0e6ce35da277b5f2d7820b81fd109963",
+      "record_sha256": "8825584a475cf29c1ad92866a7cff159479dfecfb5f52553dcef299e4abde875",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "İçte küçük beyaz tohumlar, easy[5] küçük çekirdekler ile aynı iç yapı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "İpe dizip kurutma, medium[2] kuru dizi ile aynı saklama yöntemi."
+        }
+      ]
+    },
+    {
+      "record_id": "4d228897737ae2bbdaca70885c07b62ebe47835c0512d79c90bc136a5f0d06b4",
+      "record_sha256": "d5dd50bb32839362ca4325d3a50e63ef178d3edb85f94a5f47d64c3e16cce0a2",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Yaprakları açıp kum temizleme, medium[0] katmanların arasını yıkama ile aynı temizlik adımı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Soğanın daha hafif akrabası, easy[6] soğan ailesi ve medium[5] yumuşak tat ilişkilerinin birleşik tekrarı."
+        }
+      ]
+    },
+    {
+      "record_id": "185f952fd912a9b0fe2d5ecaa8cf33583e8166e950d134ee814c0f53d519724e",
+      "record_sha256": "674734c7cf4dc760d2a4b69d7036597b2f316424c848b18f0292a96507570c99",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kabuğu elde açma, easy[1] kolay soyma ile aynı soyma ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "İnce kabuğun kolay ayrılması, easy[1] kolay soyma ile aynı özellik."
+        }
+      ]
+    },
+    {
+      "record_id": "1164ed01f04268841a2556c27de5ecbcb3e7153d679562916303bb32dd26fce3",
+      "record_sha256": "e1f1c5faeb14cc927696831de46e69829c304d21073a5b6ffaf7b3b2b30da7e7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Çekirdek kabuğu biriktirme cevabın çekirdek sözcüğünü aynen içeriyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Çerez tabağı, easy[0] çerez ipucunun yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kâse kenarında kabuk yığını, medium[3] kabuk biriktirme ile aynı atık kabuk ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Kavururken karıştırma, medium[1] fırında kavurma ile aynı hazırlama süreci."
+        }
+      ]
+    },
+    {
+      "record_id": "fdb3656e9664d376512f387dd3542bd90478c213f9ee3b24f390fdb219fdddfc",
+      "record_sha256": "f260e4ef88a5fab6fa3c077105880b84903835b8a9cc25c858c0bcc0956c2786",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Avuç içi çizgileri, medium[2] uzun parmak izi ile aynı biçimlendirme izi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Lavaşta marula sarma, easy[2] marul, easy[3] lavaş ve medium[5] dürüm ilişkilerinin birleşik tekrarı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Damağı yakan isot, medium[0] isot ve easy[1] acı ilişkilerinin birleşik tekrarı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Sıkı yoğurma, easy[5] yoğurma ile aynı işlem."
+        }
+      ]
+    },
+    {
+      "record_id": "b12c97e229464e6838c9716d0732701b27f59e29bc42944bdbed25cd09f92adf",
+      "record_sha256": "f4f5d3467c20acd158cf0d1886f56e781516ba78393292b98018f494ff9a6062",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kabuğun içinde püre, medium[0] patatesi ezme ve easy[4] içini açma ile aynı işlem."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Folyo içinde elde tutma, easy[8] folyo ile aynı sunum malzemesi."
+        }
+      ]
+    },
+    {
+      "record_id": "42031358bcc9d5d844eb18e064283572e6e6d5d83a8f1a1e3fef8892bf402cae",
+      "record_sha256": "46ed747ef4f7d88f8ae2a83638376a5ff4bf4e899bfa151de71d8f4975b94cbf",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Küçük kaplarla paylaşma, easy[6] komşuya dağıtma ile aynı paylaşım ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Komşu kapısına kase, easy[6] komşuya dağıtma ile aynı paylaşım bağlamı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Birlikte pişen farklı malzeme, hard[0] tanelerin aynı kazanda buluşması ile aynı karışım."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Üst yüzeyde nar rengi, medium[0] nar taneleri ile aynı süsleme malzemesi."
+        }
+      ]
+    },
+    {
+      "record_id": "ca97018da8592a7900c28ae277e7f264bec0d235a2e7db811e7645e38f85105f",
+      "record_sha256": "56c6d3f527943af7b0f1cb14e3ae75837176c90c163514344bc6944e36d96ba8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Köy kahvaltısı, easy[1] kahvaltı ile aynı tüketim bağlamı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Hamurun kenarını kapatma pişi için tipik hazırlama adımı değil; iç dolgulu hamur işiyle karışıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a2771401b7963a4c8ca31a68373369754c02ac6e940bdca73e33520619c9e66e",
+      "record_sha256": "d77cc4d281fe9ed80da9ee417f4dd366c41f63b34d8d505ef9b8a45b6f9692e7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Küçük porsiyon, easy[0] kısa kahve ve easy[1] küçük fincan ile aynı miktar ilişkisi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Üstte ince krema tabakası, easy[3] krema köpüğü ile aynı yüzey özelliği."
+        }
+      ]
+    }
+  ]
+}

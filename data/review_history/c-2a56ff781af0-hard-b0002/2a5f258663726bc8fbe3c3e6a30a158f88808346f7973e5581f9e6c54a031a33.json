@@ -1,0 +1,249 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-hard-b0002",
+  "checkpoint_sha256": "6c6dc78b034047f1f4e9deb81b89b846d00b0b4635a7ea339a84fc141790fd17",
+  "reviewer": "food_quality_agent_hard_b0002",
+  "producer": "food_hints_agent_hard_b0002",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "42459dbb2f129cd17103a3946da29ab951bbf1289c679cfecc4fb3d97eb2d7fd",
+      "record_sha256": "9945490b1b2c53db43e9ddededbf6b69f3f80c64220e3477ef88272e962e9f59",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Kalbe inen katmanlar, easy[1] kalp kısmı ve easy[7] geniş yapraklar çağrışımını birleştirerek tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Sebzenin yalnız içini yeme yanlış genelleme; yaprakların etli dipleri de yenebilir."
+        }
+      ]
+    },
+    {
+      "record_id": "d88d1da285068e89ba6c71640eb1a03314e28f5ae305522dcb96210783619569",
+      "record_sha256": "612bb4dc5d13d44363b78715434227599198ca1272c014bdb5001e27a275e891",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Üst tomurcukların sık yapısı, medium[8] hassas uç ile aynı uç yapısı çağrışımını tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e5780ceb3dc48340d416e32f1b8e49fabcc8919297b34c9bb0bc2fbdbab5337a",
+      "record_sha256": "39ac6ed990da51b24306a6ef8a691d2e4e0e696364480417cddc968802d94835",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Minik tanelerin ayrılması, easy[0] minik taneler ve easy[6] tane tane doku ile aynı yapı çağrışımını tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2d1a66ababcc20cf5d9378d99504881eff6987b4baeb6e577f2c65f96aada50b",
+      "record_sha256": "638035f7fcbd9e1e5fa8ef2891c51b1d02cb3b953c7e3fec6f270f929f31bde4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Tavada cila gibi, easy[3] parlak kaplama ile aynı yüzey özelliğini tekrar ediyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Izgarada parlama, easy[3] parlak kaplama ile aynı yüzey özelliğini tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Teri parlaklık çağrışımı cevabın teri bölümünü doğrudan veriyor; etimolojik ipucu cevap sızıntısı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Yaki ızgara çağrışımı cevabın yaki bölümünü doğrudan veriyor; etimolojik ipucu cevap sızıntısı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Parlak kahverengi iz, easy[3] parlak kaplama ile aynı görünümü tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "f66cf89aaf837dfe1b736401b68d85636a86a0ca77b19b601186f848df67efa8",
+      "record_sha256": "97a3c390dfdf4f32ecbd6ee56ad60911ea4d639891984a116a835312155b68f7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "32d0b26e84de06b1f23659a94e3f2d711bd902fce7b5d8e4448d8859153eed46",
+      "record_sha256": "71326fe2d4ae2a05dd23a4c7aa974987becb40b3e435c098641fc8b554f509a0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Sarılan uçların içe katlanması, medium[0] uçları kapatma ile aynı sarma adımı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Sos taşmasın diye kapatma, medium[0] uçları kapatma ile aynı sarma işlevi."
+        }
+      ]
+    },
+    {
+      "record_id": "9b867ed6c87589e72e8d3224b530d4de0e2d87d707128a35bc85033bc8f486de",
+      "record_sha256": "b34e2d80386cc42d7df5453f633857fada83deb00f9232be7fe715d5ab1a20db",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Hamur cepleri, easy[1] dolgulu hamur ile aynı dolgu yapısının yeniden ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Kenarları kapatılmış cep, medium[0] kenarları bastırma ve easy[6] hamur cepleri ilişkisini tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "İnce hamur zarında dolgu, easy[1] dolgulu hamur ve hard[0] iki kat arasında iç ile aynı yapıyı tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "f8e8470f48aa7ffe12802cef71c02a0bf0990117321169a618d3375781f252f7",
+      "record_sha256": "6882105436b864d6eb2231f81d2337e226bfbf1778baa13b9bd8b8c083e489b9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Taze ot, easy[0] yeşil ot ve easy[5] taze yaprak ile aynı genel sınıf ilişkisini tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Rüzgârda mutfak kokusu yapay ve fesleğene özgü olmayan belirsiz bir ifade."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Saksıdan koparıp kullanma, easy[4] saksı ve medium[2] mutfak penceresi saksısı ilişkisini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fde5c27e5ad67fdfe8f78d67c362b9e4dc87cdf7e5b3dfbb3582f67b973dd86f",
+      "record_sha256": "faa9f777af22dd9c468cb4970e61f80b2f4e52367f703f14849b7c3c3b95bf08",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Nar suyu cevabın ayırt edici nar kökünü doğrudan içeriyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Katkısız geleneksel çeşit ürün için ayırt edici veya doğrulanmış bir ilişki kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "53eac88d53ea40f69d87e53a07afcf25da903d8f24ee76a04f0b3ff3a14c22b2",
+      "record_sha256": "cf1ef4ac45979de570bfd2089d83f4ff8b5d8e5f12ba77bfd1304cbed7e0ae1b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

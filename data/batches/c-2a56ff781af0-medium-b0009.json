@@ -1,0 +1,582 @@
+[
+  {
+    "schema_version": "1",
+    "record_id": "867446a565f13fa1b1b0e1c0c6bc871235fd79fdea738377dc3bed30b4493122",
+    "batch_id": "c-2a56ff781af0-medium-b0009",
+    "runtime": {
+      "word": "Ekler",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Krema dolgusu",
+          "Çikolata kaplama",
+          "Uzun hamur",
+          "Pastane vitrini",
+          "Soğuk tatlı",
+          "Üstte koyu sos",
+          "İçte beyaz dolgu",
+          "Elde yenebilen tatlı",
+          "Tek porsiyon"
+        ],
+        "medium": [
+          "Sıkma torbası",
+          "Fırında kabaran hamur",
+          "Ortadan doldurma",
+          "Parlak yüzey",
+          "Kahve yanında",
+          "İnce çikolata çizgisi",
+          "Yumuşak iç",
+          "Tepsiye sıralama",
+          "Soğutulmuş krema"
+        ],
+        "hard": [
+          "Boşluk oluşturan buhar",
+          "Pişerken kapağı açmama",
+          "Uçtan krema enjekte etme",
+          "Çatalda iki doku",
+          "Üstü donan ganaj",
+          "Kremanın taşan kenarı",
+          "Vitrinde yan yana dizilme",
+          "Hamur kabuğunun hafifliği",
+          "Bir uçtan ilk ısırık"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: uzun hamur tatlısı, krema dolgu, çikolata kaplama, pastane, soğuk vitrin. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak. 27 ipucu fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerle üretildi; bağımsız semantik inceleme bekliyor."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "6eb71d746ec4c399f72df429811661dc23e9ad15a2fc4a987fc42871154f93f9",
+    "batch_id": "c-2a56ff781af0-medium-b0009",
+    "runtime": {
+      "word": "Trileçe",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sütlü kek",
+          "Karamel yüzey",
+          "Islak tatlı",
+          "Dilim servis",
+          "Pastane tepsisi",
+          "Yumuşak doku",
+          "Üç süt",
+          "Soğuk servis",
+          "Açık renk iç"
+        ],
+        "medium": [
+          "Sütün keke çekilmesi",
+          "Soslu üst tabaka",
+          "Çatalda sünger doku",
+          "Balkan tatlısı",
+          "Tepside kare kesim",
+          "Buzdolabında dinlenme",
+          "Kremalı ara yüz",
+          "Sosu üstte yayma",
+          "Altında süt birikmesi"
+        ],
+        "hard": [
+          "Kek gözeneklerinin dolması",
+          "Dilimde akan süt",
+          "Üst sosun bıçakta izi",
+          "Sütle ağırlaşan taban",
+          "Kuru kekin dönüşümü",
+          "Karamelin hafif acılığı",
+          "Servis spatulasında yumuşama",
+          "Süt banyosundan sonra bekleme",
+          "Parlak kahverengi örtü"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: sütlü ıslak kek, karamel üst, dilim, pastane, yumuşak doku. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak. 27 ipucu fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerle üretildi; bağımsız semantik inceleme bekliyor."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "aa3d8afa77a56aa6e8f5d0fb2170225b78231a97b7941034c12f1e3bceb930de",
+    "batch_id": "c-2a56ff781af0-medium-b0009",
+    "runtime": {
+      "word": "Cheesecake",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Peynirli tatlı",
+          "Bisküvi tabanı",
+          "Meyve sosu",
+          "Dilim pasta",
+          "Kremamsı dolgu",
+          "Fırınlı çeşidi",
+          "Soğuk servis",
+          "Yuvarlak kalıp",
+          "Kahve yanı"
+        ],
+        "medium": [
+          "Krem peynir",
+          "Ezilmiş bisküvi",
+          "Çıkarılabilir kalıp",
+          "Çatlamayan yüzey",
+          "Frambuaz üstü",
+          "Limonlu çeşidi",
+          "Kalın beyaz kat",
+          "Buzdolabında dinlenme",
+          "Tabanı bastırma"
+        ],
+        "hard": [
+          "Kenar çemberini açma",
+          "Su banyosunda pişirme",
+          "Bıçağı ısıtıp dilimleme",
+          "Ortası hafif titreme",
+          "Pürüzsüz kesit",
+          "Tabanda tereyağı bağı",
+          "Sosun kenardan akışı",
+          "Uzun soğuma süresi",
+          "Tatlı ve ekşi dengesi"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: peynirli tatlı, bisküvi tabanı, dilim, fırın/soğuk, meyve sosu. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak. 27 ipucu fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerle üretildi; bağımsız semantik inceleme bekliyor."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "0900c225214f6da455f8d47eb71b785159b87eb40f76e3c9c851c4f8c2f3ef7c",
+    "batch_id": "c-2a56ff781af0-medium-b0009",
+    "runtime": {
+      "word": "Macaron",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Renkli kurabiye",
+          "Badem unu",
+          "İki kabuk",
+          "Arada krema",
+          "Küçük yuvarlak",
+          "Pastane kutusu",
+          "Fransız tatlısı",
+          "Çıtır dış",
+          "Yumuşak iç"
+        ],
+        "medium": [
+          "Yumurta akı köpüğü",
+          "Farklı renk sıraları",
+          "Dolgu sıkma",
+          "Düz tepsi",
+          "Yuvarlak eşleştirme",
+          "Pudra şekeri",
+          "Kuruyan üst yüzey",
+          "Tek lokmalık",
+          "Hediye kutusu"
+        ],
+        "hard": [
+          "Kabuğun altındaki etek",
+          "Tepsiyi vurarak kabarcık çıkarma",
+          "Nemle hassas pişme",
+          "İki yarıyı birleştirme",
+          "Yüzeyde çatlak aramama",
+          "Renkle tat seçme",
+          "Kremanın kenardan görünmesi",
+          "Fırın sonrası kabuktan ayırma",
+          "Isırıkta ince kırılma"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: renkli küçük kurabiye, badem unu, dolgu, iki kabuk, pastane. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak. 27 ipucu fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerle üretildi; bağımsız semantik inceleme bekliyor."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "497c9683075a4106ed65b2882cddade8c18731fc080e639789c7847577a31cb7",
+    "batch_id": "c-2a56ff781af0-medium-b0009",
+    "runtime": {
+      "word": "Çemen",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Pastırma kaplaması",
+          "Baharatlı ezme",
+          "Sarımsak kokusu",
+          "Kırmızı renk",
+          "Ekmek üstü",
+          "Kahvaltılık sürme",
+          "Keskin tat",
+          "Etle birlikte",
+          "Yoğun kıvam"
+        ],
+        "medium": [
+          "Kayseri sofraları",
+          "Öğütülmüş baharat",
+          "Biber salçası",
+          "Kurutulmuş et dışı",
+          "Dilimde kenar tabakası",
+          "Sürülerek tüketme",
+          "Aroması kalıcı",
+          "Su ile yoğurma",
+          "Acımsı tohum"
+        ],
+        "hard": [
+          "Etin dışındaki koruyucu kat",
+          "Baharatın ele sinmesi",
+          "Kahvaltıda ince sürme",
+          "Kurutma öncesi kaplama",
+          "Sarımsağın baskın kalması",
+          "Çatlayan kırmızı yüzey",
+          "Dilimde etle ayrılan kabuk",
+          "Ezmeyi kaşıkla bastırma",
+          "Baharat karışımının acımsılığı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: baharatlı ezme, pastırma, sarımsak, kahvaltı, kırmızı renk, ekmek. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak. 27 ipucu fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerle üretildi; bağımsız semantik inceleme bekliyor."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "2d8c02e6aebaa842b0bb7a2e0e0353f6ad8521765ce39813818db02453ac6fc6",
+    "batch_id": "c-2a56ff781af0-medium-b0009",
+    "runtime": {
+      "word": "Karamel",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Erimiş şeker",
+          "Kahverengi sos",
+          "Tatlı kaplama",
+          "Yanık şeker kokusu",
+          "Yapışkan kıvam",
+          "Dondurma üstü",
+          "Şekerleme",
+          "Sıcak tencere",
+          "Altın renk"
+        ],
+        "medium": [
+          "Şekeri ısıtma",
+          "Kremayla açma",
+          "Tuzlu çeşidi",
+          "Renk koyulaşması",
+          "Kaşıkta uzama",
+          "Tencerenin dibinde köpürme",
+          "Pudinge katılma",
+          "Soğuyunca sertleşme",
+          "Acı tat sınırı"
+        ],
+        "hard": [
+          "Kristalin sıvıya dönmesi",
+          "Bir anda koyulaşan renk",
+          "Sıcakta sıçrama riski",
+          "Tencereyi döndürerek yayma",
+          "Krema eklenince kabarma",
+          "Cam gibi kırılan çeşidi",
+          "İnce iplik çekme",
+          "Şekerin yanma eşiği",
+          "Yüzeyde parlak damla"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: ısıtılmış şeker, kahverengi renk, sos, tatlı, yanık tat, kıvam. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak. 27 ipucu fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerle üretildi; bağımsız semantik inceleme bekliyor."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "50c5dc7bb14a4c70bb389973ccbcb969f1b805b6b80a563210a95ede68ac36f2",
+    "batch_id": "c-2a56ff781af0-medium-b0009",
+    "runtime": {
+      "word": "Salep",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Sıcak sütlü içecek",
+          "Tarçın serpiştirme",
+          "Kış akşamı",
+          "Koyu kıvam",
+          "Fincanda servis",
+          "Sokak satıcısı",
+          "Beyaz içecek",
+          "Tatlı sıcaklık",
+          "Kaşıkla karıştırma"
+        ],
+        "medium": [
+          "Orkide yumrusu",
+          "Sütle kaynatma",
+          "Üstte tarçın çizgisi",
+          "Soğuk havada içme",
+          "Uzayan kıvam",
+          "Kışlık toz karışım",
+          "Fincan ısıtma",
+          "Ağızda yumuşak doku",
+          "Dondurmada da kullanma"
+        ],
+        "hard": [
+          "Yumrunun öğütülmesi",
+          "Karıştırdıkça koyulaşma",
+          "Buharın tarçın kokusu",
+          "Kaşığın yavaş batması",
+          "Dağ kökenli hammadde",
+          "Az miktarla kıvam verme",
+          "Fincanda sıcak tutma",
+          "Süt yüzeyinde ince zar",
+          "Kış gezisinde elde taşınan bardak"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: sıcak içecek, süt, tarçın, kış, koyu kıvam, fincan. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak. 27 ipucu fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerle üretildi; bağımsız semantik inceleme bekliyor."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "3464f5d6ac9ad296d331a832084a0e1ac2bf573dddea881b5aff97814126aeeb",
+    "batch_id": "c-2a56ff781af0-medium-b0009",
+    "runtime": {
+      "word": "Boza",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Kış içeceği",
+          "Leblebi üstü",
+          "Tarçın",
+          "Koyu kıvam",
+          "Fermente tahıl",
+          "Bardakta servis",
+          "Hafif ekşi tat",
+          "Sokak satıcısı",
+          "Soğuk içme"
+        ],
+        "medium": [
+          "Darıdan üretim",
+          "Gece mahalle çağrısı",
+          "Kaşıkla içilecek yoğunluk",
+          "Mayalanma",
+          "Üstte nohut tanesi",
+          "Eski İstanbul lezzeti",
+          "Açık sarı renk",
+          "Şişede saklama",
+          "Tatlı ekşi denge"
+        ],
+        "hard": [
+          "Tahılın lapa haline gelişi",
+          "Fermantasyonla değişen tat",
+          "Bardağın kenarında iz",
+          "Leblebinin yüzeyde kalması",
+          "Kış gecesi sesleniş",
+          "Serin yerde bekletme",
+          "Yoğun sıvının yavaş akışı",
+          "Mayalanma süresiyle ekşime",
+          "Bir yudumda tarçın kokusu"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: fermente içecek, koyu kıvam, tarçın, kış, leblebi, bardak. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak. 27 ipucu fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerle üretildi; bağımsız semantik inceleme bekliyor."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "e1770b894a580ebf2b2bf5476eb64e2fb8642bab99816108e0e6232ebcdb3c64",
+    "batch_id": "c-2a56ff781af0-medium-b0009",
+    "runtime": {
+      "word": "Biberiye",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Aromatik ot",
+          "İğne yaprak",
+          "Fırında et",
+          "Keskin koku",
+          "Saksı bitkisi",
+          "Kuru baharat",
+          "Yeşil dal",
+          "Patatesle pişirme",
+          "Akdeniz mutfağı"
+        ],
+        "medium": [
+          "Dala tutunan ince yaprak",
+          "Zeytinyağına aroma verme",
+          "Fırın tepsisinde dal",
+          "Odunsu sap",
+          "Et marine etme",
+          "Kuruyunca ufalanma",
+          "Bahçede çalı görünümü",
+          "Limonla uyum",
+          "Kızarmış sebzeye eşlik"
+        ],
+        "hard": [
+          "Ele sürtünce yayılan koku",
+          "Pişmeden sonra dalı çıkarma",
+          "Çamı andıran aroma",
+          "Sert yaprağı ayıklama",
+          "Yağa geçen uçucu koku",
+          "Kurutma demeti asma",
+          "Sıcağa dayanıklı dal",
+          "Tepside etin altında kalma",
+          "Dış mekânda hep yeşil çalı"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: iğnemsi yaprak, aromatik ot, fırın et, saksı, koku, kuru baharat. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak. 27 ipucu fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerle üretildi; bağımsız semantik inceleme bekliyor."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  },
+  {
+    "schema_version": "1",
+    "record_id": "ae6b02f84d53be013e062c362d26d956cd41c4edf50c38c58278528cb07f77a7",
+    "batch_id": "c-2a56ff781af0-medium-b0009",
+    "runtime": {
+      "word": "Roka",
+      "category": "Yiyecek ve içecek",
+      "difficulty": "medium",
+      "hints": {
+        "easy": [
+          "Yeşil yaprak",
+          "Salata",
+          "Acımsı tat",
+          "Balık yanı",
+          "Demet halinde",
+          "Pizza üstü",
+          "Yıkanıp yenir",
+          "Uzun ince yaprak",
+          "Limonla servis"
+        ],
+        "medium": [
+          "Çiğ tüketim",
+          "Peynire eşlik",
+          "Keskin yeşillik",
+          "Sapları ayırma",
+          "Sandviç içine koyma",
+          "Salata tabağında koyu yeşil",
+          "Zeytinyağıyla karıştırma",
+          "Akdeniz otu",
+          "Balıkçı sofrası"
+        ],
+        "hard": [
+          "Isırınca biberimsi his",
+          "Pişmeden son anda ekleme",
+          "Dilim pizza üzerinde solma",
+          "Yaprakta girintili kenar",
+          "Kökten koparılmış demet",
+          "Sirkeyle diriliğini kaybetme",
+          "Keskin tadı yumuşatan peynir",
+          "Yıkama sonrası süzgeç",
+          "Tabağa dağınık serpilme"
+        ]
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Native Word Agent original generation; no external source",
+      "license": null
+    },
+    "generation": {
+      "method": "native-agent",
+      "created_at": "2026-12-09T17:43:05.263438+00:00",
+      "rationale": "medium: Türkçe oyuncular için genel kültürde tanınabilirlik ve konuşma güçlüğüne göre aday seviye. HIGH hintability ön değerlendirmesi: acımsı yeşil yaprak, salata, demet, balık yanı, pizza, yıkama. Hint Agent 9/9/9 ipucuyla bu kararı sınayacak. 27 ipucu fiziksel, işlevsel, kültürel ve deneyimsel ilişkilerle üretildi; bağımsız semantik inceleme bekliyor."
+    },
+    "quality": {
+      "decision": "PENDING"
+    }
+  }
+]

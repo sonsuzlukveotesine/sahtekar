@@ -1,0 +1,101 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-easy-b0010",
+  "checkpoint_sha256": "f68d6317ad29a259e044a04f79884aac2abc45ce0987185264f02687b65eba5c",
+  "reviewer": "quality_agent_easy_recovery",
+  "producer": "food_hints_agent_easy_b0010",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "2bb389791bb237f415d272c31163358e4deb69dfb90b32fb19a6120fceffec43",
+      "record_sha256": "a04b0c1630489faac8e683665e22fedadf64cc4e419ffe95ffd3021c64d86346",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Mayalanma sözcüğü cevap kökünü doğrudan içeriyor; cevap sızıntısı."
+        }
+      ]
+    },
+    {
+      "record_id": "7bd73fc1bc2a06dff96748df6045c5ad4b9f52e15442e5e534c36fad244cd24d",
+      "record_sha256": "fccc5b99696a94f289aa99dc405af7ce26c071e4eb4abc45c64e3d1e9412d22b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "e71e7cb3a3feb2cc59900b9f8d4d9b7aa853d015f3985f609e2436a9a657198b",
+      "record_sha256": "be0a806d4cf533e3b6d1472885e38be50440616eab1cbbd013804707e81a0f1a",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "3e0df23bef35f3d2a29ffb49d909589f6c81d37f782b4dc8618dd6f6eedf8515",
+      "record_sha256": "f3911345cb3790bed8fee15b77686725c0435243cd35da5a5d888a040c782368",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "bbbb9b1df1a8c90874cb5332c9b40e269b7b656d7984280a137312937abb552a",
+      "record_sha256": "4e17b3e558f2461123518ee9ab9e7ffb3d2584891bfd5c0b9ee27d28e261935f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Çay aroması cevabın ayırt edici sözcüğünü doğrudan içeriyor; cevap sızıntısı."
+        }
+      ]
+    }
+  ]
+}

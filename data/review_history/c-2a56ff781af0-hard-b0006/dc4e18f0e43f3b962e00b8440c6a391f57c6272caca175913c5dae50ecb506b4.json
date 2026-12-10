@@ -1,0 +1,147 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-hard-b0006",
+  "checkpoint_sha256": "2353413440d35778cb0b1ae5295d2db84f57748b34620efc389cb9900ac5afe3",
+  "reviewer": "quality-agent-independent-hard-resume",
+  "producer": "hint-agent-hard",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "dd499e8110424a9dc7169ed3e9d36252c27c914b6829b68eb745b6ba02472143",
+      "record_sha256": "49c8ad0be37ebec17d13c62db35aa82f899369dff8f892fe64d165cce4a49bab",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "89588bb9f176c784ada51fb62673ff407eed489d521824e12050d6d43b81c7e7",
+      "record_sha256": "8b21eca93b7823b62c8b60fd7eafd5448e612858bcf12e1103c25df871798906",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Cilantro, kişniş yaprağının alternatif adı; cevabı eş adla açıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a6060c504c84db9bb6b818c10fa0a37cf8cdc9fa9362ae47e9ed7129a24bf1ee",
+      "record_sha256": "0c6424d23e61cf76f4d3095c9861394a254c160fd3c8930ab6ac381bf5e8b20d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Topinambur yer elmasının alternatif adıdır; doğrudan eş ad sızıntısı."
+        }
+      ]
+    },
+    {
+      "record_id": "2e2b895f1ec3d5d169e1e109465cc588533f34517cd8554564a666290e0bb1b1",
+      "record_sha256": "2579779c8a7a7a6fa5c1b6fdb4e73f461d61b7396a124cdad543448f4595fd01",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "58ae1d8c2013905ecf03eed6581c9478f51d63ee28e70c752922833fb3b59d2a",
+      "record_sha256": "153d2e3203e93a3e7de4dc8874cdb6173618a4545544cc003820c1b1bba84362",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "598e857380e462d45fb5c28c76eecf1ac85513002f59f18abb25629cd3c9f41a",
+      "record_sha256": "3ac550f56a29827f2b25b58c4b84d2e83ea0f8c4fa5fb4b264d3c366240652f2",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Gri kontun çayı, medium[0] Earl Grey ile aynı çağrışımı yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "8ac26009d474da981a0c78033d5018406be53f7f7195f9357efd528db66031bb",
+      "record_sha256": "ae2358aa0c50c80c790873cda371095183a54a7b0c3fff3589057f0c25e0ac90",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "47f91e35363c212e50cd5fff7358976a04459f3e0d1b1a6006620b9a8c9d9527",
+      "record_sha256": "9b652ba11291a1043f1020c85627b44718fad039ccaa4a84468bc1d3cca782a7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "7b976e69480926bfed911a1d8022b9d64e5182d5847f64175068c004a180093e",
+      "record_sha256": "072a6808d0356892b74aa10a81b954f8348a2f9067b207147d12135891ffd3ce",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "46114f26c4db098a525b31ae7a52ed2f8baf76c8ced5351032671cabc9224060",
+      "record_sha256": "3111b7e71b3adc8155c27485c427e2258669d8f435ec5642beb11d2235b9c45f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

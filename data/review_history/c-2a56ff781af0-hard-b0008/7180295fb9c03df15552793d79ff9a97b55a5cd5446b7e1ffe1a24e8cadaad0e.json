@@ -1,0 +1,177 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2a56ff781af0-hard-b0008",
+  "checkpoint_sha256": "8e5cc86f0553d38b759958b21bd9acc03889b283c4fabfc664fbaf29b22cb8e0",
+  "reviewer": "quality-agent-independent-hard-resume",
+  "producer": "hint-agent-hard",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2a56ff781af0-hard-b0008/3ad70fc4e2cf01b00df92d59490d5a9d781cc69340df2c13cde2d2b10e7bebdf.json",
+    "sha256": "3ad70fc4e2cf01b00df92d59490d5a9d781cc69340df2c13cde2d2b10e7bebdf"
+  },
+  "records": [
+    {
+      "record_id": "c556ff7935281049861ba25251f045638ebc21f96c444303114e19520f8108d8",
+      "record_sha256": "df277170cf377ebfc5ac45704f6a1ac581e043115d691104972ca31df10154d7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "c556ff7935281049861ba25251f045638ebc21f96c444303114e19520f8108d8",
+        "record_sha256": "df277170cf377ebfc5ac45704f6a1ac581e043115d691104972ca31df10154d7"
+      }
+    },
+    {
+      "record_id": "d8d8901e28586abec7bda17ce6f87dfaacf248d85c31a69197ae7e029acc044e",
+      "record_sha256": "49441a0724420ae35495060f8bcce2f826b76094b0c1c4fb4772f5e4c432846c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "d8d8901e28586abec7bda17ce6f87dfaacf248d85c31a69197ae7e029acc044e",
+        "record_sha256": "49441a0724420ae35495060f8bcce2f826b76094b0c1c4fb4772f5e4c432846c"
+      }
+    },
+    {
+      "record_id": "acb90e2c38db5a6e83a919c3a2bb5b258bd15715f6f1f33e04888c5cca3f80ca",
+      "record_sha256": "a881f20fa436ed880f9bd124d3d9732fc1ca319d4e6a075b8c788fe2fad23387",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Ringa tartışması çiğ kırmızı et tartarıyla açıklanabilir, doğal bir ilişki kurmuyor; yanlış balık çağrışımı yaratıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2f25f6712c3792bc1934d8000c19060056d9491540aedfab8583240165280f75",
+      "record_sha256": "0fdfa535ad767a92ce35f81847ddf574b1f35dc9a768fabf48ff1cb877f316d9",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "2f25f6712c3792bc1934d8000c19060056d9491540aedfab8583240165280f75",
+        "record_sha256": "0fdfa535ad767a92ce35f81847ddf574b1f35dc9a768fabf48ff1cb877f316d9"
+      }
+    },
+    {
+      "record_id": "60e6b7d6226b9856b44a37b4fc1f3a7bc154b1122c1cb5f257ab6c175dc065a4",
+      "record_sha256": "94df33b087e0a84936a90f78e33b053029daf8f76d30cd185bec9448d0a69631",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "60e6b7d6226b9856b44a37b4fc1f3a7bc154b1122c1cb5f257ab6c175dc065a4",
+        "record_sha256": "94df33b087e0a84936a90f78e33b053029daf8f76d30cd185bec9448d0a69631"
+      }
+    },
+    {
+      "record_id": "ebd6af7f977d8016b9d982a8e2c9287836c8603f6b592b5ee724e2cbac9510e3",
+      "record_sha256": "fd843b72e470682ba1c5e2820e20a124e984641b0d6fc0f0894dea47fd4b5f7b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "ebd6af7f977d8016b9d982a8e2c9287836c8603f6b592b5ee724e2cbac9510e3",
+        "record_sha256": "fd843b72e470682ba1c5e2820e20a124e984641b0d6fc0f0894dea47fd4b5f7b"
+      }
+    },
+    {
+      "record_id": "0a24ff32f59a257ad3583ef43b58cff3676c21a37b052312d91693c2f81a581a",
+      "record_sha256": "f5149f19d9c2c39e1158d68d8ea826cf2d3b986b41872ac15ab1658b36900e59",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "0a24ff32f59a257ad3583ef43b58cff3676c21a37b052312d91693c2f81a581a",
+        "record_sha256": "f5149f19d9c2c39e1158d68d8ea826cf2d3b986b41872ac15ab1658b36900e59"
+      }
+    },
+    {
+      "record_id": "bdd7cd9f26a45de439f716a8e8ed99ed7bba6b19878f379701435d2941acf49e",
+      "record_sha256": "6806d2d5d6561741b8936a54a7f635509210c4fe266d33a191b82462b3169f7c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Parfait adı, cevabın Fransızca özgün yazımıdır; eş ad sızıntısı değişmemiş."
+        }
+      ]
+    },
+    {
+      "record_id": "cf0d7fbb013484d7f9837e2b4494f2617c0648b98f96a78e57db2d8613932349",
+      "record_sha256": "a6b5667604378802ddeb56e0cc0716f88b9ab5fc57d2e41cfcc0556e997ee663",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "cf0d7fbb013484d7f9837e2b4494f2617c0648b98f96a78e57db2d8613932349",
+        "record_sha256": "a6b5667604378802ddeb56e0cc0716f88b9ab5fc57d2e41cfcc0556e997ee663"
+      }
+    },
+    {
+      "record_id": "7007a61fdc744cc48d1f206ffd00eafe1e5fd0d46d9a172ed02b42a741aa951f",
+      "record_sha256": "e86136c6ac691bf8d3fb8a45919c30397f0a2cc3e308132fcaeb3d5d152d9b4b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "7007a61fdc744cc48d1f206ffd00eafe1e5fd0d46d9a172ed02b42a741aa951f",
+        "record_sha256": "e86136c6ac691bf8d3fb8a45919c30397f0a2cc3e308132fcaeb3d5d152d9b4b"
+      }
+    }
+  ]
+}
