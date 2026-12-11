@@ -1,0 +1,180 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-medium-b0004",
+  "checkpoint_sha256": "4b94f6fab6078249a8da8ba0b47d37c8d15adb4d6d9bb322e5b6a087a10e64e6",
+  "reviewer": "independent-cinema-quality-medium4",
+  "producer": "cinema-medium4-hint-agent",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "747e54ee9a7607ab578722e9b902a3fcfd4c47af41cb4ed5664721d3b52b0adb",
+      "record_sha256": "a6aeb44920cf7e588b8868e62f7877580eb5b121a5a6bac9b42446e32689d3ff",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Nehirdeki patlama filmle ayırt edici ve doğrulanabilir bir sahne ilişkisi kurmuyor; daha sağlam bir olay seçilmeli."
+        }
+      ]
+    },
+    {
+      "record_id": "381e7a5350486b043c11d951c11d9b64b42ef341347b1782625b5e2d84c3db6d",
+      "record_sha256": "34b28e28e5ae8666da1cd4ee7a9452a0f1caf3d9098ecc4a3191adaad6b94d3e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b7a8eb6259b70190b5a5472952bdc301649308d4fa20f80df735ee395810c40d",
+      "record_sha256": "0d444769b743ac1758e52c04195044bb76602a582049e594fe0ec3ec763597a8",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "5fe219d3a85f68df5cde774ba97a6253f15c0100bce3ade3755edaf079e84bfd",
+      "record_sha256": "17829a34536d1153c799a4ced4b834979bab1ca6ae5c345ca1f9149e4e1a8455",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b0b07d4bdacbca0a8372ef784c402c2dc2bf86b500f273654ff239b868bc172b",
+      "record_sha256": "7c3732e99ceb0b756134513fa8d5ddd77947792217d406eb9d1c5bd321acb0e8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Kuru yatağın dibinde ölüm ifadesi filmdeki ölüm sahnesini yanlış çağrıştırıyor; Lanning binadan düşer."
+        }
+      ]
+    },
+    {
+      "record_id": "52ffe56b8c9309e1abe5c4386cfd328c38dc143803a889f67c6ccb8e221a91b7",
+      "record_sha256": "9f84d71f470820b5a104800f1c0d5dff2da8f211867256678a5f764eba728849",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Geçmişi değiştirme filmin zaman döngüsü sonucuyla çelişiyor; karakter geçmişi değiştiremez."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kırmızı çanta ayırt edici ve güvenilir bir film bağlantısı olarak açıklanmıyor; virüs taşıma nesnesi netleştirilmeli."
+        }
+      ]
+    },
+    {
+      "record_id": "554b7e6ed9cbf27c1f20d4510bbee5b959f3e918d1036e4ca9d335c6e0720745",
+      "record_sha256": "00e3ead846da6db9fc014205710e654b00333694bf564d18c457cc711f94caf4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Sessiz ziyaretçiler yanıltıcı: heptapodların sesli iletişimi de vardır; görsel yazı veya dil temasına bağlı somut ipucu seçilmeli."
+        }
+      ]
+    },
+    {
+      "record_id": "6c335a4046055c1c0d5278639019bd6cf60270303f059ddf68f15a2aede48254",
+      "record_sha256": "b35519b81a608aa01849f4bdf2669d55cde019478a7e8c3fa23b5fc1eeaa9b81",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "970ab62e6fcca492d11dd1716149ee82394dcd3ef7ecd5766603738b8f17ad81",
+      "record_sha256": "009a1efd07a9bf2c7a2d60c023d712d1c94a9924713d5f9b304c03094a80e54c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "73dac9d9ca16ed1de7100852bea51b7f0fa8fbbe0ac360a0e9631ba761b6d831",
+      "record_sha256": "13ce9839125f682d670934cc0e6f1fdf3012ef33c8b8bc3123306aa581571375",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Birbirine dönen saatler doğal ve belirgin bir film motifi değil; belirsiz ve yapay ifade."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Geçmişteki fotoğraf filmin hangi olayına bağlandığı belirsiz; genel bir nesne ipucu."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Kahve içen yolcular hedefe özgü veya açıklanabilir bir ilişki sunmuyor; yalnız sıradan tren sahnesi."
+        }
+      ]
+    }
+  ]
+}

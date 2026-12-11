@@ -1,0 +1,199 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-medium-b0001",
+  "checkpoint_sha256": "4c771f85482c5ef69933241d4120a1b6baa35b27ec5f6de5914c6c975c55971c",
+  "reviewer": "cinema-medium-independent-quality-agent",
+  "producer": "cinema_medium",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "bf60c82f1eec4138bad67ea15c41ced0a97af65a167afae0cc68a010bd035f03",
+      "record_sha256": "b7cc3af6754a77aa0d45fce0be1bda12001af951e09070f4f5573b725eed6b17",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Bodrum katı, aynı hedefteki hard[6] yarı bodrum daire ile aynı ikamet ilişkisini tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Bilgin taşı, filmdeki scholar’s rock için Türkçede doğal olmayan çeviri; nesneyi açık ve doğal adlandır."
+        }
+      ]
+    },
+    {
+      "record_id": "39f35df731be290967d2623a2573a9d4acf2df719d4ed3bd4067bcf14527f21b",
+      "record_sha256": "1879ce884bf98381cd6435fe20a3876290e0839e837090efbeecfc46ff3551d4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "65e1eac3be79a8f6357e4a0079bb936293511ca26ab8b858395c51c3d4447084",
+      "record_sha256": "1320b227c12497e2d87e2008f0b61c7f0ec8758f3e09cd1f1ce9b67042a8a272",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "0f05c10c96d94eaa82d905762831ffdb7f98d6a066ef7ebc08d49ab28e9110bb",
+      "record_sha256": "e2a071b08d78e38c1d720656999c4699fda381c4a0666c00c6c1db20a0c8e85a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kayıp kitapçı ifadesi filmdeki silinip dağılan kitapçı anısını belirsiz ve yapay biçimde anlatıyor; sahneyi daha doğal belirt."
+        }
+      ]
+    },
+    {
+      "record_id": "ca904b8d05a287e2d7e83e72c73a2a367161d454779da3f6303a057e1dd57169",
+      "record_sha256": "5f692d144e1cf1c6bb068720ba7deae5ca0a32baae725da92882b37cc9a21132",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "İki kişilik çatı evi filmde doğrulanmış ayırt edici mekân değil; çatı evi ifadesi yanıltıcı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Ayakkabı boyu farkı filmin özgül, anlamlı bir unsuru değil; zayıf ve yapay bağlantı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Stansfield komiser değil, yozlaşmış DEA ajanıdır; meslek yanlış aktarılmış."
+        }
+      ]
+    },
+    {
+      "record_id": "3c90f6aa69bb7989c0395fa1bb1d7be8fe939ef4def4cbebfa843c184a7760f6",
+      "record_sha256": "617cca3bea512e53e50a8c1e38936f27a19c82058780e1a6169d2493ffb31fde",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "fc4b7bbf45494952a62541e274a4ab08b0eac50db716544c51aea7339c8c1cfc",
+      "record_sha256": "a2f5baa0d58a2ac5dca682b5a739cad507d3424a485aa49faa439b0fcf6e8b4a",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "248a4b86b9ed2e0b8344787d4736222548a0980b0944c9cc856a5a76ed1859b2",
+      "record_sha256": "91b9662db5508175461462e84a599e6281827c4c5f9c8d010f4146a11786cd1d",
+      "decision": "REVISE",
+      "word_decision": "REVISE",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "word_issue": "Türkçe Can Dostum adı hem Good Will Hunting (1997) hem Intouchables (2011) için kullanılır; hedef tekil filmi ayırt etmiyor."
+    },
+    {
+      "record_id": "f5688a72bc7ea3afa57c700600a016cc0f0c0094ddbf37b0b20b4a9516539102",
+      "record_sha256": "506b2cac3a6367c7bb0d8c2f26ccabc4a08b58c939a18ffa42d72435dd88f800",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Patlama bodrumda değil posta kutusunda gerçekleşir; mekân yanlış."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Hapishane dövmesi filmdeki el yarası/izleriyle karıştırılıyor; olay yanlış adlandırılmış."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Fotoğrafta değişen izler için filmle özgül ve doğrulanabilir bağ belirsiz; başka sahneyle karışmış görünüyor."
+        }
+      ]
+    },
+    {
+      "record_id": "4af5f4b76b3598542c049474b23d92a80ebced3634ac598514a483b75e6fbc7e",
+      "record_sha256": "01904468b7c55e51d3842c40c0692bb644f3a26408d36095db6ecf780e7adac6",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Kuyu başı arayışı filmdeki çeşme ve bozkırdaki ceset arayışını karıştırıyor; kuyu ayrıntısı doğrulanamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Yüzde beliren morluk hangi karakter veya sahneye ait olduğu belirsiz; filmle özgül ilişki doğrulanamıyor."
+        }
+      ]
+    }
+  ]
+}

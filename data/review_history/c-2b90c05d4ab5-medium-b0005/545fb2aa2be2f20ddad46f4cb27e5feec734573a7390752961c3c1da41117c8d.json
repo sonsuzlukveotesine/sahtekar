@@ -1,0 +1,201 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-medium-b0005",
+  "checkpoint_sha256": "0f79866a1ea1803a30e6ff94113168b4102062ddbf17d6d2e41ae31967723ff1",
+  "reviewer": "independent-cinema-quality-agent-medium5",
+  "producer": "cinema-hint-agent-medium5",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "903507f3aa6af9fb7ca02c4b801910808b8cebf1dcf6a65ee77745f72d9573c9",
+      "record_sha256": "a64e8eb0c09f99929cf227619bd4ec725ed337b11fcf54d5e45324a6ce3e17ff",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "366269b1e62ea012a46d78afdb95d8c189bb5adfc03be64b391e416ab50286e6",
+      "record_sha256": "2125e9223c1dcaf4a3b02b9f411a9501740c4b99f809391ba0df21c71c53ca40",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Tessio bu filmde yer almıyor; yokluğu filmi tanımlayan anlamlı bir çağrışım değil."
+        }
+      ]
+    },
+    {
+      "record_id": "eef1f26ccd6c24bd1e6b43bbb9d18a0ab7617e55b50d4201400f057cfc147961",
+      "record_sha256": "1ccf76049f806f6f1b0cc834bf4f6f948ff80663a16b5a40f383198a2ccbadea",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Köstebek sözcüğü hedef filmin adını doğrudan içererek cevabı sızdırıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "1c7f5a437ab1a18f8d19f685b7f0fd24efccaca828771f2cc211c5108ae55e39",
+      "record_sha256": "1482fee769b0be4bb66dc95f8ef64988e974d1a61b36840ccc2512ec8b03d60e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Restoran giriş planı, hard[1] Copacabana geçişiyle aynı ünlü kesintisiz giriş sahnesini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "973d8671aee2fa62328af79f9194ef256882fa002b497f4f9670b461f9b48b02",
+      "record_sha256": "cd22f7ce10a02f1c39131b5cc97e8e2f35b2ecdd7f1a5403af89e96baf3c2778",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Zehirli para filmde ayırt edici bir olay, nesne veya motif değil; Tony Montana ile bağı zayıf."
+        }
+      ]
+    },
+    {
+      "record_id": "5b78f12a7c913e64e4045c567f46734cdf4c8c3da9900e8db69a2c48ed3728ac",
+      "record_sha256": "1a0eadbfe5a808254c6229295e6a51ab085669fac73570bb7e459d85a6935725",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Bahşiş sohbeti, medium[7] Kahvaltı tartışmasıyla aynı açılış masa konuşmasını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d827d429d0a6edc869e5ba236d6b028b6806e8a37f55facea3fa15d989cab4b0",
+      "record_sha256": "c58a16f894771e315f2aa4912ded58715ebaa52d9bde8dd74f17714bfebd232a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kırmızı restoran filmde tanınan bir mekân veya sahne değil; hangi buluşmaya işaret ettiği belirsiz."
+        },
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Bal kabağı soyguncuları ifadesi iki karaktere aynı lakabı veriyor; Pumpkin tek kişinin lakabı."
+        }
+      ]
+    },
+    {
+      "record_id": "34b6c4552edcf138f90a932ec8017d9d8563b1b2bd1392cceff9b774a5eb64e3",
+      "record_sha256": "ed4f753d628f660a347b8c7ef051ea565555808c88f5f8ddae1f239902bd5fcd",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Bıçağa bakan polis filmde belirgin, ayırt edici bir sahne veya motif oluşturmuyor; ilişki zayıf."
+        }
+      ]
+    },
+    {
+      "record_id": "91a2d0bca2dd62e87e9528e3b111ff29c1e4ceec02444f41c8783c6b99302fa3",
+      "record_sha256": "3ef0c44a5581255808da8a1187a8a0fc799d2e95dad0b920308c334811f1f09e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "aae390d0f34e85ecfd5c09d1172f3a2f173584daad733949507247e733e5c0f4",
+      "record_sha256": "0485dc404c1e62e416248aad9e6e98b39b736d4a306acd747351a8e007f1461a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Amy kaçırılmış gibi davranmaktan çok kayboluşunu ve cinayet şüphesini kurgular; olay yanlış tarif ediliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Şekerleme avı yanlış çeviri; filmde yıldönümü için düzenlenen ipucu/hazine avı vardır."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Mavi kalem filmde belirgin bir ipucu veya ayırt edici motif olarak açıklanamıyor; ilişki zayıf."
+        }
+      ]
+    }
+  ]
+}

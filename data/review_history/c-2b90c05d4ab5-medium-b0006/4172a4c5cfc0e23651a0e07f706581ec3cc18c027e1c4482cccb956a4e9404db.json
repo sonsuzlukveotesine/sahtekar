@@ -1,0 +1,188 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-medium-b0006",
+  "checkpoint_sha256": "316216bb458067063cb896a65bdb9f9f9d2f244ff0d55fa3c61fc4eae31ce517",
+  "reviewer": "independent-cinema-quality-agent-medium6",
+  "producer": "native-hint-agent",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "206d0eb03fbbec6a33e176195fb095c45aac79ebc381fbafe73c74e876eef962",
+      "record_sha256": "b21079d3dcc18fc59bb46e25f0646dc18bc831cd9ce80a27e5bae7a6fd6a1793",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Dökümhaneye dönüşen işletme, Schindler’in taşınan işletmesini yanlış tanımlıyor; filmde mühimmat fabrikası işletilir, dökümhaneye dönüşüm belirgin değil."
+        }
+      ]
+    },
+    {
+      "record_id": "5e41cae49157a09d158f8a0250bf79a97beddd05626d36a409c64a15c03c95bf",
+      "record_sha256": "83b8406ddc314179cb86cc927e8bb309f8f837b853b2aa33ff5a5c6a6b420136",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Boş tank vaadi filmdeki tank ödülünü yanlış niteliyor; tankın boş olduğu vaadi yok."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Amerikan zırhlısı, easy[4] Tank ödülü ile aynı final tankını yeniden anlatıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "20774d9e33efabed5a9eaf0b354d7b046457898fbebdabe00e6edec15c7f2c6a",
+      "record_sha256": "66d4128f1d05235ef7b47afeeaca9d132d020d6a2cdd6c2a321148ca55d4798e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "fae7c29b6a5ce60c04d1b6f6437fea5ddf263f9f9867478ba8810b7687ba38ce",
+      "record_sha256": "55ddb45ebd0b29c7148d599fee004324cb5c252071e20f3864ebdded8b9bc93a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Savaşta silahsız görev, easy[2] Silah taşımayan sıhhiye ile aynı temel niteliği yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "abeff9b399a91b2e7f48b73422651457cc1d13ba19976bf89d3eddea13f478f0",
+      "record_sha256": "7349048bd810a7896c4e38a4b9a70126c6c679a8a966ca90aba1effebd39e75d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Hawaii’de dans gecesi, hard[2] Beyaz üniformalı balo ile aynı danslı buluşmayı yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Tokyo hedefli karşı saldırı, medium[4] Doolittle baskını ile aynı operasyonu yeniden anlatıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "8c91f2732dbaabea4ed06f4ef3a826fcd5456b4aa520e275778c44b0ed1a1206",
+      "record_sha256": "eb64bc41f4b0ec50e9c99904d144d9462d5e3ad5ccd2597e8cf1d3a1a8d103c7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Ahşap kılıçla prova, medium[1] Kılıç eğitimi ile aynı köydeki kılıç öğrenme sürecini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a1d5b75153cac2d1c4322feb1d98f6d8745c70ef9b257b415ea46bc27ae24686",
+      "record_sha256": "66ad7a613a0648b8940de423b6fbd7109aade3e71119aeea9976d065f3de7c5f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Edward Longshanks, medium[1] Kral Edward ile aynı kişinin lakaplı adı."
+        }
+      ]
+    },
+    {
+      "record_id": "0fb42cf6afa825dad2c5a01fa43e6ff0a96e0e98854a921f603650ac4bd37d50",
+      "record_sha256": "5b653f0accf54979f530c165f78242887f2c3cbcded5a8e91a40dc89ad047c85",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f7acabaf57a06adb8917e4da4f48b15bcb89f0a0178c3c9ef9adace98c5e164c",
+      "record_sha256": "1ef13a2261c2a177d5b23643f1a2cb5da1dc5295ff1547c5a036507a93d44a5e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Park yerindeki gölge, medium[3] Otopark buluşması ile aynı gizli kaynak buluşmasının yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "a8bbb22920deb65388b39e886bab6394753b2c4ab99a063c35866b28c1359194",
+      "record_sha256": "96b51fbaa991dfe87a80db4791fe44222cc4a3716afc777df638f9cb7c16be25",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

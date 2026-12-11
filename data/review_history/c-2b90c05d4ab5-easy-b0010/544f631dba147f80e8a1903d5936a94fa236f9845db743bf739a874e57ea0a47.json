@@ -1,0 +1,126 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-easy-b0010",
+  "checkpoint_sha256": "09baf171e8f92b074aab6e0931a277326e6db67a0f2a1bb2608253fc949eb179",
+  "reviewer": "independent-cinema-quality-agent-easy10",
+  "producer": "cinema-hint-agent-easy10",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "c19eaf0ab84132dc78bdc06d09c66c2892f14458e3a6097c3d94c5faa0aab191",
+      "record_sha256": "9ae603816e72a1e3a0847a3f528eb8689b1f859f1ccf8b47aa7daacd9687b49d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "357a67d45fbc3bafc01757bba8aaa4b4bfbe1141cd75d2583a248042ff5542c7",
+      "record_sha256": "cbb2bb249724d70079ad8c3174afebb7a1ee74f795e793120b19410ea17b1b02",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "a5e0b836f86bef9a3a6aa57f914f7ed4dd9d91798ab53a3c425919ae91ae6729",
+      "record_sha256": "bb37c91d6e62266604a769e01e0804dea0d3e656c87bcc58ab58d230df51e083",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Yılbaşı öncesi ilişkiler, easy[0] Noel zamanı Londra ve easy[1] birden fazla aşk hikâyesiyle aynı mevsimsel çerçeveyi yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Joni Mitchell albümü, medium[8] Noel hediyesi seçimiyle aynı Karen-Harry hediye kırgınlığının özgül nesnesi; ayrı bağlantı sunmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fd9e7eb2815b14cecdbdd7611e3bf93d246f11b18d07720a3d1ecb8fad6e9992",
+      "record_sha256": "1d94dc63f449dc094a532374e94eba646867abf9ebd05e68bc8b05f1d322c174",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Hector Elizondo karakteri, medium[2] otel müdürünün yardımıyla aynı karakteri yeniden adlandırıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Yükseklik korkusunu yenme, hard[7] yangın merdivenindeki finalle aynı son sahnedeki eylem."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Beyaz limuzinle dönüş, hard[7] yangın merdivenindeki finale varışın aynı sahnesini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "da0c0bac02229e4d7ec6e1916f7648ff3fdeb9facfbc3fe6dff5a9f1967ed36d",
+      "record_sha256": "33fda0970add7e1dae933f0eeedf8182ff1c39ec06492e48f8c092826fcfb13f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Finalde tek başına şarkı, hard[2] I’ll Never Love Again şarkısının aynı kapanış performansını yeniden ifade ediyor."
+        }
+      ]
+    }
+  ]
+}

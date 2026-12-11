@@ -1,0 +1,168 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-easy-b0004",
+  "checkpoint_sha256": "710e8a58d5cf68f3c89ca268b292573a29fad2fa3b7c7df6f52779749bba1b01",
+  "reviewer": "independent-cinema-quality-agent-easy4",
+  "producer": "cinema-easy4-hint-agent",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2b90c05d4ab5-easy-b0004/5f39c10dcf75e6d68cfe5ac2fcb458314970c794e6b0d9b9a62c66499e889a91.json",
+    "sha256": "5f39c10dcf75e6d68cfe5ac2fcb458314970c794e6b0d9b9a62c66499e889a91"
+  },
+  "records": [
+    {
+      "record_id": "dd42dabac812d3bea2f5c50dc7643fd5ff4ca336b06ca63bc01a327f145c6324",
+      "record_sha256": "95ce7dee2754c6179c58c606636974aa3c147858e9c46d15769af0e85e3545ab",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "5986239d3484b64080124e3e7ef4308fd56190230bfccfb1c1420b179888351b",
+      "record_sha256": "0ac854c272efc2dbd5af22752b44c19196d063660c4f38231c29c03f7bb9c2cb",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "5986239d3484b64080124e3e7ef4308fd56190230bfccfb1c1420b179888351b",
+        "record_sha256": "0ac854c272efc2dbd5af22752b44c19196d063660c4f38231c29c03f7bb9c2cb"
+      }
+    },
+    {
+      "record_id": "55ec1c8916cacf3c142807ae48fa1c4f89a32d94332e78ed29ab6a3cf41d29f0",
+      "record_sha256": "ecad4ddb2e5f9a86a2b66f264a7e0cfa8b3442c6bd101aa7c16beb0670614aa2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "55ec1c8916cacf3c142807ae48fa1c4f89a32d94332e78ed29ab6a3cf41d29f0",
+        "record_sha256": "ecad4ddb2e5f9a86a2b66f264a7e0cfa8b3442c6bd101aa7c16beb0670614aa2"
+      }
+    },
+    {
+      "record_id": "e30ab852254cbacef21aa1349b08f961e8a3e3cac788da7ccede8e82cb8fcc0d",
+      "record_sha256": "6d43d816b2ba9135550ec282989fd5ad5b6943705073553154bd81f65a4ec951",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Üç olimpiyat altını, easy[5] Olimpiyat altını ipucunu yalnız sayıyla yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Sınır ötesi kaçış, easy[3] Bulgaristan’dan kaçış ipucuyla aynı kaçış olayını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fc7ab4f6e354b6d1ef870f785ad561c6a4f03e6ea8ff7d7fd9cb07ba9142b3d6",
+      "record_sha256": "4262d57a87ae921baa4debdc0a4365e047b96805c763b0ef6a987a3872da5540",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "522b93ac1e36f7175d63236f9a6768a067e92c00fd2d4403251aa56e6803f53b",
+      "record_sha256": "48fee8a42b840e6b4b8c4440b0ce7c5a7a6b6d87e4a6bc8bb7eb931838ad25d5",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "522b93ac1e36f7175d63236f9a6768a067e92c00fd2d4403251aa56e6803f53b",
+        "record_sha256": "48fee8a42b840e6b4b8c4440b0ce7c5a7a6b6d87e4a6bc8bb7eb931838ad25d5"
+      }
+    },
+    {
+      "record_id": "9ee3ca3a386b99a9d3b2dc6c15fa21b0407040ce521e7b25824fbfa99b13c8af",
+      "record_sha256": "2d598fe289f1cda7324b3d52560e7ffe0081233cffe8845574b68b103048890d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "9ee3ca3a386b99a9d3b2dc6c15fa21b0407040ce521e7b25824fbfa99b13c8af",
+        "record_sha256": "2d598fe289f1cda7324b3d52560e7ffe0081233cffe8845574b68b103048890d"
+      }
+    },
+    {
+      "record_id": "68985b941e1713da034d0ba3198fb5194a81b284e85ed0fe4d82c798b59661cd",
+      "record_sha256": "6a800499d533449b0cdaeb79749667f27adaf014afdd0a9fabf34f918ed9c812",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "104352ca20ad8734483f899f18e9cd06c5e40a105a35d22897005a056b45bee0",
+      "record_sha256": "9fa01b09db1b9087c9b05f565756f4ee03ccac4238ceef6564f0d8fdb3eb10f2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "104352ca20ad8734483f899f18e9cd06c5e40a105a35d22897005a056b45bee0",
+        "record_sha256": "9fa01b09db1b9087c9b05f565756f4ee03ccac4238ceef6564f0d8fdb3eb10f2"
+      }
+    },
+    {
+      "record_id": "039e87ea81f1970ee80e4a713b57ebf0dc50dd177eae5a69183193210cd43b44",
+      "record_sha256": "e9fa788f2371962156f199f3434e5e0b5de341bc8df1827941d914594771edc4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "039e87ea81f1970ee80e4a713b57ebf0dc50dd177eae5a69183193210cd43b44",
+        "record_sha256": "e9fa788f2371962156f199f3434e5e0b5de341bc8df1827941d914594771edc4"
+      }
+    }
+  ]
+}

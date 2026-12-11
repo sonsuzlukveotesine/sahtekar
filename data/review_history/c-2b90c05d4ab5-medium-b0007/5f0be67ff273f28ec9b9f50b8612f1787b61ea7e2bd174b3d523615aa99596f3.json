@@ -1,0 +1,299 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-medium-b0007",
+  "checkpoint_sha256": "90ac08b8589ea7c5b2292a1113db831dc9eb9d5d82ce7bc03f09bc9741dee1a2",
+  "reviewer": "independent-cinema-quality-agent-medium7",
+  "producer": "cinema-hint-agent-medium7",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "827e772ac8429a4cdd3ea5d8aeeac55b89d4014ae07fcb3262536d78a4e5ae68",
+      "record_sha256": "6cdbbdf48d0dd00426444c6379064e773f0aee692afdf41b528ca9941e4265d8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Günaydın vedası, filmdeki vedalaşma repliğini yanlış ve doğal olmayan biçimde ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7cd2989e69a8a2d978eaf016de244b819f45abc6d47a7b94875909c6e87e90d2",
+      "record_sha256": "4dae392da95dee75fdfb6aac1f071deb41ac501c3c1cba83ffc791e792242c0f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Hava karardıktan sonra rota filmde ayırt edici bir olay veya motif değil; ilişki belirsiz."
+        }
+      ]
+    },
+    {
+      "record_id": "5ee096239a85684dcd7fdba9d029d23db6551bf3cd7b6ff3fcf37618001f5bff",
+      "record_sha256": "c27a7893fc557be988b8e0bd932b0a501979ba3dade1d66697ecd7ee5146097f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "ABD boyunca seyahat, easy[2] Amerika yolculuğu ile aynı temel bağlantıyı yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Kamera karşısında yabancı olma belirsiz bir ifade; easy[8] kültür çatışmasına yeni bağlantı eklemiyor."
+        }
+      ]
+    },
+    {
+      "record_id": "91af675162342bf863f12ac8bdda015c05950dcb771e4e43006e48f12e6fbcca",
+      "record_sha256": "93d0eb232151c109c8f3427a4533208c3ede638d8abbbfe16f2a123d4fcba2a4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Filmde açılan okul öksüzler için değildir; okumayı öğrenemeyen çocuklar içindir."
+        }
+      ]
+    },
+    {
+      "record_id": "94b589b0121dbc2884b0286a8eb88c83292bb5fbdb5d11dbf754c80e34af4a33",
+      "record_sha256": "56322e25adc992296e57f8fa798aea46d157db34e833f8496b1dbe9e350e2bf4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Tesadüflerle aşk hedef adındaki ayırt edici tesadüf kökünü içererek cevabı açığa çıkarıyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Deniz gazeteci değildir; meslek ataması karakteri yanlış tanıtıyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kaderin tekrar buluşturması, easy[7] yıllar sonra karşılaşma ile aynı olay örgüsü bağlantısını yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Karşılaşmaları bağlayan fotoğraf, medium[0] çocukluk fotoğraflarıyla aynı görsel bağı yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Geçmişten gelen negatifler, medium[0] ve hard[1] fotoğraf bağlantısının yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "a288b840544cd637457ab6179b61ceb82c8e427e3cd33d3254d559bc759d0a25",
+      "record_sha256": "4d90bc085835eb1d5f9d209c326b7c286f15eccd0ca79bb067da62d2ef50a3f1",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "İlişkiden kaçış, medium[4] bağlanma korkusuyla aynı karakter çatışmasını yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Müzikle hatırlanan aşk, hard[3] eski şarkıların eşliğiyle aynı müzik ve anı bağını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "820ab6391ce5cf80ba8f9c163ba45ff4a2732cec8b7f00b9444530c45dfccd1e",
+      "record_sha256": "3f4979f3de57d1ca9f1d821e675c58ada68f13d961d359693afc2d4f4386d2a6",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Taş evin avlusu filmde belirgin ve ayırt edici bir mekân olarak kurulmamış; ilişki zayıf."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Evin eski fotoğrafları filmde tanınan ayrı bir motif değil; ilişki zayıf."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Toprakla taşınan anı yapay ve açıklaması belirsiz bir ifade; somut film bağlantısı kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "c310457f67e14ecc3be2e9455cdaf20bed97a38c5b1e65890ca0f2fe5cfb35c7",
+      "record_sha256": "27ac414780b10d6d6ed3b4c978145171c36b87e96d8d14745b085a0f3f01b1fd",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Sahne arkası yardımcısı, easy[7] Maradona lakaplı yardımcı karakterini yeniden tanımlıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Sahne ışığı numarası belirgin bir film sahnesi veya özgül illüzyon değil; ilişki zayıf."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Ayna ile illüzyon genel sihirbazlık çağrışımı; filmde ayırt edici sahne olarak kurulmamış."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Küçük salon alkışı belirgin bir olay veya sahne değil; ilişki zayıf."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Acemi sihirbazın gösterisi, easy[2] İskender ve medium[3] numaralarıyla aynı genel bağlantıyı yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "8b813cfb68b1eadb7e7a0dad5008e01d7e3e0e579b2fcb0554bf8bc2b09e2834",
+      "record_sha256": "575945ef984281f5719af3bccb1251b213ef9c8d89c2af4544af45f5a80025aa",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Yerli şefinin kampı, medium[1] Kızılderili köyüyle aynı mekânı yeniden adlandırıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Altın arayan kasaba filmde ayırt edici bir mekân/olay değil; ilişki zayıf."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Hediye edilen pırlanta, medium[0] Amerikan başkanına hediye ile aynı görev nesnesini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "32ca37ea82a3aaeaf651c42b957a1ad91934fabd8754b9f5b28c0b54bf9ecd8a",
+      "record_sha256": "b707c3cffb713b5e68fffead6f5ce56c5f419e32bf5843c167061bcec2df58df",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Ekipçe kapı kapı destek filmde belirgin bir olay değil; ilişki zayıf."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Kapanış jeneriği özlemi doğal ve açıklanabilir film bağlantısı kurmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Kadraj ardı dostluk genel bir set ifadesi; filmde ayırt edici ilişki sunmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Film içinde çekilen Şahikalar bir aşk filmi değil, fantastik bir projedir; tür yanlış."
+        }
+      ]
+    }
+  ]
+}

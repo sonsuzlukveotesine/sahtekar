@@ -1,0 +1,147 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-easy-b0009",
+  "checkpoint_sha256": "1246fd7924dbbe2f3ebd358206b8e0a7ff2a515dde0e35fc44803c3b97b61981",
+  "reviewer": "independent-cinema-quality-agent-easy9-rereview",
+  "producer": "cinema-hint-agent-easy9",
+  "decision": "PASS",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2b90c05d4ab5-easy-b0009/2a0271f4b7523e089706a20aa519527b3733acbd6f38fccaaa82a0e899eb14a7.json",
+    "sha256": "2a0271f4b7523e089706a20aa519527b3733acbd6f38fccaaa82a0e899eb14a7"
+  },
+  "records": [
+    {
+      "record_id": "8c9f9da8f60df3573a229c1e4a67f3b5bd9e26a80e3d79e9c0861f2763ab87ca",
+      "record_sha256": "78fd71316b129713d60652312c11c579c4c6091577204035b02e70cc02032599",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "8c9f9da8f60df3573a229c1e4a67f3b5bd9e26a80e3d79e9c0861f2763ab87ca",
+        "record_sha256": "78fd71316b129713d60652312c11c579c4c6091577204035b02e70cc02032599"
+      }
+    },
+    {
+      "record_id": "1ae346f998108018252ba781f7bdd511056f5e3d7e670b5d45ef6018be4dafc9",
+      "record_sha256": "55a4d5ab673dcf39f52e7a57cb716aeef4d77d942a5b76358ad9557ebe938f04",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "1ae346f998108018252ba781f7bdd511056f5e3d7e670b5d45ef6018be4dafc9",
+        "record_sha256": "55a4d5ab673dcf39f52e7a57cb716aeef4d77d942a5b76358ad9557ebe938f04"
+      }
+    },
+    {
+      "record_id": "28b81075b5f891978a8725a706f04efaa089b8d5a5753e1fd4187e31b4be9543",
+      "record_sha256": "e9fd6482bada2b10a8bcbc993783228cdc6a1b4bf258f04e37786ad7242ed045",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "928c5ac273f07e06ad96b32db26db7e6290c9f3ef1c25d2c3d4c3d0ec9636539",
+      "record_sha256": "67aabb885c87ca6de9f68bd707c1a8759c79a480d440d440f5e65a8036bc57fd",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "1f74961e8231535e4d16b1769bfa51da4a07c7151903a211fea9f88a16526a55",
+      "record_sha256": "bc797d7dae60a96ec14d66797f59a57ae31104342ed43b8da132d34c6b96ec60",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "9634814837622f8a816ff495551081b1dba1ff5915aed5f40634f5db2c7499d9",
+      "record_sha256": "9f64caf59e43d67508deaede34f1e46fbc1c1c89316e2363125973a2db9858a4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "17174ea44a78f3e5c27928da40b791ceb05e78e583041a7daf249b2e9ede44e3",
+      "record_sha256": "cc40d866e0689cba8f905d3ad557a262c68060161925c21a78837b776d2e86bf",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "17174ea44a78f3e5c27928da40b791ceb05e78e583041a7daf249b2e9ede44e3",
+        "record_sha256": "cc40d866e0689cba8f905d3ad557a262c68060161925c21a78837b776d2e86bf"
+      }
+    },
+    {
+      "record_id": "3af58e6abf1962437ab7269a8556ee61de951d424cf807e1a21aee1920af4378",
+      "record_sha256": "021e3ad2e9d12318713038bdace5b089a3fc39a0c58458188a6eba8b19c078f3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "922ac6d298a70e1d65ce96384cd6da23c81dbd2b67b41493f994f977e83c04fa",
+      "record_sha256": "8b3e867289d467eaf285b169a07be4c03144e81fd6061d5ba6b9a3f7701a7820",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "724b06c276dfecb09889e916fce448dae71a1380cd5918a5c976fb29e610af55",
+      "record_sha256": "47bdd0de0f36ea4710cd6661ca285e2028dc6a6a6e1c283592646b90f4b3c1ef",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "724b06c276dfecb09889e916fce448dae71a1380cd5918a5c976fb29e610af55",
+        "record_sha256": "47bdd0de0f36ea4710cd6661ca285e2028dc6a6a6e1c283592646b90f4b3c1ef"
+      }
+    }
+  ]
+}

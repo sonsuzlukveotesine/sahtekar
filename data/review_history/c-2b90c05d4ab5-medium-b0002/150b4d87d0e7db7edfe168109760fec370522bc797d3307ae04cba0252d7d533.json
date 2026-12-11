@@ -1,0 +1,180 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-medium-b0002",
+  "checkpoint_sha256": "9787decdaa2d5abffa0b2f003005720b7685f8943cb9b8125dd9597d21b6249a",
+  "reviewer": "cinema-medium-b2-independent-quality-agent",
+  "producer": "medium_b2",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "74a87a64dd64d88d7c724197787f09fa747b8086a142c81fd16c5a62991033f5",
+      "record_sha256": "944cd0792912c0b08b52a96a77c81d3c089a08e6d4fd0d3ffee43506aee4d06a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "easy[3] Altın Palmiye ile aynı 2014 Cannes ödülünü yeniden anlatıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "59aae7fdd78d46cb6ec9317f1bf1a31b459cc8498583e140eace6cc78aa375b2",
+      "record_sha256": "94fe19bb97714252d603bae7b853b2af31832aa7bf3fa71c9f1d269787e5a7ad",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "fd28a6f9715fb7242ce00c25bf6caa9cefe6774068f6ec173e24f3aaecf1f8bc",
+      "record_sha256": "90970442ecb246081c92081291bc1c75d8111ccd7291ae58b60eed87ffe258b4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "easy[5] İş arayan genç ile aynı iş arama bağlantısını tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "3f3ee2e8587be5672e0bec491e686e8cfc9db6e2109593f98d87d7546d713cb0",
+      "record_sha256": "b39786aec82e8882a9c4c71e9b66435bdf2bbee83c4a37ba2442e05224c14702",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Oscar adaylığı 2016 törenindeydi; 2015 yılı bu ifadede yanlış. https://www.oscars.org/oscars/ceremonies/2016"
+        }
+      ]
+    },
+    {
+      "record_id": "2c445f05f75ec3e54956cea3ddce28dcf8394c07861f080fad430c56ed09e114",
+      "record_sha256": "17f114e12dc085b2a71bc3dbb903e92f43dda2235147370d3db283aec2e7d483",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "6c7cdeaf034c58563bdfa38e35c0eb014ce0ff5995f471c239d149d0ade0397b",
+      "record_sha256": "47264ec9bc1917c54b0e157a90e2fc256dac496ffa7df0cd8c0f44ea425e96b8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Samet göreve yeni atanmayı beklemiyor; köyde görevli ve tayin isteği var. Hedefe ilişkin yanlış olgu."
+        }
+      ]
+    },
+    {
+      "record_id": "72a53c9daf0762e0679c08fee154d3df7a41302ad1cc819c4190edb62aaee003",
+      "record_sha256": "a68c06636b52ddfd66ab676555b50212845f425997bc7cc647d9133008107c46",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d62dc9774f58a3cea1d9bcf0adad8913b2e048561755b34d30cb42522d8609b4",
+      "record_sha256": "0285290a9465d7b12be5185274acc5db80d53d7478369893746a17795f0e0a01",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d8ca8300de19f41823395244bd72c74e8fa406b9b7e7ccb50acb077fd5caf20b",
+      "record_sha256": "4639de23b7284d0e8001b8e425e84eada3a1db6720addeb1de5c665d04e87718",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "2018 sineması tek başına doğrudan ve doğal bir film çağrışımı kurmuyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "easy[0] Baba lakabı ile aynı lakap bağlantısını tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "hard[2] Ketche ile Hakan Kırvavaç aynı yönetmen; iki ipucu tek kişi ilişkisini tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "c57fefec59291495bc5f903d46226e17b3ae943a782c0d5e1185dcfef2cb5056",
+      "record_sha256": "98594a63e9c2e889b2515d4ca76465be2f52a153ede6752b428df40f49451724",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Şairlerin şiirlerini yayımlatma hedefi Varlık dergisidir; yerel gazete ayrıntısı doğrulanmıyor."
+        }
+      ]
+    }
+  ]
+}

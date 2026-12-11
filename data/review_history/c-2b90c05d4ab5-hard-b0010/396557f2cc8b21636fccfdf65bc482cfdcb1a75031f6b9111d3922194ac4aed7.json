@@ -1,0 +1,120 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-hard-b0010",
+  "checkpoint_sha256": "d94954b66c2b9b68b092f4e4732f58864a8ae571dff0c616b5f0a975c2005924",
+  "reviewer": "independent-cinema-quality-agent-hard10",
+  "producer": "cinema-hint-agent-hard10",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "5e4d6bc8401538f750d33108a8855814e5b33270c1aaeb38b870a10890094718",
+      "record_sha256": "b863fad1fb6d7ac48e82ccef8f2379f7ad8851001613432c58f24c8d0a71954c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "e5f740e56755a4db6204af81081f78b52df052a0bee69cf43f63550e8679e87f",
+      "record_sha256": "39ed29d7cca0dd9c2fc5106daa50be7678bbcfcedd1c594d4e3bfea484330543",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Lincoln mektubu, medium[7] Mektup hikâyesiyle aynı sahte mektup bağını tekrar ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kahvenin yanındaki sessizlik filmde belirgin bir sahne veya ayrı ilişki sunmuyor; medium[3] zehirli kahveye zayıf ek."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Film dört bölümden oluşmaz; bölüm sayısı yanlış."
+        }
+      ]
+    },
+    {
+      "record_id": "de172a6c3be8dec6fa5860cf93a38fc0cfbf10cf1e82cb01136ed8f3fd38cb74",
+      "record_sha256": "7d7a7b6ee550251ef59f09e49c88938b1ef6e3bb80964c35a92192e1a37c3482",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Hollywood tabelasının gölgesi filmde ayırt edici bir sahne veya motif değil; ilişki zayıf."
+        }
+      ]
+    },
+    {
+      "record_id": "88c0d116f77272913ff5f8b45798729ba7e03660607a4e1c8b3fffa5861715be",
+      "record_sha256": "cc6212c4aaac797389584b4a753a4d26b9d5a466d5a06b98453ea13fc0390562",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "40a65571c570d27bcfd11855a4b88c2f0e75a76e39d8311652a347e1fe42efde",
+      "record_sha256": "9035d71780613bc012211bc35a83c5fd79d8f3cd4f979bcb05ada91834fb7c7d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Gelin’in kırmızı çizgisi ifadesinin filmde tanımlı nesne, sahne veya anlatı karşılığı belirsiz."
+        }
+      ]
+    }
+  ]
+}

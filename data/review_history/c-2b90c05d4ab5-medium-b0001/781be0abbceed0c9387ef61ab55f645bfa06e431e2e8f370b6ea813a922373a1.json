@@ -1,0 +1,161 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-medium-b0001",
+  "checkpoint_sha256": "3e3e6422159a5da93ccef14de744a5065c806b153ee748d146e7ba49c1174e89",
+  "reviewer": "cinema-medium-independent-quality-agent",
+  "producer": "cinema_medium",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2b90c05d4ab5-medium-b0001/de205c661362828bba22c9d053a18256cd261caec0080ca9c7f4af26fac831f1.json",
+    "sha256": "de205c661362828bba22c9d053a18256cd261caec0080ca9c7f4af26fac831f1"
+  },
+  "records": [
+    {
+      "record_id": "bf60c82f1eec4138bad67ea15c41ced0a97af65a167afae0cc68a010bd035f03",
+      "record_sha256": "8575e1f7b4d1831c37d88432800930573c1cb4ac5cdd690c815390c22c80f0b3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "39f35df731be290967d2623a2573a9d4acf2df719d4ed3bd4067bcf14527f21b",
+      "record_sha256": "1879ce884bf98381cd6435fe20a3876290e0839e837090efbeecfc46ff3551d4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "39f35df731be290967d2623a2573a9d4acf2df719d4ed3bd4067bcf14527f21b",
+        "record_sha256": "1879ce884bf98381cd6435fe20a3876290e0839e837090efbeecfc46ff3551d4"
+      }
+    },
+    {
+      "record_id": "65e1eac3be79a8f6357e4a0079bb936293511ca26ab8b858395c51c3d4447084",
+      "record_sha256": "1320b227c12497e2d87e2008f0b61c7f0ec8758f3e09cd1f1ce9b67042a8a272",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "65e1eac3be79a8f6357e4a0079bb936293511ca26ab8b858395c51c3d4447084",
+        "record_sha256": "1320b227c12497e2d87e2008f0b61c7f0ec8758f3e09cd1f1ce9b67042a8a272"
+      }
+    },
+    {
+      "record_id": "0f05c10c96d94eaa82d905762831ffdb7f98d6a066ef7ebc08d49ab28e9110bb",
+      "record_sha256": "aece4d1b47d76bea7c90772c78539fbbde66f2c98e65daccb5fbbc1eebedd229",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "ca904b8d05a287e2d7e83e72c73a2a367161d454779da3f6303a057e1dd57169",
+      "record_sha256": "9e7d67311625a563c6bad65d0367ee054c12961ca1ac61a43857c4c0aab899c1",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "İki kişilik çatı evi önceki review’da reddedilen aynı ipucu; yalnız hard[1] konumundan hard[2] konumuna taşınmış, filmde doğrulanmış ayırt edici bir çatı evi yok."
+        }
+      ]
+    },
+    {
+      "record_id": "3c90f6aa69bb7989c0395fa1bb1d7be8fe939ef4def4cbebfa843c184a7760f6",
+      "record_sha256": "617cca3bea512e53e50a8c1e38936f27a19c82058780e1a6169d2493ffb31fde",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "3c90f6aa69bb7989c0395fa1bb1d7be8fe939ef4def4cbebfa843c184a7760f6",
+        "record_sha256": "617cca3bea512e53e50a8c1e38936f27a19c82058780e1a6169d2493ffb31fde"
+      }
+    },
+    {
+      "record_id": "fc4b7bbf45494952a62541e274a4ab08b0eac50db716544c51aea7339c8c1cfc",
+      "record_sha256": "a2f5baa0d58a2ac5dca682b5a739cad507d3424a485aa49faa439b0fcf6e8b4a",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "fc4b7bbf45494952a62541e274a4ab08b0eac50db716544c51aea7339c8c1cfc",
+        "record_sha256": "a2f5baa0d58a2ac5dca682b5a739cad507d3424a485aa49faa439b0fcf6e8b4a"
+      }
+    },
+    {
+      "record_id": "5497c820502544c5148b5b6da6aaf97e43b93ad2ddee9357d6653f3757fa399b",
+      "record_sha256": "3bad2ea697a477d02a5743a06f27ebb12d9f16de60e3166cbcd8ac7229fd56ad",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kardeşin tahtı bırakması, medium[1] Tahttan feragat ile aynı olayın yeniden ifadesi; 27 ipucunda anlamsal tekrar."
+        }
+      ]
+    },
+    {
+      "record_id": "f5688a72bc7ea3afa57c700600a016cc0f0c0094ddbf37b0b20b4a9516539102",
+      "record_sha256": "5cbdd9d3dd3d35d5bd6b4e0c9716b998bcff84aa200db8e0364ce66fc6edc248",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "4af5f4b76b3598542c049474b23d92a80ebced3634ac598514a483b75e6fbc7e",
+      "record_sha256": "ad31e5656ca0631548638f8fbfdc3687d158d09e643e80ce82b32924a16d55ba",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

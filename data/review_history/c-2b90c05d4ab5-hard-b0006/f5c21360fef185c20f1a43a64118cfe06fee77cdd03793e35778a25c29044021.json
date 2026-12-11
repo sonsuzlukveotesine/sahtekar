@@ -1,0 +1,176 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-hard-b0006",
+  "checkpoint_sha256": "7eea26f416e4d9fbfea65298f397ee003d9ab455742a2a9964d827c3a9f26c06",
+  "reviewer": "independent-cinema-hard-quality-agent",
+  "producer": "cinema-word-and-hint-agents",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2b90c05d4ab5-hard-b0006/e72653e6c98c960600a3f7939aca16e7e14d2b7f9c238b1a2ea866a9b46e2f6f.json",
+    "sha256": "e72653e6c98c960600a3f7939aca16e7e14d2b7f9c238b1a2ea866a9b46e2f6f"
+  },
+  "records": [
+    {
+      "record_id": "c416037e716b11629198e297e47f3ba35ab1bd607f34879537bc08e7ac2c679d",
+      "record_sha256": "dbf1b0259c5bf960cc5672c2a5d141c9c576b34e2ed87a404499a427526a4c56",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "easy[1] ile köyü koruyan savaşçılar ilişkisini yeniden söylüyor; başka bağımsız çağrışım gerekli."
+        }
+      ]
+    },
+    {
+      "record_id": "414aae5325c725e9b9bf62f661233bb9c963d5dce66ddb43f4b50f02492e88e8",
+      "record_sha256": "564a30c60cff7f8a6d827d03f0f43a3825e1f1a393fd47c82dbfec32105e3f30",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "easy[1] ile aynı çelişen tanıklıklar anlatımını yeniden söylüyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fe25dd2c919fa0d7f49c95829f342130f2ea3dc65b14f2cf6601692156efcd4c",
+      "record_sha256": "01086766683efcab0b6a038be3acdb6c224cb5d4bc1c2124ad60905dd11f1ea7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "7b2f71558cba2d392742abd20410e9c6df8d2c467538acb632339f34b6499281",
+      "record_sha256": "7ef92f5e0c909d8455454e4fe10c7836061463dc82b163133bcc5d3217d30e4f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "easy[7] ile aynı canlı ahtapot sahnesini yalnız daha genel söyleyerek yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e7c2224023b74b4748b0c10aa64484aacd51e79a355da98b4370740b3218575b",
+      "record_sha256": "a864ab596176e49bc7199a0d34b345f13919813bb40700f8664dab44a3da7ffd",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d03e3490cfea33cff0ec8315483e51791a6cfb80714a10517615b02b6f881a6e",
+      "record_sha256": "08f05857addeb5871f6ecf2bf4e594c463ff4a133b09fb15b8b9c82c7f2ebc30",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "hard[0] ile aynı Fingersmith/Waters uyarlaması bağını yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "hard[0] ile romanın uyarlama bağını yeniden anlatıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "9230db5c5439217c093bb7ff3f34cb9912925db4ec95b3c4417481e90d91f34b",
+      "record_sha256": "9a6583aca919e6abfdaeeeff045874d72e96d9073f9bfdb5a41f0b2703960e8f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c0295a24d8c8eda5b45ffcf51a384cd30551c98b0ca57acd1418ee347a812ba2",
+      "record_sha256": "456da66da7c0e70a48fd055d62bd2240898192a345be945f37a318ba1903a262",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "c0295a24d8c8eda5b45ffcf51a384cd30551c98b0ca57acd1418ee347a812ba2",
+        "record_sha256": "456da66da7c0e70a48fd055d62bd2240898192a345be945f37a318ba1903a262"
+      }
+    },
+    {
+      "record_id": "2228856bdcc2d41631cec4e901a6c119fd848cb1e88864e88213e8448b362ab3",
+      "record_sha256": "5627c5ebbf7021a5ccf0c908abf32dd10c2790a88608786451767d491ba54f28",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "easy[3] ve easy[7] ile Japon aile yaşamı/draması fikrini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d561501c0fb94504bd0ef4e74ad98bfa15d510572dae7a83675e920fe94359db",
+      "record_sha256": "9041c8a515ea2c492b69f9d87ba90e83484fcf2a9e29506487373ae8fd2d8512",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

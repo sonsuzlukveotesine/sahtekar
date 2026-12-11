@@ -1,0 +1,213 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-medium-b0003",
+  "checkpoint_sha256": "fa44560b7a24ff248dda53a8271bb3670550271c11c75c35741ab6b54d0cce58",
+  "reviewer": "independent-cinema-quality-agent",
+  "producer": "cinema-word-and-hint-agents",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "abd5a9b492cecac20e9414f005ef739d6f9f55d4c3beedd8c6abb69c595ecccd",
+      "record_sha256": "288a10fca2fb50c5e24540d7851382f12c842b7aa0f21c72cb75d6b19df58197",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Aytmatovun öyküsü, easy düzeyindeki Cengiz Aytmatov ipucunun yeniden ifadesi; ayrıca iyelik işareti eksik."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Emekle büyüyen sevgi, easy düzeyindeki Sevgi emektir sözünü yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "75aa394371e58da490c1b717aeae6978afc04175230b451fd63c67a018583ec5",
+      "record_sha256": "f7800c9aed3b0d52c4f7e45c43390db0c72ae89aee0ea6ad4e540ba82ef96986",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Sürgündeki senaryo doğal ve açıklanabilir film bağı kurmuyor; sürgündeki yönetmen ipucunu da yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Güneyin senaryosu, easy düzeyindeki Yılmaz Güney ile aynı kişi ilişkisini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "3040fb609607a7e9fd7b285b399f815eb39006f632e4d221508d58a4a41cb4e3",
+      "record_sha256": "cd8006c314574cb6bc0af1d180278b3f16d4bd3cb11b128451f70f991d6589aa",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Sürü taşıma, film adı ve koyunlar ipucunun yapay yeniden ifadesi; ayrı çağrışım sunmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Kırmızı vagon film için güvenilir, belirgin bir sahne veya nesne bağı kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "87b49f5720199b4e9ef3e15f4e395caf257dcfb2cbb93ac8da3516d217142ebf",
+      "record_sha256": "83d2840a9295920ff4e8253b55ea22c51c2df7e40cb3ab03221d54f73b25cd4f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Güneyin ilk dönemi, Yılmaz Güney ve Güneyin yönetimi ipuçlarıyla aynı kişi bağını yapay biçimde çoğaltıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Boş kazma sesi somut film bağı yerine yapay ses betimi sunuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "db708f282e5e6e9b75d289be50f970f13dacda555ab98783307e7ede9040cdd6",
+      "record_sha256": "c6cec7ecd7fbe7df9ff68b624767d1f4a0581f4f48f22ea8d2f5d299e34cbcef",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Açılan bent filmdeki su yolunun kapatılmasıyla çelişebilen belirsiz bir olay anlatımı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Miras kavgası filmin su sahipliği çatışmasını yanlış nedene bağlıyor; miras olayı açıklanmıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "6557c98cc1a4c8a55ad4d7ae0107d6dfc2206b779596aa2ca51c3a0eaeabfe69",
+      "record_sha256": "058fc6e2e1d71e61d47e687a7c5dd232c653dfd436e28e368481ebe8c47b8ca4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Çarşı tezgâhı aile işletmesi ve bakkal dükkânıyla farklı bir somut bağ göstermiyor; filmdeki işletmeyi belirsizleştiriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "34436289cbdb5f63bbd82191a03cb3ec6d009d9dfbeae9a53e40ff38b72e0129",
+      "record_sha256": "f8aaf97addabbf8e4d8f06cc7e5b7d59b1cd18187969a55f9a8a084505f0009b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "367223559c8c698d1911bb93e1fd4b971cbd2886d3e523b8fa8b4ab8e268894a",
+      "record_sha256": "61669786f6e2fae0206f602f5541722321a0ef3e41592d65134bc59da9b0094f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c7cd9a1e0701e995370a8c4c1b0b9c0ba0a47c0923b64c34f304335d006e5191",
+      "record_sha256": "efb7ae8d3843a952bf7b87ec16572e36363234aa5a15d50448fb34da965cb421",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Ruhen evlilik doğal bir ipucu değil; filmdeki evli erkek ve imkânsız aşk eksenlerine açık bağ kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "07e8ac9c2b79b1e1ca529a71f036d21e924c9ee25adf638acc569a26d0e5773b",
+      "record_sha256": "2af2f25a0c5036c2f01c54e1609dc8503f2820a376c6bebfb83c3d9fe82350b6",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Eski konak film için belirgin sahne veya mekân bağıyla açıklanmıyor; genel Yeşilçam çağrışımı."
+        }
+      ]
+    }
+  ]
+}

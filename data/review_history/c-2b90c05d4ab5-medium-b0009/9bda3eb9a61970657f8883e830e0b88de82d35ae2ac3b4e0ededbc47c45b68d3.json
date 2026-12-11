@@ -1,0 +1,218 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-medium-b0009",
+  "checkpoint_sha256": "f2345c6b210a49e2492ec9754dc1bc1dbac59f95cfa0ae6b1fde36712be9e207",
+  "reviewer": "independent-cinema-quality-agent-medium9",
+  "producer": "native-hint-agent",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "5dcd4464a598d4ea70eba3d6c4289ac95f76efc65a4aacc451217fd1a490a16b",
+      "record_sha256": "006f1b57dee6ffb15d585bb5df23d0441c37ef08f6b0f68776de0ef90af07e92",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "82bd19db6418dd0fd016664e808d4ea8dbf510612d5173719d1532e4301ec9e9",
+      "record_sha256": "5848c00666ee1ca406f52d21d82dcc7228ceee79596c005a785f8ed8f8bffc06",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Keyser Söze efsanesi, easy[2] Keyser Söze adının aynı bağlantısını yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Polis odasındaki saat ayırt edici bir olay ya da doğrulanabilir anlamlı ipucu sunmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Yürüyüşün değişmesi, medium[8] Roger Kint’in topallamasıyla aynı final ifşasının iki anlatımı."
+        }
+      ]
+    },
+    {
+      "record_id": "4acccc2959932f4033658c784b20da6b58c0295541577a34080ea0a96da19dc6",
+      "record_sha256": "a24d3892881e3c9bc29a993830c2decd53d7b56c32c2695da966d2fb14d64cca",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Terk edilmiş metal deposu, filmin havalimanı çevresindeki final mekânını yanlış tarif ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "3f866129183de128629dc5022a2b5c209bfd800740c81abd67a253e2fd795f3a",
+      "record_sha256": "33408f3e1b9f6502034f61ef9c936108479b181e009958a58a09350818770e6b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d480bd2d3086dc26a7b13ce24bc9931db8c4c9091e44de5740c9feb5ca46477d",
+      "record_sha256": "d60ffc2cfcd3903ba436b0e3455249b2f8983a3627654fab087986002955f97d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Yatılı psikiyatri servisi, easy[1] Akıl hastanesi ile aynı mekânı yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Otoriteye meydan okuma, easy[5] İsyankâr hasta ipucuyla aynı genel karakter niteliğini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Hastane dışındaki tekne, medium[3] Balık avı gezisiyle aynı geziyi belirsiz biçimde tekrar ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5421a92e7e585e462f11d2337dee9337064a5a18a345051746b31611e5be9729",
+      "record_sha256": "929ea5f0889bed82ba9facfb8330b98d26608748887f9f8cfc4fae4e2487863b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Yıllar geçtikçe gençleşme, easy[1] Tersine yaşlanan adam ile aynı temel yaşlanma özelliğini yineliyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Doğumla ölümün tersliği, easy[1] Tersine yaşlanan adam ile aynı yaşlanma fikrini üçüncü kez söylüyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Hastanede biten yaşam yanlış mekân çağrıştırıyor; Benjamin son günlerinde bakım evinde Daisy’nin yanında ölür."
+        }
+      ]
+    },
+    {
+      "record_id": "a8451580628a4c070724e3ac5f5bc5e2f753ccf78448251a6bb5fd05653489ba",
+      "record_sha256": "cbedb36e1251d90c59d7783d5f888f2e07d6fa4742649325052b5ae3b376fa5f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Yan yana ama yalnız yataklar, finalde farklı mekânlarda yalnız kıvrılan karakterleri fiziksel olarak yan yana gibi yanlış anlatıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Dört mevsim yapısı yanlış; film yaz, sonbahar ve kış bölümleriyle ilerler."
+        }
+      ]
+    },
+    {
+      "record_id": "90b79581ef45cc8669fcd20e983a09a01dbdf4e0be689563678ff03a4540e383",
+      "record_sha256": "cc6ddca2482a88fd8d6e67fefe675752b67ed95e83635e0f8e2b0eea7bda4f83",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Ev dekorasyonu rekabeti filmde belirgin bir çatışma ya da ayırt edici ilişki oluşturmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e2c3e6b85ae23c5072e92f46358df66d1287758a9b44c4c85058f5e8171c1639",
+      "record_sha256": "69d8e9042d02aa7d782a0048847d8bde2ef75f8fb83bef899ee8a399c1a06c7e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Sayılarla ilişki, medium[0] kart sayma ve medium[1] hafıza yeteneğinin belirsiz, tekrarlı bir özeti."
+        }
+      ]
+    },
+    {
+      "record_id": "18a190f8cb1747eb15ea38a580bf9927cca68cdd7c1b8e2bd6004d515aa8d225",
+      "record_sha256": "b7c46d8ae1650843ac005546e1e1317117c68c32844dc3c0d220546dfffe2d6d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

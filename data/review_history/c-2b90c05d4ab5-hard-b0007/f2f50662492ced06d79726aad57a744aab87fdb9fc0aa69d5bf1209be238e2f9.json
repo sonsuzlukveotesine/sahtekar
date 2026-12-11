@@ -1,0 +1,173 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-hard-b0007",
+  "checkpoint_sha256": "3376d65e168d915720c7a1797fb54e89292d0ee122478b7d08f751334498e227",
+  "reviewer": "independent-cinema-hard-quality-agent",
+  "producer": "cinema-word-and-hint-agents",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2b90c05d4ab5-hard-b0007/7902b256d61ee862c7792d15d4287a52eb3c8a4ea868e0305ef239e64f055ae7.json",
+    "sha256": "7902b256d61ee862c7792d15d4287a52eb3c8a4ea868e0305ef239e64f055ae7"
+  },
+  "records": [
+    {
+      "record_id": "00f15ba46d13a3f8d31f458eb84eb0dbde8c47a5b90a0235e1b4cefaf156f348",
+      "record_sha256": "eaacbf45eb1025ad85c4d81ab89a43a7d305e729f5fa4009f2557b571df835a3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "020dd606989977d5b65f432e509dd74c0c2ab64e4f5e5d07c51eae2233c20999",
+      "record_sha256": "3c005cfd8517bc2d9c30d15f8782f0c03e6e997f0a0cb29920800ad9cb427f8d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "0ef556fc17b6d31d565e4bd80d54cbb449ceb445a91d4b82587cd5872a83014c",
+      "record_sha256": "43bc6be90c9b15443147c4444d847c32afdb281b79c187e1089d483e0b98fcf6",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Son nefeste açık bırakılan karar film finalinde belirgin bir karar anı olarak açıklanamıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "f70c8ccbba4dcb413e2ff8b8d4f403fc77e9e67266b1d0df3f11d7a9f7b1da5d",
+      "record_sha256": "6b3014de116b50147d0b9496ecc897775cc33bee9b3792bab7209657420ffa1f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f652af6a5b3e2c302107a800cb7481e5a764cc6782344ddcec8f424cc2ec3afc",
+      "record_sha256": "279efe158b08c7b66df9097fb8aae0919d8b8eea27c4b51c44cc2f951dbf6139",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "easy[5] ile yalnız adam fikrini yeniden söylüyor; kırmızı gömlek görseli tek başına ayrıştırıcı değil."
+        }
+      ]
+    },
+    {
+      "record_id": "11e25cc2b82e69b8df098bf41101dc4038dd6f89a59830ccb9cf07f0898d14cb",
+      "record_sha256": "987f1173b4337f0844a597f00a4fe701b49ba1f5fad1352038639b64a2598b99",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "medium[6] ile İngiltere-Fransa savaş siyaseti bağlantısını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d8135185d9f8102acdf5b9b949b5fa5a9fd72cf09cfab883efb25b5904867cf8",
+      "record_sha256": "40bed93cc4dbe88d50f836895f2e58042d801d3c63f7da5d671a83776823eb1a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Dalgıç kıyafeti giydirilen kaçaklar ayrıntısı filmle güvenilir biçimde eşleştirilemiyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d774e1330971ef5d9db745770239bdce2655b30b91c2adee7550e93e68f79de7",
+      "record_sha256": "f607e3e87e8fdb384d7a1a57c826781b48033290feda44920edd2c1dec6c7068",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c1fd285699729f917ba82181b33dadff61095a3aa56cd2f3a9bd61a90ffb8320",
+      "record_sha256": "0ad235bce12bab95f242a07ec8a0493f32cc4768d6d4f2cc442f20c5c6fc2cf9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "medium[8] ile aşkı yeniden başlatma kararını yeniden söylüyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a55cc858b41b2c575f27835c06898f1857cfafaca8b739243e335f54479531e8",
+      "record_sha256": "8ba529a9d597cde2421e964867af538eb5d8cf7c6b22d786e05320171f5b37ff",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Gizlenen teknik düzenek her sihirbazlık filmine uyacak kadar genel; özgül ve açıklanabilir film bağı gerekli."
+        }
+      ]
+    }
+  ]
+}

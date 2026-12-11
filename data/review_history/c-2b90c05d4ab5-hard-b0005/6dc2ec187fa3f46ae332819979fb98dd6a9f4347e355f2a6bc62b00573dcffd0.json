@@ -1,0 +1,154 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-hard-b0005",
+  "checkpoint_sha256": "65911b08e1db4d59e70aa156e149341c307f40b8fc43af2ed3f1f656c6f989e7",
+  "reviewer": "independent-cinema-quality-agent-hard5",
+  "producer": "cinema-hint-agent-hard5",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "322b139fb05085b03d1815b62846666d9f280f634670a533603e6bc91154f9f7",
+      "record_sha256": "978f65c1aba5f87aa62a0d0ebc368320f49dfbe877c98730a8957d98fbccb63d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "À bout de souffle aynı filmin Fransızca özgün adıdır; başlığın doğrudan verilmesi cevap sızıntısı."
+        }
+      ]
+    },
+    {
+      "record_id": "c156cbc49488099b57b412e7b679e60dfa450c80877fee133c43742fa14f5dd4",
+      "record_sha256": "424a456a0f2eb920e0e475ad236e86a07fd8f32b9c3682e4e29fc7d1f7053952",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Les Quatre Cents Coups aynı filmin Fransızca özgün adıdır; başlığın doğrudan verilmesi cevap sızıntısı."
+        }
+      ]
+    },
+    {
+      "record_id": "2deb03715c60c94081e482f8e80b285fb76853276a5c1e5f0eee859d327b180f",
+      "record_sha256": "99c914473b2152ca548a63a94dd541b9eab4dc935e402dff4c3f422f68eaeed7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Jules Fransız değil, Avusturyalı karakterdir; uluslar ters yazılmış."
+        },
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Jim Avusturyalı değil, Fransız karakterdir; uluslar ters yazılmış."
+        }
+      ]
+    },
+    {
+      "record_id": "41697a126b3e16a8b23bc8afc13e5d914e2ba9492c7cb6cd83650b8ca1928386",
+      "record_sha256": "120242fb36bc4fc169e1372ef9f437b1480c31fc9e5cbefd6704c9383573523b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "5a201c24aca2277397c0020d7c2e3fa75ac09797a323d8a891823bdf48ebb80f",
+      "record_sha256": "91dab691215c4d84096b0c623e2cae06dafb2684a00c6ba2d024f7d1381cc1bf",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "50fa1523aee693cad0c826e2b834d603ce188c9bc1c05543f44c0c0f523276c5",
+      "record_sha256": "8d3756dc5e232f8ef0a6a29aba6c01a913b6ba6c78b8ed7b960d2373429393ae",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "8bc669fecced35997545ec27e262ca8e70edce69ee98037b8b924d3125ebd18d",
+      "record_sha256": "96325c0465ec77ee767df6d10f073f48232ce09abd8f92c972aff23a0d14859d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "89234bbabdd941915ef181eac89d04bfd70b9f3d1b85bd8ad5060ef9e1cf49e5",
+      "record_sha256": "e82497e22dbfbc6eca6b7c141a62eeff81e733d3ac21c2d4cd7bc0c387c4bf90",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "440b3060d2f224ba99b71bc4c3769add40c755a0c6a489db640a79b3690b962c",
+      "record_sha256": "91a44354ca81f9c188803e2c1c2c16ce6c96448076cc25f21684d1e9e82f7012",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d4470272ebc619386f140fe5a39b722571ee01412b6c5834697f2411d9b212c3",
+      "record_sha256": "61d342ed5c76947ada7e441b073f0fdcc0d22e84d66cc5873b106d35f3c90abd",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

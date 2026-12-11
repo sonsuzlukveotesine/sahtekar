@@ -1,0 +1,127 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-medium-b0010",
+  "checkpoint_sha256": "efd4fb209add188f25d63b93fc77f4c71907791b95ba923c66e117ce6b83dd89",
+  "reviewer": "independent-cinema-quality-agent-medium10",
+  "producer": "cinema-hint-agent-medium10",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "7b1a14647629b1c54bfd63756166e2fb22328a44d4bb55fa5e9c70a08d3e02f1",
+      "record_sha256": "cd409aef074012e79898adc6d34a6fb45746c7be504f3acbc1893a2cd601263b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Amfibik varlık, easy[1] sualtı yaratığının aynı karakterini yeniden tanımlıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Televizyon reklamlarıyla dolu ev filmde ayırt edici bir olay veya motif değil; Giles’ın eski film izleme bağlantısını belirsizleştiriyor."
+        }
+      ]
+    },
+    {
+      "record_id": "73300489e826b88bd15a333350735a7ed83e95b3528cfd037e57d1e7ef17bc1e",
+      "record_sha256": "34ce70853e50f67c42c8555026acc64c27b0aa53139c62853533ce9f2b5fb4ef",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "4ab188e1dfd7f8fc692031d8cfa2590bd81266eab9cc32f455baef4dd4c3e9d4",
+      "record_sha256": "470afd37d21928c64b70ca0e2208eaebcf5941f925b626cb40e07b7aadca66e0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Van içinde yaşam, easy[1] karavan hayatıyla aynı yaşam biçimini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Mevsimlik iş döngüsü, easy[6] mevsimlik işler ipucunun yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "0ecc0e78c9ea139f212210fcbb7060ff67a28f1599002ba072f794f65660789c",
+      "record_sha256": "bc87e9c5851622f706c563028b8549f23c9872d6f2856860c6d923900b5f8194",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Ön koltuktaki yemek tartışması, hard[2] Kentucky Fried Chicken sahnesiyle aynı araba içi yemek olayını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "4699068d66f55d31db13c2f514ce13d5c91f8b263c955ab1970c0e824195ccc1",
+      "record_sha256": "d5228d41babd71b7eb767773e19ef08778b385e1dc2d9b0d84149eb501bc81d5",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Yasal ayrılık süreci, medium[3] avukat görüşmeleri ve easy[2] boşanma hikâyesinin genel yeniden ifadesi; ayrı ilişki sunmuyor."
+        }
+      ]
+    }
+  ]
+}

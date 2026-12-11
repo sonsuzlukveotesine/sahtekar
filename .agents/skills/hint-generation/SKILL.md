@@ -20,6 +20,8 @@ Fiziksel, çevresel, işlevsel, kültürel, deneyimsel ve dolaylı ilişkileri �
 
 Kelime seçimini ve hintability düzeyini birlikte değerlendir. **Varsayılan olarak doğrudan 9 easy, 9 medium, 9 hard olmak üzere 27 ipucu üret.** Her ipucu için gerekçe zorunlu değildir. Aynı kavramın çekimleri, eş anlamlıları ve yeniden ifadeleri tekrardır; aynı ilişki türündeki farklı nesne, olay veya kavramlar otomatik tekrar değildir. Birbiriyle ilişkili ipuçlarını sırf bu nedenle eleme; belirsizlik sosyal çıkarım oyununda yararlı olabilir. Zayıf bağları, tanım cümlelerini, cevap kökünü ve yapay ifadeleri ele. 27 güvenilir ipucu çıkmıyorsa yalnız gerektiğinde 36–45 adaylık alternatif havuz oluştur; artan adaylar runtime'a girmez. Yine açık varsa kelimeyi yeniden değerlendirmeye gönder. Kalite geri bildiriminde mümkün olduğunca yalnız sorunlu ipuçlarını değiştir ve diğer geçerli ipuçlarını koru.
 
+İpucu benzersizliğini ve anlamsal çeşitliliği yalnız **aynı hedef kelimenin kendi 27 ipucu** içinde değerlendir. Farklı hedef kelimeler veya kategoriler aynı ya da anlamsal olarak benzer ipuçlarını kullanabilir. Aynı ilişki türünde farklı bağlantılar sunan ipuçlarını ise otomatik olarak farklı sayma; gerçek anlamsal ayrımı incele.
+
 ## Outputs
 Seviye bazlı 27 yapılandırılmış ipucu adayı, gerektiğinde kısa gerekçeler ve eksik/şüpheli kayıt raporu.
 

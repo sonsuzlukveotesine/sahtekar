@@ -1,0 +1,180 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-hard-b0003",
+  "checkpoint_sha256": "8669670866a1d9f1e207fe6e28f6ddf28723ab89d030b78bc9fde56597d0079d",
+  "reviewer": "independent-cinema-quality-agent-hard3",
+  "producer": "cinema-hint-agent-hard3",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "45c237df08e04309a1e71187e5881d657ee7ec98748d2ee2aada2d5dfd8024aa",
+      "record_sha256": "b0106885272b69f83c161cf6aae1b2f234d332fba80963a5100e727d4c04e8fa",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "İngilizce “Breakfast montage” ifadesi Türkçe ipucu üslubuyla uyumsuz; kahvaltı montajı kullanılmalı."
+        }
+      ]
+    },
+    {
+      "record_id": "46edd145edaf992db90ef8608b591b7496d80a2ed6f1abb8baafcce5b55d6fc7",
+      "record_sha256": "0b8226cb69d28be4ae31cfff868c14d5b8c0ed0300da1df3283fc354efec47e4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "22f9c37ab498f86ad7b8a20c477f24621b58300ecac84aef25858377fd4d8784",
+      "record_sha256": "151df9a8684f615a5f48e8fa355ec0fb989769d55d581069c75d4fabf6c980dd",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "b898ffe3cd9bb35a6a4a6a33bf39f3de876235eb90e35a629a5b884b105040b0",
+      "record_sha256": "15ebaa72d2d0d49089bfe19486d34e9d4b95bf31e5d41ffc98e8a5482fec436d",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "easy[3] yükseklik korkusunun aynı düşüncesini düşüş korkusu olarak yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "“Foster’ın cenaze izi” filmde ayırt edici ve açıklanabilir bir bağlantı sunmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "cd99c572cd95f57ce3e338a86534338257e3814f4072d8f0eb350f37ae13572b",
+      "record_sha256": "9daf7f2b290d0103be61ab43e9aa365a94c1cbc6cd338f9e28754f7bfe3388ce",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "49f3ca42d2a59639951153e93d8e4027ac5fd0cdb016d99bcedcaa57938ab2ec",
+      "record_sha256": "8c43c4a468a1804fd68dd063dd916ccb76acd882daf6ec5ba875c4bc507a51b1",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "“Çatıda takip” filmde belirgin bir kovalamaca olarak doğrulanmıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Müzayede sahnesi bıçaklı değildir; Roger kalabalık önünde olay çıkarır."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "“20. yüzyıl sınırlı ekspresi” trenin özel adının yapay çevirisi; doğal ve doğru adlandırma gerekli."
+        }
+      ]
+    },
+    {
+      "record_id": "5bcda63d92f6529ddefb2e4a509e1847d73c35886582f8557d46dadd39cf9341",
+      "record_sha256": "74be4ccfc0626926dc4ed83367df4bfec429ea24b01e9d2a20a7b87219d21b17",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "easy[1] kuş saldırılarının sürü halindeki görünümünü yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d6dde28777bb82a60d16d8048c720636d717135808fd75c44c17fe0775ab8449",
+      "record_sha256": "cdae532e0b35226dd45063d44d8edcb3211dee89310824694d1aefe39bc2f847",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "a44772f7c4e748209cb4d45e600a2dd85d6b3bf29ebe357c998f8124c6a9c497",
+      "record_sha256": "b94926fabb93fc6e1691e116cb8e706642cb1a8a1bff5d49fd61b1f6e72aa32e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "medium[3] iyileştirme deneyiyle aynı koşullandırma işlemini yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "164e06c2367c4abf6c2dcbf73893453599e028027483c449711b82df608b8c8b",
+      "record_sha256": "ac4b00ea14a979873d4272c4dfb97ea70be50e9cc6041f7c3c23d7b1e09b97f7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

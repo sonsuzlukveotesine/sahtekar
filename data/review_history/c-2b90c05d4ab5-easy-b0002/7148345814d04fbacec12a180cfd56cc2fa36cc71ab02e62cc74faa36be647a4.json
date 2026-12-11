@@ -1,0 +1,173 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-easy-b0002",
+  "checkpoint_sha256": "1e2a7ad67495d051e32b076171076c08224804c0b9cc9cc9943868a75ce5d12b",
+  "reviewer": "independent-cinema-quality-agent",
+  "producer": "cinema-word-and-hint-agents",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "85440b9fb63a23617afc4dddca31289f67377f2b730db9ff89ca9dd8f58e152f",
+      "record_sha256": "9861e8204e21b4674f7ee846d7c7b862abc70b55b42a74f5597687948e24a25b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Özlem Conker film kadrosunda görünmüyor; oyuncu bilgisi doğrulanamadı ve yanlış filme bağlanıyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "“1980 darbesi”, easy[1] “12 Eylül” ile aynı tarihsel olayı yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "3cbaa252fcbc3594faad1794c04742c5fe9522ac4f3f2cf479df2d24273a2c7d",
+      "record_sha256": "f10d0cf17a135a561411d0e856bc5e425fe2bb24e6bd3acf1854efe080bc36d6",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Ziya Öztan bu filmin yönetmeni değildir; güvenilir künyede yönetmen Orhan Aksoy."
+        },
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "“Aile bölünmesi”, easy[4] “Ayrılan aile” ipucunun aynı anlamda yeniden ifadesi."
+        }
+      ]
+    },
+    {
+      "record_id": "f709f324a6bf1583be0faa4cbef3202d47ac33370c2c54e9c13bff6ac29c11f6",
+      "record_sha256": "18265bd86bb2dbd5ec2c06ea7f524f02a7c18b85d13e3f74c1c50a56c2c3df62",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "“Paşa taklidi”, easy[2] “Sahte paşa” ile aynı kimlik aldatmacasını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "54ece9a1b4d89142f59be73e4c6ae6ccf7c4fc625739a317d0bcdb5db7da8b05",
+      "record_sha256": "343d4b4a464946a84014126515d4d2eb7b1befd9063b32c6b5f4764122f29af0",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d6c5955b2ec994af4e1f125db71d57d33d95c36155ae5556cea6c388a0ef6fd5",
+      "record_sha256": "c03ea70d1c400855e3fae655e311b7c6664d0e00bf16d49a49f80e143da2ebf0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "“Eski dost ihanetı” Türkçe yazım hatası içeriyor; doğrusu “ihaneti”."
+        }
+      ]
+    },
+    {
+      "record_id": "f205486b56e73cce707fd7bb32a56b4c2b599fc0eff29cd55ba81eac4ce09432",
+      "record_sha256": "07f6e23ac138b76d9ea42f0a6133dd1e22d528033554635d6a998746240fea63",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "602add57f33ab46502dbd9bc26df3e3bb0b68db8e834190ed823a4fdc6cf8255",
+      "record_sha256": "2688daa65f4763b0ec9deda0c083878b90232ba89bb104fff9b7c34363c4791e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c13d3a97f91689ed2e16e222d7fd435295f383f82bf868198acc3b97bf270a2a",
+      "record_sha256": "769db39944dc0f61f6802e0243acb66976d14f53a2c1758000610b98d063604f",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "40c3abab05790124864ad95634fcaf86f105939efca36746e66488b965206f5f",
+      "record_sha256": "ccf1dee108881e4a1b5ee72a33b643a430998e2f743cc2676ae7f9999327b694",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "“Hız tutkusu”, easy[7] “Sokak hızı” ve medium[5] “Yüksek sürat” ile aynı genel hız ilişkisini yapay biçimde çoğaltıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a02229b3ae172c27620d3c327bdd21627ac35dafebe0b4e698faf7bcf3b80708",
+      "record_sha256": "473dc5a7261c2a42e528abf1267e970241b73096634ec71506ccc20be07ac7c4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

@@ -81,6 +81,20 @@ class PipelineTests(unittest.TestCase):
         second = plan_batches.plan(self.root, 10, [self.names[0]], ['easy'], False)
         self.assertEqual((first['created'], second['created']), (10, 0))
 
+    def test_legacy_quota_final_batch_and_replanning(self):
+        legacy = {name: [] for name in self.names}
+        for level in common.LEVELS:
+            legacy[self.names[0]].extend(self.runtime(f'Legacy {level} {i}', difficulty=level)
+                                         for i in range(5))
+        common.atomic_json(self.root / 'data/words.json', legacy)
+        first = plan_batches.plan(self.root, 10, [self.names[0]], None, False)
+        self.assertEqual(first['created'], 30)
+        for level in common.LEVELS:
+            identifier = common.batch_id(self.names[0], level, 10)
+            self.assertEqual(common.read_json(common.manifest_path(self.root, identifier))['target_records'], 5)
+        self.assertEqual(plan_batches.plan(self.root, 10, [self.names[0]], None, True)['created'], 0)
+        self.assertEqual(plan_batches.plan(self.root, 10, None, None, True)['statuses']['PENDING'], 30)
+
     def test_countries_blocked_even_direct_create(self):
         with self.assertRaisesRegex(common.PipelineError, 'BLOCKED'):
             bm.create(self.root, 'Ülkeler', 'easy', 1, 10)

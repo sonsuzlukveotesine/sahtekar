@@ -1,0 +1,148 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-hard-b0002",
+  "checkpoint_sha256": "ff0b868690edfe5e2d352db11d6045d6d6a872cc550ff12f9c92ee06dec30081",
+  "reviewer": "independent-cinema-quality-agent-hard2",
+  "producer": "cinema-hint-agent-hard2",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "4d23f70873e542eb5dd6c1e09fa8899c41d3c970d8ce01821ed3438ec3c834d9",
+      "record_sha256": "e82ab9a6fdc9e30adbf8c901c5b9b0aa1eeea1a6b681075dee0836d6e1115b51",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "34dc3011f25b19ecabfb65f19ad497e620b8a2e6a5b97af8d36cf2ae1bf0153f",
+      "record_sha256": "b03014b2aedf621dc702a5703475fff92e42045c62bc3ad6ff5282849c85b15b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "fc877fd584bf9bb1ebfafb7271a989997a6160869ff2478be67afbf0918da2cb",
+      "record_sha256": "232a8e529cb5f13a681e8ad1cff417f41a30da45f4e546a520db1986c2f43530",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "easy[0] Şener Şen ve easy[1] Müjde Ar ipuçlarını tek ifadede tekrar ediyor; yeni ilişki sunmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d0eb886f16281f2fb2577859923d51a50abba8cb92b89212d291a7ccef1e60e4",
+      "record_sha256": "1dd07645b58cafc27042316142d187a5c7c3825b54a754d0ec13b5f5619a5afa",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "fad2a62b3b4c64e755a11f3c5ebae16453e4fd8980392bb5e35d14692fbba456",
+      "record_sha256": "b6bb19fa4eaa0e1551724e58b4b2cb4ca95aceedbf9144ea9ed11a7f3fc878b0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Hedef başlığın ayırt edici “Karpuz Kabuğundan” sözünü aynen veriyor; cevap sızıntısı."
+        }
+      ]
+    },
+    {
+      "record_id": "22c0c989966f26ec031fc21999ff87389848968b3edaa8fa34a7a71c78289e0f",
+      "record_sha256": "7b89406a0f90c3461cb9e7ba21bcc6c662a8d72587d4b6992194749376d210e6",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "37010d95216b888ed2f19a13c9dc3ba5a22a785870815512c7cbd597bd578132",
+      "record_sha256": "1ccde956b94d3a1ed45bf328229498bc1e734239add62bedee7e01ce175982d4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "69df4465cd72f06de874cb6d9663468d8c5ec7cc97c92b91c69f2f4ab8bdb510",
+      "record_sha256": "d8adc5eac8e02c75c5ed5d48f8874f83516dc6091d74eacdb60fb69ee163f577",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "7425c4067e5eeff4ce59d31a676e60eb9a39151f8b7fdee9f42c9902d4d1b5a9",
+      "record_sha256": "d58a8dacb8763b8f57f7c9b41595741840fe7387f44053de855bfe3000df68c4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Hedef başlığın ayırt edici “Çıplak” sözcüğünü aynen veriyor; cevap sızıntısı."
+        }
+      ]
+    },
+    {
+      "record_id": "b2e296dfe43a436b9aa15ab32d27a83684d360b2a83b3b4d97de136a240b192f",
+      "record_sha256": "e049c85ad1121aee33d228c339181373b77420458fb232922b1f3d7ead96f40a",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-easy-b0010",
+  "checkpoint_sha256": "be9e2140333a8164b60e762ee34a82be3ac1c7b4579f3811ae8e6db4d2f61162",
+  "reviewer": "independent-cinema-quality-agent-final",
+  "producer": "cinema-hint-agent-easy10",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "c19eaf0ab84132dc78bdc06d09c66c2892f14458e3a6097c3d94c5faa0aab191",
+      "record_sha256": "9ae603816e72a1e3a0847a3f528eb8689b1f859f1ccf8b47aa7daacd9687b49d",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "c19eaf0ab84132dc78bdc06d09c66c2892f14458e3a6097c3d94c5faa0aab191",
+        "record_sha256": "9ae603816e72a1e3a0847a3f528eb8689b1f859f1ccf8b47aa7daacd9687b49d"
+      }
+    },
+    {
+      "record_id": "357a67d45fbc3bafc01757bba8aaa4b4bfbe1141cd75d2583a248042ff5542c7",
+      "record_sha256": "cbb2bb249724d70079ad8c3174afebb7a1ee74f795e793120b19410ea17b1b02",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "357a67d45fbc3bafc01757bba8aaa4b4bfbe1141cd75d2583a248042ff5542c7",
+        "record_sha256": "cbb2bb249724d70079ad8c3174afebb7a1ee74f795e793120b19410ea17b1b02"
+      }
+    },
+    {
+      "record_id": "a5e0b836f86bef9a3a6aa57f914f7ed4dd9d91798ab53a3c425919ae91ae6729",
+      "record_sha256": "54292fa05f140453cce44fa92001bca1344047df4a98f62d6c688fc86276f9e6",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "fd9e7eb2815b14cecdbdd7611e3bf93d246f11b18d07720a3d1ecb8fad6e9992",
+      "record_sha256": "679d6271084b2f33ad6ed5ca9781e9d9a22a97b8176843feef54609137353d25",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "da0c0bac02229e4d7ec6e1916f7648ff3fdeb9facfbc3fe6dff5a9f1967ed36d",
+      "record_sha256": "165a99e8240943e9042b6ce2e314267b29186f5c6862fb3d010c2dc37f00eb51",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Jackson’ın kırılan gitarı filmde ayırt edici ve doğrulanabilir bir sahne olarak görünmüyor; daha sağlam bir olay veya motif kullanılmalı."
+        }
+      ]
+    }
+  ],
+  "previous_review": {
+    "path": "data/review_history/c-2b90c05d4ab5-easy-b0010/544f631dba147f80e8a1903d5936a94fa236f9845db743bf739a874e57ea0a47.json",
+    "sha256": "544f631dba147f80e8a1903d5936a94fa236f9845db743bf739a874e57ea0a47"
+  }
+}

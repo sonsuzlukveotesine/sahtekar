@@ -33,8 +33,10 @@ def plan(root=ROOT, size=10, selected_categories=None, selected_levels=None, dry
     blocked_existing = []
     for category in selected_categories:
         for difficulty in selected_levels:
-            for number in range(1, math.ceil(100 / size) + 1):
-                target = min(size, 100-(number-1)*size)
+            legacy_count = sum(record['difficulty'] == difficulty for record in legacy.get(category, []))
+            remaining = max(0, 100 - legacy_count)
+            for number in range(1, math.ceil(remaining / size) + 1):
+                target = min(size, remaining-(number-1)*size)
                 identifier = batch_id(category, difficulty, number)
                 planned += 1
                 path = manifest_path(root, identifier)

@@ -1,0 +1,256 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-easy-b0004",
+  "checkpoint_sha256": "99e85d7e8386ee6fecd7e6bbae6abbdba06de78e82dbc0f8d20005cc21cc3e25",
+  "reviewer": "independent-cinema-quality-agent-easy4",
+  "producer": "cinema-easy4-hint-agent",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "dd42dabac812d3bea2f5c50dc7643fd5ff4ca336b06ca63bc01a327f145c6324",
+      "record_sha256": "cb3421347b6675b4c7487fbc154a921de3f43ad004dbc8b9069a3aada3af12e8",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "İzmirli aile bağlantısı filmde belirgin değil; yanlış şehir çağrışımı riski."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Ermeni müzisyen kimliği filmle güvenilir biçimde eşleşmiyor; somut kişi/olay bağı gerekli."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kılık değiştirme filmdeki aile rolü yapma ile aynı olayı yanlış anlatıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "5986239d3484b64080124e3e7ef4308fd56190230bfccfb1c1420b179888351b",
+      "record_sha256": "cb16c9824bc10afc64b158685acba056cb7b34668a802477923e4db996d8d98a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Araba hırsızlığı ile otomobil dolandırıcılığı aynı araç suçu ekseninin yinelenen ifadesi."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "İyi niyetli şair karakteri filmle somut biçimde eşleşmiyor; yanlış karakter çağrışımı."
+        }
+      ]
+    },
+    {
+      "record_id": "55ec1c8916cacf3c142807ae48fa1c4f89a32d94332e78ed29ab6a3cf41d29f0",
+      "record_sha256": "41b66eb22ca59c6225156ec09c04c18bfc1591031041886084a69abb30ed0847",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Karadeniz değil doğu biçimi yapay karşıtlık; filmle özgül bir bağ sunmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Tekerlekli sandalye Aziz karakterinin filmdeki durumunu yanlış betimleyebilir; güvenilir sahne bağı yok."
+        }
+      ]
+    },
+    {
+      "record_id": "e30ab852254cbacef21aa1349b08f961e8a3e3cac788da7ccede8e82cb8fcc0d",
+      "record_sha256": "a3fc90d7d15b50856a22d84313d5892b280f7102e0bde58046ff4fe7d32b9e1f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Hedef filmin adındaki Naim Süleymanoğlu aynen verilmiş; cevabı açığa çıkarıyor."
+        },
+        {
+          "difficulty": "easy",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Bulgaria’dan kaçış Türkçe dışı ve yapay ifade; Bulgaristan bağlantısı doğal anlatılmalı."
+        },
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Küçük dev adam, hedefteki Cep Herkülü lakabını yeniden söyleyen yakın ad varyasyonu."
+        }
+      ]
+    },
+    {
+      "record_id": "fc7ab4f6e354b6d1ef870f785ad561c6a4f03e6ea8ff7d7fd9cb07ba9142b3d6",
+      "record_sha256": "de20518a427fd54a5d238e052e231811178efb50da761ee63170ee673c812ca4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Kız kardeşle rekabet film için doğrulanabilir bir olay bağı sunmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "İlk filmi ifadesi hangi oyuncu/yönetmen bakımından ilk olduğunu belirtmediği için belirsiz ve zayıf."
+        }
+      ]
+    },
+    {
+      "record_id": "522b93ac1e36f7175d63236f9a6768a067e92c00fd2d4403251aa56e6803f53b",
+      "record_sha256": "4a65a634fe6b2047219c1f30a2b3b481a6ba91155f8ddc02a066a3bb4e74c9a0",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Arif hedef adının aynen bir parçası; cevap sızıntısı."
+        },
+        {
+          "difficulty": "easy",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "216 hedef adının aynen ayırt edici parçası; cevap sızıntısı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Ayşe Hatun Önal filmle güvenilir bir oyuncu/şarkı bağlantısı kurmuyor; doğrulanabilir bağ gerekli."
+        }
+      ]
+    },
+    {
+      "record_id": "9ee3ca3a386b99a9d3b2dc6c15fa21b0407040ce521e7b25824fbfa99b13c8af",
+      "record_sha256": "7b6c552a23356c2f38bf0d1f2691fcadc48664a6166f2759572e6e3e586af96c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Uçak yolculuğunun ilk filmdeki olaylarla somut bağlantısı belirsiz."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Çamur güreşinin ilk filmde geçtiği güvenilir değil; seri bölümleri karışmış olabilir."
+        }
+      ]
+    },
+    {
+      "record_id": "68985b941e1713da034d0ba3198fb5194a81b284e85ed0fe4d82c798b59661cd",
+      "record_sha256": "2cdb4f36cc3e98ddfb45bc9f3dafdbb4d1841213c919fb6ed53999e195564489",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Koca arayışı, evlilik baskısı ile aynı temel ilişkiyi başka sözcükle yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "İlişki koçluğu filmde belirgin bir olay/karakter değil; genel romantik komedi klişesi."
+        }
+      ]
+    },
+    {
+      "record_id": "104352ca20ad8734483f899f18e9cd06c5e40a105a35d22897005a056b45bee0",
+      "record_sha256": "9fa01b09db1b9087c9b05f565756f4ee03ccac4238ceef6564f0d8fdb3eb10f2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "039e87ea81f1970ee80e4a713b57ebf0dc50dd177eae5a69183193210cd43b44",
+      "record_sha256": "15ca7059dc3e7d56a43e6e7db9e7d95332a6ecd35883bd95b8e8e9789ec47a9b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "TJK kupası filmde öne çıkan özgül yarış bağlantısı olarak belirsiz; doğrulanabilir olay gerekli."
+        }
+      ]
+    }
+  ]
+}

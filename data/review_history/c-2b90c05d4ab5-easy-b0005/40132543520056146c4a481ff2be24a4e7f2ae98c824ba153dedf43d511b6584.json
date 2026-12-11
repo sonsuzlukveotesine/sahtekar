@@ -1,0 +1,225 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-easy-b0005",
+  "checkpoint_sha256": "0ad01e395dda052b22f8653bb6811ab967f17fa467fb6a6fd79c37ab84882302",
+  "reviewer": "independent-cinema-quality-agent-easy5",
+  "producer": "cinema-hint-agent-easy5",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "d6b797525b5fbbc1e14f3ab6b157686be95e81b4b4d65b6404027c981633bdbc",
+      "record_sha256": "e9dca464f1f90ca7e0e0c3dd754bfc89b419842ba5db9adff9e74b20b9764625",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Spor almanağı ikinci filmde öne çıkar; 1985/1955 odaklı ilk filmle kapsamı karıştırıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Trenin lokomotifi üçüncü filme özgü; ilk filme odaklı hedefte yanlış çağrışım."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Saatli şehir meydanı, easy[8] Saat kulesiyle aynı simgeyi yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "f375bdef1e0528043d8eaa01b060f678bb321fa25a727cd350f8dd1c2e82920e",
+      "record_sha256": "3d68d0f49c74f2c599208129a4613f3496e1027db58b2f9aaedf3118f76fbcfc",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Kıyamet günü ikinci filmin başlığıyla ve olay örgüsüyle güçlü biçimde özdeş; 1984 filmi için yanıltıcı."
+        },
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Motosiklet kovalamacası ilk filmin ayırt edici sahnesi değil; devam filmiyle karışma riski yüksek."
+        }
+      ]
+    },
+    {
+      "record_id": "b0453b0920ede97628b06e2f080b206be4af589f4f46114d39f5610db328360e",
+      "record_sha256": "bec9573142aa957db9808666a1f5f9d58bb5480ce4a3d82540ed122478ab0719",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Gizli kamp ilk filmde belirgin bir mekân değil; belirsiz ve zayıf ilişki."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "First Blood aynı filmin özgün başlığı; hedefin alternatif adını vererek cevabı açıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Siyah deri ceket karakterin/filmin ayırt edici görünümü değil; ilişki zayıf."
+        }
+      ]
+    },
+    {
+      "record_id": "a343fe23b21ad584a83b4fe93434f11eb19690a6fb1277c55e11aa6e5c80cac9",
+      "record_sha256": "649cbfd97d7ec0252bd4e154821174fa35bc1e998aa00aff86759140bad42a0c",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "74839c181c95e7289ffaf09874d6c59ab4b3f7c83927cfef739379b65690c59f",
+      "record_sha256": "f9c3303b44375d1d70f1e805bab51466e5e13f2f86581f524f43b3d6e39d9360",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Beyaz çarşaf kılığı, medium[3] Cadılar Bayramı kılığıyla aynı kostüm sahnesini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "c583758576f53b434187fb757b7f23db53bf431956476f6b9c75e06734a3955d",
+      "record_sha256": "871cf338f21260650cca48b6f2ad0c247b527725ef7d3549e290bc5eaa3bbb2e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "333020d13a3fbf11f070e362e1a5a837c697f5aaa8bd89627b12d1027b36e78d",
+      "record_sha256": "5de0b90543799a036a40b81f6efab87b7acbd0885fd0a9de9f5651200d7d5429",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Büyülü gardırop, easy[0] Dolaptan geçilen dünya ile aynı geçidi yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Savaşta aslan, easy[1] Aslan karakterinin aynı doğrudan bağlantısını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "2a5d050e5461a6cadac8375df8935c533256f9b669837e46675775483bb7d76c",
+      "record_sha256": "b11d2545d1c26c14fdabcfc2668bee0fc7c31fb484f4d84c085dd26c5e30eb2b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Ölümsüz sevgili, easy[2] Vampir aşkı ile aynı merkezî romantik ilişkiyi yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "bf34dadef0e1ffd99a3bfd415a299fa3dc9dcefd537dd5f6b36738ab7dfc21f9",
+      "record_sha256": "e9537c02715e7a739467734b972e571139bb93ab4cc01a5af842aae1bca86987",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Gönüllü seçilmek çelişkili ifade: Katniss seçilmek yerine kardeşinin yerine gönüllü olur."
+        },
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Kıtlık yönetimi filmde açık bir olay ya da ayırt edici kavram değil; fazla genel ve zayıf bağ."
+        }
+      ]
+    },
+    {
+      "record_id": "1c5e34b85d9d5944c7ff0c96a92c326c60ea564913a506ddf2b7280917de8ddd",
+      "record_sha256": "e1144cbdc0b3797453c239e5bc636f57edbe85d5970594c701824efd81ffffd5",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Metro yolcularını kurtarma 2004 tarihli ikinci filme ait; 2002 uyarlaması ipucuyla kurulan tekil film kapsamını karıştırıyor."
+        }
+      ]
+    }
+  ]
+}

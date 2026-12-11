@@ -1,0 +1,189 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-easy-b0006",
+  "checkpoint_sha256": "11ba7d171b30e940a8454e2d1f88c13538739dc68c7b6990975117e8b2fefa91",
+  "reviewer": "independent-cinema-quality-agent-easy6",
+  "producer": "native-hint-agent",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "67a2703709ad362b4879ae49531d3585900c711aec7218ab1f1aba38d7303ee1",
+      "record_sha256": "c78428880f17788ce9d94fbbfe067ac4d6baef0426b514a6cb274abbdb686e2b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Uçan metal kostüm, easy[2] Zırhlı süper kahraman ile aynı zırh çağrışımını yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Mark I, medium[2] İlk zırh prototipi ile aynı ilk zırhın özel adı."
+        }
+      ]
+    },
+    {
+      "record_id": "bebac208e53519f1793de45881c2c452dba1059d128d85d43ef30ce3c86b5eb8",
+      "record_sha256": "6b19fff1404ae24f8804d4c8d55556336d17e3c480df3044bef78c591fb92621",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Şelale meydan okuması, medium[0] Kraliyet düellosu ile aynı taht mücadelesi sahnesi."
+        }
+      ]
+    },
+    {
+      "record_id": "a93df053f0a0f34dd96965a86ea1e56088ade82d6589feb335b525ce77795157",
+      "record_sha256": "ede929a37b1ad86a02adf0438b99a95eff34fffc05debefea49cca3ccb4970ab",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d343c52972d5672179213221ebf53cd59feaa1a417df8bf67e5b077eb13b9170",
+      "record_sha256": "d112795b49c2fa090a03d34b4b1b6e6beb053c4d936bde97dcdcd24a160a835a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Gizli üç dişli mızrak, easy[5] Trident ile aynı silahı yeniden adlandırıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e9e184c28c1cb1fbdb2f254814765bcefbc4c7982fa419eda0689a35e14e3538",
+      "record_sha256": "bf82c4f7c24010318c6c7f35b30391bb76fcfcb34334c07379e4308c64af17aa",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Konuşan ağaç, easy[3] Groot karakterinin doğrudan yeniden tanımı."
+        }
+      ]
+    },
+    {
+      "record_id": "3baed765d8ee3b14bcfc52ebeb8d400d6d7307c0d77931ba07c769fda780dba3",
+      "record_sha256": "a3bbf9c9f5721857359a2e674c77e05559f6df258d7a1c6b08abfd4eff89c895",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Ajax, easy[8] Francis adlı düşmanın aynı karakterinin takma adı."
+        }
+      ]
+    },
+    {
+      "record_id": "e9ac803848c75eae768e6759d437ca8ce16fc649e615529bff70191154a78262",
+      "record_sha256": "01e86559ad96c9380c322ddb0d414e4598fc27b668c02d5f7a3effb55c0ce2db",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Küçük klon kız, easy[4] Laura karakterinin doğrudan yeniden tanımı."
+        }
+      ]
+    },
+    {
+      "record_id": "bf51ba4e31ffb3b7f725a6f872317d0e0a6898f504ff68f019a5996f572197fc",
+      "record_sha256": "b572c8db08906822bd7853c6bb957caab529419f333b96eb28388ca230d63cf2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "815a9be3a61df78a03800312b5e04b746c4c8728cb78ec92bcb3e06ecfdbfad8",
+      "record_sha256": "30643828289497076e2a739919a3448e445fd50849dfae4594ba3712bd7eeb61",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kuantsal Âlem yazımı hatalı ve doğal değil; filmdeki terim Kuantum Âlemi."
+        }
+      ]
+    },
+    {
+      "record_id": "12c26d0a554d0b67b8865a777f6828ec1620ed7b0dfb5a1038c7461a5eb35630",
+      "record_sha256": "91adecd60a57102f53ddfaa4519e041269a4250616523efe3ed571612f996afc",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "No Man’s Land sahnesi, medium[2] Siperden çıkış ile aynı cephe geçişi sahnesini yineliyor."
+        }
+      ]
+    }
+  ]
+}

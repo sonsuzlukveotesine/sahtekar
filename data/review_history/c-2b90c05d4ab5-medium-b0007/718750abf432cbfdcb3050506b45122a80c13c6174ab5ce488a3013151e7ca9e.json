@@ -1,0 +1,157 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-medium-b0007",
+  "checkpoint_sha256": "99101dcd824574948c8b1d5e0ec9df143d7b2e6f7a6b421acec5659b89a428de",
+  "reviewer": "independent-cinema-quality-agent-medium7-rereview",
+  "producer": "cinema-hint-agent-medium7",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2b90c05d4ab5-medium-b0007/5f0be67ff273f28ec9b9f50b8612f1787b61ea7e2bd174b3d523615aa99596f3.json",
+    "sha256": "5f0be67ff273f28ec9b9f50b8612f1787b61ea7e2bd174b3d523615aa99596f3"
+  },
+  "records": [
+    {
+      "record_id": "827e772ac8429a4cdd3ea5d8aeeac55b89d4014ae07fcb3262536d78a4e5ae68",
+      "record_sha256": "bcaf41fea45685e3915494b92cafc58f32746cf350d7ed2332344fbe6c1a0c44",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "7cd2989e69a8a2d978eaf016de244b819f45abc6d47a7b94875909c6e87e90d2",
+      "record_sha256": "faf29f92d3a8ca7ef2e0fc6798ddf9424c8566f51a951b15f6ba9d77044dff71",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "5ee096239a85684dcd7fdba9d029d23db6551bf3cd7b6ff3fcf37618001f5bff",
+      "record_sha256": "2dd4dbcb77eca5e659270e6e52b7bd1e5db3df2e55a30cf82bb6b5f73ae38439",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "91af675162342bf863f12ac8bdda015c05950dcb771e4e43006e48f12e6fbcca",
+      "record_sha256": "e3d5e6026dff745f9fb0fb9a20e8299a91c546a3d1574ead5f0dc436ac463099",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "94b589b0121dbc2884b0286a8eb88c83292bb5fbdb5d11dbf754c80e34af4a33",
+      "record_sha256": "c7809f4fe36b297b9dcb2ea35a75ff214f8fe98b2fbb9a208b0f22e78fb18e5e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Özgür ile Deniz çocukken okulda tanışmaz; filmde yolları fark etmeden kesişir, esas tanışma yıllar sonra İstanbul’dadır."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "İlk tanışmadaki aile komşuluğu filmde doğrulanabilir bir olay değil; ilk tanışma yetişkinlikte olur."
+        }
+      ]
+    },
+    {
+      "record_id": "a288b840544cd637457ab6179b61ceb82c8e427e3cd33d3254d559bc759d0a25",
+      "record_sha256": "dcecf614c197dcdfefa69a81bad9f61abd1d31ae133725e3e15cb021524da01e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "820ab6391ce5cf80ba8f9c163ba45ff4a2732cec8b7f00b9444530c45dfccd1e",
+      "record_sha256": "9d24bc978f101a022eb58804869bedd5e352ff65a03853fe994c924aeceb5add",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "c310457f67e14ecc3be2e9455cdaf20bed97a38c5b1e65890ca0f2fe5cfb35c7",
+      "record_sha256": "9561c7fb67e3ae65abfb3b02e8087bf804222dcde1fdc5c90570a51461704a28",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Seda adlı karakter doğrulanmıyor; turneye katılan kadın karakter Fatma’dır."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Çırağın gizli desteği filmde belirgin bir çırak veya ayrı ilişki sunmuyor; Maradona zaten easy[7] yardımcı olarak yer alıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "8b813cfb68b1eadb7e7a0dad5008e01d7e3e0e579b2fcb0554bf8bc2b09e2834",
+      "record_sha256": "e5f0172a2272d54d79ff39d30f100afad7c438be85b8a8ff322c99b426283c10",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "32ca37ea82a3aaeaf651c42b957a1ad91934fabd8754b9f5b28c0b54bf9ecd8a",
+      "record_sha256": "bba506b218720d8f24fc8427eef5029444e69fd71f9fc92ab83c2b54a6f7f0c4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}

@@ -16,7 +16,7 @@ Batch, kaynak veya üretim veri seti doğrulaması istendiğinde.
 Veri dosyaları, alan tanımları ve `partial` veya `strict production` modu.
 
 ## Workflow
-Python `assert` yerine açık hata kodları/mesajları kullan. JSON şemasını, boş/geçersiz alanları ve izinli seviyeleri denetle. Unicode normalizasyonu ve Türkçe büyük/küçük harf eşlemesini açık bir karşılaştırma kuralıyla uygula. Kategori içi/arası kelime ve ipucu tekrarlarını, kelimenin ipucu olmasını, kaynak ile üretilmiş dosya tutarlılığını kontrol et. Partial modda batch yapısını doğrula ve eksik hedefleri bildir. Strict modda tam 30 kategori, kategori başına 300 ve 100/100/100, 9.000 kelime, kelime başına 9/9/9 ve 27 farklı ipucu, 243.000 toplam kayıt şarttır.
+Python `assert` yerine açık hata kodları/mesajları kullan. JSON şemasını, boş/geçersiz alanları ve izinli seviyeleri denetle. Unicode normalizasyonu ve Türkçe büyük/küçük harf eşlemesini açık bir karşılaştırma kuralıyla uygula. Hedef kelimelerin kategori içi/arası tekrarlarını, yalnız aynı hedef kelimenin 27 ipucundaki tekrarları, kelimenin kendi ipucu olmasını, kaynak ile üretilmiş dosya tutarlılığını kontrol et. Farklı hedef kelimeler ve kategoriler arasında aynı ipucu serbesttir. Partial modda batch yapısını doğrula ve eksik hedefleri bildir. Strict modda tam 30 kategori, kategori başına 300 ve 100/100/100, 9.000 kelime, kelime başına 9/9/9 ve 27 farklı ipucu, 243.000 toplam kayıt şarttır.
 
 ## Outputs
 Mod, dosya kimlikleri, programatik sayımlar, hata listesi ve sonuç durumu.

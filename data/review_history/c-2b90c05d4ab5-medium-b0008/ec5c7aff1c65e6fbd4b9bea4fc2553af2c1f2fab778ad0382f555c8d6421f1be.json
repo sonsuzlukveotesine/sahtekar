@@ -1,0 +1,220 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-medium-b0008",
+  "checkpoint_sha256": "ee6449674ca7d40c0bc21a4aef5c9944a4bd49d07ff5d27225dc05e3ec765b05",
+  "reviewer": "independent-cinema-quality-agent-medium8",
+  "producer": "cinema-hint-agent-medium8",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "abde4682930b595646302a5ab324f27fa33ca11d18ede0ecd710ca46b3ecfb2e",
+      "record_sha256": "a1acfcae92d00fc0a8c1581032a35bd46993df27f89a12d2fbcfcc1e12d47ab3",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "d6dad4ba9bd54207d4d7c9cab9a914ebed8af07932fb953a7ef89313a73615f0",
+      "record_sha256": "9e33c57d54d7bbbd029a0fa126ef278aed0c8d0cf4c70abe15836139b3d34d2a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Son günün kalabalığı filmde ayırt edici bir sahne veya olay olarak tanımlanmıyor; ilişki belirsiz."
+        }
+      ]
+    },
+    {
+      "record_id": "ffed200c34b1828e7880b0fa0c952cc39ca04f74fe613be59cb558dc99ccee31",
+      "record_sha256": "4848200aad0c879477197e146be1f729667388525d42ad240c381f4de05df174",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Süratle büyüyen ağ, easy[6] sosyal medya girişimi ve medium[8] yatırım turundan ayrı somut film bağlantısı sunmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "23cdb2f98ab5cfae25dcb06a81b9acc3755ecfb9075506ec257da32c9c7be14b",
+      "record_sha256": "ecf4c2eedb592c3b2b365a7b25be733308cbe5aec513220e78f5e81332bcbb9a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Gece mühendislik dersleri, medium[4] mühendislik dersleriyle aynı Mary Jackson eğitim bağlantısını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b88c560c06725a912d9e0a2ea49474c57740bd412208cd517d324eab97bdeb40",
+      "record_sha256": "6bfcf7e015e909e753687e8c5a7ec8cc05bd3519e8ba902e883e7e9b3480ed3e",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Hayali oda arkadaşı, medium[2] Charles Herman karakterinin doğrudan yeniden tanımı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Gizli görev sanısı, medium[3] casusluk sanrısı ile aynı hezeyanı yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "74b7a19e6678016b3270eaf04ced9718904365a6ad70b8489ed2c6eabd4ce6b4",
+      "record_sha256": "9fa72a3b23e2c1a3c2ca8c2bebf60e52388b774cc7f18101b7a492258684bfc9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "Gümüş kaşık tıkırtısı, medium[0] çay fincanının sesiyle aynı hipnoz tetiğini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Bahçe kulübesi sırrı filmde belirgin bir mekân veya olay değil; cerrahi hazırlık bodrumda gerçekleşir."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Beyin nakli anlatısı, medium[8] beden aktarımıyla aynı deney mekanizmasını yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Bodrumdaki ekrandan yardım yanlış yönlendiriyor; Chris ekranda yardım almaz, kayıt izler."
+        }
+      ]
+    },
+    {
+      "record_id": "601d3c18b96fde705ea469fd351a3ffa519718e4fd9896885ce2213b38e4f668",
+      "record_sha256": "4f58873cc94d823e871534e6d96bb2717b22dc1c029d973f5a040607857adc26",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Kurtuluş hikâyesi, easy[8] hayatta kalma öyküsünün aynı genel anlatısını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "b9e7d0d48b7d95de405b296e631461fc17d4cf8777bdb1a3d337ff9fe0b7bb01",
+      "record_sha256": "da1c328732c781532535d23735e35a7b96095c30d7793c93a959c4346bb75ccc",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Yıllık kısa çekimler, easy[0] on iki yıl boyunca çekim ile aynı yapım yöntemini yeniden ifade ediyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Anı ve şimdi arasındaki geçiş, filmde belirgin bir kurgu veya sahne değil; doğrusal büyüme anlatısı için belirsiz."
+        }
+      ]
+    },
+    {
+      "record_id": "a10b6384d1ab49ed206a8a4a18c877acd91ae72ce2be288b09da2b9eb8475f0d",
+      "record_sha256": "8719c99321c765b3536da5d7b62f0b2665304e8f18b964b792ec00d6cdf3c4d5",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Bambular üstünde hafiflik, easy[7] bambu ormanında düello ile aynı dövüş sahnesini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "dcc4892aae2ec6ae54abbf30cceb4d1e75d6f42362460ae67112e305aac13b39",
+      "record_sha256": "9629b70e95c5c9e6f1c5922c3e92943d8dd316e3593157736e5af9eba695a964",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Hollywood kılıfı, easy[2] sahte film çekimiyle aynı kaçış planı fikrini yeniden ifade ediyor."
+        }
+      ]
+    }
+  ]
+}

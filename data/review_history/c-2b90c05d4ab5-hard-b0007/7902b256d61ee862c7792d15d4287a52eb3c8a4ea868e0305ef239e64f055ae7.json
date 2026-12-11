@@ -1,0 +1,232 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-hard-b0007",
+  "checkpoint_sha256": "82424ca296d00fd62bff79c46dda7d57beaf0eff4f13582e53e5bb092c3bdb3b",
+  "reviewer": "independent-cinema-hard-quality-agent",
+  "producer": "cinema-word-and-hint-agents",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "00f15ba46d13a3f8d31f458eb84eb0dbde8c47a5b90a0235e1b4cefaf156f348",
+      "record_sha256": "767a31228eca19bc4c27ac0cd53dfc7aa8170bee4bf6a59d13a500c074ec8b8f",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "easy[5] ile aynı benzin istasyonundaki yazı tura sahnesini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "020dd606989977d5b65f432e509dd74c0c2ab64e4f5e5d07c51eae2233c20999",
+      "record_sha256": "366ff71baba313f914eebbdd12f7be97be19103900bd84db0a9f026a209fa0cf",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "hard[0] ile aynı Upton Sinclair Oil! kaynak bağlantısını yineliyor."
+        },
+        {
+          "difficulty": "easy",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "easy[1] ile petrol teması tekrar ediliyor; ayrı çağrışım gerekli."
+        }
+      ]
+    },
+    {
+      "record_id": "0ef556fc17b6d31d565e4bd80d54cbb449ceb445a91d4b82587cd5872a83014c",
+      "record_sha256": "43bc6be90c9b15443147c4444d847c32afdb281b79c187e1089d483e0b98fcf6",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "f70c8ccbba4dcb413e2ff8b8d4f403fc77e9e67266b1d0df3f11d7a9f7b1da5d",
+      "record_sha256": "60810a2b70100c81a26979eb25608dde4812c720872fbb4179aaa014231fb28b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "easy[6] ile aynı değerli tablo nesnesini yalnız adlandırarak yineliyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "medium[3] ile Agatha ve Mendl pastaları üzerinden aynı bağlantıyı yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "f652af6a5b3e2c302107a800cb7481e5a764cc6782344ddcec8f424cc2ec3afc",
+      "record_sha256": "49eb59a0f36a40c5565c8823780064b957ee58febba8693e2bceb139afd5dff7",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "easy[1] ile Samantha’nın yapay zekâ sesi/işletim sistemi bağlantısını yineliyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "medium[4] ile teknoloji aracılı yakınlık fikrini yeniden söylüyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "easy[8] ve medium[8] ile bedensiz dijital sevgili fikrini yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "11e25cc2b82e69b8df098bf41101dc4038dd6f89a59830ccb9cf07f0898d14cb",
+      "record_sha256": "27668d1f5929c597f697fcd91a1ad5e4d4991bb36ea267290f9fe4060e10dc8b",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "easy[2] ve medium[3] ile kadınlar arasındaki saray güç mücadelesini yineliyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "easy[2] ile aynı saray rekabeti ilişkisini yeniden söylüyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d8135185d9f8102acdf5b9b949b5fa5a9fd72cf09cfab883efb25b5904867cf8",
+      "record_sha256": "cb294c65da13a5788676e8bab9e6ca2082897427d62100f1c328f8392436f432",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "easy[4] ile bekârlara tanınan süreyi yineliyor."
+        },
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "easy[6] ile distopik aşk düzenini yeniden söylüyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d774e1330971ef5d9db745770239bdce2655b30b91c2adee7550e93e68f79de7",
+      "record_sha256": "3651799e2fa35358c7977ee1c724fa16c2bff026678e504b683087eb75a002a9",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "hard[2] ile aynı süpermarket/et reyonu işini daha genel biçimde yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "c1fd285699729f917ba82181b33dadff61095a3aa56cd2f3a9bd61a90ffb8320",
+      "record_sha256": "761d68232b15ba2a8e05704c44097d56b12906b04bcb8c99dac73e6e596b9216",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "easy[7] ile Clementine’nin saç renkleri üzerinden aynı görsel bağlantıyı yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "medium[2] ile Montauk treninde yeniden karşılaşma bağlantısını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "a55cc858b41b2c575f27835c06898f1857cfafaca8b739243e335f54479531e8",
+      "record_sha256": "26c0c0e74c3c377aa0ee9c12d970213dc193c95645ca5b1806c90ef0ce052a68",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "easy[1] ile rakip sihirbazlar ilişkisini yeniden söylüyor."
+        }
+      ]
+    }
+  ]
+}

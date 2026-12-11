@@ -1,0 +1,208 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-easy-b0007",
+  "checkpoint_sha256": "21601b06c94e80d796ad6a797e675b8e233e5431c5e81acd60a66b3a421ea628",
+  "reviewer": "independent-cinema-quality-agent-easy7",
+  "producer": "cinema-hint-agent-easy7",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "cb7d7bee42bfbdd6cd830d5da5585479628c0b8698e16938b90a80072200d64f",
+      "record_sha256": "e646cce0ca1dbe7ea502ed6f4899a18fb7465c2f391a4621c3f298796287e651",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Tek gözlü çalışan, easy[0] Mike ve Sulley ipucundaki Mike karakterini yalnız görünüşüyle yeniden anlatıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "de3b91e26a1e529069546a582929910ed065792d8784a9823fb0c111aa5431d6",
+      "record_sha256": "f925c9625b088c7eabc3c01a0da8db6efb4353f4eaa17d570ca6b8433edc0906",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Yatak altındaki panik ilk filmde ayırt edici bir olay veya ilişki sunmuyor; sahne belirsiz."
+        }
+      ]
+    },
+    {
+      "record_id": "86863d552fb79886362d52458e7a697c338771a0e260805d43faeee3c69142f1",
+      "record_sha256": "6b9c96d89da208e678c1b07187fab393d97e5efe9930f132ce67732f8f4df470",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Şarkılı yol sahnesi filmde belirgin bir olay veya ayırt edici motif değil; ilişki zayıf."
+        }
+      ]
+    },
+    {
+      "record_id": "dfe13a6e268aed3d202bceb6c6631b9e586569f9515d33e3369b447cbbf7918a",
+      "record_sha256": "763052ab3d4cd3869f39d198d0420706c92790ad5f94c2f653ca6a36024c0801",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Hayali arkadaş, medium[0] Bing Bong karakterinin aynı bağlantısını yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "14ccc711a7a0584644c70c05a2fc51845976a8720ef006f432eed2fa7b342a3c",
+      "record_sha256": "7d0ab8993efeeded76fedf82c5e8b9d65d72eec2ac8ceda70ac84a6a53c6a8d4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Tenis topu tasması ifadesi hatalı; Dug’un konuşma tasması ve tenise ilgisi ayrı öğeler."
+        }
+      ]
+    },
+    {
+      "record_id": "c79771ad6451676569f56ae1d12d0762ba9842617511c60257a1809753737a48",
+      "record_sha256": "b3708152022ee67df31f3f4788e36f11f3374a095fe7906431aa4a4becd80527",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Mutfakta devrilmiş kavanoz filmde ayırt edici bir sahne oluşturmuyor; ilişki zayıf."
+        }
+      ]
+    },
+    {
+      "record_id": "e4b487f70813079ebd778297c750cb1268b65d42c7950835692083109c2ad24f",
+      "record_sha256": "4037e67aa49dd0a7f4ca123698da1abe24d610a37dddbe8e1f032187af08ebc3",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Su basan metro filmde belirgin bir olay değil; su baskını dükkânın boru ve kanal sorunuyla ilişkilidir."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Ember’ın hayali çömlek yapmak değil, cam işçiliği ve tasarım eğitimidir."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Külün içinden dönüş, Wade’in buharlaşıp yeniden oluşmasını yanlış anlatıyor; kül ile bağı yok."
+        }
+      ]
+    },
+    {
+      "record_id": "7c13ef4a8f57a060367f62b863dae2bea904c5c6623c62e2b03c5f06daf801af",
+      "record_sha256": "678591a3ef0d961b0e7d7dec2e02b1e45ec4b5282945745249ee38eb8094f018",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "548f87d66707724b1f424654561743d34aa942d0e2b8c1b8bd654538150065c4",
+      "record_sha256": "9516e4d37e6bbe37cd9b56291d5f0c7823a51ea3ed4b948f2ac6f69c58cfb3e1",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Ruh akrabaları yapay ve belirsiz bir ifade; ölü atalar/aile üyeleriyle kurulan somut bağı aktarmıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "cf80857510e5489f5bd6ca6b0f6a620536018118f3bac92212a47c363ed369bd",
+      "record_sha256": "7554692856df269b1e22f697fa1ddab6000d478dfafb693423863215dc859837",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Buz mağarasındaki konser filmde belirgin bir olay değil; güvenilir bağlantı kurulamadı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Balık kaynaklarının azalması, medium[2] yiyecek kıtlığıyla aynı ekolojik sorunu yeniden ifade ediyor."
+        }
+      ]
+    }
+  ]
+}

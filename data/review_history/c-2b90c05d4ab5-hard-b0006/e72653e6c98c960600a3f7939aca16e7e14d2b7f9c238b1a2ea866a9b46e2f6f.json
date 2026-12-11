@@ -1,0 +1,256 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-hard-b0006",
+  "checkpoint_sha256": "9964f5d56d3f9947de0de945c224115a5cefd72a07603f882b981a1aa31cbfb9",
+  "reviewer": "independent-cinema-hard-quality-agent",
+  "producer": "cinema-word-and-hint-agents",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "record_id": "c416037e716b11629198e297e47f3ba35ab1bd607f34879537bc08e7ac2c679d",
+      "record_sha256": "5bf5b05e724d791df43485fa2a5234dc8ef9ed3f47d996448094ad326547cd94",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "medium[8] ve hard[4] ile aynı köy savunması eksenini yineliyor; ayrı çağrışım gerekli."
+        },
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Filmde savunma hazırlığına dair hendek ayrıntısı güvenilir biçimde temellendirilmiyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Noboru adı ve ilk savaş bağlantısı film karakteriyle güvenilir biçimde eşleşmiyor."
+        }
+      ]
+    },
+    {
+      "record_id": "414aae5325c725e9b9bf62f661233bb9c963d5dce66ddb43f4b50f02492e88e8",
+      "record_sha256": "f7ac9ca3d0c2e979e358c3207ed7e118a218075ba83f96e66a7aa15c8773d066",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "easy[1] ve easy[4] ile çelişen anlatım fikrini yeniden söylüyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "Anlatılmamış yalan belirli bir film olayı veya motifiyle açıklanamıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "fe25dd2c919fa0d7f49c95829f342130f2ea3dc65b14f2cf6601692156efcd4c",
+      "record_sha256": "1674a8fbe226106687779fd80b77140aa339731ecae2774881dc637fafdae5c6",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Bir işi bitirme kararlılığı genel ifade; park mücadelesine ayırt edici bağ kurmuyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "easy[3] ile aynı park yaptırma bağlantısını yeniden ifade ediyor."
+        }
+      ]
+    },
+    {
+      "record_id": "7b2f71558cba2d392742abd20410e9c6df8d2c467538acb632339f34b6499281",
+      "record_sha256": "b674e005cc6992c8e69442d3c1a5982f2502d389b42b3d613dea6bf34990754a",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 2,
+          "decision": "REVISE",
+          "reason": "Filmde canlı yenen hayvan ahtapot; kalamar olgusal olarak yanlış."
+        },
+        {
+          "difficulty": "hard",
+          "index": 0,
+          "decision": "REVISE",
+          "reason": "İntikamın ikinci perdesi belirgin bir film bağı sunmuyor; üçleme sıra bilgisiyle de karışıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "e7c2224023b74b4748b0c10aa64484aacd51e79a355da98b4370740b3218575b",
+      "record_sha256": "3b5185a3c09bb283f0e111f0456a0b1f105faef1fd40fb05da1903032b33550c",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Salıncakta tanık çocuk sahnesi filmle güvenilir biçimde eşleştirilemiyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "Kâğıt üzerinde katil portresi ayırt edici ve doğrulanabilir bağ sunmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d03e3490cfea33cff0ec8315483e51791a6cfb80714a10517615b02b6f881a6e",
+      "record_sha256": "6278c8583359bdce35cc0f6f3b84b1d45445a47dcd9e94d7e2e288ec4c86e8f4",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 3,
+          "decision": "REVISE",
+          "reason": "Mavi ve yeşil mürekkep filmde ayırt edici motif olarak güvenilir biçimde açıklanamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Korsanlık film anlatısıyla ilişkili değil; aristokrasiyle birleştirilmesi bağı güçlendirmiyor."
+        }
+      ]
+    },
+    {
+      "record_id": "9230db5c5439217c093bb7ff3f34cb9912925db4ec95b3c4417481e90d91f34b",
+      "record_sha256": "06657c0569de8bddca3839bafbf18b84fccc04daa91fe775a52a2eba2b896d27",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 6,
+          "decision": "REVISE",
+          "reason": "Benin saat koleksiyonu filmde güvenilir biçimde ayırt edici motif değil; şüpheli nesne bağlantısı doğrulanmalı."
+        },
+        {
+          "difficulty": "hard",
+          "index": 1,
+          "decision": "REVISE",
+          "reason": "Barn Burning esini ile hard[0] aynı edebî kaynak bağlantısını yineliyor."
+        }
+      ]
+    },
+    {
+      "record_id": "c0295a24d8c8eda5b45ffcf51a384cd30551c98b0ca57acd1418ee347a812ba2",
+      "record_sha256": "456da66da7c0e70a48fd055d62bd2240898192a345be945f37a318ba1903a262",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "2228856bdcc2d41631cec4e901a6c119fd848cb1e88864e88213e8448b362ab3",
+      "record_sha256": "009f06db76704b54de594797916b3592fd4bfb0e45b05d275e893070c7273f75",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "medium",
+          "index": 7,
+          "decision": "REVISE",
+          "reason": "medium[6] ile aynı alçak kamera yerleşimini yineliyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 4,
+          "decision": "REVISE",
+          "reason": "Düğünden kalan saat ayrıntısı güvenilir film bağıyla açıklanamıyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Sessiz ayrılık fazla genel; filmdeki özgül ayrılığa bağ kurmuyor."
+        }
+      ]
+    },
+    {
+      "record_id": "d561501c0fb94504bd0ef4e74ad98bfa15d510572dae7a83675e920fe94359db",
+      "record_sha256": "0c455fdb45d8f8237ee39aba7d0f387f787157014a911c52ea66a5d797f309ee",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "easy",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "easy[1] ve hard[7] ile kan bağı dışındaki aile temasını yeniden söylüyor."
+        },
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "easy[1] ve hard[7] ile geçici aile sıcaklığı fikrini yineliyor."
+        }
+      ]
+    }
+  ]
+}

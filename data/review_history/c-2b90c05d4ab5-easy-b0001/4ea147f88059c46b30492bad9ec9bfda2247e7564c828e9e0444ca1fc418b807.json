@@ -1,0 +1,174 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-easy-b0001",
+  "checkpoint_sha256": "1728a3411073be3e675227405fb1e233d2e778698ff7ffcbe2aeb16b3d16be11",
+  "reviewer": "independent-cinema-quality-agent",
+  "producer": "cinema-word-and-hint-agents",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2b90c05d4ab5-easy-b0001/2c428943a84c5a2c1377274d47f4fe2ebf4a2ebe3b2882f95b6809b90c608dc1.json",
+    "sha256": "2c428943a84c5a2c1377274d47f4fe2ebf4a2ebe3b2882f95b6809b90c608dc1"
+  },
+  "records": [
+    {
+      "record_id": "ea82c66baec87e867be3a4a52d4fc18e92293f6a9c05bc5cda1c25f6133be36b",
+      "record_sha256": "7e1915ee18d6a4dea79cc2791f9af7ce7c0d74165a81db82a4bb531dd4b6ad7b",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "ea82c66baec87e867be3a4a52d4fc18e92293f6a9c05bc5cda1c25f6133be36b",
+        "record_sha256": "7e1915ee18d6a4dea79cc2791f9af7ce7c0d74165a81db82a4bb531dd4b6ad7b"
+      }
+    },
+    {
+      "record_id": "3dcedc5fac620767f2d823a5a4e349c3d5cad75003db579a550283d3cd776fb7",
+      "record_sha256": "c2ce76f25ab1ecc12bdd41163b5042759d3ae252be03a50f324050021f93ce71",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "3dcedc5fac620767f2d823a5a4e349c3d5cad75003db579a550283d3cd776fb7",
+        "record_sha256": "c2ce76f25ab1ecc12bdd41163b5042759d3ae252be03a50f324050021f93ce71"
+      }
+    },
+    {
+      "record_id": "1e167c6da2fcf12c49756a2b52948570d17f4d3cf6a8dc351adc3c112e2461bd",
+      "record_sha256": "18b63dd881053b66270c5491be40549687051dccf8e6ebbc3251e2068aaef619",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "1e167c6da2fcf12c49756a2b52948570d17f4d3cf6a8dc351adc3c112e2461bd",
+        "record_sha256": "18b63dd881053b66270c5491be40549687051dccf8e6ebbc3251e2068aaef619"
+      }
+    },
+    {
+      "record_id": "0aa3d24183153ec80dd31b6e498fb16817bb5a7e9d1276356ff7c28bce1c3ba2",
+      "record_sha256": "d1fa55000668063d2b55a60fa0c25a8c6e063dcfe4600479b42331eceaf3f39e",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "0aa3d24183153ec80dd31b6e498fb16817bb5a7e9d1276356ff7c28bce1c3ba2",
+        "record_sha256": "d1fa55000668063d2b55a60fa0c25a8c6e063dcfe4600479b42331eceaf3f39e"
+      }
+    },
+    {
+      "record_id": "bea2f756a4fde5fdde114f8c8114ec579b817479948ce3913ace7bff44361847",
+      "record_sha256": "c5ea6597814983570890e359a33438e90a9ebd003a7563ad5b2f0550c8c23efa",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "bea2f756a4fde5fdde114f8c8114ec579b817479948ce3913ace7bff44361847",
+        "record_sha256": "c5ea6597814983570890e359a33438e90a9ebd003a7563ad5b2f0550c8c23efa"
+      }
+    },
+    {
+      "record_id": "9e776f660524a5923428b2d953648f76935aa638893258a7a8052866f3442fdf",
+      "record_sha256": "aa937c504497adbadd8a296b8bfecdcda445fceffd8f532f16742a37c6c41912",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 5,
+          "decision": "REVISE",
+          "reason": "“Dönem kostümleri” bu filme özgü, açıklanabilir bir sinemasal özellik veya olay sunmuyor; herhangi bir dönem filmine aynı ölçüde bağlanabilecek zayıf ve genel ipucu."
+        }
+      ]
+    },
+    {
+      "record_id": "ff84bff46fbd581dea74a98a11479cb967a362fb9c9d1ea610543d829e6a0d06",
+      "record_sha256": "20b72949449a43bb59d4d39356fde26f7afc8923cf57b37bda26bd0659826c29",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "ff84bff46fbd581dea74a98a11479cb967a362fb9c9d1ea610543d829e6a0d06",
+        "record_sha256": "20b72949449a43bb59d4d39356fde26f7afc8923cf57b37bda26bd0659826c29"
+      }
+    },
+    {
+      "record_id": "75ebfdd3b944d58d28723c3d0c617d20f8854ea186c1518f0973149b552b0683",
+      "record_sha256": "412913f9d60c0a314814837960de1dba56ead8d936938b64cc2c1a6145e0cda4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "75ebfdd3b944d58d28723c3d0c617d20f8854ea186c1518f0973149b552b0683",
+        "record_sha256": "412913f9d60c0a314814837960de1dba56ead8d936938b64cc2c1a6145e0cda4"
+      }
+    },
+    {
+      "record_id": "2e6162b9c4913a3ae0c6fc5e14d95f9084b561a1cfa17b99858d63f39f2e1a47",
+      "record_sha256": "43221d03007d2c05b913b35a469ab280b9b8d8396d88f5d59cf9b0ee0a7c6a61",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "2e6162b9c4913a3ae0c6fc5e14d95f9084b561a1cfa17b99858d63f39f2e1a47",
+        "record_sha256": "43221d03007d2c05b913b35a469ab280b9b8d8396d88f5d59cf9b0ee0a7c6a61"
+      }
+    },
+    {
+      "record_id": "137e85d0fbe223c29c05bc2c998d9138b0173ec0f98b1dace05fd8ad831b5fba",
+      "record_sha256": "d261c59a0ec5cfc3a1ea2a2184727874db43e56d5f709ec7975854ef20c8a8ef",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "137e85d0fbe223c29c05bc2c998d9138b0173ec0f98b1dace05fd8ad831b5fba",
+        "record_sha256": "d261c59a0ec5cfc3a1ea2a2184727874db43e56d5f709ec7975854ef20c8a8ef"
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": "2",
+  "batch_id": "c-2b90c05d4ab5-hard-b0009",
+  "checkpoint_sha256": "d59a0180140f95cce1d65c6cf327adcedad8dd52bb1bb293b2d75a9c573ab2d5",
+  "reviewer": "independent-cinema-quality-agent-hard9-recovery",
+  "producer": "cinema-hard9-hint-agent",
+  "decision": "REVISE",
+  "semantic_cross_record_check": "PASS",
+  "changed_record_cross_check": "PASS",
+  "hint_positions": {
+    "easy": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "medium": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hard": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "previous_review": {
+    "path": "data/review_history/c-2b90c05d4ab5-hard-b0009/ba0bfdccbcef46263e76e30a66f855835cdbdc42bb592a229955fa07e2171c73.json",
+    "sha256": "ba0bfdccbcef46263e76e30a66f855835cdbdc42bb592a229955fa07e2171c73"
+  },
+  "records": [
+    {
+      "record_id": "43ee8c84006434a020b76a5e3a7b32d448ba614b2bc8696c705d175ab1783d60",
+      "record_sha256": "495f89bcc806de0800403e334e88f8f92366bacdc391732044fcd09cd92ba862",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "0ce7d353dde8b3557f0d8d2bc70a17bedccb8ceddb10bf87a86b048803ee8c33",
+      "record_sha256": "85401ac54fb579559835150b2cdefd97b3a3d1b07813aa394c0d7e965572ac70",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "0ce7d353dde8b3557f0d8d2bc70a17bedccb8ceddb10bf87a86b048803ee8c33",
+        "record_sha256": "85401ac54fb579559835150b2cdefd97b3a3d1b07813aa394c0d7e965572ac70"
+      }
+    },
+    {
+      "record_id": "86de5bf5d6c7e04b021b4820fb10640825084c71fa8efa54d59fd914520cc511",
+      "record_sha256": "7393734183787081ab1b0afb62f7bc0db4c5ba0a2042f57721ee98c970e1e7f7",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "7067b5645ba28a6a4327ff0919655ef2a3f9d042649999e325c1d9f58897554d",
+      "record_sha256": "f740c772656a24ee01eb4d11d078b29449a439e35e2572201c1d5aac6aa25ffc",
+      "decision": "REVISE",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [
+        {
+          "difficulty": "hard",
+          "index": 8,
+          "decision": "REVISE",
+          "reason": "Peder Dyer’ın son duası, hard[2] Merdivenlerdeki son ile aynı Karras final olayını yeniden anlatıyor."
+        }
+      ]
+    },
+    {
+      "record_id": "c8de986ed04d53919d726a6fa4989c66cfe273b14db852655fd467e7b1719d91",
+      "record_sha256": "cf3672de25aae50c424929947e846330b6e5cdc7510cbacda566d0df1cc9dfd4",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "c8de986ed04d53919d726a6fa4989c66cfe273b14db852655fd467e7b1719d91",
+        "record_sha256": "cf3672de25aae50c424929947e846330b6e5cdc7510cbacda566d0df1cc9dfd4"
+      }
+    },
+    {
+      "record_id": "55695d5c4356856243008ccf1e42a639a9d5af3e4771d143f0b6a8ae1750e166",
+      "record_sha256": "8e39d2ff743961cf25c86e13f36856c9af107e5990a1c993f6f16f5783bb3213",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "55695d5c4356856243008ccf1e42a639a9d5af3e4771d143f0b6a8ae1750e166",
+        "record_sha256": "8e39d2ff743961cf25c86e13f36856c9af107e5990a1c993f6f16f5783bb3213"
+      }
+    },
+    {
+      "record_id": "cd6b437fa391e79de2b9dd542077195d972972351380bc28f762053511fe9ed2",
+      "record_sha256": "71d84f66cec78e7762e14f51b74dd06920f2e3189cd740dc9c3e536ea2836919",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "cd6b437fa391e79de2b9dd542077195d972972351380bc28f762053511fe9ed2",
+        "record_sha256": "71d84f66cec78e7762e14f51b74dd06920f2e3189cd740dc9c3e536ea2836919"
+      }
+    },
+    {
+      "record_id": "49b31c5735692b9ba57e18a4d10ec2b31dea6fb727438f7a407ab13f0a6227ec",
+      "record_sha256": "a17b64540e99400f319375964189d1ee03488af4bf804272abb15e98efc02f75",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": [],
+      "carried_from": {
+        "record_id": "49b31c5735692b9ba57e18a4d10ec2b31dea6fb727438f7a407ab13f0a6227ec",
+        "record_sha256": "a17b64540e99400f319375964189d1ee03488af4bf804272abb15e98efc02f75"
+      }
+    },
+    {
+      "record_id": "d0d61e262e1ca45c7c1229ec09fc4fa5b682b8345fa40cc573215f05e005ae65",
+      "record_sha256": "a88f4316c8b1030a74e88f1f55446688a0edb8e80957bbc242a5e2550ee264db",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    },
+    {
+      "record_id": "4308dfcbe29093efabd1cd375c4c910c35ef3d2f4739e39085465992f6aad57a",
+      "record_sha256": "439ba8f1fda65a9d39e9236eb46576c46b4603e342f883f90c6756c32adaa8b2",
+      "decision": "PASS",
+      "word_decision": "PASS",
+      "coverage": "all_27_hints_reviewed",
+      "hint_issues": []
+    }
+  ]
+}
